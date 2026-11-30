@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37336883",
+  "root": "10d4d22417c1e1ac9a53d33e500b215d086c61ba67b81e1527f898f713034b95",
+  "receipt": {
+    "success": true,
+    "transaction": "10d4d22417c1e1ac9a53d33e500b215d086c61ba67b81e1527f898f713034b95",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "25cda4d1f6a788c99bb9986886e9774fa50e138debf1ffa81fe54140f16f9a74",
+            "id": "pmid:37336883",
+            "root": "10d4d22417c1e1ac9a53d33e500b215d086c61ba67b81e1527f898f713034b95",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:48:49.836Z"
+          },
+          "sig": "bCwW9ErzGQovD8P7-yhgj9TMTU2MLKqKf7wUUtHC8lKj0cqNq5rswW5ES5BOv0HXbH0_wD96ZSwnSZVYSLX5CA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural insights into regulation of the PEAK3 pseudokinase scaffold by 14-3-3."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37336883%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f53d2858e00d78bd28063a080b0b218755c6b9b0f5e9f8d5a351e592f7dbfd06"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37336883"
+    }
+  ]
+}
