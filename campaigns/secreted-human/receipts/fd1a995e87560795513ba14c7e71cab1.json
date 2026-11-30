@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42815159",
+  "root": "c855c7ed6052894c8dacbef14b2b2903f8a30ff4fcd8e1e28c4539913b941d4e",
+  "receipt": {
+    "success": true,
+    "transaction": "c855c7ed6052894c8dacbef14b2b2903f8a30ff4fcd8e1e28c4539913b941d4e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c18e7ca4bb0d54dc473f3c6d64d6c98e71d1353d557630136e3468397e52fd4f",
+            "id": "pmid:42815159",
+            "root": "c855c7ed6052894c8dacbef14b2b2903f8a30ff4fcd8e1e28c4539913b941d4e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:47:02.335Z"
+          },
+          "sig": "pHYD8awYa7YWLHe8suF_4Cmn5CHWDChZfXXdsP--3l5G82nHxg5g_HzNGJyDZp_nxsW14P0lyAGRjJsA8wQiDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Novel KIR2DS4:HLA-B\u221735 interaction predicts HLA-B\u221735+ patient survival after hematopoietic stem cell transplant."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42815159%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d3e1a20a12f3279a348c1e34f3ca8d4fb4469cf66f1e6d9dcd5c56ee27e9e477"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42815159"
+    }
+  ]
+}

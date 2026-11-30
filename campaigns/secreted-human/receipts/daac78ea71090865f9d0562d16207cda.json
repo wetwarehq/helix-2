@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42835111",
+  "root": "5b0239255dd493069a57a603ba633a02b55511bc59c251226efc8e5613411620",
+  "receipt": {
+    "success": true,
+    "transaction": "5b0239255dd493069a57a603ba633a02b55511bc59c251226efc8e5613411620",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "42246fea60b59572bc52e61b4a0011586137293e8a64cd53638bcf9157c32466",
+            "id": "pmid:42835111",
+            "root": "5b0239255dd493069a57a603ba633a02b55511bc59c251226efc8e5613411620",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:47:04.294Z"
+          },
+          "sig": "1kC5pkL32wXb1JP4s1FutIvo29SdFKsSJ2kQszpIRgavkPr47pEDsA9cwnmbiQ1TxFOOnm63ch6mbLeFtuAiBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Modeling the role of platelet-released polyphosphates in tissue factor-initiated coagulation under flow."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42835111%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f7abee52529b418aef251ffe2e2189d61630ede2af15ca729371e4cf98da4f8d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42835111"
+    }
+  ]
+}

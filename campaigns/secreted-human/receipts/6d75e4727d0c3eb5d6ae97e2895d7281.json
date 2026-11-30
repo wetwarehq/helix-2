@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39587097",
+  "root": "6a17205fb0fafeabcd3256fa429a0db28b83ac62984ca648ddcec387aa827e9b",
+  "receipt": {
+    "success": true,
+    "transaction": "6a17205fb0fafeabcd3256fa429a0db28b83ac62984ca648ddcec387aa827e9b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c952f3796deb734c5ab728d0ac22a7ef1382de360feebd7a6ac310e132bc4b5f",
+            "id": "pmid:39587097",
+            "root": "6a17205fb0fafeabcd3256fa429a0db28b83ac62984ca648ddcec387aa827e9b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:46:56.074Z"
+          },
+          "sig": "Hsg9OOyiclPKgVquHyxvtnsLgk6_IjiRYfdYQy6XYy7Vff31xucfJu1O2agFylND6FHyIDuhxvGSZHRHVqMKCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Streptolysin O accelerates the conversion of plasminogen to plasmin."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39587097%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ea2bced3117ff0f67219b004fb901672824008a2e8f7bb8711998a8f070c5db4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39587097"
+    }
+  ]
+}

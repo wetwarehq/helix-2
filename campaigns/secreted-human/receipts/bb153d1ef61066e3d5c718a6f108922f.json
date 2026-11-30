@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42620761",
+  "root": "7ff850a0032e3fc7aa4ba55bd59a33b62654547d910d9e72c599f7cc26adac4f",
+  "receipt": {
+    "success": true,
+    "transaction": "7ff850a0032e3fc7aa4ba55bd59a33b62654547d910d9e72c599f7cc26adac4f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4a5b1088f7f7910ec3d0f33e7aea6770fcc1f9df223f021b4d17b00ebe706f5b",
+            "id": "pmid:42620761",
+            "root": "7ff850a0032e3fc7aa4ba55bd59a33b62654547d910d9e72c599f7cc26adac4f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:46:59.962Z"
+          },
+          "sig": "Uyd7PnLM28xhRwfw-G55oYXvGv8wWtU01Mp3yZ_sbfco4meQb8RYrSaMWsE9y9EyLL9p7wg6Jmvb4Xg1MgMWCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Engineered HMGB1 construct with tandem Box B domains promotes tissue regeneration without potential for inflammation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42620761%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e6198059309ce255e7d746bcdaac3dc602f14bfad1890be46ae396f23d62c2eb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42620761"
+    }
+  ]
+}
