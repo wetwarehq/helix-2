@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39705356",
+  "root": "e53b4943a5b605ab6c98c468e81cb5f300bac2fbf97fc9abfe3102175f506006",
+  "receipt": {
+    "success": true,
+    "transaction": "e53b4943a5b605ab6c98c468e81cb5f300bac2fbf97fc9abfe3102175f506006",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5a7563c15d84119a859fc588ffb8baab5d7e9d32dd9c70051678f4fa62d568db",
+            "id": "pmid:39705356",
+            "root": "e53b4943a5b605ab6c98c468e81cb5f300bac2fbf97fc9abfe3102175f506006",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:38:59.228Z"
+          },
+          "sig": "orAewo9FwpIW4-RrbJHTD1J2yTwTpwJow09hfQRW7j7bkEa4lpdtpOzHHY73Bmg2WTSEyyp6XMJ5h9OpMcutAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular basis for plasma membrane recruitment of PI4KA by EFR3."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39705356%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c3b62326b744aa3bb0ce9b7b6324cc5a4bc32d9931f03b5afe42ca2b388c58ef"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39705356"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42246576",
+  "root": "87b1010b364b26113648589632ee26376724126622e3b52b569e069c1a70fe21",
+  "receipt": {
+    "success": true,
+    "transaction": "87b1010b364b26113648589632ee26376724126622e3b52b569e069c1a70fe21",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b08fda76992b77aabfa7a2db833b3676e9c1508f2cc54071ac78ab65be83d607",
+            "id": "pmid:42246576",
+            "root": "87b1010b364b26113648589632ee26376724126622e3b52b569e069c1a70fe21",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:39:06.725Z"
+          },
+          "sig": "huSzIgUk5X5LQj_EKuvgbNHZCX-JGVEQ2VLIXDEzlJghSuh8WjrssjWiKMPRFd4llekJZXGs8nqEL7OBf5DGDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The PBAF chromatin remodeling complex contributes to metal homeostasis through MTF1 regulation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42246576%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b4cbe2b2917871d2fab823fa9a874bb34ce08292b91b9db24763c72a060f6ea8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42246576"
+    }
+  ]
+}
