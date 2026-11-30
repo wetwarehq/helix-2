@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30192741",
+  "root": "40e14a7cb0f9a4fe2513cf50dd4c5838c9fba84b60d8a3ce91d076362c5e37c3",
+  "receipt": {
+    "success": true,
+    "transaction": "40e14a7cb0f9a4fe2513cf50dd4c5838c9fba84b60d8a3ce91d076362c5e37c3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d546cd38a234e0dae27281e149ebeb429e917ad2f2ad048f828a50fbc4cfac66",
+            "id": "pmid:30192741",
+            "root": "40e14a7cb0f9a4fe2513cf50dd4c5838c9fba84b60d8a3ce91d076362c5e37c3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:47:01.836Z"
+          },
+          "sig": "JjaT7j2c1d4kpLotoKVnEluNUmoBwMbO1IM_Cutn1UHR2nVCSmb-BUyXHowOB9ewF_GpcK1MSJFOwuAFbKVXCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DET1-mediated degradation of a SAGA-like deubiquitination module controls H2Bub homeostasis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30192741%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c74530e97c6f63038a1bebdbec72f033358d318085f2a5c90429f5986a1d4231"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30192741"
+    }
+  ]
+}
