@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36749016",
+  "root": "8943e764fc5bd9d84180c824ca6af5e8fd2a35b6eb17d485ed6ac06ac6ea867a",
+  "receipt": {
+    "success": true,
+    "transaction": "8943e764fc5bd9d84180c824ca6af5e8fd2a35b6eb17d485ed6ac06ac6ea867a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6bb74396a1d7fd26c1816a5892f6b5c5383b76f3de4c28031cfdf822adeddd49",
+            "id": "pmid:36749016",
+            "root": "8943e764fc5bd9d84180c824ca6af5e8fd2a35b6eb17d485ed6ac06ac6ea867a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:09:00.185Z"
+          },
+          "sig": "SaAPwkWbnecD5KCt4HrTnxyT8-ec3Bwi5o49cqZg_qrBn9rqCe0z8lr7znX70rY2_Tt88hamMv_3GDsToClDDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Snf1/AMPK fine-tunes TORC1 signaling in response to glucose starvation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36749016%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ca8b9a8c14e10b1b86558f40171495a5a3ff5d29641017b75f39a3221790c6ed"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36749016"
+    }
+  ]
+}

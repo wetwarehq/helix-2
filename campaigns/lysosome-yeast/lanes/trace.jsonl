@@ -1,0 +1,18 @@
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.1648, "t": "2026-11-30T20:50:35Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.1667, "t": "2026-11-30T20:52:53Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.2107, "t": "2026-11-30T21:02:13Z"}
+{"kind": "skip", "paper": "PPR883720", "t": "2026-11-30T22:08:01Z", "why": "no cue window"}
+{"chars": 750, "kind": "distil", "n": 1, "paper": "PPR559962", "t": "2026-11-30T22:08:02Z"}
+{"chars": 2975, "kind": "distil", "n": 3, "paper": "PPR318958", "t": "2026-11-30T22:08:06Z"}
+{"code": "unresolved", "gene": "PfGet3", "kind": "refuse", "paper": "PPR318958", "partner": "PF3D7_1438600", "t": "2026-11-30T22:08:07Z"}
+{"code": "unresolved", "gene": "PfGet3", "kind": "refuse", "paper": "PPR318958", "partner": "PfGet4", "t": "2026-11-30T22:08:07Z"}
+{"code": "unresolved", "gene": "PfGet3", "kind": "refuse", "paper": "PPR318958", "partner": "PfGet2", "t": "2026-11-30T22:08:08Z"}
+{"chars": 2129, "kind": "distil", "n": 1, "paper": "PPR370257", "t": "2026-11-30T22:08:09Z"}
+{"chars": 988, "kind": "distil", "n": 2, "paper": "PPR361035", "t": "2026-11-30T22:08:13Z"}
+{"chars": 953, "kind": "distil", "n": 0, "paper": "PPR364881", "t": "2026-11-30T22:08:15Z"}
+{"kind": "verdict", "object": "uniprot:P11792", "ok": true, "paper": "PPR559962", "sentence": "Together with our finding that the Snf1 complex was also able to bind the N-terminal Sch9 fragment in microscale thermophoresis assays ( Figure 5E ), our data therefore indicate that Ser 288 in Sch9 is a bona fide Snf1 target residue.", "subject": "uniprot:P06782", "t": "2026-11-30T22:08:21Z", "trail": [["cheap", "N-terminal Sch9 fragment (SCH9)", true], ["cheap", "APOA1", false], ["cheap", "ACTB", false], ["mid", "N-terminal Sch9 fragment (SCH9)", true], ["mid", "APOA1", false], ["strong", "N-terminal Sch9 fragment (SCH9)", true], ["strong", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:P28795", "ok": false, "paper": "PPR370257", "sentence": "The PEX19-PMP complex binds to the PMP PEX3 and is subsequently inserted in the membrane by a currently unknown mechanism.", "subject": "uniprot:Q07418", "t": "2026-11-30T22:08:25Z", "trail": [["cheap", "the PMP PEX3 (PEX3)", true], ["cheap", "GCG", false], ["cheap", "CRP", false], ["mid", "the PMP PEX3 (PEX3)", false]]}
+{"kind": "verdict", "object": "uniprot:Q00684", "ok": false, "paper": "PPR361035", "sentence": "Cdc14 is kept inactive and bound to its inhibitor Net1 in the nucleolus for most of the cell cycle, until its nucleolar release on early anaphase ( Shou et al, 1999 ; Visintin et al, 1999 ).", "subject": "uniprot:P47035", "t": "2026-11-30T22:08:25Z", "trail": [["cheap", "Cdc14 phosphatase (CDC14)", false]]}
+{"kind": "verdict", "object": "uniprot:P47035", "ok": false, "paper": "PPR361035", "sentence": "We constructed a strain carrying a net1-aid conditional allele together with Fob1-eCFP and TetR-YFP/ tetO:487 to visualize the rDNA (Net1 binds to Fob1), the nucleoplasm, and the rDNA distal flank, respectively.", "subject": "uniprot:O13329", "t": "2026-11-30T22:08:26Z", "trail": [["cheap", "NET1", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P06782\"}", "kind": "refused", "page": "uniprot:P06782", "status": 503, "t": "2026-11-30T22:08:52Z"}
+{"candidates": 4, "kind": "turn", "papers": 6, "released": 1, "sealed": 2, "spent": 2.1206, "t": "2026-11-30T22:09:00Z"}

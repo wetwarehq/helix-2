@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P06782",
+  "root": "5b3b5fe979de856987d0c5df01f193ceea8509aa66b82b5e7f445f90f3eabb12",
+  "receipt": {
+    "success": true,
+    "transaction": "5b3b5fe979de856987d0c5df01f193ceea8509aa66b82b5e7f445f90f3eabb12",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "35015ae49bf74cc5613c9c7daddf7c12e4db708a1d1870c2fc23e79d8034c42d",
+            "id": "uniprot:P06782",
+            "root": "5b3b5fe979de856987d0c5df01f193ceea8509aa66b82b5e7f445f90f3eabb12",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:08:57.677Z"
+          },
+          "sig": "k5lkrwmArLL_kwWozHhs6M6Q86rxrIaZLsj26ePI-r2TSdzZNTLrrd6izhGwx4q048Bj0NtNaAvcKlGW26DsAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Carbon catabolite-derepressing protein kinase"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P06782.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c53bfee298ea8157689bb9f82ec08603d932088853ead86b8ca29dbd3c5c1e0b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P06782"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "633"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P06782.json",
+        "field": "/sequence/length",
+        "digest": "sha256:b6b1b469ea43c90a602e7ae3bdea001b11f66c17337dec23df0b0249542357ee"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P06782"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P11792"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36749016%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1026d5d44afda6f11db572ee3e6f98e7e0a6ee3ef77f797d12475102f656a39b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P06782",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ABAbJoXFTjGmg-J2EMHVNPE2eiFKkH-0d-yKoOwS1Sou1b0Rx-9el3Yxu9ud2qEwLXjeuLjHSDl9h6bokuFdAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36749016"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36749016%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1026d5d44afda6f11db572ee3e6f98e7e0a6ee3ef77f797d12475102f656a39b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P06782",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "fkiYfW8hK5b-RXqbrzYYXRPeQ_cg2aZArlDhOVe_4pGokkjovLMV6MU1L57WjovZwnqMsQiQnzrhH-p-sWrjAw"
+        }
+      ]
+    }
+  ]
+}
