@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O14929",
+  "root": "f138f4c82f718570e5ee91326c1804534ade17e71a73e408bb9534abcff1d596",
+  "receipt": {
+    "success": true,
+    "transaction": "f138f4c82f718570e5ee91326c1804534ade17e71a73e408bb9534abcff1d596",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cb670b73863149c2ba325c4a3defe8f9daca42cbd530fba90387584ad69c1ef1",
+            "id": "uniprot:O14929",
+            "root": "f138f4c82f718570e5ee91326c1804534ade17e71a73e408bb9534abcff1d596",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:32:26.561Z"
+          },
+          "sig": "ZMYg8pFQDtSCN9zfSav8FdUQH_0auT1x_kDeM0T8eU-6m9_WNphkfqBfqaOc90NxqQD8xGiZIVuL3g03pSFpDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Histone acetyltransferase type B catalytic subunit"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O14929.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e3d15bb29682b47df70e4f87e5dedee3f32221605e5afa427b518d1665b67283"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O14929"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "419"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O14929.json",
+        "field": "/sequence/length",
+        "digest": "sha256:cc6aed2709b80e146bebc151f1cf1dec5e323b58148535a433529155030e3a52"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O14929"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P26368"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39495216%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b00518b273bbd1168c8b1fa6bf6897bcdf14b2bb444a3787971cb28fcaae3f52"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O14929",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "KXo_xQ8bgJ4p0g6iVfl-6gI0lFKcdZoCyopDmkbQurVCGz-cmAv0AygQ-9L8KCD-CU1k1rv6q68VeAL2Ni_vBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39495216"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39495216%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b00518b273bbd1168c8b1fa6bf6897bcdf14b2bb444a3787971cb28fcaae3f52"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O14929",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HibEkQcOub4fAfTGQaQQINwJls-KjEvLyAVoS1T0JNIgjdD9gDanVY0HXbGP833w2WPxJnOmQcsZf2D0NRmRBg"
+        }
+      ]
+    }
+  ]
+}

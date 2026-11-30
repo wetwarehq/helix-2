@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P26368",
+  "root": "2d43f4f1723c62f34aa4262593e1ebd91445ef4359d7372d61e6d649cc501d7f",
+  "receipt": {
+    "success": true,
+    "transaction": "2d43f4f1723c62f34aa4262593e1ebd91445ef4359d7372d61e6d649cc501d7f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "01864db58a18b803efd7b4deeb705929e2d9c897a631103fa4e9cecca611b1ea",
+            "id": "uniprot:P26368",
+            "root": "2d43f4f1723c62f34aa4262593e1ebd91445ef4359d7372d61e6d649cc501d7f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:32:39.871Z"
+          },
+          "sig": "wZJPaBgGuWp47iheLz3vZLUXUTVfGEukEO4oBRV-T1BFrluYcIV90FFYsthPcAJrlV3bHtCAyzAHX5uJ3Bl7BQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Splicing factor U2AF 65 kDa subunit"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P26368.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f508f1736d23a538de513c810db1e738d00ab67b83ed825d948be2ce879502eb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P26368"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "475"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P26368.json",
+        "field": "/sequence/length",
+        "digest": "sha256:b1585fdb272b31401eaac5dd46a936c1c09b4861e53e23f12ac72fc077b3c82c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P26368"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q01081"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39495216%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b00518b273bbd1168c8b1fa6bf6897bcdf14b2bb444a3787971cb28fcaae3f52"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P26368",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "wIdnyG1BhaFu4x_SCp0IVGkluUOC11TP4HVCbDbcu_7E4mbDGI8A1H0GSt2ELA5_5FJ5lNqRuxp8u1m83fx1AQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39495216"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39495216%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b00518b273bbd1168c8b1fa6bf6897bcdf14b2bb444a3787971cb28fcaae3f52"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P26368",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "xaMFTlPXTq6SypYysWUFi7tzExjedtz2ZC8_WVi4Ub2_BvxdG5wPFGvLHFwHjFVqhKhtCtd3SFlLyyqKkPwyCw"
+        }
+      ]
+    }
+  ]
+}

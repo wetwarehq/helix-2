@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39495216",
+  "root": "f079c71c50180c77b67129fae423ddf1bb7427eb597cde960bb81ff3ee8c1771",
+  "receipt": {
+    "success": true,
+    "transaction": "f079c71c50180c77b67129fae423ddf1bb7427eb597cde960bb81ff3ee8c1771",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "284c801d9c288536b4dfbe6eeb4b8cce668e935ee2d3c07d06c36d4f63e46729",
+            "id": "pmid:39495216",
+            "root": "f079c71c50180c77b67129fae423ddf1bb7427eb597cde960bb81ff3ee8c1771",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:32:41.756Z"
+          },
+          "sig": "yQPVWuyuv-OETVgOyMyvLYhDQLi8cMRImNgcH5uO23JZhrawwyANUrDHl8FAk2pOMJFWhhcoF76432HevH11BQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nuclear translocation of SIRT4 mediates deacetylation of U2AF2 to modulate renal fibrosis through alternative splicing-mediated upregulation of CCN2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39495216%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cb22afa35e8786b08a6063eb180aa25eb33fb1e909bfd217f833efdb58a6dbc0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39495216"
+    }
+  ]
+}
