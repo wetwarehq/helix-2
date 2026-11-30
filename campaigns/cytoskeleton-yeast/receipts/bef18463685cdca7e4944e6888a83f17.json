@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P40215",
+  "root": "373cef7488569b8e1219e061785628680a289d18d030a7473aa6445a445bc1af",
+  "receipt": {
+    "success": true,
+    "transaction": "373cef7488569b8e1219e061785628680a289d18d030a7473aa6445a445bc1af",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "354d03e6fa8732c09c3a5f75c3f916951abc9cde7d1edb720cc9acc72bf8ade9",
+            "id": "uniprot:P40215",
+            "root": "373cef7488569b8e1219e061785628680a289d18d030a7473aa6445a445bc1af",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:27:38.396Z"
+          },
+          "sig": "vUMScunmyAFfBRIOk8r89B61BcfW2HG9jErESnYN92ywHCjgO7-4fvfIAOGvwHOUDwxwb_MLfzOnqrCvny2WDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "External NADH-ubiquinone oxidoreductase 1, mitochondrial"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40215.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:58af1129d556fcda0cd18a46fe296bba4a2526df13a1385d1fd004658f70beb5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40215"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "560"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40215.json",
+        "field": "/sequence/length",
+        "digest": "sha256:6bcaea9882504292b2f6ea37a84b215463e71ab73b824ee90ecdc10c8dde71ed"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40215"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P25087"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37086789%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c26281d4fd5425ab8ed534cc299d463069720ac4db57c992e601c5a8e7d4f2fb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40215",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "JWdpqWvCTxOnKzZtJIaAD1LJLrUMxcPySBPz7MNojdsvYIKm9VQfpTR7Xcs0erazyZ-gQFamKOxWI5o-xhMbCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37086789"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37086789%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c26281d4fd5425ab8ed534cc299d463069720ac4db57c992e601c5a8e7d4f2fb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40215",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "yhwCj0EK_oDCdOFHCYtXpttVfHgLWJKrtTWPsquJn9q_XY4D359AshC544c5Iszcb-Uch06OMKfIEs0nMpceAQ"
+        }
+      ]
+    }
+  ]
+}

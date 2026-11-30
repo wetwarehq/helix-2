@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P19524",
+  "root": "1171fcb355a036359ad7bdc7bd43bffed0aaa57c30923740006a2a7818fca291",
+  "receipt": {
+    "success": true,
+    "transaction": "1171fcb355a036359ad7bdc7bd43bffed0aaa57c30923740006a2a7818fca291",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b7b35a1e69483565e3e5447b82607564a75a73595c0e15e0cd9a6d09682f755a",
+            "id": "uniprot:P19524",
+            "root": "1171fcb355a036359ad7bdc7bd43bffed0aaa57c30923740006a2a7818fca291",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:27:31.210Z"
+          },
+          "sig": "rS1FrPSz8rBD5yqhQR2gpBwxr3rxHuVY1Y_lARwnPJYYLxr0M2UG7rixM5_3JX2BFzYDMw239xDf2spv1-QlBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Myosin-2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P19524.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:52c85752c1ec56082eb3107f4cad3a2d3807b7356336e674da94db259a2c196e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P19524"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1574"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P19524.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ef4cf73add6b6f476ece3477b6235878bc8a0de65fe7f561200ebac7f18db18a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P19524"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P40091"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33656555%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5b5d49b81f1332a67c4c4a07e796a9519985698a0f2b75b31e52c57679d4ebb8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P19524",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5jENt5QBz2it-9cQRDIacLBMWm0GyuSOFmkem5diio1h9eqhN8NK0ooQePWw8OdA1dYehpaUzBQSzMje9J4IDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33656555"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33656555%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5b5d49b81f1332a67c4c4a07e796a9519985698a0f2b75b31e52c57679d4ebb8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P19524",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "kX3t-EP1VNyJfUzLtexRrqEBSR7tT81tdqDxu1bDQT4wjPOfNA5xwmExp0yN09JV5eDM1l-v04792x-efDveAQ"
+        }
+      ]
+    }
+  ]
+}

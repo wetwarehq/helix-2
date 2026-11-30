@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33656555",
+  "root": "a2eaa1017655c210f6feff52286b0c40b7611cf13b4afc2589866a37e0902326",
+  "receipt": {
+    "success": true,
+    "transaction": "a2eaa1017655c210f6feff52286b0c40b7611cf13b4afc2589866a37e0902326",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2fb222cc4ba3d566a317ca6a2cf1401001fd76178f9353d9e1ff774ad298036e",
+            "id": "pmid:33656555",
+            "root": "a2eaa1017655c210f6feff52286b0c40b7611cf13b4afc2589866a37e0902326",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:27:45.321Z"
+          },
+          "sig": "K8u-giXdoO2OXrcSC0eCbOF_yZXGqJUkf74xxjigvThufLFfam9B6fd-TkIWlTPfI87vXFLEbsh1Jzd5gJuhCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Type V myosin focuses the polarisome and shapes the tip of yeast cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33656555%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4f4b65f7f724820936e67b246cab14a8e4077ccb90cc89ba45d14e99ec43ce21"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33656555"
+    }
+  ]
+}

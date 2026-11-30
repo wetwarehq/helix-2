@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37086789",
+  "root": "c4e37ba548f3300b067fa620bb60e5083be2b0151cbc2afb50336952cd24087f",
+  "receipt": {
+    "success": true,
+    "transaction": "c4e37ba548f3300b067fa620bb60e5083be2b0151cbc2afb50336952cd24087f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1852967e029fc77e0fa8002b1b1de6b1835e6e345c51ad7618ad948405c9c5e3",
+            "id": "pmid:37086789",
+            "root": "c4e37ba548f3300b067fa620bb60e5083be2b0151cbc2afb50336952cd24087f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:27:53.369Z"
+          },
+          "sig": "y4B16elbm4HdLAX-BOsl1OilYe5WP4kmnwpdSBjIJuJ2vPVDrm7Gb4krSnb5L1BEa1EaB3inK_dIuqVZcFxAAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ndel1 disfavors dynein-dynactin-adaptor complex formation in two distinct ways."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37086789%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c47d42b660c89eac7d1f0c38d125393fcf32314930db4eeceb6ebb567754abeb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37086789"
+    }
+  ]
+}

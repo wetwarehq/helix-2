@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32925900",
+  "root": "75c635a7de652bd212e923f5472a868b4acb78e1d78a0117c5dd382fc506b8a0",
+  "receipt": {
+    "success": true,
+    "transaction": "75c635a7de652bd212e923f5472a868b4acb78e1d78a0117c5dd382fc506b8a0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "16baa487990913fdcaa70cc0da86ccb86ab20438ea3a5a1a3feff6b85b4a1407",
+            "id": "pmid:32925900",
+            "root": "75c635a7de652bd212e923f5472a868b4acb78e1d78a0117c5dd382fc506b8a0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:27:43.054Z"
+          },
+          "sig": "RXneN8RcJYJZZs0xrxMusSeErrjGe6H0t_XsmXmOCiWQhLDr4EWwzhAVeVTdK--dxSarydWreC-RvrMMXwVaBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A disordered encounter complex is central to the yeast Abp1p SH3 domain binding pathway."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32925900%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0c748f67f9fb5e6ce6d0f0e20dc80cab3df3a537c862d4804296768a6c8e4706"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32925900"
+    }
+  ]
+}
