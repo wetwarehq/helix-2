@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38565869",
+  "root": "56ecdc23988eef6ab54595d1b18cec12e3720eb1ccf7a156c94ae1aa36246276",
+  "receipt": {
+    "success": true,
+    "transaction": "56ecdc23988eef6ab54595d1b18cec12e3720eb1ccf7a156c94ae1aa36246276",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "25e7bd306bd6de3d453e7680238c0f2f8a33561a291113bd2bcbb4bdc2bce101",
+            "id": "pmid:38565869",
+            "root": "56ecdc23988eef6ab54595d1b18cec12e3720eb1ccf7a156c94ae1aa36246276",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:52:40.617Z"
+          },
+          "sig": "Dny9meCKK3ghjwdr8PrbsfmZJuVYPJYrtzerkJccIy0iDUjbzJfAVMt4hGpSrgHU8M_iQ-MkhTfrOVoGvGs-Cg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Identification and structural characterization of small molecule inhibitors of PINK1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38565869%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:51946be631d2ffb7dfd07b7d4da19dfcd2cd1cf94d42670112209f905fda7d8f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38565869"
+    }
+  ]
+}

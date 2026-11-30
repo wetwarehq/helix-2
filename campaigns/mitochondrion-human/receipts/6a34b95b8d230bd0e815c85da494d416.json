@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O94826",
+  "root": "a002e01ebacdeec7428f80b48118095afe884078abc2fea847a73f20f4c5a26d",
+  "receipt": {
+    "success": true,
+    "transaction": "a002e01ebacdeec7428f80b48118095afe884078abc2fea847a73f20f4c5a26d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ccbe04165771c9de576a5ee62bd50fb413941f859c5a749cebd6c366abb65e44",
+            "id": "uniprot:O94826",
+            "root": "a002e01ebacdeec7428f80b48118095afe884078abc2fea847a73f20f4c5a26d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:52:34.166Z"
+          },
+          "sig": "KeCiPI7EtrCRk3MVOjxl9Zty1TVFNJaN1e3AxAEF1VSd5mi6O5AElF36Ic3CGFDV8mSKxgUccvXkwgR3cT-IDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mitochondrial import receptor subunit TOM70"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O94826.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2e251164283d55843f9c33a9610c4d9330225f208423699cb2d4a57789034eb8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O94826"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "608"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O94826.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1de4d95a81eb1780d5c21a880a8be6595306670af426e40872b2a03c5cfb9996"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O94826"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9UK96"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39306844%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f14234a54df7b0c6cf09dfe230487408bb3a999094f23dd650e3d4ed7e549509"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O94826",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "YrE8Xg7OOrbJdObbEDWb-WCXRPpyiXUB8Ngcp49V_gRD_ggijzdQ6jUKyAsXEWjfuR7OoSZVCggzz3L6fWAvDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39306844"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39306844%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f14234a54df7b0c6cf09dfe230487408bb3a999094f23dd650e3d4ed7e549509"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O94826",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "XLAyGSeP8E2XCztUJ_M0TMnhuMHzA7GC0BNUktjKEKdUJxGZ4onr0mOQK0q50ZpoJobDEON0WzdwKUSG5D-cAg"
+        }
+      ]
+    }
+  ]
+}
