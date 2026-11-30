@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P53550",
+  "root": "5cba3abb05308f9721811bce5c4fcd36b913f3cf6b18f8db832075ee88265896",
+  "receipt": {
+    "success": true,
+    "transaction": "5cba3abb05308f9721811bce5c4fcd36b913f3cf6b18f8db832075ee88265896",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a3b26a6aa3d61bf3f8a068d02e387be5d56c8821d13c4d5f9d5f6fcd02541d08",
+            "id": "uniprot:P53550",
+            "root": "5cba3abb05308f9721811bce5c4fcd36b913f3cf6b18f8db832075ee88265896",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:45:24.955Z"
+          },
+          "sig": "K-t0O3eDUpV2FIecOT38s9NERVa55TdM-Tr3f7zYJQhk3_OY5ioyku-jzapyaMUhhpAA-VpEdUDLecD1MNMAAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "m7GpppN-mRNA hydrolase"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P53550.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e281e7df61758db3d1ce25acc50fe2db6d47f5dc2fda8a7d36a7fd9a769fa397"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53550"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "970"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P53550.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ce7d916f3b5c6edb421222b8e3b4c69f21bcdd5c38bac9e8a2751f55d865b9dc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53550"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P30771"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35604319%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:623538efade68d0829d46e68469feaed0b2db3f8a05d727e2c1d8d96900340dc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53550",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "NgKpd5sozWr3xuH42g8aDfUb5m7MVLQCFEH0EUj0nu2IC1RGth8tdSZaEEHyMlVbKs4mqAj6GXCTFjkpRoeiCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35604319"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35604319%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:623538efade68d0829d46e68469feaed0b2db3f8a05d727e2c1d8d96900340dc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53550",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "dFSIX6ockVPyX5OSd5I71M-o-Rxr1rn5ZmXJHc4TKD1So91DAFEEr__lHoQV0bMSzX0pi4VIYW0O8giP7SEeAQ"
+        }
+      ]
+    }
+  ]
+}

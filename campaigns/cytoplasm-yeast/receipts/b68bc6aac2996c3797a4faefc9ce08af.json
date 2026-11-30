@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35177536",
+  "root": "236a0d0204dff65c582f5f535707824a562241a639b7cd4479433a404e644838",
+  "receipt": {
+    "success": true,
+    "transaction": "236a0d0204dff65c582f5f535707824a562241a639b7cd4479433a404e644838",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cfac3b535107800bb16d0af7185b047f1a25de346a39623caf4ff26328e06399",
+            "id": "pmid:35177536",
+            "root": "236a0d0204dff65c582f5f535707824a562241a639b7cd4479433a404e644838",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:45:30.076Z"
+          },
+          "sig": "NC-z_z4B5Izx17DdFuH-jARaBZ7XORw-JLyMojfbCGSm8oL0CWNrIGeWXB8SgFbopq1cqmjhraK3GkavlE4ZDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RBBP6 activates the pre-mRNA 3' end processing machinery in humans."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35177536%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:71b8f1e6f4ebe45bd8c8813d06f417bb97f78c54272150a506a11c3cfa8b50a7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35177536"
+    }
+  ]
+}

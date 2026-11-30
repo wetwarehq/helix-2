@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36651285",
+  "root": "fd6f051139560bb17ec0df2779f0c1b50c75a0e434843d73500b56a817a674b2",
+  "receipt": {
+    "success": true,
+    "transaction": "fd6f051139560bb17ec0df2779f0c1b50c75a0e434843d73500b56a817a674b2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6dc40891a227a10496fb2a09f9ad5621814ccc63aceb47433d27309c2ec2124c",
+            "id": "pmid:36651285",
+            "root": "fd6f051139560bb17ec0df2779f0c1b50c75a0e434843d73500b56a817a674b2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:45:33.945Z"
+          },
+          "sig": "KQU0KeNIha4HpUR7p-lb0Nr_HXW0sf31Wf6iaPWXP3G6856BdAZ7qo3OlRiz0plq4feI03FH4_x_f7iKr3S9DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Dynamic states of eIF6 and SDS variants modulate interactions with uL14 of the 60S ribosomal subunit."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36651285%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:909de172e63c21e2d9ee9a8a0e9837beffca5a221257aa89e82813e080ad351e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36651285"
+    }
+  ]
+}
