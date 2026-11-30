@@ -185,12 +185,13 @@ class Frontier:
             rows = (d or {}).get("resultList", {}).get("result", [])
             if not rows:
                 break
+            oa = self.open_pmids([pm for r in rows if r["id"] not in self.L.papers for pm in [self.published(r)] if pm])
             for r in rows:
                 if len(out) >= limit:
                     break
                 if r["id"] in self.L.papers:
                     continue
-                pin = self.paper_ref(r)
+                pin = r["id"] if self.ppr_live else (self.published(r) if self.published(r) in oa else None)
                 if pin and self.L.claim("papers.jsonl", r["id"], frontier=self.m["id"]):
                     out.append({"id": r["id"], "pin": pin, "doi": r.get("doi"), "title": r.get("title", "")[:200]})
             else:
@@ -205,18 +206,25 @@ class Frontier:
         self.path.write_text(json.dumps(self.m, indent=2) + "\n")
         return out[:limit]
 
-    def paper_ref(self, r):
-        """The paper a claim pins: the preprint itself (ppr live), else its open published PMID."""
-        if self.ppr_live:
-            return r["id"]
+    @staticmethod
+    def published(r):
+        """The PMID Europe PMC links a preprint to ("Preprint of"), or None."""
         for c in (r.get("commentCorrectionList") or {}).get("commentCorrection", []):
             if c.get("source") == "MED" and c.get("type") == "Preprint of" and re.fullmatch(r"[1-9][0-9]*", c.get("id", "")):
-                pm = c["id"]
-                d = self.L.memo("oa:" + pm, lambda: get(f"{EPMC}/search?query=EXT_ID:{pm}%20AND%20SRC:MED&format=json&resultType=core"))
-                rows = (d or {}).get("resultList", {}).get("result", [])
-                if rows and rows[0].get("isOpenAccess") == "Y" and rows[0].get("pmid") == pm:
-                    return pm
+                return c["id"]
         return None
+
+    def open_pmids(self, pmids):
+        """Which of these PMIDs are open access, in one Europe PMC query (memoised fleet-wide)."""
+        todo = [pm for pm in dict.fromkeys(pmids) if ("oa:" + pm) not in self.L.cache]
+        if todo:
+            q = "(" + " OR ".join("EXT_ID:" + pm for pm in todo) + ") AND SRC:MED AND OPEN_ACCESS:Y"
+            d = get(f"{EPMC}/search?query={urllib.parse.quote(q)}&format=json&resultType=idlist&pageSize=100")
+            if d is not None:
+                hit = {x.get("pmid") for x in d.get("resultList", {}).get("result", [])}
+                for pm in todo:
+                    self.L.memo("oa:" + pm, lambda pm=pm: pm in hit)
+        return {pm for pm in pmids if self.L.cache.get("oa:" + pm)}
 
     @staticmethod
     def fulltext(ppr):
