@@ -45,6 +45,31 @@ DECOY_POOL = {
 }
 
 
+_UP_LOCK, _UP_NEXT = threading.Lock(), [0.0]
+
+
+def uniprot_get(url, rate=5.0):
+    """UniProt search, fleet-wide at most `rate` requests/s; honours 429 Retry-After; raises OSError if it never answers."""
+    for i in range(5):
+        with _UP_LOCK:
+            wait = _UP_NEXT[0] - time.monotonic()
+            _UP_NEXT[0] = max(_UP_NEXT[0], time.monotonic()) + 1 / rate
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "helix-2/1"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.loads(r.read().decode("utf-8", "replace"))
+        except urllib.error.HTTPError as e:
+            if e.code in (400, 404):
+                return {}
+            ra = e.headers.get("Retry-After", "") if e.code == 429 else ""
+            time.sleep(float(ra) if ra.isdigit() else 2 * (i + 1))
+        except Exception:
+            time.sleep(2 * (i + 1))
+    raise OSError("uniprot unreachable")
+
+
 def get(url, accept="application/json", tries=3):
     for i in range(tries):
         try:
@@ -296,18 +321,26 @@ class Frontier:
         if not re.fullmatch(r"[A-Za-z0-9-]{1,20}", gene or ""):
             return None
         org = org or self.m["frontier"]["organism"]
+        orgs = [self.m["frontier"]["organism"], *self.orgs]
 
         def look():
-            q = urllib.parse.quote(f"(gene_exact:{gene}) AND (organism_id:{org}) AND (reviewed:true)")
-            d = get(f"https://rest.uniprot.org/uniprotkb/search?query={q}&fields=accession,cc_subcellular_location&size=1")
-            r = ((d or {}).get("results") or [None])[0]
-            if not r:
-                return None
-            locs = [l.get("location", {}).get("value", "").lower() for c in r.get("comments", [])
-                    if c.get("commentType") == "SUBCELLULAR LOCATION" for l in c.get("subcellularLocations", [])]
-            return {"id": "uniprot:" + r["primaryAccession"], "locs": locs}
+            # one query per symbol for every fleet organism: reviewed entries whose gene name is exactly the symbol
+            q = urllib.parse.quote(f"(gene_exact:{gene}) AND (reviewed:true) AND ("
+                                   + " OR ".join(f"organism_id:{o}" for o in orgs) + ")")
+            d = uniprot_get(f"https://rest.uniprot.org/uniprotkb/search?query={q}"
+                            "&fields=accession,organism_id,cc_subcellular_location&size=25")
+            hits = {}
+            for r in d.get("results", []):
+                o = (r.get("organism") or {}).get("taxonId")
+                locs = [l.get("location", {}).get("value", "").lower() for c in r.get("comments", [])
+                        if c.get("commentType") == "SUBCELLULAR LOCATION" for l in c.get("subcellularLocations", [])]
+                hits.setdefault(str(o), {"id": "uniprot:" + r["primaryAccession"], "locs": locs})
+            return hits
 
-        r = self.L.memo(f"up:{org}:{gene.upper()}", look)
+        try:
+            r = self.L.memo(f"upx:{gene.upper()}", look).get(str(org))
+        except OSError:  # UniProt unreachable: not a fact about the symbol, so nothing is cached
+            return None
         if not r:
             return None
         term = self.m["frontier"]["locationTerm"].lower()
