@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34882091",
+  "root": "6615a2455f6f463a5e1f68efae5c3df068c04313ded0681f40bbb8fac8df3544",
+  "receipt": {
+    "success": true,
+    "transaction": "6615a2455f6f463a5e1f68efae5c3df068c04313ded0681f40bbb8fac8df3544",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "816dc73405fa5c260d9222984c0f2c02dcf95c1a8a76739f753258530929c2e9",
+            "id": "pmid:34882091",
+            "root": "6615a2455f6f463a5e1f68efae5c3df068c04313ded0681f40bbb8fac8df3544",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:04:27.675Z"
+          },
+          "sig": "DaPKn8Gmmvmq2JyKKfskcgD1HyLKtRDEkU_qLkFmogzIpFjpGu_Pf6wBgTxZIt4e9STBpmZ5o8RSUrrb-3XIAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cytoplasmic dynein-1 cargo diversity is mediated by the combinatorial assembly of FTS-Hook-FHIP complexes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34882091%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:365712214057e0c7126d4775650438ebce550c9828aa1cb0acd263c5ecb4b411"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34882091"
+    }
+  ]
+}

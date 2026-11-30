@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37364041",
+  "root": "33f111c9bfab2bcc549da110c4bdb1e19fcbbf362ab046bea4aecc84e2c9404e",
+  "receipt": {
+    "success": true,
+    "transaction": "33f111c9bfab2bcc549da110c4bdb1e19fcbbf362ab046bea4aecc84e2c9404e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a52259f8e8d532f44b231595cbeb407bb54f83924010a6e6e5823bb385a1321b",
+            "id": "pmid:37364041",
+            "root": "33f111c9bfab2bcc549da110c4bdb1e19fcbbf362ab046bea4aecc84e2c9404e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:04:54.054Z"
+          },
+          "sig": "gZoJ3anVuVlDEg2IAy160S32Jh-PAuVf1Gq31N8vt9YNZJXmDnGHb9ATCyn6JCgNi_ESj9wXit-psSR5PHolCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Comprehensive analysis of autophagic functions of WIPI family proteins and their implications for the pathogenesis of \u03b2-propeller associated neurodegeneration."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37364041%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e661c9d7864b6f15f2c90b59719da6b0d7f7f6f58dded18f91ba657970a83c93"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37364041"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8N612",
+  "root": "8a8471b0c0221c3673994d46971e2d9fb2373789a60904f2c10901b565fcf1b8",
+  "receipt": {
+    "success": true,
+    "transaction": "8a8471b0c0221c3673994d46971e2d9fb2373789a60904f2c10901b565fcf1b8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "926fd509506fcd8b535c941b7f514489f643389319b6802c28135a316603bf35",
+            "id": "uniprot:Q8N612",
+            "root": "8a8471b0c0221c3673994d46971e2d9fb2373789a60904f2c10901b565fcf1b8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:04:00.686Z"
+          },
+          "sig": "Uua66PocSNe8rX3qosjCzVzL9KBPpRRpSoEaRUrJdtmp1-knmXUVEtixZ6AkCZrRoEnAzf9mvjN9nfq7m8pGCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "FHF complex subunit HOOK-interacting protein 1B"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8N612.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:137159e52f30c5e383ec45666e9f06f76528110d94464faec03af8dd7a5113d3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N612"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "972"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8N612.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3658d7fa3c43456f3c9c87db0490e872039516e6375336254560167cc3db2ea2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N612"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P61020"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34882091%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:bd41e4bc51db86329b5f933b914d5957f8036e167271b4c897fa45bda3c10140"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N612",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "JK9-F88kmxR-tXO05n0zSr1fnbgTqiXd0OKx7O4jP27yk4UpKCFQhrr68z0hfxJR3tk4eJo1wBXgJ9WXIEnQAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34882091"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34882091%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:bd41e4bc51db86329b5f933b914d5957f8036e167271b4c897fa45bda3c10140"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N612",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "SbC2XCMwrkHg52b0u4VGk-4ZzQlJzZjUXbgp1xVqZ3gTfPTVF-qm376rjdrvDBCGcjdftKknBVpKFlBw5Lq3BQ"
+        }
+      ]
+    }
+  ]
+}

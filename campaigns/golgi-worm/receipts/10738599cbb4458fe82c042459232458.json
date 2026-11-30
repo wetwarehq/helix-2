@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36652335",
+  "root": "56ccd7ec4fdaa822843ad0bc961b230b4575e2821e309e561f3100983c86ccbf",
+  "receipt": {
+    "success": true,
+    "transaction": "56ccd7ec4fdaa822843ad0bc961b230b4575e2821e309e561f3100983c86ccbf",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a329b37161730665daea1bbf6587fd1115b137fc7156e43da826aa2d47365866",
+            "id": "pmid:36652335",
+            "root": "56ccd7ec4fdaa822843ad0bc961b230b4575e2821e309e561f3100983c86ccbf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:04:37.602Z"
+          },
+          "sig": "0X-DsYarwDYrvurK_u3YuhyugUweYdVrLQRInwzDfn1ZbGpJlyHCF_RkUr_4vhQclOJIEPVa1v8bz8MiW6YWDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Interactions between TULP3 tubby domain and ARL13B amphipathic helix promote lipidated protein transport to cilia."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36652335%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bb33f3cd137a29f736dead41b8e3aae9e1dd1acc8508e16f6a8191b4fcee2749"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36652335"
+    }
+  ]
+}
