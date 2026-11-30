@@ -273,3 +273,65 @@
 {"kind": "verdict", "object": "uniprot:Q9BXJ9", "ok": false, "paper": "PPR868063", "sentence": "While NAC\u03b1-UBA contacts the Naa15 N-terminal TPR2 and TPR3, HypK-UBA binds diametrically opposed at the Naa15 C-terminal TPRs.", "subject": "uniprot:Q13765", "t": "2026-11-30T22:57:16Z", "trail": [["cheap", "Naa15 N-terminal TPR2 and TPR3 (NAA15)", true], ["cheap", "HBB", false], ["cheap", "CALM1", false], ["mid", "Naa15 N-terminal TPR2 and TPR3 (NAA15)", false]]}
 {"kind": "verdict", "object": "uniprot:Q9BXJ9", "ok": false, "paper": "PPR868063", "sentence": "The function of the Naa15 solenoid as a binding hub for external helical elements is even further corroborated by our finding that the Naa10 C-terminal helix also crawls along Naa15 TPR6 and TPR7 in a highly similar fashion as NAC\u03b1-cH (Supplementary Fig. 13 ).", "subject": "uniprot:P41227", "t": "2026-11-30T22:57:19Z", "trail": [["cheap", "Naa15 TPR6 and TPR7 (NAA15)", true], ["cheap", "APOA1", false], ["cheap", "GCG", false], ["mid", "Naa15 TPR6 and TPR7 (NAA15)", false]]}
 {"candidates": 17, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.5863, "t": "2026-11-30T22:57:34Z"}
+{"chars": 3673, "kind": "distil", "n": 1, "paper": "PPR465551", "t": "2026-11-30T23:13:42Z"}
+{"chars": 3943, "kind": "distil", "n": 3, "paper": "PPR791010", "t": "2026-11-30T23:13:46Z"}
+{"code": "unresolved", "gene": "mfd", "kind": "refuse", "paper": "PPR791010", "partner": "NM102", "t": "2026-11-30T23:13:48Z"}
+{"code": "unresolved", "gene": "mfd", "kind": "refuse", "paper": "PPR791010", "partner": "NM102", "t": "2026-11-30T23:13:48Z"}
+{"kind": "skip", "paper": "PPR976304", "t": "2026-11-30T23:13:48Z", "why": "no cue window"}
+{"chars": 1035, "kind": "distil", "n": 1, "paper": "PPR744673", "t": "2026-11-30T23:13:50Z"}
+{"kind": "skip", "paper": "PPR914410", "t": "2026-11-30T23:13:51Z", "why": "no cue window"}
+{"chars": 237, "kind": "distil", "n": 0, "paper": "PPR914793", "t": "2026-11-30T23:13:52Z"}
+{"chars": 5267, "kind": "distil", "n": 1, "paper": "PPR540020", "t": "2026-11-30T23:13:54Z"}
+{"code": "unresolved", "gene": "TPR-CHAT", "kind": "refuse", "paper": "PPR540020", "partner": "gRAMP", "t": "2026-11-30T23:13:56Z"}
+{"kind": "skip", "paper": "PPR944945", "t": "2026-11-30T23:13:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR877128", "t": "2026-11-30T23:13:56Z", "why": "no cue window"}
+{"chars": 916, "kind": "distil", "n": 1, "paper": "PPR531728", "t": "2026-11-30T23:13:58Z"}
+{"kind": "skip", "paper": "PPR513395", "t": "2026-11-30T23:13:59Z", "why": "no cue window"}
+{"chars": 2623, "kind": "distil", "n": 2, "paper": "PPR476225", "t": "2026-11-30T23:14:00Z"}
+{"code": "unresolved", "gene": "CDC10", "kind": "refuse", "paper": "PPR476225", "partner": "GroEL", "t": "2026-11-30T23:14:01Z"}
+{"kind": "skip", "paper": "PPR444629", "t": "2026-11-30T23:14:01Z", "why": "no cue window"}
+{"chars": 1844, "kind": "distil", "n": 1, "paper": "PPR837210", "t": "2026-11-30T23:14:03Z"}
+{"code": "unresolved", "gene": "NA", "kind": "refuse", "paper": "PPR837210", "partner": "ergosterol", "t": "2026-11-30T23:14:04Z"}
+{"chars": 1163, "kind": "distil", "n": 0, "paper": "PPR434713", "t": "2026-11-30T23:14:06Z"}
+{"chars": 1259, "kind": "distil", "n": 1, "paper": "PPR685336", "t": "2026-11-30T23:14:07Z"}
+{"chars": 3479, "kind": "distil", "n": 1, "paper": "PPR801549", "t": "2026-11-30T23:14:12Z"}
+{"code": "unresolved", "gene": "SIS1", "kind": "refuse", "paper": "PPR801549", "partner": "SIS1", "t": "2026-11-30T23:14:12Z"}
+{"chars": 2619, "kind": "distil", "n": 4, "paper": "PPR537029", "t": "2026-11-30T23:14:15Z"}
+{"code": "unresolved", "gene": "CGI121", "kind": "refuse", "paper": "PPR537029", "partner": "dsDNA", "t": "2026-11-30T23:14:17Z"}
+{"code": "unresolved", "gene": "PCC1-LIKE", "kind": "refuse", "paper": "PPR537029", "partner": "PCC1", "t": "2026-11-30T23:14:18Z"}
+{"code": "unresolved", "gene": "KAE1", "kind": "refuse", "paper": "PPR537029", "partner": "PCC1-LIKE", "t": "2026-11-30T23:14:18Z"}
+{"chars": 2862, "kind": "distil", "n": 2, "paper": "PPR591329", "t": "2026-11-30T23:14:21Z"}
+{"kind": "skip", "paper": "PPR852446", "t": "2026-11-30T23:14:23Z", "why": "no cue window"}
+{"chars": 889, "kind": "distil", "n": 0, "paper": "PPR999286", "t": "2026-11-30T23:14:25Z"}
+{"chars": 2846, "kind": "distil", "n": 2, "paper": "PPR728827", "t": "2026-11-30T23:14:28Z"}
+{"code": "unresolved", "gene": "ACT1", "kind": "refuse", "paper": "PPR728827", "partner": "ARC", "t": "2026-11-30T23:14:28Z"}
+{"code": "unresolved", "gene": "ARC", "kind": "refuse", "paper": "PPR728827", "partner": "GMF1", "t": "2026-11-30T23:14:29Z"}
+{"kind": "skip", "paper": "PPR676623", "t": "2026-11-30T23:14:29Z", "why": "no cue window"}
+{"chars": 1714, "kind": "distil", "n": 4, "paper": "PPR735354", "t": "2026-11-30T23:14:34Z"}
+{"code": "unresolved", "gene": "KAFR0C02290", "kind": "refuse", "paper": "PPR735354", "partner": "MYO2", "t": "2026-11-30T23:14:35Z"}
+{"code": "unresolved", "gene": "MYO3", "kind": "refuse", "paper": "PPR735354", "partner": "KAFR0K00320", "t": "2026-11-30T23:14:35Z"}
+{"code": "unresolved", "gene": "MYO5", "kind": "refuse", "paper": "PPR735354", "partner": "KAFR0K00320", "t": "2026-11-30T23:14:35Z"}
+{"code": "unresolved", "gene": "LSB3", "kind": "refuse", "paper": "PPR735354", "partner": "NDAI0F01640", "t": "2026-11-30T23:14:36Z"}
+{"chars": 323, "kind": "distil", "n": 0, "paper": "PPR334669", "t": "2026-11-30T23:14:38Z"}
+{"chars": 4667, "kind": "distil", "n": 4, "paper": "PPR257984", "t": "2026-11-30T23:14:40Z"}
+{"code": "unresolved", "gene": "SNC2", "kind": "refuse", "paper": "PPR257984", "partner": "COG", "t": "2026-11-30T23:14:42Z"}
+{"code": "unresolved", "gene": "DRS2", "kind": "refuse", "paper": "PPR257984", "partner": "TRAPPII", "t": "2026-11-30T23:14:44Z"}
+{"code": "unresolved", "gene": "LEM3", "kind": "refuse", "paper": "PPR257984", "partner": "GARP", "t": "2026-11-30T23:14:46Z"}
+{"code": "unresolved", "gene": "DRS2", "kind": "refuse", "paper": "PPR257984", "partner": "COG", "t": "2026-11-30T23:14:46Z"}
+{"chars": 4054, "kind": "distil", "n": 0, "paper": "PPR717875", "t": "2026-11-30T23:14:48Z"}
+{"chars": 465, "kind": "distil", "n": 0, "paper": "PPR727726", "t": "2026-11-30T23:14:49Z"}
+{"chars": 636, "kind": "distil", "n": 0, "paper": "PPR622801", "t": "2026-11-30T23:14:50Z"}
+{"kind": "skip", "paper": "PPR363696", "t": "2026-11-30T23:14:50Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P38181", "ok": false, "paper": "PPR465551", "sentence": "As a measure of Brl1 association with young and old NPCs, we monitored co-localization between Brl1-mCherry and either new or old Nup170-yEGFP using cross-correlation of the NE fluorescence signals.", "subject": "uniprot:P38770", "t": "2026-11-30T23:14:53Z", "trail": [["cheap", "NUP170", false]]}
+{"kind": "verdict", "object": "chebi:15422", "ok": true, "paper": "PPR791010", "sentence": "In the absence of NM102, ATP binds to Mfd with a K d of 145 \u00b1 9 \u00b5M.", "subject": "uniprot:P30958", "t": "2026-11-30T23:15:02Z", "trail": [["cheap", "ATP", true], ["cheap", "calcium", false], ["cheap", "serotonin", false], ["mid", "ATP", true], ["mid", "calcium", false], ["strong", "ATP", true], ["strong", "dopamine", false]]}
+{"kind": "verdict", "object": "uniprot:Q8CFC7", "ok": false, "paper": "PPR744673", "sentence": "In the T4 phage, the principal interaction with the clamp utilizes a PIP box in the clasp subunit (Leu 3 and Phe 4; Fig. 5a ).", "subject": "uniprot:P17918", "t": "2026-11-30T23:15:07Z", "trail": [["cheap", "clasp subunit (clasp)", false]]}
+{"kind": "verdict", "object": "uniprot:P36005", "ok": false, "paper": "PPR531728", "sentence": "In vitro, Sc Pml39 77\u2013317 maintains direct binding to a recombinant homodimer of N-terminal fragment of Sc Mlp1 (residues 1\u2013325) with a dissociation constant ( K D ) of ~ 13 \u00b5M and a 1:1 molar ratio, as measured by isothermal titration calorimetry (Fig. 1 e,f).", "subject": "uniprot:Q03760", "t": "2026-11-30T23:15:14Z", "trail": [["cheap", "N-terminal fragment of Sc Mlp1 (residues 1\u2013325) (MLP1)", true], ["cheap", "LEP", false], ["cheap", "TTR", false], ["mid", "N-terminal fragment of Sc Mlp1 (residues 1\u2013325) (MLP1)", false]]}
+{"kind": "verdict", "object": "uniprot:P13259", "ok": false, "paper": "PPR476225", "sentence": "Thus both CCT and GroEL directly interact at the same site in the septin Cdc10.", "subject": "uniprot:P25342", "t": "2026-11-30T23:15:15Z", "trail": [["cheap", "CCT", false]]}
+{"kind": "verdict", "object": "uniprot:P38873", "ok": false, "paper": "PPR685336", "sentence": "We aimed to eliminate the interaction of Tor2 with Kog1 and retain interaction with Avo3 by structure-based engineering.", "subject": "uniprot:P32600", "t": "2026-11-30T23:15:17Z", "trail": [["cheap", "KOG1", false]]}
+{"kind": "verdict", "object": "uniprot:Q3E833", "ok": true, "paper": "PPR537029", "sentence": "His\u2010Pcc1 was able to pull down Kae1, confirming that Pcc1 interacts with Kae1 (Figure S1A , middle).", "subject": "uniprot:P36132", "t": "2026-11-30T23:15:33Z", "trail": [["cheap", "His\u2010Pcc1 (PCC1)", true], ["cheap", "LEP", false], ["cheap", "CRP", false], ["mid", "His\u2010Pcc1 (PCC1)", true], ["mid", "LEP", false], ["strong", "His\u2010Pcc1 (PCC1)", true], ["strong", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:P31554", "ok": false, "paper": "PPR591329", "sentence": "We discovered that the E. coli OM LPS translocon, LptDE, interacts with an uncharacterized lipoprotein, formerly known as YifL, that we have renamed LptM ( Lpt D oxidative m aturation-associated lipoprotein).", "subject": "uniprot:P0ADN6", "t": "2026-11-30T23:15:37Z", "trail": [["cheap", "LptDE (lptD)", true], ["cheap", "ACTB", false], ["cheap", "GAPDH", false], ["mid", "LptDE (lptD)", false]]}
+{"kind": "post_error", "page": "uniprot:P36132", "stderr": "T',\n        syscall: 'connect',\n        address: '104.21.51.200',\n        port: 443\n      },\n      Error: connect ENETUNREACH 2606:4700:3030::6815:33c8:443 - Local (:::0)\n          at internalConnectMultiple (node:net:1564:16)\n          at Timeout.internalConnectMultipleTimeout (node:net:2188:5)\n          at listOnTimeout (node:internal/timers:687:11)\n          at process.processTimers (node:internal/timers:618:7) {\n        errno: -101,\n        code: 'ENETUNREACH',\n        syscall: 'connect',\n        address: '2606:4700:3030::6815:33c8',\n        port: 443\n      }\n    ]\n  }\n}\n\nNode.js v24.22.2\n", "t": "2026-11-30T23:16:18Z"}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:38818338\"}", "kind": "refused", "page": "pmid:38818338", "status": 400, "t": "2026-11-30T23:16:41Z"}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:38818338\"}", "kind": "refused", "page": "pmid:38818338", "status": 400, "t": "2026-11-30T23:16:46Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:40295486\"}", "kind": "refused", "page": "pmid:40295486", "status": 503, "t": "2026-11-30T23:17:09Z"}
+{"candidates": 8, "kind": "turn", "papers": 30, "released": 2, "sealed": 3, "spent": 4.0365, "t": "2026-11-30T23:17:13Z"}

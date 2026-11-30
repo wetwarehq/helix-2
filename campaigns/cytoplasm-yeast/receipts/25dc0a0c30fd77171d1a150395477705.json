@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40295486",
+  "root": "250de9de41eec9a10e90e662be83a1d2346dd1207978b2c511dbd7a65363c8e6",
+  "receipt": {
+    "success": true,
+    "transaction": "250de9de41eec9a10e90e662be83a1d2346dd1207978b2c511dbd7a65363c8e6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "210a78837dc124b4801a3b4ca6c5036f7de0d2117fc4801a9462c291460802da",
+            "id": "pmid:40295486",
+            "root": "250de9de41eec9a10e90e662be83a1d2346dd1207978b2c511dbd7a65363c8e6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:17:13.712Z"
+          },
+          "sig": "9d9-kd3gvW1TRkRyfLs0mj-a5YI_zsHEs9BMTMbYWZZ1JSC83TQB_-Otc9tsSvxrbEbLIFaiQiFSM31Im0m7CA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "An anti-virulence drug targeting the evolvability protein Mfd protects against infections with antimicrobial resistant ESKAPE pathogens."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40295486%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d2fe97ff0175187e4f6e8e5848b55799ece49ed952a0c1d1ccd2c0019e52b146"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40295486"
+    }
+  ]
+}

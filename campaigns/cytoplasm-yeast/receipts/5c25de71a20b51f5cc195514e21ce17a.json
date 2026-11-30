@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P36132",
+  "root": "c1e43e62a348d9a2def6a1dcefbecb0fd261ab61802ab54ca7bf57a91b16aab0",
+  "receipt": {
+    "success": true,
+    "transaction": "c1e43e62a348d9a2def6a1dcefbecb0fd261ab61802ab54ca7bf57a91b16aab0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "94fde4756855d2a6e30f9d2f3dd387cb1de8f5be510cd2b8ce4427972144fc93",
+            "id": "uniprot:P36132",
+            "root": "c1e43e62a348d9a2def6a1dcefbecb0fd261ab61802ab54ca7bf57a91b16aab0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:16:35.329Z"
+          },
+          "sig": "ICxgxSTsdcjWFryl6htNKYm4pC1E8wP26BxcRqTED0Oq1c6GGMOA_OmZrKAjIymoM5QnxtwBBLM_7wrrAXLWCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "tRNA N6-adenosine threonylcarbamoyltransferase"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P36132.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:8c76cb8df1a698b61da4d3ec3d9b91ad30668cdb133afb4d36ebefacbc3f091f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P36132"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "386"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P36132.json",
+        "field": "/sequence/length",
+        "digest": "sha256:15a26c6fa5151c712acc7ee45a1fd525ab85b801f096847c7d5fdf49efeabb4d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P36132"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q3E833"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38818338%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a3ec11305702f9548c74934bf9530111a1bfdc392cb45b3cdd8adc2781131100"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P36132",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "M_r9HItH_cfg6RJ_x77Wnkjzpj_8Wz7nJTLAZ_FjlK_OyKLy0GyEKJQ5VtYwEWEfMnR07IWTMfbhXQZgsw1KBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38818338"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38818338%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a3ec11305702f9548c74934bf9530111a1bfdc392cb45b3cdd8adc2781131100"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P36132",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "fxblu4v8aagCAKak5eNqwgiDFbyxf21D11s166HvNqEOHnkcNRbHZLCBuO8qagr1At86av8kYyf7Py5utKeZCg"
+        }
+      ]
+    }
+  ]
+}
