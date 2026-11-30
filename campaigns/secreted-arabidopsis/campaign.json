@@ -1,0 +1,20 @@
+{
+  "campaign": 2,
+  "id": "secreted-arabidopsis",
+  "steward": "mc",
+  "endpoint": "https://getwetware.xyz",
+  "frontier": {
+    "compartment": "secreted",
+    "locationTerm": "secreted",
+    "organism": 3702,
+    "organismName": "Arabidopsis thaliana",
+    "query": "\"secreted\" AND \"Arabidopsis\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")"
+  },
+  "gate": {
+    "read": "fulltext-claim-checked",
+    "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
+  },
+  "cursor": {
+    "(\"secreted\" AND \"Arabidopsis\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"ABI5\" OR \"AP2M1\" OR \"Ago2\" OR \"BAK1\" OR \"CAPN1\" OR \"DYRK1A\" OR \"Deaf1\" OR \"FLZ13\" OR \"KYP\" OR \"PTPRF\" OR \"RAB9A\" OR \"RBR1\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIP4PePSgzMzY2Mjk1Nw=="
+  }
+}

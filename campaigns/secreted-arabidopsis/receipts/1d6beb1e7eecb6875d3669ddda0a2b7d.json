@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39681561",
+  "root": "9ae65ab9456ffab7a9a2ab25b29d7f3ad4acdad4570d88578d517b9d57a93374",
+  "receipt": {
+    "success": true,
+    "transaction": "9ae65ab9456ffab7a9a2ab25b29d7f3ad4acdad4570d88578d517b9d57a93374",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f22e187726eaf6cc97f44185e8df78cef1d63dd4effc31bba09fbf8b2b74a996",
+            "id": "pmid:39681561",
+            "root": "9ae65ab9456ffab7a9a2ab25b29d7f3ad4acdad4570d88578d517b9d57a93374",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:48:42.009Z"
+          },
+          "sig": "WnfO1K0x9tFtG7jvHdXKM6lljNTyJ9cKa6FWLzRe5ivt2t2_4sNZUNuRvOr6li-cD4qBC97Il7erc2awr4sZDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CEP signaling coordinates plant immunity with nitrogen status."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39681561%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1f179aad406f2d424dfcc0044ecb70e8b3b341a8c9f761f7d1514fece35df405"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39681561"
+    }
+  ]
+}
