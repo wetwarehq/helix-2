@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P56937",
+  "root": "24dc56044c9c58c4da4c46a34d856d70719eb70461332cff6fc2763767c2525a",
+  "receipt": {
+    "success": true,
+    "transaction": "24dc56044c9c58c4da4c46a34d856d70719eb70461332cff6fc2763767c2525a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b9c664876816ff88c20d33d2e423485b89fbfdf4ee82b24f295fe99187d47d9e",
+            "id": "uniprot:P56937",
+            "root": "24dc56044c9c58c4da4c46a34d856d70719eb70461332cff6fc2763767c2525a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:44:38.912Z"
+          },
+          "sig": "yU0OdYeEKBKBp8IteD8IC0qP4_3-FYXVMUUBgbbdLu5q9LtHMNDpj6CPzx-nD6u9EKoXWPYz8hrtxxhYAH8VCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "3-keto-steroid reductase/17-beta-hydroxysteroid dehydrogenase 7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P56937.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:cbc71e94cf10ea40c8610bcec89eb70d1ff7395e89c67532daad12a37a765db8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P56937"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "341"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P56937.json",
+        "field": "/sequence/length",
+        "digest": "sha256:524b2d27a1e7fbc3a1614fa661e2dcad68462352feeb8bf633deaccfb8aa84f3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P56937"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O15258"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42233258%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:fc5f896887688c6d132390be0658bde6078e8356b453ae949c992627ee8b475b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P56937",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rKL60mw1UZ41PYYCmC-9LuGalZqHM-ap-lKYOYM692gwaw4L6UOkpsLKf9ImPog-HujEHBgyEBOCIgUnxjHJCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42233258"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42233258%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:fc5f896887688c6d132390be0658bde6078e8356b453ae949c992627ee8b475b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P56937",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "mpNvQBd6K88Mn9QK0BATaLlMvrjKGUoSfHSCmFLgINUJfm-yp3cIlyzvagiS0qwbzsAe2xdeJxVxPytKblDpDw"
+        }
+      ]
+    }
+  ]
+}

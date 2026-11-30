@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42233258",
+  "root": "d70d890a57cf0bd935fb5ed44f2430af2b40c5dde6a4f7c1e3958de3778922d0",
+  "receipt": {
+    "success": true,
+    "transaction": "d70d890a57cf0bd935fb5ed44f2430af2b40c5dde6a4f7c1e3958de3778922d0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f895adca88c0c3943440407f9a129148d180973d2f56ae3c1c161f60146d3208",
+            "id": "pmid:42233258",
+            "root": "d70d890a57cf0bd935fb5ed44f2430af2b40c5dde6a4f7c1e3958de3778922d0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:44:47.568Z"
+          },
+          "sig": "J9JyF34UB2E08kEJPxaMHYBNRJq98oUzpgQMoEF4pNIRWvSjum4QeeWLNh5Jn1nnVVViYzUySU_ocpjQNT6iBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "HSD17B7 is required for the function of sensory hair cells by regulating cholesterol synthesis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42233258%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f41662dbb317e1143d38f2e5f1c71ffa05f772ffd1a34fde662c16207f126873"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42233258"
+    }
+  ]
+}
