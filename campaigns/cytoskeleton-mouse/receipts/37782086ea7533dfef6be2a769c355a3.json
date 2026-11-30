@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40668623",
+  "root": "01b1e77700dd655521367c14a9e1d3320a6f4af1c9c9e6e78568d722dd950a53",
+  "receipt": {
+    "success": true,
+    "transaction": "01b1e77700dd655521367c14a9e1d3320a6f4af1c9c9e6e78568d722dd950a53",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "22be991f7a89819049b744e1d187a08d9d786785536f65605bb62efce4acedb6",
+            "id": "pmid:40668623",
+            "root": "01b1e77700dd655521367c14a9e1d3320a6f4af1c9c9e6e78568d722dd950a53",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:27:16.692Z"
+          },
+          "sig": "VfIEHLi4qb6GvbNrSVr_xE-KxH2taYjwMbgpW_2VpIoXyRk5i4NAyVwlhy7SO4sTWJHNYh2Hyyn3_DMGVVP3Bw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Kinesin light chain 1 interacts with NS1 and is a susceptibility factor for dengue virus infection in mosquito cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40668623%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:af8ed729ceafaf2b6972785a4c53556e716185c8d07f516ebc84ca8e29bfd625"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40668623"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40056414",
+  "root": "0fd2bdfaf184ca21758276a2a56976e3b4c362e742e255b7f2a4f08e25ef035c",
+  "receipt": {
+    "success": true,
+    "transaction": "0fd2bdfaf184ca21758276a2a56976e3b4c362e742e255b7f2a4f08e25ef035c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a7c98f7d9c7ee2b882abf5dd97c5c6c5f5598732c3ebdd944d0822327ad8ba5c",
+            "id": "pmid:40056414",
+            "root": "0fd2bdfaf184ca21758276a2a56976e3b4c362e742e255b7f2a4f08e25ef035c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:27:05.610Z"
+          },
+          "sig": "7tf5Kfs5H53j-2ZSOlw14i0LZt08-SIuazzLTjLWLc7qC7ARZSQhV9PVUc0LBx13ur121j4JrH6Zwj4BTmLlDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The STRIPAK complex is required for radial sorting and laminin receptor expression in Schwann cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40056414%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d029d42e50108514ea9903ddb176d4fc8d7d749a765cd4841e9f1ffa1e73d73c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40056414"
+    }
+  ]
+}

@@ -116,3 +116,49 @@
 {"kind": "verdict", "object": "uniprot:G3UZ78", "ok": false, "paper": "PPR396341", "sentence": "The results demonstrate that Adgb and Sept10 interact both in vivo ( Figure 4B ) and in vitro ( Figure 4C ), whereas in testis lysates of Adgb-deficient mice, no Sept10 co-precipitation was observed ( Figure 4B ).", "subject": "uniprot:Q8C650", "t": "2026-11-30T22:41:16Z", "trail": [["cheap", "Adgb", true], ["cheap", "ALB", false], ["cheap", "TTR", false], ["mid", "Adgb", true], ["mid", "ALB", false], ["strong", "Adgb", false]]}
 {"kind": "verdict", "object": "uniprot:G3UZ78", "ok": true, "paper": "PPR396341", "sentence": "These M2H assays were performed in two different cell lines, HEK293 and A375, and revealed up to 7.5-fold increase in luciferase activity upon co-transfection of both chimeric proteins compared to single construct transfections, providing independent evidence that ADGB interacts with CaM.", "subject": "uniprot:P0DP26", "t": "2026-11-30T22:41:22Z", "trail": [["cheap", "ADGB", true], ["cheap", "HBB", false], ["cheap", "GAPDH", false], ["mid", "ADGB", true], ["mid", "HBB", false], ["strong", "ADGB", true], ["strong", "TTR", false]]}
 {"candidates": 25, "kind": "turn", "papers": 30, "released": 5, "sealed": 9, "spent": 3.1082, "t": "2026-11-30T22:42:40Z"}
+{"kind": "skip", "paper": "PPR1221232", "t": "2026-11-30T23:25:29Z", "why": "no cue window"}
+{"chars": 2409, "kind": "distil", "n": 2, "paper": "PPR933355", "t": "2026-11-30T23:25:30Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR933355", "t": "2026-11-30T23:25:30Z"}
+{"chars": 414, "kind": "distil", "n": 1, "paper": "PPR962505", "t": "2026-11-30T23:25:34Z"}
+{"chars": 4226, "kind": "distil", "n": 4, "paper": "PPR793198", "t": "2026-11-30T23:25:37Z"}
+{"chars": 3848, "kind": "distil", "n": 2, "paper": "PPR868522", "t": "2026-11-30T23:25:41Z"}
+{"chars": 3156, "kind": "distil", "n": 2, "paper": "PPR1026768", "t": "2026-11-30T23:25:45Z"}
+{"code": "unresolved", "gene": "Syk", "kind": "refuse", "paper": "PPR1026768", "partner": "DHHC5", "t": "2026-11-30T23:25:46Z"}
+{"code": "unresolved", "gene": "Syk", "kind": "refuse", "paper": "PPR1026768", "partner": "PIP3", "t": "2026-11-30T23:25:47Z"}
+{"kind": "skip", "paper": "PPR1036147", "t": "2026-11-30T23:25:47Z", "why": "no cue window"}
+{"chars": 746, "kind": "distil", "n": 1, "paper": "PPR1227299", "t": "2026-11-30T23:25:48Z"}
+{"code": "unresolved", "gene": "Piezo1", "kind": "refuse", "paper": "PPR1227299", "partner": "Piezo1", "t": "2026-11-30T23:25:48Z"}
+{"kind": "skip", "paper": "PPR1228308", "t": "2026-11-30T23:25:48Z", "why": "no cue window"}
+{"chars": 2238, "kind": "distil", "n": 1, "paper": "PPR1017908", "t": "2026-11-30T23:25:49Z"}
+{"chars": 688, "kind": "distil", "n": 0, "paper": "PPR1085811", "t": "2026-11-30T23:25:52Z"}
+{"kind": "skip", "paper": "PPR866919", "t": "2026-11-30T23:25:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1125162", "t": "2026-11-30T23:25:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1228703", "t": "2026-11-30T23:25:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1125747", "t": "2026-11-30T23:25:52Z", "why": "no cue window"}
+{"chars": 341, "kind": "distil", "n": 0, "paper": "PPR841829", "t": "2026-11-30T23:25:53Z"}
+{"chars": 2425, "kind": "distil", "n": 1, "paper": "PPR992415", "t": "2026-11-30T23:25:54Z"}
+{"chars": 509, "kind": "distil", "n": 0, "paper": "PPR949156", "t": "2026-11-30T23:25:55Z"}
+{"kind": "skip", "paper": "PPR981815", "t": "2026-11-30T23:25:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR851304", "t": "2026-11-30T23:25:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1226412", "t": "2026-11-30T23:25:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR859615", "t": "2026-11-30T23:25:55Z", "why": "no cue window"}
+{"chars": 1418, "kind": "distil", "n": 0, "paper": "PPR811376", "t": "2026-11-30T23:25:56Z"}
+{"kind": "skip", "paper": "PPR1046986", "t": "2026-11-30T23:25:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR911523", "t": "2026-11-30T23:25:56Z", "why": "no cue window"}
+{"chars": 776, "kind": "distil", "n": 0, "paper": "PPR1046153", "t": "2026-11-30T23:25:57Z"}
+{"chars": 1810, "kind": "distil", "n": 2, "paper": "PPR1105558", "t": "2026-11-30T23:25:59Z"}
+{"code": "unresolved", "gene": "Adrb2", "kind": "refuse", "paper": "PPR1105558", "partner": "butoxamine", "t": "2026-11-30T23:26:01Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR1105558", "t": "2026-11-30T23:26:01Z"}
+{"chars": 3393, "kind": "distil", "n": 1, "paper": "PPR1036655", "t": "2026-11-30T23:26:02Z"}
+{"chars": 2350, "kind": "distil", "n": 1, "paper": "PPR1036335", "t": "2026-11-30T23:26:05Z"}
+{"kind": "skip", "paper": "PPR699021", "t": "2026-11-30T23:26:05Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P63001", "ok": true, "paper": "PPR933355", "sentence": "We found that both STRN3 and MOB4 bind directly to Rac1 ( Figure S5 ).", "subject": "uniprot:Q6PEB6", "t": "2026-11-30T23:26:11Z", "trail": [["cheap", "Rac1", true], ["cheap", "TTR", false], ["cheap", "CALM1", false], ["mid", "Rac1", true], ["mid", "TTR", false], ["strong", "Rac1", true], ["strong", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:P48678", "ok": false, "paper": "PPR962505", "sentence": "The clustering of genes ( https://string-db.org/ ) ( Fig 4C and S1 Table ) confirmed an interaction between SUN2 and lamin A/C, which further interacted with lamin B2.", "subject": "uniprot:Q8BJS4", "t": "2026-11-30T23:26:11Z", "trail": [["cheap", "lamin A/C (LMNA)", false]]}
+{"kind": "verdict", "object": "uniprot:Q8C5W0", "ok": true, "paper": "PPR793198", "sentence": "Since CLMN encodes two CH domains predicted to directly bind actin, we expressed and purified the recombinant CH1-CH2 actin-binding domain (ABD) from E. coli and conducted in vitro F-actin pelleting assays.", "subject": "uniprot:P60710", "t": "2026-11-30T23:26:17Z", "trail": [["cheap", "CLMN", true], ["cheap", "HBB", false], ["cheap", "APOA1", false], ["mid", "CLMN", true], ["mid", "HBB", false], ["strong", "CLMN", true], ["strong", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:A2AJN7", "ok": false, "paper": "PPR868522", "sentence": "Collectively, results confirm that NaBC1 interacts with both adhesion proteins \u03b2 1 integrin and vinculin on rigid hydrogels and this interaction is amplified in the presence of B.", "subject": "uniprot:P09055", "t": "2026-11-30T23:26:20Z", "trail": [["cheap", "NaBC1 (SLC4A11)", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["mid", "NaBC1 (SLC4A11)", false]]}
+{"kind": "verdict", "object": "uniprot:A2AJN7", "ok": false, "paper": "PPR868522", "sentence": "We observed that both \u03b2 1 integrin and vinculin interact with NaBC1 (Figure 5 ; the uncropped immunoblots are shown in Figure S14 , Supporting Information).", "subject": "uniprot:Q64727", "t": "2026-11-30T23:26:24Z", "trail": [["cheap", "NaBC1 (SLC4A11)", true], ["cheap", "GCG", false], ["cheap", "INS", false], ["mid", "NaBC1 (SLC4A11)", false]]}
+{"kind": "verdict", "object": "uniprot:P99024", "ok": false, "paper": "PPR1017908", "sentence": "The unconventional MyoX is an F-actin-based motor protein with a myosin tail homology 4 (MyTH4) domain in its C-terminal region, which enables it to bind MTs directly, giving the potential to link F-actin and MTs 49 , 50 .", "subject": "uniprot:F8VQB6", "t": "2026-11-30T23:26:25Z", "trail": [["cheap", "MTs (Tubb5)", false]]}
+{"kind": "verdict", "object": "uniprot:Q920Q8", "ok": true, "paper": "PPR992415", "sentence": "In addition, positive signals were observed in the cytoplasm of infected cells by PLA, while signals were not observed in the negative controls, run in parallel, indicating specific interaction between KLC1 and NS1 ( Fig. 1b ).", "subject": "uniprot:O88447", "t": "2026-11-30T23:26:31Z", "trail": [["cheap", "NS1", true], ["cheap", "LEP", false], ["cheap", "APOA1", false], ["mid", "NS1", true], ["mid", "LEP", false], ["strong", "NS1", true], ["strong", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:Q6Y5D8", "ok": false, "paper": "PPR1036655", "sentence": "We tested whether ARHGAP10 overexpression could also rescue the activity of Tubb6 KO osteoclasts, which is inhibited by around 70% compared to WT osteoclasts ( 9 ).", "subject": "uniprot:Q922F4", "t": "2026-11-30T23:26:34Z", "trail": [["cheap", "ARHGAP10", false]]}
+{"kind": "verdict", "object": "uniprot:P60710", "ok": false, "paper": "PPR1036335", "sentence": "Assuming that pkp4 levels correspond to the amount of pkp4-CCC, these results indicate that pkp4-CCC is more tightly bound to the cytoskeleton than p120-CCC.", "subject": "uniprot:Q68FH0", "t": "2026-11-30T23:26:34Z", "trail": [["cheap", "actin (Actb)", false]]}
+{"candidates": 9, "kind": "turn", "papers": 30, "released": 3, "sealed": 6, "spent": 4.3697, "t": "2026-11-30T23:27:16Z"}

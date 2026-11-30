@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40184252",
+  "root": "dfed17a7fdde6cc278280374a156e5227b08344e21d69df235f78e69c89ab464",
+  "receipt": {
+    "success": true,
+    "transaction": "dfed17a7fdde6cc278280374a156e5227b08344e21d69df235f78e69c89ab464",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0699e822f1143d9a3666e34cd4853e6ca9d5401bf43864c054721b4e84f00db9",
+            "id": "pmid:40184252",
+            "root": "dfed17a7fdde6cc278280374a156e5227b08344e21d69df235f78e69c89ab464",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:27:12.134Z"
+          },
+          "sig": "uaD2dWi12aks77suuPsvNCLV41bdZG_Q6jZcuq-ivRo14rSs8JVVqaTwD0N8iq5UiIwnuluixbfjgogr--LSBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Spatial proteomics of ER tubules reveals CLMN, an ER-actin tether at focal adhesions that promotes cell migration."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40184252%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1bbde84034857416c99f185aba83f6a58781fb997d2b808c45264a04ae9cd25c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40184252"
+    }
+  ]
+}

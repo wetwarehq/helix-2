@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P60710",
+  "root": "3cfa60b7cd1860b7e02a84e1c3c11c6ad5ec8af5093129f20374ed4dade34a6e",
+  "receipt": {
+    "success": true,
+    "transaction": "3cfa60b7cd1860b7e02a84e1c3c11c6ad5ec8af5093129f20374ed4dade34a6e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eab316cefe10c62513f22c3412f5dcc8bfa65e9451c0d5f2794aa24b288bfb77",
+            "id": "uniprot:P60710",
+            "root": "3cfa60b7cd1860b7e02a84e1c3c11c6ad5ec8af5093129f20374ed4dade34a6e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:26:56.939Z"
+          },
+          "sig": "lYQLa-k8ovhfy3CgDy9IPNJ8uhM7HAHWUXar4UyAsspt4sEwTP6a7b5HFmGnL-_do1HwKQVxA6StRFe30sXmCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Actin, cytoplasmic 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P60710.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:b4cc620ba9c5506c3e5120a376e0ed71da6939825ca690e9f3a34ea9721f37f6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P60710"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "375"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P60710.json",
+        "field": "/sequence/length",
+        "digest": "sha256:de5872c6bb4494cebd250152ce148cd6231654e4469229f2f993984b3950b422"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P60710"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8C5W0"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40184252%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:08d71c9f07c7a95118cd0f5c4a6983c80ee603ef3f6ee888b16705b071961573"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P60710",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "lDcgO11dvuJmsf_a5ggzym2Vxw8hPz88pxGEn8xp13kDb_OLZireXPOAZxRcqpHwJyX7ZVlAbthLQL41r5eIBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40184252"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40184252%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:08d71c9f07c7a95118cd0f5c4a6983c80ee603ef3f6ee888b16705b071961573"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P60710",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "81RJNRnsKxPl6cxAUDiYsYqVIJYYMfRDfQpG3QZjzD1b8Djd3LRRTkrr4HUcVqdqlkM6tw0uh5gdl_sr2CR9Cw"
+        }
+      ]
+    }
+  ]
+}
