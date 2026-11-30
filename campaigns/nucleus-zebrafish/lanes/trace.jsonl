@@ -131,3 +131,113 @@
 {"kind": "verdict", "object": "uniprot:Q8TAD8", "ok": true, "paper": "PPR441698", "sentence": "To examine how RNPS1 interacts with SNIP1, we expressed full-length and various truncated forms of RNPS1, including \u0394S (a serine-rich domain deletion), \u0394RRM (an RNA recognition motif deletion), and \u0394RS/P (an arginine and serine/proline-rich domain deletion), together with SNIP1 in N2a cells ( Fig. 6F ).", "subject": "uniprot:Q15287", "t": "2026-11-30T22:46:05Z", "trail": [["cheap", "SNIP1", true], ["cheap", "LEP", false], ["cheap", "TTR", false], ["mid", "SNIP1", true], ["mid", "LEP", false], ["strong", "SNIP1", true], ["strong", "HBB", false]]}
 {"kind": "verdict", "object": "uniprot:Q9HCS7", "ok": false, "paper": "PPR441698", "sentence": "Although interaction between SNIP1 and Syf1, another B act component, was further confirmed in the N2a cells, we failed to detect interactions between SNIP1 and B* components, including YJU2 and CWC25, in the similar conditions to those for B act components ( Figs. 5D , S7D and S7E ).", "subject": "uniprot:Q8TAD8", "t": "2026-11-30T22:46:07Z", "trail": [["cheap", "SYF1", true], ["cheap", "CRP", false], ["cheap", "GCG", false], ["mid", "SYF1", false]]}
 {"candidates": 8, "kind": "turn", "papers": 30, "released": 3, "sealed": 5, "spent": 3.2895, "t": "2026-11-30T22:46:33Z"}
+{"chars": 914, "kind": "distil", "n": 0, "paper": "PPR843841", "t": "2026-11-30T23:04:32Z"}
+{"chars": 1551, "kind": "distil", "n": 0, "paper": "PPR552621", "t": "2026-11-30T23:04:33Z"}
+{"kind": "skip", "paper": "PPR967431", "t": "2026-11-30T23:04:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR866209", "t": "2026-11-30T23:04:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR715520", "t": "2026-11-30T23:04:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1053880", "t": "2026-11-30T23:04:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR868404", "t": "2026-11-30T23:04:33Z", "why": "no cue window"}
+{"chars": 5772, "kind": "distil", "n": 4, "paper": "PPR632765", "t": "2026-11-30T23:04:36Z"}
+{"code": "unresolved", "gene": "TRPM2", "kind": "refuse", "paper": "PPR632765", "partner": "ADPR", "t": "2026-11-30T23:04:39Z"}
+{"code": "unresolved", "gene": "TRPM2", "kind": "refuse", "paper": "PPR632765", "partner": "Mg2+", "t": "2026-11-30T23:04:39Z"}
+{"code": "unresolved", "gene": "TRPM2", "kind": "refuse", "paper": "PPR632765", "partner": "ADPR", "t": "2026-11-30T23:04:39Z"}
+{"code": "unresolved", "gene": "TRPM2", "kind": "refuse", "paper": "PPR632765", "partner": "ADPR", "t": "2026-11-30T23:04:39Z"}
+{"kind": "skip", "paper": "PPR510357", "t": "2026-11-30T23:04:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR908987", "t": "2026-11-30T23:04:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR479955", "t": "2026-11-30T23:04:39Z", "why": "no cue window"}
+{"chars": 462, "kind": "distil", "n": 0, "paper": "PPR750697", "t": "2026-11-30T23:04:40Z"}
+{"kind": "skip", "paper": "PPR613412", "t": "2026-11-30T23:04:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR690043", "t": "2026-11-30T23:04:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR573865", "t": "2026-11-30T23:04:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR831298", "t": "2026-11-30T23:04:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR590484", "t": "2026-11-30T23:04:40Z", "why": "no cue window"}
+{"chars": 1138, "kind": "distil", "n": 1, "paper": "PPR823943", "t": "2026-11-30T23:04:41Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR823943", "partner": null, "t": "2026-11-30T23:04:41Z"}
+{"kind": "skip", "paper": "PPR618096", "t": "2026-11-30T23:04:41Z", "why": "no cue window"}
+{"chars": 698, "kind": "distil", "n": 0, "paper": "PPR891774", "t": "2026-11-30T23:04:42Z"}
+{"kind": "skip", "paper": "PPR998932", "t": "2026-11-30T23:04:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR964862", "t": "2026-11-30T23:04:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR986264", "t": "2026-11-30T23:04:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR971385", "t": "2026-11-30T23:04:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR775234", "t": "2026-11-30T23:04:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR854149", "t": "2026-11-30T23:04:42Z", "why": "no cue window"}
+{"chars": 567, "kind": "distil", "n": 0, "paper": "PPR502663", "t": "2026-11-30T23:04:44Z"}
+{"chars": 553, "kind": "distil", "n": 1, "paper": "PPR968780", "t": "2026-11-30T23:04:45Z"}
+{"code": "unresolved", "gene": "RBPJ", "kind": "refuse", "paper": "PPR968780", "partner": "NICD", "t": "2026-11-30T23:04:45Z"}
+{"kind": "skip", "paper": "PPR743999", "t": "2026-11-30T23:04:45Z", "why": "no cue window"}
+{"chars": 781, "kind": "distil", "n": 0, "paper": "PPR442271", "t": "2026-11-30T23:04:46Z"}
+{"candidates": 0, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 3.6898, "t": "2026-11-30T23:04:46Z"}
+{"kind": "skip", "paper": "PPR786962", "t": "2026-11-30T23:29:49Z", "why": "no cue window"}
+{"chars": 1185, "kind": "distil", "n": 1, "paper": "PPR116135", "t": "2026-11-30T23:29:51Z"}
+{"kind": "skip", "paper": "PPR807004", "t": "2026-11-30T23:29:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR18262", "t": "2026-11-30T23:29:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR152499", "t": "2026-11-30T23:29:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR348512", "t": "2026-11-30T23:29:51Z", "why": "no cue window"}
+{"chars": 924, "kind": "distil", "n": 2, "paper": "PPR152628", "t": "2026-11-30T23:29:52Z"}
+{"kind": "skip", "paper": "PPR66565", "t": "2026-11-30T23:29:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR426918", "t": "2026-11-30T23:29:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR277433", "t": "2026-11-30T23:29:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR68871", "t": "2026-11-30T23:29:53Z", "why": "no cue window"}
+{"chars": 389, "kind": "distil", "n": 0, "paper": "PPR20008", "t": "2026-11-30T23:29:55Z"}
+{"chars": 540, "kind": "distil", "n": 1, "paper": "PPR117832", "t": "2026-11-30T23:29:56Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR117832", "partner": "ALB", "t": "2026-11-30T23:29:56Z"}
+{"kind": "skip", "paper": "PPR76588", "t": "2026-11-30T23:29:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR60406", "t": "2026-11-30T23:29:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR147085", "t": "2026-11-30T23:29:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR100016", "t": "2026-11-30T23:29:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR504141", "t": "2026-11-30T23:29:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR280495", "t": "2026-11-30T23:29:56Z", "why": "no cue window"}
+{"chars": 565, "kind": "distil", "n": 1, "paper": "PPR45444", "t": "2026-11-30T23:29:57Z"}
+{"kind": "skip", "paper": "PPR72528", "t": "2026-11-30T23:29:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR104216", "t": "2026-11-30T23:29:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR22213", "t": "2026-11-30T23:29:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR99132", "t": "2026-11-30T23:29:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR47613", "t": "2026-11-30T23:29:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR92411", "t": "2026-11-30T23:29:58Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q0VDD7", "ok": false, "paper": "PPR116135", "sentence": "We observed an absence of direct interaction between any of them, with the exception of BRME1 and HSF2BP, as expected from the Y2H analysis ( Figure 10\u2014figure supplement 1b ).", "subject": "uniprot:O75031", "t": "2026-11-30T23:30:03Z", "trail": [["cheap", "BRME1", true], ["cheap", "TTR", false], ["cheap", "LEP", false], ["mid", "BRME1", true], ["mid", "TTR", false], ["strong", "BRME1", false]]}
+{"kind": "verdict", "object": "uniprot:Q13464", "ok": false, "paper": "PPR152628", "sentence": "We thus assessed the subcellular localization of the GTP-loaded form of RhoA by taking advantage of the fluorescent location biosensor AHPH, which is derived from the C-terminus end of anillin 88 , 89 .", "subject": "uniprot:P61586", "t": "2026-11-30T23:30:05Z", "trail": [["cheap", "ROCK1-GBD-GFP (ROCK1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q99755", "ok": false, "paper": "PPR45444", "sentence": "Mutating 74DD \u2192 NN or 91REN \u2192 EED of GST-PIP4K2C did not prevent this protein from inhibiting PIP5K1A ( Figure S4C ).", "subject": "uniprot:Q8TBX8", "t": "2026-11-30T23:30:11Z", "trail": [["cheap", "pip5k1a", true], ["cheap", "APOA1", false], ["cheap", "MB", false], ["mid", "pip5k1a", true], ["mid", "APOA1", false], ["strong", "pip5k1a", false]]}
+{"candidates": 3, "kind": "turn", "papers": 26, "released": 0, "sealed": 0, "spent": 4.4134, "t": "2026-11-30T23:30:11Z"}
+{"kind": "skip", "paper": "PPR819365", "t": "2026-11-30T23:50:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR365523", "t": "2026-11-30T23:50:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR800647", "t": "2026-11-30T23:50:37Z", "why": "no cue window"}
+{"chars": 136, "kind": "distil", "n": 1, "paper": "PPR423091", "t": "2026-11-30T23:50:38Z"}
+{"kind": "skip", "paper": "PPR846696", "t": "2026-11-30T23:50:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR562987", "t": "2026-11-30T23:50:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR578192", "t": "2026-11-30T23:50:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR661700", "t": "2026-11-30T23:50:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR993105", "t": "2026-11-30T23:50:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR567158", "t": "2026-11-30T23:50:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR914420", "t": "2026-11-30T23:50:38Z", "why": "no cue window"}
+{"chars": 429, "kind": "distil", "n": 1, "paper": "PPR681066", "t": "2026-11-30T23:50:40Z"}
+{"kind": "skip", "paper": "PPR1041932", "t": "2026-11-30T23:50:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR679592", "t": "2026-11-30T23:50:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR100065", "t": "2026-11-30T23:50:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR853249", "t": "2026-11-30T23:50:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR794394", "t": "2026-11-30T23:50:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR665250", "t": "2026-11-30T23:50:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR576364", "t": "2026-11-30T23:50:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR494828", "t": "2026-11-30T23:50:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR609165", "t": "2026-11-30T23:50:40Z", "why": "no cue window"}
+{"chars": 3218, "kind": "distil", "n": 3, "paper": "PPR102453", "t": "2026-11-30T23:50:42Z"}
+{"kind": "skip", "paper": "PPR725932", "t": "2026-11-30T23:50:42Z", "why": "no cue window"}
+{"chars": 7125, "kind": "distil", "n": 2, "paper": "PPR212815", "t": "2026-11-30T23:50:44Z"}
+{"kind": "skip", "paper": "PPR524479", "t": "2026-11-30T23:50:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR579703", "t": "2026-11-30T23:50:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR629921", "t": "2026-11-30T23:50:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR468274", "t": "2026-11-30T23:50:46Z", "why": "no cue window"}
+{"chars": 773, "kind": "distil", "n": 1, "paper": "PPR695778", "t": "2026-11-30T23:50:47Z"}
+{"chars": 4480, "kind": "distil", "n": 4, "paper": "PPR306275", "t": "2026-11-30T23:50:50Z"}
+{"code": "unresolved", "gene": "nup50", "kind": "refuse", "paper": "PPR306275", "partner": "DNA", "t": "2026-11-30T23:50:51Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR306275", "t": "2026-11-30T23:50:51Z"}
+{"kind": "verdict", "object": "uniprot:Q16665", "ok": false, "paper": "PPR423091", "sentence": "Interestingly, PLA analysis performed on ESCs treated with CoCl 2 confirms the interaction between STAT3 and HIF1\u03b1 (Fig. S 3I ).", "subject": "uniprot:P40763", "t": "2026-11-30T23:50:52Z", "trail": [["cheap", "HIF1\u03b1 (hif1a)", false]]}
+{"kind": "verdict", "object": "uniprot:B0R1D5", "ok": false, "paper": "PPR681066", "sentence": "Chromatin immunoprecipitation data from RegulomeDB revealed that enhancer of zeste homolog 2 (EZH2), SUZ12, and RNF2 significantly bind to 10 cell lines derived from a variety of tissues, including embryos (H1 cell line), the spinal cord (neuronal cells), and blood (B cell) ( File S1 ).", "subject": "uniprot:Q08BS4", "t": "2026-11-30T23:50:53Z", "trail": [["cheap", "SUZ12", false]]}
+{"kind": "verdict", "object": "uniprot:P62380", "ok": false, "paper": "PPR102453", "sentence": "Whereas TRF2 coimmunoprecipitated with GFP-MRE11 and GFP-MRE11-K196-7R, it was barely coimmunoprecipitated with the UFMylation defective GFP-MRE11 K281-2R mutant.", "subject": "uniprot:P49959", "t": "2026-11-30T23:50:57Z", "trail": [["cheap", "GFP-tagged MRE11 (MRE11)", true], ["cheap", "TTR", false], ["cheap", "CALM1", false], ["mid", "GFP-tagged MRE11 (MRE11)", true], ["mid", "TTR", false], ["strong", "GFP-tagged MRE11 (MRE11)", false]]}
+{"kind": "verdict", "object": "uniprot:Q5U385", "ok": false, "paper": "PPR102453", "sentence": "As shown in Fig. 5E , the interaction between NBS1 and TRF2 was reduced in UFL1 KO cells, implying that the impaired recruitment of MRE11 to telomeres in UFL1 KO cells is a consequence of the reduced interaction between NBS1 and TRF2.", "subject": "uniprot:Q5I2W8", "t": "2026-11-30T23:50:58Z", "trail": [["cheap", "TRF2", false]]}
+{"kind": "verdict", "object": "uniprot:P62136", "ok": false, "paper": "PPR102453", "sentence": "We find that the association of PP1-\u03b1 with GFP-MRE11 appeared to be mildly reduced when the lysines that undergo UFMylation are mutated in MRE11 ( Fig. 5G ).", "subject": "uniprot:P49959", "t": "2026-11-30T23:51:03Z", "trail": [["cheap", "PP1-\u03b1 (PPP1CA)", true], ["cheap", "LEP", false], ["cheap", "MB", false], ["mid", "PP1-\u03b1 (PPP1CA)", true], ["mid", "LEP", false], ["strong", "PP1-\u03b1 (PPP1CA)", false]]}
+{"kind": "verdict", "object": "uniprot:P27815", "ok": true, "paper": "PPR212815", "sentence": "All three proteins bound directly to PDE4A4 ( Fig. 2 F) whereas a control protein RHE PfPdfx did not ( Fig. 2 G,H), confirming that POPDC1 is able to bind directly to PDE4A4.", "subject": "uniprot:Q8NE79", "t": "2026-11-30T23:51:09Z", "trail": [["cheap", "PDE4A4 (pde4a)", true], ["cheap", "TTR", false], ["cheap", "LEP", false], ["mid", "PDE4A4 (pde4a)", true], ["mid", "TTR", false], ["strong", "PDE4A4 (pde4a)", true], ["strong", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:P62826", "ok": false, "paper": "PPR695778", "sentence": "In contrast, expression of the Ran mutant, which binds endogenous RCC1 and inhibits RCC1\u2019s GEF activity 57 , caused severe chromosome segregation defects (Fig. 6b and Supplementary Fig. 6b , Movie 4 ) in an expression-level-dependent manner (Supplementary Fig. 6c ).", "subject": "uniprot:P18754", "t": "2026-11-30T23:51:13Z", "trail": [["cheap", "rcc1", true], ["cheap", "GCG", false], ["cheap", "ALB", false], ["mid", "rcc1", true], ["mid", "GCG", false], ["strong", "rcc1", false]]}
+{"kind": "verdict", "object": "uniprot:P49790", "ok": false, "paper": "PPR306275", "sentence": "By pull\u2010down assays, we identified the minimal NPC\u2010binding region of Nup50 as a domain binding to both MEL28/ELYS and Nup153 (Fig 5D ).", "subject": "uniprot:Q9UKX7", "t": "2026-11-30T23:51:16Z", "trail": [["cheap", "nup153", true], ["cheap", "GAPDH", false], ["cheap", "ACTB", false], ["mid", "nup153", false]]}
+{"kind": "verdict", "object": "uniprot:P39687", "ok": false, "paper": "PPR306275", "sentence": "Although ANP32A interacted with human and Xenopus Nup50 in pull\u2010down assays, it only bound to the second mouse Nup50 paralog, Nup50B (Fig 8C ).", "subject": "uniprot:Q9UKX7", "t": "2026-11-30T23:51:19Z", "trail": [["cheap", "nup50", true], ["cheap", "GCG", false], ["cheap", "GAPDH", false], ["mid", "nup50", false]]}
+{"candidates": 9, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.9504, "t": "2026-11-30T23:51:25Z"}

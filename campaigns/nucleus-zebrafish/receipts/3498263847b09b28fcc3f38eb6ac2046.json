@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34999055",
+  "root": "66435249e790bb49c288adbad75828279bc7a789e1a3fc8fe6125780d93a7d67",
+  "receipt": {
+    "success": true,
+    "transaction": "66435249e790bb49c288adbad75828279bc7a789e1a3fc8fe6125780d93a7d67",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9259b00378b1bdb75a2fd18a865f6108f6acad2352e85b3512d6d9a9044073fb",
+            "id": "pmid:34999055",
+            "root": "66435249e790bb49c288adbad75828279bc7a789e1a3fc8fe6125780d93a7d67",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:51:25.739Z"
+          },
+          "sig": "JG_JnV9bLvraqW_O3COAWOj3EWwwMWmxFxHpCWep5QMZkKKKHP1bpL0q4RG3iGPl0z7kkO3sj4b6Hihcn2NGBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Phosphodiesterase type 4 anchoring regulates cAMP signaling to Popeye domain-containing proteins."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34999055%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:aaa021549e229ec2e4ccec6afca6f846071d8866df53bf3699634395a538c477"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34999055"
+    }
+  ]
+}
