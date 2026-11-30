@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39289460",
+  "root": "a239a68b67861329f5b09622ccc27cc8a9863e87c132db2b4366bb8635a27eb2",
+  "receipt": {
+    "success": true,
+    "transaction": "a239a68b67861329f5b09622ccc27cc8a9863e87c132db2b4366bb8635a27eb2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b885cf4db23e33412eb2a24b54b7aa4ffc3158adcfaab884db7de971bed26e37",
+            "id": "pmid:39289460",
+            "root": "a239a68b67861329f5b09622ccc27cc8a9863e87c132db2b4366bb8635a27eb2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:24:14.267Z"
+          },
+          "sig": "d2pyv3D2wAXTiOdsfFRLWHHdMdzvngZesXAQFW09qTVzrK11DRZx1NHnnsfOThb6MrGWYPRBPVluqoTxV6iTAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Multimodal Hox5 activity generates motor neuron diversity."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39289460%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:798dabd7434b53c721355735daf0482563f18856de8c3cadae111c8802e5ede4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39289460"
+    }
+  ]
+}
