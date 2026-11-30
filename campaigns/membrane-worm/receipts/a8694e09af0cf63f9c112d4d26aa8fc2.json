@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:G5ECB1",
+  "root": "a6b0167af9e4a8688b5cb11e17314391f22ca4f0487c39f13ae91ecde51537b5",
+  "receipt": {
+    "success": true,
+    "transaction": "a6b0167af9e4a8688b5cb11e17314391f22ca4f0487c39f13ae91ecde51537b5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e764ce45a63e9a7e1927964d16aa5fbdee750a3d1017c12bd99190cb05e12bca",
+            "id": "uniprot:G5ECB1",
+            "root": "a6b0167af9e4a8688b5cb11e17314391f22ca4f0487c39f13ae91ecde51537b5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:14:49.455Z"
+          },
+          "sig": "0H_NiyIzIomvtxvye4fs0TxNYWvncbEretHzZrgSLW1zx6FSBGsZZOCR367f03m9sfUFWCGkkyq0byQXSEP1Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Zwei Ig domain protein zig-4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/G5ECB1.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:adb3a7f97f8a100265693956a96a2200379f23116e6dc679abd561593bbe3e27"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:G5ECB1"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "253"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/G5ECB1.json",
+        "field": "/sequence/length",
+        "digest": "sha256:e7866fdc6672f827c76f6124ca3eeaff44aff8b7caf4ee1469b2ab887e7e7875"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:G5ECB1"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P56174"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41653916%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cc9398ecd197a204af2f2a0b6b439ba0b9a996649c97e3a002070b411b1891d0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:G5ECB1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "BbvxGTIi0BvAPNr7-TyhfSvVSaWf1fXhMmcq2gZ3rA_r14P4cecg1MQ50pKMRsy4HWMNaINOm069tWLyAZv6Aw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41653916"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41653916%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cc9398ecd197a204af2f2a0b6b439ba0b9a996649c97e3a002070b411b1891d0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:G5ECB1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "uvjEmKzgoPgdsP2qGRpfOX2nwilJ1En-S3_e0JO5jPBV8SFTYO6MBV3JvPyym96lIaCw-ugK40McOvoy0JsxCw"
+        }
+      ]
+    }
+  ]
+}

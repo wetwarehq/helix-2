@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41653916",
+  "root": "7c2c9b14a3c92392641aa8488ac473f651ed3b0b6da91a64d7abb8f5096d9205",
+  "receipt": {
+    "success": true,
+    "transaction": "7c2c9b14a3c92392641aa8488ac473f651ed3b0b6da91a64d7abb8f5096d9205",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dff08aa43df5fc44ba14e31b6a8f10a11b80b20264982d0be2376691dbf8227a",
+            "id": "pmid:41653916",
+            "root": "7c2c9b14a3c92392641aa8488ac473f651ed3b0b6da91a64d7abb8f5096d9205",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:15:11.938Z"
+          },
+          "sig": "TzVXBeckCyvLuHgya3DKp4jVXxNqvXp3Ceshbf5Y5auLVENcMd-5X6aBI2u-OKxTuyFvJfIuDzmpGdDBNVQDDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nematode extracellular protein interactome expands connections between signaling pathways."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41653916%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:40a3e2f1c192ed186febced3f1e647571f6620441a1dd3252564c082285fa4ea"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41653916"
+    }
+  ]
+}
