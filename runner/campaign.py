@@ -135,6 +135,9 @@ class Frontier:
         self.dir = self.path.parent
         self.L = ledger
         self.ppr_live = ppr_live
+        # the fleet's other organisms, for papers that study one organism's proteins under another's search terms
+        self.orgs = sorted({json.loads(p.read_text())["frontier"]["organism"] for p in self.dir.parent.glob("*/campaign.json")}
+                           - {self.m["frontier"]["organism"]})
         for d in ("lanes", "rna", "receipts"):
             (self.dir / d).mkdir(parents=True, exist_ok=True)
 
@@ -288,10 +291,10 @@ class Frontier:
         return pairs
 
     # ---- resolve (deterministic, memoised fleet-wide) -----------------------------
-    def uniprot(self, gene, located=True):
+    def uniprot(self, gene, located=True, org=None):
         if not re.fullmatch(r"[A-Za-z0-9-]{1,20}", gene or ""):
             return None
-        org = self.m["frontier"]["organism"]
+        org = org or self.m["frontier"]["organism"]
 
         def look():
             q = urllib.parse.quote(f"(gene_exact:{gene}) AND (organism_id:{org}) AND (reviewed:true)")
@@ -436,6 +439,15 @@ def turn(fr, papers=20, pairs=4, terms=()):
             if not rec and part:
                 # neither protein is annotated to this compartment: the page is per protein, so keep the organism gate only
                 rec = fr.uniprot(a, located=False)
+            if not rec or not part:
+                # the paper's proteins may belong to another fleet organism (e.g. human proteins expressed in E. coli):
+                # resolve both names exactly within that one organism
+                for org in fr.orgs:
+                    r1 = fr.uniprot(a, located=False, org=org)
+                    r2 = (fr.uniprot(b, located=False, org=org) if prot else part) if r1 else None
+                    if r1 and r2:
+                        rec, part = r1, r2
+                        break
             if not rec or not part or part["id"] == rec["id"]:
                 fr.log("refuse", code="unresolved", paper=p["id"], gene=q.get("receptor_gene"), partner=q.get("partner"))
                 continue
