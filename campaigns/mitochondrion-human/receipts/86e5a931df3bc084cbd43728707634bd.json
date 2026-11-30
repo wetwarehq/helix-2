@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41145501",
+  "root": "afb7a64d25f7d9a7f330ac12a562917a002a965abc14686a3688cd81d69dd71d",
+  "receipt": {
+    "success": true,
+    "transaction": "afb7a64d25f7d9a7f330ac12a562917a002a965abc14686a3688cd81d69dd71d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2040953cd147c33d34dce519bb45fbc6e8e71f0a9c722176f92ac9a9b3bf45aa",
+            "id": "pmid:41145501",
+            "root": "afb7a64d25f7d9a7f330ac12a562917a002a965abc14686a3688cd81d69dd71d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:06:55.785Z"
+          },
+          "sig": "2EoIjkEphpjMHXtQZBNp1tByU42uwM8lkowQem3Bl1j44_jYw3nQN1vhQNX77wsAP1XIJ3fbGmB8pwlbacZ8Aw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis of apoptosis induction by the mitochondrial voltage-dependent anion channel."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41145501%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6e717a1215387dee98752602e034e5d04936ba504f68453b3405f116fc64774e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41145501"
+    }
+  ]
+}

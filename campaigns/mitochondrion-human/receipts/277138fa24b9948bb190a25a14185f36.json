@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42696573",
+  "root": "da8adb3e165df13ddf8961ce450fc7c5f25b8a273f4236ecaf3326ba1a1ef3d7",
+  "receipt": {
+    "success": true,
+    "transaction": "da8adb3e165df13ddf8961ce450fc7c5f25b8a273f4236ecaf3326ba1a1ef3d7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e9c509154a0dd03819d099a2984e30339f551a70daa04c7c967e1f20d00bb050",
+            "id": "pmid:42696573",
+            "root": "da8adb3e165df13ddf8961ce450fc7c5f25b8a273f4236ecaf3326ba1a1ef3d7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:07:34.721Z"
+          },
+          "sig": "ErMx6hHSOBhycoCRCqMstaNQ1iWGjc7vZ1NneFyJKB68fml5T25oj7wbsaJxx2TUAbLZR-3Z_i3_vIQ3I5u5DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Reconstitution of multistep recruitment of ULK1 to membranes in autophagy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42696573%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1cb54288d6fb9b1dbedd5c956726a9f238b55621b24404462670383b6aac88fe"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42696573"
+    }
+  ]
+}

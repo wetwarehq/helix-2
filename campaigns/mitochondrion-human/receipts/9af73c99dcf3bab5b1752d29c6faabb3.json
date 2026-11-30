@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41705766",
+  "root": "4dfa778d972624b64c21c06e064b43bfc3dcbacca04c887a7587b6aa4ab93295",
+  "receipt": {
+    "success": true,
+    "transaction": "4dfa778d972624b64c21c06e064b43bfc3dcbacca04c887a7587b6aa4ab93295",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "16341e0c6dbc1962ba95cdbdbe9aab1296b7b16994b5a021d8ceb4a3e82f81f0",
+            "id": "pmid:41705766",
+            "root": "4dfa778d972624b64c21c06e064b43bfc3dcbacca04c887a7587b6aa4ab93295",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:07:10.996Z"
+          },
+          "sig": "2qJKUmn2eNzGHueo7580_mcDT-qacXvr1FPyJLboeGV_IzZKE3BShtHStoeIxi7bOHW_uZUOsDkM7Tt-Jh2KDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Avoiding Mitochondrial Apoptosis by the Bcl-2-Driven Bax Oligomerization on Membrane Surfaces."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41705766%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:02a4456a672ba9dc5a818956c5178bee9e8148544da892295c21ee8af4c35715"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41705766"
+    }
+  ]
+}

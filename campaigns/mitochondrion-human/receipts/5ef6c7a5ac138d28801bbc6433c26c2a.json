@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41593052",
+  "root": "b097667a04d40fb20151137cd5db3061319c16f67e32e9271aa30d2991c4ec1c",
+  "receipt": {
+    "success": true,
+    "transaction": "b097667a04d40fb20151137cd5db3061319c16f67e32e9271aa30d2991c4ec1c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "572d3d2425f498768592dc19fd93c89477f9de03b1108e73ca65cf7ceebfb197",
+            "id": "pmid:41593052",
+            "root": "b097667a04d40fb20151137cd5db3061319c16f67e32e9271aa30d2991c4ec1c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:07:07.949Z"
+          },
+          "sig": "Sr0Pv9W6HeVpCVyJGKdTqFzX4JXmxmc-Wn-jayfD_M8CcYQRrrgp2Dal0Wh4glgr9OX8naJJFMlWW3_7SYCdCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-EM structures of human ClpXP reveal mechanisms of assembly and proteolytic activation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41593052%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:154c46d15a76b0f8a0d77582b61efd62f13ae45219e4bd93bb9e2e2aa78fc8e5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41593052"
+    }
+  ]
+}

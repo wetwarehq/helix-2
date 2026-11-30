@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O95831",
+  "root": "116007e4232f8c1f8532719c62a754e9a0f6f7eeb1b24cc3ff1dee0e4e3529d2",
+  "receipt": {
+    "success": true,
+    "transaction": "116007e4232f8c1f8532719c62a754e9a0f6f7eeb1b24cc3ff1dee0e4e3529d2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b1eea0cbf1e5dfce06c148e5c677b2f03ea915c498050dbfdde2a9a731081bb0",
+            "id": "uniprot:O95831",
+            "root": "116007e4232f8c1f8532719c62a754e9a0f6f7eeb1b24cc3ff1dee0e4e3529d2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:05:13.594Z"
+          },
+          "sig": "5il-tW29j9FOfNFcd9RMOeYwfwDkGZcv4kGDqUMoXmSXgfwhKx5L9o7n2S47NRh3qiw_OSwDcfMxbBgg0-LUCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Apoptosis-inducing factor 1, mitochondrial"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O95831.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2101b0444bc6b14a13883a9f98fd3967f23cba141dde35d57b09acd7c6fb0109"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O95831"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "613"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O95831.json",
+        "field": "/sequence/length",
+        "digest": "sha256:7595dae9cde82218336a5457ed9d55ec898c51623f73a69eefaa57a2cc9194fc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O95831"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8N4Q1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40578348%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6b271116e207029b04ab84a6b6a76d199c89b359e67a60e5b9b61d7f502aef7e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O95831",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "dOhxAieiOYAhuNEPiYtyfHGGZhm-to4b0SkTU6AkwZ9HM41_w2fASPS04nt_E1AaySeDejPM0z9jT4xr3tXfBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40578348"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40578348%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6b271116e207029b04ab84a6b6a76d199c89b359e67a60e5b9b61d7f502aef7e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O95831",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "-_pkVG2JFdqM-4vIpsiC_UgjcTR3mAHul5lF-7o-fO3jBJCnOUk771ymhIJjyjgVP4--w0jaOEzSYVmOHlDmCA"
+        }
+      ]
+    }
+  ]
+}

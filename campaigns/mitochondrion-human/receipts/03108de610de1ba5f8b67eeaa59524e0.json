@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9BQ52",
+  "root": "8a13cc8802f8667c9ab75df1bfb25ed3acfa98d29dfc71f64cf0ed64cb7fbdec",
+  "receipt": {
+    "success": true,
+    "transaction": "8a13cc8802f8667c9ab75df1bfb25ed3acfa98d29dfc71f64cf0ed64cb7fbdec",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d838d882203b39688c8adf9a77dc4e88034031bdb101875641611cbdd2a0fe04",
+            "id": "uniprot:Q9BQ52",
+            "root": "8a13cc8802f8667c9ab75df1bfb25ed3acfa98d29dfc71f64cf0ed64cb7fbdec",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:06:38.579Z"
+          },
+          "sig": "-qfbJVaxTSfYeGUuIBFPNIBfB4GcJnpN6C3CnFpNsbuC1Wnl7buCP9M6b9xmEbUYRWhvV8OHnQ0KDLyhL30LBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Zinc phosphodiesterase ELAC protein 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BQ52.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:5231708dfac6b7f5955ecea122d2ef5b9a78c8c55b55b113d667ab80713e1fa0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BQ52"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "826"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BQ52.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f6543e952ecb93fba1fa65c547c5073a5d25aba46611fe6cc76c1d2645deb3ff"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BQ52"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q7L0Y3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39516281%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3df94376db02e9bc51797edda2c2785468b37e8edb51ca6012aeb21918564160"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BQ52",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "FC1tOLT8zliAD0HBSIzlCIi4dy4Da-gTqUxnrbuqzC96jl31acuhfXItHwyI6d_1PwKcM3gAQN-NbeB67ureDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39516281"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39516281%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3df94376db02e9bc51797edda2c2785468b37e8edb51ca6012aeb21918564160"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BQ52",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ahHDvP52V1QjYLFkkQbQp3vAEGTzMrBnHghlBBSJMktUr1Agl08yLOtAD7s9wW6qFST2TFNPPBRCTkQVhSXMBg"
+        }
+      ]
+    }
+  ]
+}

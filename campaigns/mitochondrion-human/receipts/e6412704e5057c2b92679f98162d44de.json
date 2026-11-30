@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40578348",
+  "root": "7d7ce938a7a7621307058bb93617e4f7da6d545c28759cd04fb318a66a9969ce",
+  "receipt": {
+    "success": true,
+    "transaction": "7d7ce938a7a7621307058bb93617e4f7da6d545c28759cd04fb318a66a9969ce",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b86c290c188f9754c824725425e88a180e6c632d224554c0794f9c44c5375171",
+            "id": "pmid:40578348",
+            "root": "7d7ce938a7a7621307058bb93617e4f7da6d545c28759cd04fb318a66a9969ce",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:06:52.775Z"
+          },
+          "sig": "1xomUd1wzcbaEcNU0CGSBzJ6lyWVll-bXDUE23Ybk7hMe40JqT02xkj8qLo1MqQJNa0sR2usxcmyIKf4OY1NDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Interaction with AK2A links AIFM1 to cellular energy metabolism."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40578348%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:36126070f1ff82c2aa0733b0b929da4bcdca1b158e12bae3690fc2cdbf969f6d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40578348"
+    }
+  ]
+}

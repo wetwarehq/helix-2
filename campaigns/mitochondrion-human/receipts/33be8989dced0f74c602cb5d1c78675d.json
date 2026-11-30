@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q5MNZ6",
+  "root": "9880d60681f14da5ee6a16ab621d76116cffc9b43d313ffe42bff2b9a4b355db",
+  "receipt": {
+    "success": true,
+    "transaction": "9880d60681f14da5ee6a16ab621d76116cffc9b43d313ffe42bff2b9a4b355db",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ab05efd6a450813487a0b9ac1fe4b24648d111e0b6b364eacd4699a1ae97dbde",
+            "id": "uniprot:Q5MNZ6",
+            "root": "9880d60681f14da5ee6a16ab621d76116cffc9b43d313ffe42bff2b9a4b355db",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:06:26.275Z"
+          },
+          "sig": "0tUdkZe26v_Mk4unE-K90peHzyexw2DsLJ90WhOtTj0dptOid_YxQUBOaCLvNX-02924-QQO9kIFqNwuj9aWBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "WD repeat domain phosphoinositide-interacting protein 3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q5MNZ6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ec654e920685a940bbbbd52e66a4385885a67d7c46f696bda373eaab9eb7c1b7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5MNZ6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "344"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q5MNZ6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:02e6295d8f522840f09b5194b3f023799ad6ed3306d9296005787e792224df20"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5MNZ6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O75143"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42696573%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3dbd6feaee32c232367d77f42b69a213caad3ce106459e1a8f374a0b2971c2c4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5MNZ6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "P-XGuYjBACaE8TS14vXDnLjmwiF8CUHMMcAoOPaKMbBgaGPE6EhZD0iapOJFKnE1PT5nzdU0AHKnqGVP6FTqCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42696573"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42696573%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3dbd6feaee32c232367d77f42b69a213caad3ce106459e1a8f374a0b2971c2c4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5MNZ6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "hfrLGBJgkFqio3JSgqtKFQQfD_O4w2BEU7sVkFL8dFO4BQVuusYxuNWE4l77MB_9KalPxIyHRpjQNwyaIgxDCA"
+        }
+      ]
+    }
+  ]
+}

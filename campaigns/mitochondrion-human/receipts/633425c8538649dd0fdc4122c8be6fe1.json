@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q07812",
+  "root": "a2aecffec138c2ad2f7947787dfc0770fb3cbe0eb3ad480a559d9e6037738326",
+  "receipt": {
+    "success": true,
+    "transaction": "a2aecffec138c2ad2f7947787dfc0770fb3cbe0eb3ad480a559d9e6037738326",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "47c5f994bf1b62d29f66e8aaa2293ed83f17d0d552039e88f244fecaa095aa8d",
+            "id": "uniprot:Q07812",
+            "root": "a2aecffec138c2ad2f7947787dfc0770fb3cbe0eb3ad480a559d9e6037738326",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:05:28.609Z"
+          },
+          "sig": "xHQ5QLguKlnGIu8nHdCHW7QTHJYbxRuJ10lJzB9BTexSr-ELY2E7h-ehEVRxoItSCQE6y8ylF4zfrAQgEM_PAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Apoptosis regulator BAX"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q07812.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:44c7d6a0d8fb90d1fda6396fd5de7da943c05e1685561770c6640609abeaa9de"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q07812"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "192"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q07812.json",
+        "field": "/sequence/length",
+        "digest": "sha256:eb3be230bbd2844b1f5d8f2e4fab9ffba8ab22cfeeb69c4c1361993ba4f377b9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q07812"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P10415"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41705766%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cc2817daf49d00c94bd917c1b8e346587db3a763f4cde361d894db726c905255"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q07812",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "h48qJ2Aw2iJM9tBlUk5ZmOy6AT4DlhjEH-pDeZdkPS-RFBSQBKJXm4RL3_pBzBjk7mV1-AZ2x3xd1YVTjBlyCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41705766"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41705766%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cc2817daf49d00c94bd917c1b8e346587db3a763f4cde361d894db726c905255"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q07812",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "uMSpPXcxjQcwxt1k4DBX61gt8qNe1oYo-71RHXvxSWET3g7Dhx8MzupQ_gR1BY7_tHaQybk25NhuRWjyewv6Dw"
+        }
+      ]
+    }
+  ]
+}
