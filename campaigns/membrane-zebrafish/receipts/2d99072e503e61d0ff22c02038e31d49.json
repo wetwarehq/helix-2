@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39668564",
+  "root": "f95ce7da207ca23d9c0638ae95b6aeea7536fae23d523767ddee742ca4e2ed3c",
+  "receipt": {
+    "success": true,
+    "transaction": "f95ce7da207ca23d9c0638ae95b6aeea7536fae23d523767ddee742ca4e2ed3c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c7561006d75450612775f9159bbb74682df9a764b69cf6c516e1884912aacbf0",
+            "id": "pmid:39668564",
+            "root": "f95ce7da207ca23d9c0638ae95b6aeea7536fae23d523767ddee742ca4e2ed3c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:56:51.033Z"
+          },
+          "sig": "nnPUKapqymueMxj-4u2EexhWT2aB3V4z_KCcFTvn-vDpXERhiiwNxITaoJmk51Tb88B1xnYMDmWwFBgcyx6uAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Fine-tuning of Fgf8 morphogen gradient by heparan sulfate proteoglycans in the extracellular matrix."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39668564%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:232d6ee1a7448105adb9943d75d24a4b3264f46cee7919daa7b15e2f3de09008"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39668564"
+    }
+  ]
+}

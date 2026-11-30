@@ -63,3 +63,52 @@
 {"kind": "verdict", "object": "uniprot:P46531", "ok": false, "paper": "PPR428754", "sentence": "Coimmunoprecipitation studies in HEK293 cells demonstrated that Prdm16 and N1ICD resided in the same protein complex (Figure 6 D), potentially explaining the NICD-dependency of Prdm16\u2019s modulatory effect on the endothelial transcriptional program.", "subject": "uniprot:Q9HAZ2", "t": "2026-11-30T21:44:27Z", "trail": [["cheap", "N1ICD (Notch1)", false]]}
 {"kind": "verdict", "object": "uniprot:Q9UBP5", "ok": false, "paper": "PPR428754", "sentence": "Titration of NOTCH activity by PRDM16 is therefore not confined to its potentiating effect on NICD-mediated signaling but additionally involves a physical and functional interaction with the main arterializing TF downstream canonical NOTCH signaling, HEY2.", "subject": "uniprot:Q9HAZ2", "t": "2026-11-30T21:44:31Z", "trail": [["cheap", "HEY2", true], ["cheap", "TTR", false], ["cheap", "HBB", false], ["strong", "HEY2", false]]}
 {"candidates": 6, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 1.3603, "t": "2026-11-30T21:44:50Z"}
+{"kind": "skip", "paper": "PPR1225115", "t": "2026-11-30T21:55:20Z", "why": "no cue window"}
+{"chars": 3689, "kind": "distil", "n": 4, "paper": "PPR752772", "t": "2026-11-30T21:55:23Z"}
+{"code": "unresolved", "gene": "fgf8", "kind": "refuse", "paper": "PPR752772", "partner": "fgf8", "t": "2026-11-30T21:55:24Z"}
+{"kind": "skip", "paper": "PPR1013393", "t": "2026-11-30T21:55:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1090486", "t": "2026-11-30T21:55:25Z", "why": "no cue window"}
+{"chars": 349, "kind": "distil", "n": 0, "paper": "PPR958467", "t": "2026-11-30T21:55:27Z"}
+{"kind": "skip", "paper": "PPR875544", "t": "2026-11-30T21:55:27Z", "why": "no cue window"}
+{"chars": 943, "kind": "distil", "n": 0, "paper": "PPR1016680", "t": "2026-11-30T21:55:28Z"}
+{"chars": 2466, "kind": "distil", "n": 2, "paper": "PPR1042581", "t": "2026-11-30T21:55:29Z"}
+{"code": "unresolved", "gene": "cyp17a2", "kind": "refuse", "paper": "PPR1042581", "partner": "sting", "t": "2026-11-30T21:55:31Z"}
+{"code": "unresolved", "gene": "cyp17a2", "kind": "refuse", "paper": "PPR1042581", "partner": "P protein", "t": "2026-11-30T21:55:31Z"}
+{"chars": 3200, "kind": "distil", "n": 1, "paper": "PPR836688", "t": "2026-11-30T21:55:32Z"}
+{"chars": 629, "kind": "distil", "n": 0, "paper": "PPR1033455", "t": "2026-11-30T21:55:35Z"}
+{"chars": 1357, "kind": "distil", "n": 2, "paper": "PPR887382", "t": "2026-11-30T21:55:37Z"}
+{"code": "unresolved", "gene": "P2RX4", "kind": "refuse", "paper": "PPR887382", "partner": "DDM", "t": "2026-11-30T21:55:39Z"}
+{"code": "unresolved", "gene": "P2RX4", "kind": "refuse", "paper": "PPR887382", "partner": "BAY-1797", "t": "2026-11-30T21:55:41Z"}
+{"kind": "skip", "paper": "PPR815408", "t": "2026-11-30T21:55:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1019123", "t": "2026-11-30T21:55:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR627158", "t": "2026-11-30T21:55:41Z", "why": "no cue window"}
+{"chars": 3665, "kind": "distil", "n": 3, "paper": "PPR1230877", "t": "2026-11-30T21:55:44Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR1230877", "t": "2026-11-30T21:55:44Z"}
+{"code": "unresolved", "gene": "SLC6A9", "kind": "refuse", "paper": "PPR1230877", "partner": "PFOS", "t": "2026-11-30T21:55:45Z"}
+{"code": "unresolved", "gene": "SLC6A9", "kind": "refuse", "paper": "PPR1230877", "partner": "PFOS", "t": "2026-11-30T21:55:45Z"}
+{"kind": "skip", "paper": "PPR1054435", "t": "2026-11-30T21:55:45Z", "why": "no cue window"}
+{"chars": 316, "kind": "distil", "n": 1, "paper": "PPR1062090", "t": "2026-11-30T21:55:47Z"}
+{"code": "unresolved", "gene": "jag1b", "kind": "refuse", "paper": "PPR1062090", "partner": "rbpj", "t": "2026-11-30T21:55:48Z"}
+{"chars": 1202, "kind": "distil", "n": 0, "paper": "PPR771662", "t": "2026-11-30T21:55:49Z"}
+{"kind": "skip", "paper": "PPR1213466", "t": "2026-11-30T21:55:49Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR888491", "t": "2026-11-30T21:55:49Z", "why": "no cue window"}
+{"chars": 701, "kind": "distil", "n": 0, "paper": "PPR1082491", "t": "2026-11-30T21:55:51Z"}
+{"chars": 135, "kind": "distil", "n": 0, "paper": "PPR999185", "t": "2026-11-30T21:55:51Z"}
+{"kind": "skip", "paper": "PPR1218489", "t": "2026-11-30T21:55:51Z", "why": "no cue window"}
+{"chars": 4969, "kind": "distil", "n": 4, "paper": "PPR856783", "t": "2026-11-30T21:55:54Z"}
+{"code": "unresolved", "gene": "OPA1", "kind": "refuse", "paper": "PPR856783", "partner": "cardiolipin", "t": "2026-11-30T21:55:56Z"}
+{"code": "unresolved", "gene": "OPA1", "kind": "refuse", "paper": "PPR856783", "partner": "POPE", "t": "2026-11-30T21:55:57Z"}
+{"code": "unresolved", "gene": "OPA1", "kind": "refuse", "paper": "PPR856783", "partner": "POPC", "t": "2026-11-30T21:55:57Z"}
+{"code": "unresolved", "gene": "OPA1", "kind": "refuse", "paper": "PPR856783", "partner": "cardiolipin", "t": "2026-11-30T21:55:57Z"}
+{"chars": 730, "kind": "distil", "n": 0, "paper": "PPR1099405", "t": "2026-11-30T21:55:58Z"}
+{"chars": 5766, "kind": "distil", "n": 1, "paper": "PPR923892", "t": "2026-11-30T21:56:00Z"}
+{"kind": "skip", "paper": "PPR1017312", "t": "2026-11-30T21:56:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR894398", "t": "2026-11-30T21:56:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR741813", "t": "2026-11-30T21:56:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1118384", "t": "2026-11-30T21:56:01Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:O57341", "ok": false, "paper": "PPR752772", "sentence": "Overall, we observed that Fgf8 binding to individual extracellular HSPGs is a weak interaction (K d in micromolar range), presumably reflecting the redundant nature of HSPGs, and the need for reversible binding and unbinding during Fgf8 propagation through the tissue.", "subject": "uniprot:Q6V9Y8", "t": "2026-11-30T21:56:07Z", "trail": [["cheap", "fgf8", true], ["cheap", "LEP", false], ["cheap", "MB", false], ["mid", "fgf8", true], ["mid", "LEP", false], ["strong", "fgf8", false]]}
+{"kind": "verdict", "object": "uniprot:O57341", "ok": false, "paper": "PPR752772", "sentence": "It is interesting to note that positive binding was seen only at higher concentrations of cell-surface bound HSPGs (100\u2013200 pg mRNA), whereas Fgf8-eGFP and FgfR1-mRFP interaction could be detected already at 30 pg of FgfR1-mRFP mRNA.", "subject": "uniprot:Q90Z00", "t": "2026-11-30T21:56:10Z", "trail": [["cheap", "fgf8", false]]}
+{"kind": "verdict", "object": "uniprot:P04921", "ok": true, "paper": "PPR752772", "sentence": "Fgf8 binds with differential low-range affinity to Gpc and Sdc HSPGs in the ECM via their HS chains, which together creates a reversible low-affinity pool that shapes Fgf8 propagation and gradient formation ( Fig. 1 ).", "subject": "uniprot:P55075", "t": "2026-11-30T21:56:16Z", "trail": [["cheap", "Gpc and Sdc HSPGs (gpc)", true], ["cheap", "HBB", false], ["cheap", "APOA1", false], ["mid", "Gpc and Sdc HSPGs (gpc)", true], ["mid", "HBB", false], ["strong", "Gpc and Sdc HSPGs (gpc)", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:Q96G30", "ok": false, "paper": "PPR836688", "sentence": "FCCS data shows unambiguously that SNAP-MC4R co-diffuses with EYFP-MRAP2 (Supplementary Fig. 10 ), in a fashion comparable to the constitutively dimeric CXCR4 47 .", "subject": "uniprot:P32245", "t": "2026-11-30T21:56:20Z", "trail": [["cheap", "EYFP-MRAP2 (MRAP2)", true], ["cheap", "CALM1", false], ["cheap", "ALB", false], ["mid", "EYFP-MRAP2 (MRAP2)", false]]}
+{"kind": "verdict", "object": "uniprot:P46459", "ok": false, "paper": "PPR923892", "sentence": "Cells transfected with both syntaxin-GFP and NSF-mScarlet-I showed significant and reproducible syntaxin-GFP\u2014NSF-mScarlet-I colocalization (Fig. 1A , PCC = 60% \u00b1 2%; p < 0.001 vs. mScarlet-I only), suggesting an interaction between NSF and syntaxin molecules within the nanodomains.", "subject": "uniprot:Q16623", "t": "2026-11-30T21:56:20Z", "trail": [["cheap", "NSF", false]]}
+{"candidates": 5, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 1.7687, "t": "2026-11-30T21:56:51Z"}
