@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q15025",
+  "root": "bf34fbaa79b5f60fcba28e43afd6c86a21a29d1e60458dfb2beb893e4e48b2b4",
+  "receipt": {
+    "success": true,
+    "transaction": "bf34fbaa79b5f60fcba28e43afd6c86a21a29d1e60458dfb2beb893e4e48b2b4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4e207c10ef84e5ae3e4aa9bf93ad482415ed999b24255af47209b2ac6f0ed381",
+            "id": "uniprot:Q15025",
+            "root": "bf34fbaa79b5f60fcba28e43afd6c86a21a29d1e60458dfb2beb893e4e48b2b4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:09:28.856Z"
+          },
+          "sig": "FLg2K75nljxTz78yy3BPNxcwkf2XX_QpquecoVdmuAjxKrGRQ4Hwd3UxcvGUbsGAQVCN_O-aRvzeXH0Md5SgAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TNFAIP3-interacting protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q15025.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1fab0b0d1cf9c898b703b85be550ede251dc1450eef27b3cc4077ab5f8102bd5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15025"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "636"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q15025.json",
+        "field": "/sequence/length",
+        "digest": "sha256:02c000a36dcd047f5738f5abfda07dc3b6d56fc44ea752c8f45b965f6fc04c1e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15025"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9GZQ8"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36574265%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3ab2a84f8dd22f9515a7cc6b362d9acd546bf38dd19d098b556ca181cc742755"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15025",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "AQgnXewqKrNoiQTVqA1PCaTCk6VUQ8vqcnI4AwWrSPb8EUpeYVAUJcmBOkjPua6wUTzjvcfWzsl1W_aUSUnxBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O95166"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36574265%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3ab2a84f8dd22f9515a7cc6b362d9acd546bf38dd19d098b556ca181cc742755"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15025",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "DX0KE2MowO15Dg45ZQBw1a3jEbMrrQ2cgOEvfREeNQZzQCKszdhesIBDrgBV0DTBpprQzcL8QBh-K8reHcX1AQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36574265"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36574265%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3ab2a84f8dd22f9515a7cc6b362d9acd546bf38dd19d098b556ca181cc742755"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15025",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "VFuzKN5bM-fc6B8ZKBrFjEmoqdA8WWwWVO4LdbRttNA91wZVH3EnQejyyFkL3i86ax0UA8otDZy3CaBXpnvsDw"
+        }
+      ]
+    }
+  ]
+}

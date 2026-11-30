@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P61764",
+  "root": "e49f5d1482d7a634891a3b78f92300f35ef6def07383b1bb6cdab255d3790e32",
+  "receipt": {
+    "success": true,
+    "transaction": "e49f5d1482d7a634891a3b78f92300f35ef6def07383b1bb6cdab255d3790e32",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "19dd4f7d502db6988c9795452551151eca89a12cb70895942d59aca0543767cb",
+            "id": "uniprot:P61764",
+            "root": "e49f5d1482d7a634891a3b78f92300f35ef6def07383b1bb6cdab255d3790e32",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:09:19.165Z"
+          },
+          "sig": "RtVTnsYDOKTL7PAJCzXMh0-qcy5w6-nwLvxhWNckblScjJAnqUnm4Y1gohPCrzJCyBiA9U78UaWjSTUxh_x-Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Syntaxin-binding protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P61764.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c9573cf57dc57e1aacbcacfd33ca5306da15e5d73f1c7764ef1e62d5f5230384"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P61764"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "594"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P61764.json",
+        "field": "/sequence/length",
+        "digest": "sha256:e2fa8f5b4364b8ef4dd1f26ab47105d908d06ec84d835e3d1aac404a63f1464a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P61764"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q16623"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38072052%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:961ad7e283f262d49c22486063822ef9c9fb27d9e5630348a14ff75a890fc714"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P61764",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "qsYwDWrAo1t9LZnYRa0X_yBb1Llq5_czHfBJsfHyXFjc2fXOyn-KIS_g0hhHEcbbydbsqi6dj2xW5D6644u4CA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38072052"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38072052%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:961ad7e283f262d49c22486063822ef9c9fb27d9e5630348a14ff75a890fc714"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P61764",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "oE_GjiBt6tP0TDHFdQ76bgBZjSwgOJySb4TDzOceEcDSBwox2YThZf8Q-AG-EWj7RmQCRW3oqpqa2IX2kAYCCA"
+        }
+      ]
+    }
+  ]
+}

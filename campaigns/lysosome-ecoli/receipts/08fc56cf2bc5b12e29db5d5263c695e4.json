@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38072052",
+  "root": "84ee96c6024f7db81e38e54e5217854d21b5715d3b83417b42f9d8f84bb2715e",
+  "receipt": {
+    "success": true,
+    "transaction": "84ee96c6024f7db81e38e54e5217854d21b5715d3b83417b42f9d8f84bb2715e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "294808a1db3fc541c3839713164490df28e7096b7a82aaa2703fc99a8462464c",
+            "id": "pmid:38072052",
+            "root": "84ee96c6024f7db81e38e54e5217854d21b5715d3b83417b42f9d8f84bb2715e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:09:40.308Z"
+          },
+          "sig": "vhsey9KNdEo2Eb5bXlYSqm51ZNLEcbnnRA3LGekre7cfg29sZYir5d2bkC_u6ItdHSpYQRJJacFqktV5xgGUCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Interrogation and validation of the interactome of neuronal Munc18-interacting Mint proteins with AlphaFold2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38072052%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6ac8014a5c4d925d0777c215d3dd540e8d68f501a4c5b5f7ea4807cd714c0770"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38072052"
+    }
+  ]
+}

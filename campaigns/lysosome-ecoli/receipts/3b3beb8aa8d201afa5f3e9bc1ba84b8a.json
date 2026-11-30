@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36574265",
+  "root": "6a17e6bebda10b90874350ef689508f5c6f1abead2294e9aa735505485981d96",
+  "receipt": {
+    "success": true,
+    "transaction": "6a17e6bebda10b90874350ef689508f5c6f1abead2294e9aa735505485981d96",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0f15346e1d094e0cce1592ac31652b3c99f45eb128352e0863fe2d2b8823dafc",
+            "id": "pmid:36574265",
+            "root": "6a17e6bebda10b90874350ef689508f5c6f1abead2294e9aa735505485981d96",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:09:34.979Z"
+          },
+          "sig": "vPtfUO0W0AQ2ZmvFRxjtTKLAsyRSYr6qOF75wEYytugXNfev3IzSih0rXnFL8tOELdsgxprMq2o1BqWUjnqrDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TBK1 phosphorylation activates LIR-dependent degradation of the inflammation repressor TNIP1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36574265%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:786ea4a792092703550e3bb4ebc2a013ef2d7adb73907c97aed90ee8c3b7fa83"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36574265"
+    }
+  ]
+}
