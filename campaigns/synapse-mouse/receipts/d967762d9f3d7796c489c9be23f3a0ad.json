@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34984324",
+  "root": "64622daca8c58b2a8b85d2bc5d094868e7399e206cd8b0569fc5d5cbb8f2bf13",
+  "receipt": {
+    "success": true,
+    "transaction": "64622daca8c58b2a8b85d2bc5d094868e7399e206cd8b0569fc5d5cbb8f2bf13",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fd65fddedccd12d7ada2bbb4b17dcc95d8b30452af7a423046885dd68889e158",
+            "id": "pmid:34984324",
+            "root": "64622daca8c58b2a8b85d2bc5d094868e7399e206cd8b0569fc5d5cbb8f2bf13",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:30:02.771Z"
+          },
+          "sig": "lSwPTFCHecWory_RgZVnowR6FlXMYBawMD0m8eewgNvxFFT4j2fCUododHiLnrPUSE4_W9Z2H7npEkPW2tMXCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "16pdel lipid changes in iPSC-derived neurons and function of FAM57B in lipid metabolism and synaptogenesis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34984324%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d8560e2325806f80b57596d63f118e6f2c0b936f8eeb566fc33c6233fc02fa42"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34984324"
+    }
+  ]
+}

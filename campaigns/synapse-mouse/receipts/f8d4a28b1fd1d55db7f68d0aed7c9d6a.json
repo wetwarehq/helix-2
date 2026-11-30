@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q61025",
+  "root": "4614e901721e822f6f6f829a911f7f55d3112a75f0c1df131234161bacd538a6",
+  "receipt": {
+    "success": true,
+    "transaction": "4614e901721e822f6f6f829a911f7f55d3112a75f0c1df131234161bacd538a6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "46e55efbe38ba7e729c4897126ae2cc41fc9a422936c4786b2cac4cfc5c42347",
+            "id": "uniprot:Q61025",
+            "root": "4614e901721e822f6f6f829a911f7f55d3112a75f0c1df131234161bacd538a6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:29:45.396Z"
+          },
+          "sig": "QyKpE19zAnf0sCIDVOUEPZSQMFUW0GUnppHO6p4NbpIxiLIRPbc9_KpHigVV50oYYfyQ54MgvxeTsxq7BtdsDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Intraflagellar transport protein 20 homolog"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q61025.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:3387e052724d75ffb4085465e299fb03149fc372ffb8689c2261410e7fc47683"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q61025"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "132"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q61025.json",
+        "field": "/sequence/length",
+        "digest": "sha256:dbb1ded63bc70732626c5dfe6c7f50ced3d560e970f30b15335ac290358748f6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q61025"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8C0J2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33829015%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:fc7f7f6821207b7777abe2b8bbbfabbe74a7ffe4d15b347e8ea84572ab0d3e90"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q61025",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "C2dGADtSdhe06OJt3Dtowp9d-pVtGPtXr7OVwivr5C7Evg_LyCS3QIwWMfdQx9hL12gHdif-L1oNNIVO6jXXAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33829015"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33829015%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:fc7f7f6821207b7777abe2b8bbbfabbe74a7ffe4d15b347e8ea84572ab0d3e90"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q61025",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "uo1cfDMt1XQsAWMz-T4PKGDSeRHnp-sPd7N10QTh7ZKHZG4n5Itfnde4J1XQpip0KbAxaLcWOyWvQ67Nfi1dBg"
+        }
+      ]
+    }
+  ]
+}

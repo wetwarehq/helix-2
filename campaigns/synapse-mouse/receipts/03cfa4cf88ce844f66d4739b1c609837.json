@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q7TNV1",
+  "root": "a97789ff82e36e41113365bd4d6da5d8d69e50c928f58e9a8c3f441bda331c47",
+  "receipt": {
+    "success": true,
+    "transaction": "a97789ff82e36e41113365bd4d6da5d8d69e50c928f58e9a8c3f441bda331c47",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b2cee755e943e51a426af7c190b2669048b5e103bb3563abde018a29dc452368",
+            "id": "uniprot:Q7TNV1",
+            "root": "a97789ff82e36e41113365bd4d6da5d8d69e50c928f58e9a8c3f441bda331c47",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:29:49.979Z"
+          },
+          "sig": "wScXb8yWnZHyJKBUQZebnVA_Ngtmef7r3OjSO0elJ-wSiNStFPg4Z9tw-faiNCYElR4PiYEd7LrM5v_bIl7vAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ceramide synthase"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q7TNV1.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:8ef59630284bb6c43d22342a9c66ea48a505b4692ae33007e515297f00f186e3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7TNV1"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "275"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q7TNV1.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3a1dfb05d7257530e6349233688c3e121945c5de50f1273a7620537755d61e45"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7TNV1"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q924Z4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34984324%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:39308bb63364bbc2695bac97594d21838a74e5e877b32f9516ff65833a79e9ac"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7TNV1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "IrVMEHLNojCl6rMxTB1GkTx9CfxD0nR1-GQaqL6KQrWUtncGVrcZb3tugUYmlb94CgOeorM-TWaVHQU9n6MpBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34984324"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34984324%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:39308bb63364bbc2695bac97594d21838a74e5e877b32f9516ff65833a79e9ac"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7TNV1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "vpylAKPVZjespidpVKde1Whuqdt7j3eIY4tOnzCfdVHZTJKhlt1idajQ6qt8YGUMp-TiHzsb4T-50dpdMCwkAQ"
+        }
+      ]
+    }
+  ]
+}

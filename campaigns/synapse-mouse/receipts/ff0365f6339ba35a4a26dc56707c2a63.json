@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33829015",
+  "root": "80ebb214822251253191c9761c278839c9d0bd43a4e1aa68550baf1b59c9488e",
+  "receipt": {
+    "success": true,
+    "transaction": "80ebb214822251253191c9761c278839c9d0bd43a4e1aa68550baf1b59c9488e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "46a4b498814feb9cf1d58318ad2cedbf04b3241039389e85b846fe0c1a3d1b4f",
+            "id": "pmid:33829015",
+            "root": "80ebb214822251253191c9761c278839c9d0bd43a4e1aa68550baf1b59c9488e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:29:59.782Z"
+          },
+          "sig": "g_D4OJEm6gcypBnWAZwyvzdXFC418RvIjnoboVcyNeqn3kM4WclBZ14YANm5M4yHXRD-xa5yfCoF7AElHjBAAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The Intraflagellar Transport Protein IFT20 Recruits ATG16L1 to Early Endosomes to Promote Autophagosome Formation in T Cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33829015%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ef0598dfc8fe67cd20874a66f39f903d90581c7880d6e0bd6d15b7647b444648"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33829015"
+    }
+  ]
+}

@@ -57,3 +57,127 @@
 {"kind": "verdict", "object": "uniprot:P26039", "ok": true, "paper": "PPR815484", "sentence": "Addition of wildtype APP peptide resulted in chemical shift changes in the spectra of F3 of both talin1 ( figure 2 c ; electronic supplementary material, figure S1) and talin2 ( figure 2 d ; electronic supplementary material, figure S2), which mapped onto the \u03b2-integrin binding site ( figure 2 i ) confirming that the APP peptide binds in the NPxY-binding pocket on talin F3, as expected.", "subject": "uniprot:P12023", "t": "2026-11-30T22:02:54Z", "trail": [["cheap", "talin1 (Tln1)", true], ["cheap", "CRP", false], ["cheap", "HBB", false], ["mid", "talin1 (Tln1)", true], ["mid", "CRP", false], ["strong", "talin1 (Tln1)", true], ["strong", "GAPDH", false]]}
 {"kind": "verdict", "object": "uniprot:P12023", "ok": true, "paper": "PPR815484", "sentence": "Addition of wildtype APP peptide resulted in chemical shift changes in the spectra of F3 of both talin1 ( figure 2 c ; electronic supplementary material, figure S1) and talin2 ( figure 2 d ; electronic supplementary material, figure S2), which mapped onto the \u03b2-integrin binding site ( figure 2 i ) confirming that the APP peptide binds in the NPxY-binding pocket on talin F3, as expected.", "subject": "uniprot:Q71LX4", "t": "2026-11-30T22:02:59Z", "trail": [["cheap", "App", true], ["cheap", "TTR", false], ["cheap", "GAPDH", false], ["mid", "App", true], ["mid", "TTR", false], ["strong", "App", true], ["strong", "ACTB", false]]}
 {"candidates": 12, "kind": "turn", "papers": 30, "released": 3, "sealed": 5, "spent": 2.023, "t": "2026-11-30T22:03:30Z"}
+{"kind": "skip", "paper": "PPR1046979", "t": "2026-11-30T22:11:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1210198", "t": "2026-11-30T22:11:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1057822", "t": "2026-11-30T22:11:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1067962", "t": "2026-11-30T22:11:53Z", "why": "no cue window"}
+{"chars": 355, "kind": "distil", "n": 0, "paper": "PPR1096209", "t": "2026-11-30T22:11:54Z"}
+{"chars": 6498, "kind": "distil", "n": 4, "paper": "PPR962184", "t": "2026-11-30T22:11:57Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR962184", "t": "2026-11-30T22:11:57Z"}
+{"code": "unresolved", "gene": "Pcdh10", "kind": "refuse", "paper": "PPR962184", "partner": "E1", "t": "2026-11-30T22:11:57Z"}
+{"code": "unresolved", "gene": "Vldlr", "kind": "refuse", "paper": "PPR962184", "partner": "Wee", "t": "2026-11-30T22:12:01Z"}
+{"code": "unresolved", "gene": "Vldlr", "kind": "refuse", "paper": "PPR962184", "partner": "Wee", "t": "2026-11-30T22:12:01Z"}
+{"kind": "skip", "paper": "PPR1125164", "t": "2026-11-30T22:12:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1010285", "t": "2026-11-30T22:12:01Z", "why": "no cue window"}
+{"chars": 2171, "kind": "distil", "n": 1, "paper": "PPR935982", "t": "2026-11-30T22:12:03Z"}
+{"kind": "skip", "paper": "PPR965162", "t": "2026-11-30T22:12:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1231609", "t": "2026-11-30T22:12:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1064577", "t": "2026-11-30T22:12:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR868192", "t": "2026-11-30T22:12:06Z", "why": "no cue window"}
+{"chars": 3718, "kind": "distil", "n": 3, "paper": "PPR748592", "t": "2026-11-30T22:12:09Z"}
+{"chars": 335, "kind": "distil", "n": 0, "paper": "PPR1212809", "t": "2026-11-30T22:12:12Z"}
+{"chars": 775, "kind": "distil", "n": 0, "paper": "PPR929476", "t": "2026-11-30T22:12:13Z"}
+{"kind": "skip", "paper": "PPR894097", "t": "2026-11-30T22:12:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR940544", "t": "2026-11-30T22:12:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1249823", "t": "2026-11-30T22:12:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1047258", "t": "2026-11-30T22:12:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR903382", "t": "2026-11-30T22:12:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1220705", "t": "2026-11-30T22:12:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1216927", "t": "2026-11-30T22:12:13Z", "why": "no cue window"}
+{"chars": 570, "kind": "distil", "n": 0, "paper": "PPR1260530", "t": "2026-11-30T22:12:14Z"}
+{"kind": "skip", "paper": "PPR1085800", "t": "2026-11-30T22:12:14Z", "why": "no cue window"}
+{"chars": 838, "kind": "distil", "n": 0, "paper": "PPR962687", "t": "2026-11-30T22:12:15Z"}
+{"chars": 652, "kind": "distil", "n": 0, "paper": "PPR512295", "t": "2026-11-30T22:12:16Z"}
+{"kind": "skip", "paper": "PPR884655", "t": "2026-11-30T22:12:16Z", "why": "no cue window"}
+{"chars": 635, "kind": "distil", "n": 1, "paper": "PPR874855", "t": "2026-11-30T22:12:17Z"}
+{"kind": "skip", "paper": "PPR823862", "t": "2026-11-30T22:12:20Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P12960", "ok": false, "paper": "PPR935982", "sentence": "PNN structure depends on RPTP\u03b6 binding to Cntn1 As we have shown here ( Fig. S1 ) and in previous studies ( 22 ), PNNs are disrupted in cultured neurons derived from Ptprz1 KOs ( 22 , 24 ).", "subject": "uniprot:B9EKR1", "t": "2026-11-30T22:12:20Z", "trail": [["cheap", "Cntn1", false]]}
+{"kind": "verdict", "object": "uniprot:P23804", "ok": false, "paper": "PPR748592", "sentence": "Co-immunoprecipitation (coIP) analyses confirmed that the truncated USP7 TRAF domain interacts with the known USP7 substrate Mdm2.", "subject": "uniprot:Q6A4J8", "t": "2026-11-30T22:12:25Z", "trail": [["cheap", "Mdm2", true], ["cheap", "CALM1", false], ["cheap", "TTR", false], ["mid", "Mdm2", true], ["mid", "CALM1", false], ["strong", "Mdm2", false]]}
+{"kind": "verdict", "object": "uniprot:Q9CXG3", "ok": false, "paper": "PPR748592", "sentence": "Focusing on Ppil4, coIP with an antibody against Ppil4 demonstrated that endogenous Ppil4 interacted with GFP-tagged USP7 in HEK293T cells ( Figure 6I ).", "subject": "uniprot:Q6A4J8", "t": "2026-11-30T22:12:30Z", "trail": [["cheap", "Ppil4", true], ["cheap", "APOA1", false], ["cheap", "CRP", false], ["mid", "Ppil4", true], ["mid", "APOA1", false], ["strong", "Ppil4", false]]}
+{"kind": "verdict", "object": "uniprot:P63073", "ok": false, "paper": "PPR874855", "sentence": "In these mice, the non-phosphorylatable 4E-BP1 binds to and inhibits eIF4E activity specifically in PV neurons.", "subject": "uniprot:Q60876", "t": "2026-11-30T22:12:34Z", "trail": [["cheap", "Eif4e", true], ["cheap", "HBB", false], ["cheap", "CRP", false], ["mid", "Eif4e", true], ["mid", "HBB", false], ["strong", "Eif4e", false]]}
+{"candidates": 4, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 2.1912, "t": "2026-11-30T22:12:34Z"}
+{"kind": "skip", "paper": "PPR999255", "t": "2026-11-30T22:17:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR968695", "t": "2026-11-30T22:17:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR987731", "t": "2026-11-30T22:17:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR767744", "t": "2026-11-30T22:17:48Z", "why": "no cue window"}
+{"chars": 6186, "kind": "distil", "n": 4, "paper": "PPR487880", "t": "2026-11-30T22:17:51Z"}
+{"code": "unresolved", "gene": "Arl3", "kind": "refuse", "paper": "PPR487880", "partner": "Unc119a", "t": "2026-11-30T22:17:52Z"}
+{"kind": "skip", "paper": "PPR772461", "t": "2026-11-30T22:17:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR810847", "t": "2026-11-30T22:17:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR870029", "t": "2026-11-30T22:17:52Z", "why": "no cue window"}
+{"chars": 443, "kind": "distil", "n": 0, "paper": "PPR753639", "t": "2026-11-30T22:17:53Z"}
+{"chars": 3318, "kind": "distil", "n": 3, "paper": "PPR446951", "t": "2026-11-30T22:17:55Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR446951", "t": "2026-11-30T22:17:56Z"}
+{"chars": 2928, "kind": "distil", "n": 4, "paper": "PPR905124", "t": "2026-11-30T22:18:00Z"}
+{"kind": "skip", "paper": "PPR783520", "t": "2026-11-30T22:18:01Z", "why": "no cue window"}
+{"chars": 443, "kind": "distil", "n": 3, "paper": "PPR263164", "t": "2026-11-30T22:18:02Z"}
+{"kind": "skip", "paper": "PPR957999", "t": "2026-11-30T22:18:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR270524", "t": "2026-11-30T22:18:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR741112", "t": "2026-11-30T22:18:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1286781", "t": "2026-11-30T22:18:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR641499", "t": "2026-11-30T22:18:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR388184", "t": "2026-11-30T22:18:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR961326", "t": "2026-11-30T22:18:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR472338", "t": "2026-11-30T22:18:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR407599", "t": "2026-11-30T22:18:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR647973", "t": "2026-11-30T22:18:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR419403", "t": "2026-11-30T22:18:04Z", "why": "no cue window"}
+{"chars": 306, "kind": "distil", "n": 1, "paper": "PPR288694", "t": "2026-11-30T22:18:05Z"}
+{"chars": 593, "kind": "distil", "n": 0, "paper": "PPR659984", "t": "2026-11-30T22:18:07Z"}
+{"kind": "skip", "paper": "PPR952515", "t": "2026-11-30T22:18:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR388155", "t": "2026-11-30T22:18:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR661888", "t": "2026-11-30T22:18:07Z", "why": "no cue window"}
+{"chars": 2689, "kind": "distil", "n": 1, "paper": "PPR519384", "t": "2026-11-30T22:18:09Z"}
+{"kind": "verdict", "object": "uniprot:Q640N2", "ok": false, "paper": "PPR487880", "sentence": "In Figure 3A , western blot analysis of the FLAG eluates using an anti-GFP antibody shows Arl3-Y90C binds Arl13B.", "subject": "uniprot:Q9WUL7", "t": "2026-11-30T22:18:15Z", "trail": [["cheap", "Arl13b", true], ["cheap", "GAPDH", false], ["cheap", "LEP", false], ["mid", "Arl13b", false]]}
+{"kind": "verdict", "object": "uniprot:Q9EPK2", "ok": false, "paper": "PPR487880", "sentence": "Western blot using antibodies against RP2 confirmed that the ~65 kDa band is indeed a complex between RP2 and Arl3-Q71L ( Figure 4C , lane 2).", "subject": "uniprot:Q9WUL7", "t": "2026-11-30T22:18:18Z", "trail": [["cheap", "Rp2", true], ["cheap", "GAPDH", false], ["cheap", "MB", false], ["mid", "Rp2", false]]}
+{"kind": "verdict", "object": "uniprot:O55057", "ok": false, "paper": "PPR446951", "sentence": "After identifying novel INPP5E CLSs and exploring their role in ciliopathies, we focused on the mechanisms of action of these CLSs.", "subject": "uniprot:Q9JII1", "t": "2026-11-30T22:18:23Z", "trail": [["cheap", "Pde6d", true], ["cheap", "CALM1", false], ["cheap", "CRP", false], ["mid", "Pde6d", true], ["mid", "CALM1", false], ["strong", "Pde6d", false]]}
+{"kind": "verdict", "object": "uniprot:Q5DU05", "ok": false, "paper": "PPR446951", "sentence": "INPP5E also interacts with CEP164, a ciliary base protein essential for ciliogenesis.", "subject": "uniprot:Q9JII1", "t": "2026-11-30T22:18:30Z", "trail": [["cheap", "Cep164", true], ["cheap", "TTR", false], ["cheap", "ACTB", false], ["mid", "Cep164", true], ["mid", "TTR", false], ["strong", "Cep164", false]]}
+{"kind": "verdict", "object": "uniprot:Q8BXR5", "ok": false, "paper": "PPR905124", "sentence": "Both STX1A and SNAP25 purified with NALCN and coeluted during the final size exclusion chromatography (SEC) step (fig. S6A), suggesting the formation of a stable interaction between the neuronal complex proteins and NALCN.", "subject": "uniprot:O35526", "t": "2026-11-30T22:18:36Z", "trail": [["cheap", "Nalcn", true], ["cheap", "HBB", false], ["cheap", "GAPDH", false], ["mid", "Nalcn", true], ["mid", "HBB", false], ["strong", "Nalcn", false]]}
+{"kind": "verdict", "object": "uniprot:Q8BXR5", "ok": false, "paper": "PPR905124", "sentence": "Both STX1A and SNAP25 purified with NALCN and coeluted during the final size exclusion chromatography (SEC) step (fig. S6A), suggesting the formation of a stable interaction between the neuronal complex proteins and NALCN.", "subject": "uniprot:P60879", "t": "2026-11-30T22:18:42Z", "trail": [["cheap", "Nalcn", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["mid", "Nalcn", true], ["mid", "HBB", false], ["strong", "Nalcn", false]]}
+{"kind": "verdict", "object": "uniprot:P24161", "ok": false, "paper": "PPR263164", "sentence": "By co-expressing INPP5E and either CD3\u03b6, ZAP-70, or Lck separately in 293T cells, INPP5E was able to interact with these proteins individually (Fig. 4c ).", "subject": "uniprot:Q9JII1", "t": "2026-11-30T22:18:45Z", "trail": [["cheap", "CD3\u03b6 (Cd247)", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["mid", "CD3\u03b6 (Cd247)", false]]}
+{"kind": "verdict", "object": "uniprot:P43404", "ok": false, "paper": "PPR263164", "sentence": "By co-expressing INPP5E and either CD3\u03b6, ZAP-70, or Lck separately in 293T cells, INPP5E was able to interact with these proteins individually (Fig. 4c ).", "subject": "uniprot:Q9JII1", "t": "2026-11-30T22:18:48Z", "trail": [["cheap", "ZAP-70 (Zap70)", true], ["cheap", "CALM1", false], ["cheap", "HBB", false], ["mid", "ZAP-70 (Zap70)", false]]}
+{"kind": "verdict", "object": "uniprot:P06240", "ok": false, "paper": "PPR263164", "sentence": "By co-expressing INPP5E and either CD3\u03b6, ZAP-70, or Lck separately in 293T cells, INPP5E was able to interact with these proteins individually (Fig. 4c ).", "subject": "uniprot:Q9JII1", "t": "2026-11-30T22:18:52Z", "trail": [["cheap", "Lck", true], ["cheap", "APOA1", false], ["cheap", "GCG", false], ["mid", "Lck", true], ["mid", "APOA1", false], ["strong", "Lck", false]]}
+{"kind": "verdict", "object": "uniprot:Q9UKA4", "ok": false, "paper": "PPR288694", "sentence": "Immunoprecipitation of HDAC6 from wild-type mIMCD3 cells results in co-fractionation of AKAP220 ( Figure 3D , lane 1).", "subject": "uniprot:Q9UBN7", "t": "2026-11-30T22:18:53Z", "trail": [["cheap", "Akap220", false]]}
+{"kind": "verdict", "object": "uniprot:Q91Z31", "ok": false, "paper": "PPR519384", "sentence": "Taken together, the data show that PTBP2 binds directly to SYNGAP1 (Fig. 4a , Supplementary Fig. 3b ) to promote the inclusion of an alternative 3\u2019 start site in Exon 11 causing NMD and repressed expression of SYNGAP1 in iPSC-neurons.", "subject": "uniprot:F6SEU4", "t": "2026-11-30T22:18:53Z", "trail": [["cheap", "PTBP2", false]]}
+{"candidates": 11, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 2.4027, "t": "2026-11-30T22:18:53Z"}
+{"kind": "skip", "paper": "PPR772409", "t": "2026-11-30T22:28:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR472855", "t": "2026-11-30T22:28:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR546406", "t": "2026-11-30T22:28:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR675130", "t": "2026-11-30T22:28:48Z", "why": "no cue window"}
+{"chars": 189, "kind": "distil", "n": 0, "paper": "PPR626569", "t": "2026-11-30T22:28:48Z"}
+{"chars": 4885, "kind": "distil", "n": 3, "paper": "PPR245594", "t": "2026-11-30T22:28:51Z"}
+{"code": "unresolved", "gene": "Ift20", "kind": "refuse", "paper": "PPR245594", "partner": "Gmap210", "t": "2026-11-30T22:28:53Z"}
+{"kind": "skip", "paper": "PPR365778", "t": "2026-11-30T22:28:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR111904", "t": "2026-11-30T22:28:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR547076", "t": "2026-11-30T22:28:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR16819", "t": "2026-11-30T22:28:53Z", "why": "no full text"}
+{"chars": 584, "kind": "distil", "n": 0, "paper": "PPR261272", "t": "2026-11-30T22:28:53Z"}
+{"kind": "skip", "paper": "PPR406718", "t": "2026-11-30T22:28:53Z", "why": "no cue window"}
+{"chars": 751, "kind": "distil", "n": 1, "paper": "PPR433049", "t": "2026-11-30T22:28:55Z"}
+{"kind": "skip", "paper": "PPR682230", "t": "2026-11-30T22:28:58Z", "why": "no cue window"}
+{"chars": 4030, "kind": "distil", "n": 1, "paper": "PPR358661", "t": "2026-11-30T22:28:59Z"}
+{"chars": 467, "kind": "distil", "n": 0, "paper": "PPR355069", "t": "2026-11-30T22:29:00Z"}
+{"chars": 837, "kind": "distil", "n": 0, "paper": "PPR113388", "t": "2026-11-30T22:29:02Z"}
+{"chars": 1011, "kind": "distil", "n": 1, "paper": "PPR290497", "t": "2026-11-30T22:29:03Z"}
+{"kind": "skip", "paper": "PPR215819", "t": "2026-11-30T22:29:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR460709", "t": "2026-11-30T22:29:04Z", "why": "no cue window"}
+{"chars": 571, "kind": "distil", "n": 1, "paper": "PPR670190", "t": "2026-11-30T22:29:06Z"}
+{"kind": "skip", "paper": "PPR515225", "t": "2026-11-30T22:29:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR383174", "t": "2026-11-30T22:29:06Z", "why": "no cue window"}
+{"chars": 488, "kind": "distil", "n": 1, "paper": "PPR635666", "t": "2026-11-30T22:29:08Z"}
+{"kind": "skip", "paper": "PPR246540", "t": "2026-11-30T22:29:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR494840", "t": "2026-11-30T22:29:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR753419", "t": "2026-11-30T22:29:09Z", "why": "no cue window"}
+{"chars": 1010, "kind": "distil", "n": 1, "paper": "PPR20858", "t": "2026-11-30T22:29:10Z"}
+{"code": "unresolved", "gene": "Miro1", "kind": "refuse", "paper": "PPR20858", "partner": "Pex19", "t": "2026-11-30T22:29:11Z"}
+{"kind": "skip", "paper": "PPR258639", "t": "2026-11-30T22:29:11Z", "why": "no full text"}
+{"chars": 1008, "kind": "distil", "n": 1, "paper": "PPR284287", "t": "2026-11-30T22:29:12Z"}
+{"code": "unresolved", "gene": "Stx1a", "kind": "refuse", "paper": "PPR284287", "partner": "Munc18-1", "t": "2026-11-30T22:29:12Z"}
+{"kind": "verdict", "object": "uniprot:Q8C0J2", "ok": true, "paper": "PPR245594", "sentence": "To address this issue, we performed co-immunoprecipitation experiments in Jurkat T cells, which showed that IFT20 interacts with ATG16L1 ( Figure 1A ).", "subject": "uniprot:Q61025", "t": "2026-11-30T22:29:17Z", "trail": [["cheap", "Atg16l1", true], ["cheap", "LEP", false], ["cheap", "APOA1", false], ["mid", "Atg16l1", true], ["mid", "LEP", false], ["strong", "Atg16l1", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9CQD1", "ok": false, "paper": "PPR245594", "sentence": "Rab5 interacted both with the GST-tagged isolated CC domain and with the fusion protein lacking the CC domain, indicating that molecular determinants mapping to different parts of IFT20 contribute to its ability to bind Rab5 ( Figure 4C ).", "subject": "uniprot:Q61025", "t": "2026-11-30T22:29:21Z", "trail": [["cheap", "Rab5 (Rab5a)", true], ["cheap", "LEP", false], ["cheap", "TTR", false], ["mid", "Rab5 (Rab5a)", true], ["mid", "LEP", false], ["strong", "Rab5 (Rab5a)", false]]}
+{"kind": "verdict", "object": "uniprot:P97333", "ok": false, "paper": "PPR433049", "sentence": "PLXNs are single-pass TM proteins containing an ECD that can interact with NRPs and SEMA ligands, a TM domain that mediates dimerization, and a CD through which PLXNs signal intracellularly ( Neufeld and Kessler, 2008 ).", "subject": "uniprot:P70206", "t": "2026-11-30T22:29:22Z", "trail": [["cheap", "NRPs (Nrp1)", false]]}
+{"kind": "verdict", "object": "uniprot:P61764", "ok": false, "paper": "PPR358661", "sentence": "Six biotinylation sites were detected on Munc18 ( Figure 3E ), a protein essential for vesicle fusion that interacts directly with the SNARE complex via syntaxin-1 ( Dulubova et al., 2007 ).", "subject": "uniprot:Q16623", "t": "2026-11-30T22:29:23Z", "trail": [["cheap", "Munc18 (UNC18A)", false]]}
+{"kind": "verdict", "object": "uniprot:Q924Z4", "ok": true, "paper": "PPR290497", "sentence": "This hypothesis was confirmed by immunoprecipitation, in which Flag-tagged FAM57B was able to interact with all three HA-tagged CerS isoforms ( Figure 3 D).", "subject": "uniprot:Q7TNV1", "t": "2026-11-30T22:29:29Z", "trail": [["cheap", "HA-tagged CerS isoforms (Cers2)", true], ["cheap", "GCG", false], ["cheap", "LEP", false], ["mid", "HA-tagged CerS isoforms (Cers2)", true], ["mid", "GCG", false], ["strong", "HA-tagged CerS isoforms (Cers2)", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:Q8K1M6", "ok": false, "paper": "PPR670190", "sentence": "Changes in DNM1L, encoding for a protein also known as dynamin-related protein 1 (DRP1) are of particular interest, since this protein has been found to interact with HTT 38 , 39 , and its transcript variants can influence the state of mitochondrial dynamics 40 .", "subject": "uniprot:P42859", "t": "2026-11-30T22:29:34Z", "trail": [["cheap", "dynamin-related protein 1 (DRP1) (DNM1L)", true], ["cheap", "APOA1", false], ["cheap", "LEP", false], ["mid", "dynamin-related protein 1 (DRP1) (DNM1L)", true], ["mid", "APOA1", false], ["strong", "dynamin-related protein 1 (DRP1) (DNM1L)", false]]}
+{"kind": "verdict", "object": "chebi:15422", "ok": false, "paper": "PPR635666", "sentence": "In the presence of ATP, the \u03b5 subunit binds to ATP and contorts, drawing the two fluorescence proteins closer to each other.", "subject": "uniprot:Q96250", "t": "2026-11-30T22:29:38Z", "trail": [["cheap", "ATP", true], ["cheap", "zinc", false], ["cheap", "calcium", false], ["mid", "ATP", true], ["mid", "zinc", false], ["strong", "ATP", false]]}
+{"candidates": 7, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 2.7618, "t": "2026-11-30T22:30:02Z"}
