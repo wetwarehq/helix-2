@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37449820",
+  "root": "6cafd5f780ec0e8190acafa99089536c5fab0f586f1c21a721cd4ba54c1b49b7",
+  "receipt": {
+    "success": true,
+    "transaction": "6cafd5f780ec0e8190acafa99089536c5fab0f586f1c21a721cd4ba54c1b49b7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4761aff6b12a218d88606a1e4b3f44e6d8734eb30a4069da688845f2a74f83f8",
+            "id": "pmid:37449820",
+            "root": "6cafd5f780ec0e8190acafa99089536c5fab0f586f1c21a721cd4ba54c1b49b7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:47:08.765Z"
+          },
+          "sig": "kRKhim4tRgAZDYSIB91W3rVgOk6Bbdo4rLVq01QMzbk_8LXR3zqtZcqE8vQfeQynQJxk0NdWaOksH-tlRgZ-Dg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural insights into regulation of CNNM-TRPM7 divalent cation uptake by the small GTPase ARL15."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37449820%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:61ac108345919ceffcd517809ad29a729da6b627de69101ef4c2c12e5c148bdf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37449820"
+    }
+  ]
+}

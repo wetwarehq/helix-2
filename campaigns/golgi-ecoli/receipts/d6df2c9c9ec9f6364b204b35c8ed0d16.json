@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36598799",
+  "root": "aa7fdb260f51bdc0c24d7d07a280eff5a3dac805b20dbbf37b28f95692fb3840",
+  "receipt": {
+    "success": true,
+    "transaction": "aa7fdb260f51bdc0c24d7d07a280eff5a3dac805b20dbbf37b28f95692fb3840",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0318fec4720b23d8c619aeb4ddd7a802e57b8d1c776a2668ddefd123ff97d7bd",
+            "id": "pmid:36598799",
+            "root": "aa7fdb260f51bdc0c24d7d07a280eff5a3dac805b20dbbf37b28f95692fb3840",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:47:06.864Z"
+          },
+          "sig": "ACIazOnZxnGQX0qViBfXmRMj34q7feZPxpRM0aqJZG513ZDzrtXIPqeGi9QjjhzpNQMq0Ak1I1oOpS9qpUIXAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Chimeric a-subunit isoforms generate functional yeast V-ATPases with altered regulatory properties in vitro and in vivo."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36598799%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a0cdb65b153798ed6f17e2106576687afbd4738a7a7a06232f9bf71968947500"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36598799"
+    }
+  ]
+}
