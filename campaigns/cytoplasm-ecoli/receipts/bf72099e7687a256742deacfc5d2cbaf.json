@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P02921",
+  "root": "569c44b4d586daa303f7403114d8ef46d588da0ab3cf608913650fe95c5e55ac",
+  "receipt": {
+    "success": true,
+    "transaction": "569c44b4d586daa303f7403114d8ef46d588da0ab3cf608913650fe95c5e55ac",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fc5f87777a72c992308d217065a988fa321b8ede460e76a67d89855c99664ff3",
+            "id": "uniprot:P02921",
+            "root": "569c44b4d586daa303f7403114d8ef46d588da0ab3cf608913650fe95c5e55ac",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:13:23.683Z"
+          },
+          "sig": "ScL3tQN9nQEsPzAA_VE0AoeViptlTZVCuq7wGncvqzGFyBvKZYKkcBUGGQ_6PIPPnpuOVxvS-pYFSG3axj1KCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Melibiose permease"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P02921.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:db68d173437f7cb050f973e74a69afba05a1601e607be74f7cd108e9988a71f1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P02921"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "473"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P02921.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3a8f6d79cd434dc10588606993976b7b2bc038ff4a2481e857ac0168fc29a683"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P02921"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:16634"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41604452%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e54c51c6f85b7383b23daf6541104ffaa84c7bf1354fd654ef2811b5bf82e28f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P02921",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "88KQf2sueq1Qns3XzvwPM6UBjhFje_GhnlaetF3PzucGw3QRwiGAJTQUhv6KRqWdwre95VK6NUh7Z9ZCBWH4AA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41604452"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41604452%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e54c51c6f85b7383b23daf6541104ffaa84c7bf1354fd654ef2811b5bf82e28f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P02921",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "TGuZdJnf6yHuNZExvOWo-NP1WDHtUmz4eYU0KQp0zWSYPdT1Za7xF4oNesthUsr6XhFf9AuK64xXU9TT-95ACw"
+        }
+      ]
+    }
+  ]
+}

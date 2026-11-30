@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41604452",
+  "root": "12a5272cecb15a2bf05b09316e304ed860101f10e0e714a7b990f67b01a565b8",
+  "receipt": {
+    "success": true,
+    "transaction": "12a5272cecb15a2bf05b09316e304ed860101f10e0e714a7b990f67b01a565b8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "974df81a226e983873a5b4ce3b2854f3d74066d39b3e4de97ab29b75a01221b9",
+            "id": "pmid:41604452",
+            "root": "12a5272cecb15a2bf05b09316e304ed860101f10e0e714a7b990f67b01a565b8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:13:26.972Z"
+          },
+          "sig": "ph0JoRxTFdwr9WFxs4l1XL3NREmHPg711q1Crij_W26ZNf_ZWEWzdejWNNEKLT2dHGX_0Kmrw-e7tFwIIjf9AA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Allosteric effects of the coupling cation in melibiose transporter MelB."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41604452%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b1a399898c15da16358760bc902b164efb7480ec8cb678946c721e243b651a0d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41604452"
+    }
+  ]
+}

@@ -419,3 +419,62 @@
 {"kind": "verdict", "object": "chebi:36654", "ok": false, "paper": "PPR1001324", "sentence": "Together, these data indicate that both 4-HB and 2,3-DHB can directly bind and inhibit SlyA, with 2,3-DHB being the most effective endogenous allosteric inhibitor.", "subject": "uniprot:P0A8W2", "t": "2026-11-30T21:52:32Z", "trail": [["cheap", "2,3-DHB (2,3-dihydroxybenzoate)", true], ["cheap", "cholesterol", false], ["cheap", "ATP", false], ["mid", "2,3-DHB (2,3-dihydroxybenzoate)", false]]}
 {"kind": "verdict", "object": "uniprot:P35228", "ok": false, "paper": "PPR1078794", "sentence": "As expected, the native iNOS interaction motif KEEKDINNNVKKT (iNOS peptide) exhibited a strong \u0394T m of 14.1 \u00b1 0.1 \u00b0C, in agreement with the published nanomolar affinity of this degron.", "subject": "uniprot:Q99619", "t": "2026-11-30T21:52:38Z", "trail": [["cheap", "iNOS peptide (NOS2)", true], ["cheap", "MB", false], ["cheap", "HBB", false], ["mid", "iNOS peptide (NOS2)", true], ["mid", "MB", false], ["strong", "iNOS peptide (NOS2)", false]]}
 {"candidates": 10, "kind": "turn", "papers": 30, "released": 3, "sealed": 6, "spent": 1.6778, "t": "2026-11-30T21:53:08Z"}
+{"chars": 369, "kind": "distil", "n": 1, "paper": "PPR1112241", "t": "2026-11-30T22:11:53Z"}
+{"chars": 1153, "kind": "distil", "n": 1, "paper": "PPR855539", "t": "2026-11-30T22:11:55Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR855539", "partner": "", "t": "2026-11-30T22:11:55Z"}
+{"kind": "skip", "paper": "PPR957563", "t": "2026-11-30T22:11:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1124498", "t": "2026-11-30T22:11:55Z", "why": "no cue window"}
+{"chars": 404, "kind": "distil", "n": 1, "paper": "PPR1094247", "t": "2026-11-30T22:11:56Z"}
+{"code": "unresolved", "gene": "cheA", "kind": "refuse", "paper": "PPR1094247", "partner": "cheA", "t": "2026-11-30T22:11:57Z"}
+{"chars": 2160, "kind": "distil", "n": 4, "paper": "PPR964592", "t": "2026-11-30T22:12:00Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR964592", "partner": "", "t": "2026-11-30T22:12:00Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR964592", "partner": "", "t": "2026-11-30T22:12:00Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR964592", "partner": "", "t": "2026-11-30T22:12:00Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR964592", "partner": "", "t": "2026-11-30T22:12:00Z"}
+{"kind": "skip", "paper": "PPR1003430", "t": "2026-11-30T22:12:00Z", "why": "no cue window"}
+{"chars": 1184, "kind": "distil", "n": 0, "paper": "PPR1036353", "t": "2026-11-30T22:12:01Z"}
+{"kind": "skip", "paper": "PPR1094874", "t": "2026-11-30T22:12:01Z", "why": "no cue window"}
+{"chars": 571, "kind": "distil", "n": 1, "paper": "PPR1222329", "t": "2026-11-30T22:12:02Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR1222329", "partner": "double-stranded DNA", "t": "2026-11-30T22:12:02Z"}
+{"kind": "skip", "paper": "PPR1087748", "t": "2026-11-30T22:12:02Z", "why": "no cue window"}
+{"chars": 3301, "kind": "distil", "n": 1, "paper": "PPR1227207", "t": "2026-11-30T22:12:04Z"}
+{"code": "unresolved", "gene": "gam", "kind": "refuse", "paper": "PPR1227207", "partner": "DNA", "t": "2026-11-30T22:12:13Z"}
+{"kind": "skip", "paper": "PPR1107747", "t": "2026-11-30T22:12:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1043358", "t": "2026-11-30T22:12:13Z", "why": "no cue window"}
+{"chars": 1484, "kind": "distil", "n": 2, "paper": "PPR1003004", "t": "2026-11-30T22:12:16Z"}
+{"code": "unresolved", "gene": "lysM3", "kind": "refuse", "paper": "PPR1003004", "partner": "N-acetylglucosamine tetramer", "t": "2026-11-30T22:12:19Z"}
+{"code": "unresolved", "gene": "lysM3", "kind": "refuse", "paper": "PPR1003004", "partner": "N-acetylglucosamine hexamer", "t": "2026-11-30T22:12:20Z"}
+{"chars": 1624, "kind": "distil", "n": 2, "paper": "PPR855034", "t": "2026-11-30T22:12:22Z"}
+{"chars": 1153, "kind": "distil", "n": 0, "paper": "PPR970261", "t": "2026-11-30T22:12:27Z"}
+{"chars": 6500, "kind": "distil", "n": 4, "paper": "PPR1043414", "t": "2026-11-30T22:12:30Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR1043414", "partner": "", "t": "2026-11-30T22:12:31Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR1043414", "partner": "", "t": "2026-11-30T22:12:31Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR1043414", "partner": "", "t": "2026-11-30T22:12:31Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR1043414", "partner": "", "t": "2026-11-30T22:12:31Z"}
+{"kind": "skip", "paper": "PPR1012742", "t": "2026-11-30T22:12:31Z", "why": "no cue window"}
+{"chars": 2172, "kind": "distil", "n": 4, "paper": "PPR912624", "t": "2026-11-30T22:12:34Z"}
+{"code": "unresolved", "gene": "T142", "kind": "refuse", "paper": "PPR912624", "partner": "lutein", "t": "2026-11-30T22:12:35Z"}
+{"code": "unresolved", "gene": "F149", "kind": "refuse", "paper": "PPR912624", "partner": "lutein", "t": "2026-11-30T22:12:37Z"}
+{"code": "unresolved", "gene": "F171", "kind": "refuse", "paper": "PPR912624", "partner": "lutein", "t": "2026-11-30T22:12:37Z"}
+{"code": "unresolved", "gene": "F149", "kind": "refuse", "paper": "PPR912624", "partner": "fucoxanthin", "t": "2026-11-30T22:12:38Z"}
+{"chars": 3896, "kind": "distil", "n": 0, "paper": "PPR991374", "t": "2026-11-30T22:12:39Z"}
+{"kind": "skip", "paper": "PPR856728", "t": "2026-11-30T22:12:39Z", "why": "no cue window"}
+{"chars": 1052, "kind": "distil", "n": 2, "paper": "PPR1050784", "t": "2026-11-30T22:12:41Z"}
+{"code": "unresolved", "gene": "melB", "kind": "refuse", "paper": "PPR1050784", "partner": "methyl \u03b1-D-galactoside", "t": "2026-11-30T22:12:44Z"}
+{"chars": 464, "kind": "distil", "n": 3, "paper": "PPR1114917", "t": "2026-11-30T22:12:47Z"}
+{"code": "unresolved", "gene": "CpaF", "kind": "refuse", "paper": "PPR1114917", "partner": "CpaG", "t": "2026-11-30T22:12:47Z"}
+{"code": "unresolved", "gene": "CpaF", "kind": "refuse", "paper": "PPR1114917", "partner": "CpaH", "t": "2026-11-30T22:12:47Z"}
+{"code": "unresolved", "gene": "CpaE", "kind": "refuse", "paper": "PPR1114917", "partner": "CpaF", "t": "2026-11-30T22:12:48Z"}
+{"chars": 389, "kind": "distil", "n": 0, "paper": "PPR1102006", "t": "2026-11-30T22:12:49Z"}
+{"chars": 6768, "kind": "distil", "n": 3, "paper": "PPR882537", "t": "2026-11-30T22:12:51Z"}
+{"code": "unresolved", "gene": "UPF2", "kind": "refuse", "paper": "PPR882537", "partner": "N", "t": "2026-11-30T22:12:57Z"}
+{"code": "unresolved", "gene": "UPF2", "kind": "refuse", "paper": "PPR882537", "partner": "N", "t": "2026-11-30T22:13:01Z"}
+{"chars": 589, "kind": "distil", "n": 0, "paper": "PPR1037544", "t": "2026-11-30T22:13:02Z"}
+{"chars": 5004, "kind": "distil", "n": 0, "paper": "PPR1046973", "t": "2026-11-30T22:13:02Z"}
+{"kind": "skip", "paper": "PPR1118351", "t": "2026-11-30T22:13:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1094979", "t": "2026-11-30T22:13:02Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P0ABZ1", "ok": false, "paper": "PPR1112241", "sentence": "In functional (MotA\u2013Venus) 5 MotB 2 motors, transient reorientation of Venus barrels at the time of C-ring interaction might lower signal/noise ratio (SNR), without affecting its periodicity.", "subject": "uniprot:P09348", "t": "2026-11-30T22:13:03Z", "trail": [["cheap", "fliG", false]]}
+{"kind": "verdict", "object": "uniprot:P19636", "ok": false, "paper": "PPR855034", "sentence": "The ITC results revealed strong binding between EutC 1\u201320 and EutQ [dissociation constant ( K d ) = 6.35 \u03bcM] or between EutC 1\u201320 and the N-terminal region of EutQ, EutQ 1\u201399 , fused with a soluble fusion partner, the immunoglobulin binding domain of streptococcal protein G (GB1) ( 43 ) ( K d = 7.60 \u03bcM) ( Fig. 4, A and B , and fig.", "subject": "uniprot:P76555", "t": "2026-11-30T22:13:07Z", "trail": [["cheap", "EutC 1\u201320 (eutC)", true], ["cheap", "CRP", false], ["cheap", "APOA1", false], ["mid", "EutC 1\u201320 (eutC)", false]]}
+{"kind": "verdict", "object": "chebi:16634", "ok": true, "paper": "PPR1050784", "sentence": "The raffinose-bound D59C MelB St mutant structure was refined to a resolution of 3.40 \u00c5, and the density map displayed a clear three-unit blob in the binding pocket, fitting well with this trisaccharide.", "subject": "uniprot:P02921", "t": "2026-11-30T22:13:13Z", "trail": [["cheap", "raffinose", true], ["cheap", "histamine", false], ["cheap", "biotin", false], ["mid", "raffinose", true], ["mid", "histamine", false], ["strong", "raffinose", true], ["strong", "cholesterol", false]]}
+{"kind": "verdict", "object": "uniprot:Q92900", "ok": false, "paper": "PPR882537", "sentence": "As predicted, UPF2 can simultaneously bind UPF1 and the N-protein to form a ternary complex, indicated by its lower retention volume compared to that of the UPF1\u2013UPF2 complex (Figure 3A , top panel, compare black and blue traces).", "subject": "uniprot:Q9HAU5", "t": "2026-11-30T22:13:18Z", "trail": [["cheap", "UPF1", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["mid", "UPF1", true], ["mid", "HBB", false], ["strong", "UPF1", false]]}
+{"candidates": 4, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 2.2669, "t": "2026-11-30T22:13:27Z"}
