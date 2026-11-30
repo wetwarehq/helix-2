@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40137961",
+  "root": "b3716a871a3d35232e0500f0e59105907db113067cbd0abc9dfd95d78ae77b19",
+  "receipt": {
+    "success": true,
+    "transaction": "b3716a871a3d35232e0500f0e59105907db113067cbd0abc9dfd95d78ae77b19",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f852c35cf96baac811c875f5f65ab473c7aa8b202d8e200f0b2d9d972fbf09b7",
+            "id": "pmid:40137961",
+            "root": "b3716a871a3d35232e0500f0e59105907db113067cbd0abc9dfd95d78ae77b19",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:35:01.361Z"
+          },
+          "sig": "YER-7-7LuXdODwKWKYWEVoWGJuDgSPWEqCsK5dTV_tBkdiCrK0BWrbB27WBqcl9o8i1_Cd8xYHWwvOvba2PvBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Interface integrity in septin protofilaments is maintained by an arginine residue conserved from yeast to man."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40137961%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9d3376a1f44fcea052cd56ca852cbd3761a6d75f0060df96f0d57412cdef2836"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40137961"
+    }
+  ]
+}

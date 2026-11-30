@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37450495",
+  "root": "4e063c9d525088667b731cb41137b476ab7166e78aa63eecf5045c713f5b49b8",
+  "receipt": {
+    "success": true,
+    "transaction": "4e063c9d525088667b731cb41137b476ab7166e78aa63eecf5045c713f5b49b8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "db2d84b030c0727ae43fa2c9c4235ad01f89c28f1aef58756757bb21815f9a95",
+            "id": "pmid:37450495",
+            "root": "4e063c9d525088667b731cb41137b476ab7166e78aa63eecf5045c713f5b49b8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:34:52.124Z"
+          },
+          "sig": "F8eJ2yK5o3R4nrNO89nfo9fJm7SmLNI8-jA5vFUPkYSMvp0xonjtWhDqqodWQXlFZCMUPnwjArjE418T2UEzAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mechanism of RanGTP priming H2A-H2B release from Kap114 in an atypical RanGTP\u2022Kap114\u2022H2A-H2B complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37450495%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e9bb769694cd918a5eca87a444ea0fea278d36507c033cfabe68d234a2a3890a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37450495"
+    }
+  ]
+}

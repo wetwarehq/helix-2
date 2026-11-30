@@ -97,3 +97,68 @@
 {"kind": "verdict", "object": "uniprot:P19073", "ok": true, "paper": "PPR704584", "sentence": "Collectively, these data suggest that Axl2 interacts with Bud3 and with Cdc42-GTP independently of Bud3.", "subject": "uniprot:P38928", "t": "2026-11-30T22:03:25Z", "trail": [["cheap", "Cdc42-GTP (CDC42)", true], ["cheap", "HBB", false], ["cheap", "CALM1", false], ["mid", "Cdc42-GTP (CDC42)", true], ["mid", "HBB", false], ["strong", "Cdc42-GTP (CDC42)", true], ["strong", "ALB", false]]}
 {"kind": "verdict", "object": "uniprot:P25342", "ok": false, "paper": "PPR704584", "sentence": "A two-hybrid assay suggested that Axl2 interacts with Cdc10 among the septin subunits Cdc3, Cdc10, Cdc11 and Cdc12 ( Fig. 3A ).", "subject": "uniprot:P38928", "t": "2026-11-30T22:03:29Z", "trail": [["cheap", "CDC10", true], ["cheap", "CRP", false], ["cheap", "ALB", false], ["mid", "CDC10", true], ["mid", "CRP", false], ["strong", "CDC10", false]]}
 {"candidates": 15, "kind": "turn", "papers": 30, "released": 3, "sealed": 6, "spent": 2.0607, "t": "2026-11-30T22:04:24Z"}
+{"kind": "skip", "paper": "PPR1121938", "t": "2026-11-30T22:32:37Z", "why": "no cue window"}
+{"chars": 2010, "kind": "distil", "n": 2, "paper": "PPR574939", "t": "2026-11-30T22:32:39Z"}
+{"code": "unresolved", "gene": "KAP114", "kind": "refuse", "paper": "PPR574939", "partner": "H2A-H2B", "t": "2026-11-30T22:32:39Z"}
+{"chars": 505, "kind": "distil", "n": 0, "paper": "PPR1232745", "t": "2026-11-30T22:32:41Z"}
+{"chars": 1029, "kind": "distil", "n": 2, "paper": "PPR851274", "t": "2026-11-30T22:32:42Z"}
+{"kind": "skip", "paper": "PPR970913", "t": "2026-11-30T22:32:45Z", "why": "no cue window"}
+{"chars": 2311, "kind": "distil", "n": 4, "paper": "PPR826628", "t": "2026-11-30T22:32:48Z"}
+{"code": "unresolved", "gene": "PAB1", "kind": "refuse", "paper": "PPR826628", "partner": "UPA1", "t": "2026-11-30T22:32:50Z"}
+{"code": "unresolved", "gene": "RRM4", "kind": "refuse", "paper": "PPR826628", "partner": "UPA1", "t": "2026-11-30T22:32:51Z"}
+{"code": "unresolved", "gene": "PAB1", "kind": "refuse", "paper": "PPR826628", "partner": "UPA1", "t": "2026-11-30T22:32:51Z"}
+{"code": "unresolved", "gene": "RRM4", "kind": "refuse", "paper": "PPR826628", "partner": "UPA1", "t": "2026-11-30T22:32:51Z"}
+{"chars": 6144, "kind": "distil", "n": 3, "paper": "PPR649286", "t": "2026-11-30T22:32:53Z"}
+{"code": "unresolved", "gene": "YCF1", "kind": "refuse", "paper": "PPR649286", "partner": "phosphatidic acid", "t": "2026-11-30T22:32:55Z"}
+{"code": "unresolved", "gene": "YCF1", "kind": "refuse", "paper": "PPR649286", "partner": "phosphatidylethanolamine", "t": "2026-11-30T22:32:55Z"}
+{"code": "unresolved", "gene": "YCF1", "kind": "refuse", "paper": "PPR649286", "partner": "YCF1", "t": "2026-11-30T22:32:55Z"}
+{"chars": 300, "kind": "distil", "n": 2, "paper": "PPR971800", "t": "2026-11-30T22:32:57Z"}
+{"code": "unresolved", "gene": "SEPT7", "kind": "refuse", "paper": "PPR971800", "partner": "SEPT7", "t": "2026-11-30T22:32:57Z"}
+{"chars": 316, "kind": "distil", "n": 1, "paper": "PPR671383", "t": "2026-11-30T22:32:58Z"}
+{"code": "unresolved", "gene": "ADE4", "kind": "refuse", "paper": "PPR671383", "partner": "PRPP", "t": "2026-11-30T22:33:00Z"}
+{"chars": 1206, "kind": "distil", "n": 1, "paper": "PPR793808", "t": "2026-11-30T22:33:01Z"}
+{"code": "unresolved", "gene": "CSL4", "kind": "refuse", "paper": "PPR793808", "partner": "RNA", "t": "2026-11-30T22:33:02Z"}
+{"chars": 555, "kind": "distil", "n": 1, "paper": "PPR939852", "t": "2026-11-30T22:33:03Z"}
+{"chars": 1002, "kind": "distil", "n": 0, "paper": "PPR840998", "t": "2026-11-30T22:33:05Z"}
+{"kind": "skip", "paper": "PPR744659", "t": "2026-11-30T22:33:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR978005", "t": "2026-11-30T22:33:05Z", "why": "no cue window"}
+{"chars": 3721, "kind": "distil", "n": 1, "paper": "PPR768932", "t": "2026-11-30T22:33:06Z"}
+{"code": "unresolved", "gene": "CDC13", "kind": "refuse", "paper": "PPR768932", "partner": "RPA", "t": "2026-11-30T22:33:07Z"}
+{"chars": 310, "kind": "distil", "n": 0, "paper": "PPR1001698", "t": "2026-11-30T22:33:08Z"}
+{"chars": 668, "kind": "distil", "n": 1, "paper": "PPR997245", "t": "2026-11-30T22:33:09Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR997245", "partner": "GPP", "t": "2026-11-30T22:33:10Z"}
+{"kind": "skip", "paper": "PPR1213288", "t": "2026-11-30T22:33:10Z", "why": "no cue window"}
+{"chars": 2093, "kind": "distil", "n": 1, "paper": "PPR494757", "t": "2026-11-30T22:33:12Z"}
+{"chars": 210, "kind": "distil", "n": 1, "paper": "PPR843253", "t": "2026-11-30T22:33:13Z"}
+{"code": "unresolved", "gene": "RLIG1", "kind": "refuse", "paper": "PPR843253", "partner": "tRNA", "t": "2026-11-30T22:33:13Z"}
+{"kind": "skip", "paper": "PPR915997", "t": "2026-11-30T22:33:13Z", "why": "no cue window"}
+{"chars": 4584, "kind": "distil", "n": 4, "paper": "PPR744753", "t": "2026-11-30T22:33:16Z"}
+{"chars": 3101, "kind": "distil", "n": 4, "paper": "PPR582532", "t": "2026-11-30T22:33:22Z"}
+{"code": "unresolved", "gene": "E191", "kind": "refuse", "paper": "PPR582532", "partner": "GDP", "t": "2026-11-30T22:33:24Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR582532", "t": "2026-11-30T22:33:24Z"}
+{"code": "unresolved", "gene": "R92", "kind": "refuse", "paper": "PPR582532", "partner": "GDP", "t": "2026-11-30T22:33:25Z"}
+{"chars": 1669, "kind": "distil", "n": 1, "paper": "PPR923708", "t": "2026-11-30T22:33:26Z"}
+{"code": "unresolved", "gene": "QKI", "kind": "refuse", "paper": "PPR923708", "partner": "RNA", "t": "2026-11-30T22:33:27Z"}
+{"chars": 6998, "kind": "distil", "n": 4, "paper": "PPR928921", "t": "2026-11-30T22:33:29Z"}
+{"code": "unresolved", "gene": "SPIN1", "kind": "refuse", "paper": "PPR928921", "partner": "SLXL1", "t": "2026-11-30T22:33:31Z"}
+{"code": "unresolved", "gene": "SSTY2", "kind": "refuse", "paper": "PPR928921", "partner": "SLX", "t": "2026-11-30T22:33:32Z"}
+{"code": "unresolved", "gene": "SLY1", "kind": "refuse", "paper": "PPR928921", "partner": "SPIN1", "t": "2026-11-30T22:33:32Z"}
+{"kind": "skip", "paper": "PPR940289", "t": "2026-11-30T22:33:33Z", "why": "no cue window"}
+{"chars": 1344, "kind": "distil", "n": 1, "paper": "PPR768929", "t": "2026-11-30T22:33:34Z"}
+{"code": "unresolved", "gene": "ELAVL1", "kind": "refuse", "paper": "PPR768929", "partner": "AU-rich RNA", "t": "2026-11-30T22:33:34Z"}
+{"chars": 970, "kind": "distil", "n": 0, "paper": "PPR828887", "t": "2026-11-30T22:33:36Z"}
+{"kind": "skip", "paper": "PPR880185", "t": "2026-11-30T22:33:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1031000", "t": "2026-11-30T22:33:36Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P32835", "ok": true, "paper": "PPR574939", "sentence": "Kap114 and Imp9 primarily use the b helices of h1-h4 to bind switch 1, switch 2, and helix \u03b13 of RanGTP.", "subject": "uniprot:P53067", "t": "2026-11-30T22:33:41Z", "trail": [["cheap", "RanGTP (GSP1)", true], ["cheap", "LEP", false], ["cheap", "GAPDH", false], ["mid", "RanGTP (GSP1)", true], ["mid", "LEP", false], ["strong", "RanGTP (GSP1)", true], ["strong", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:P39008", "ok": false, "paper": "PPR851274", "sentence": "No other Ccr4 -Not subunits were enriched, even though Ccr4 binds directly to Caf1 .", "subject": "uniprot:P31384", "t": "2026-11-30T22:33:44Z", "trail": [["cheap", "CAF1", true], ["cheap", "CRP", false], ["cheap", "CALM1", false], ["mid", "CAF1", false]]}
+{"kind": "verdict", "object": "uniprot:P25655", "ok": false, "paper": "PPR851274", "sentence": "Dhh1 is not considered a subunit of the complex, but it binds the N-terminus of Not1 ( Maillet and Collart 2002 ; Collart and Panasenko 2017 ).", "subject": "uniprot:P39517", "t": "2026-11-30T22:33:47Z", "trail": [["cheap", "NOT1", true], ["cheap", "HBB", false], ["cheap", "ACTB", false], ["mid", "NOT1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9UHD8", "ok": true, "paper": "PPR971800", "sentence": "His 6 -SEPT9 and His 6 -SEPT7 were only able to bind to WT His 6 -MBP-SEPT7 ( Figure 6C ).", "subject": "uniprot:Q16181", "t": "2026-11-30T22:33:53Z", "trail": [["cheap", "His 6 -SEPT9 (SEPT9)", true], ["cheap", "TTR", false], ["cheap", "CRP", false], ["mid", "His 6 -SEPT9 (SEPT9)", true], ["mid", "TTR", false], ["strong", "His 6 -SEPT9 (SEPT9)", true], ["strong", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:P24279", "ok": false, "paper": "PPR939852", "sentence": "Thus, the conserved interactions at P2 and P3 appear to be critical for the binding between Mcm3\u2019s NLS and Kap60; these interactions may explain the important role of K768 and R769 in supporting cell growth via nuclear import of Mcm3.", "subject": "uniprot:Q02821", "t": "2026-11-30T22:33:58Z", "trail": [["cheap", "Mcm3's NLS (MCM3)", true], ["cheap", "CALM1", false], ["cheap", "GCG", false], ["mid", "Mcm3's NLS (MCM3)", true], ["mid", "CALM1", false], ["strong", "Mcm3's NLS (MCM3)", false]]}
+{"kind": "verdict", "object": "uniprot:Q7JXA8", "ok": false, "paper": "PPR494757", "sentence": "The ZAD-zinc finger CG2678 interacts with Rhino and binds Rhino domains genome-wide Sequence-specific DNA binding proteins can guide HP1 family proteins to chromatin.", "subject": "uniprot:Q8T053", "t": "2026-11-30T22:34:04Z", "trail": [["cheap", "Rhino", true], ["cheap", "CRP", false], ["cheap", "APOA1", false], ["mid", "Rhino", true], ["mid", "CRP", true]]}
+{"kind": "verdict", "object": "uniprot:Q6P2E9", "ok": false, "paper": "PPR744753", "sentence": "Immunoblotting of the DCP2 immunoprecipitates demonstrated that depletion of DCP1a resulted in decreased interaction between DCP2 and EDC4, whereas DCP1b depletion did not affect this interaction ( Fig 1B ).", "subject": "uniprot:Q8IU60", "t": "2026-11-30T22:34:09Z", "trail": [["cheap", "EDC4", true], ["cheap", "LEP", false], ["cheap", "CRP", false], ["mid", "EDC4", true], ["mid", "LEP", false], ["strong", "EDC4", false]]}
+{"kind": "verdict", "object": "uniprot:Q6P2E9", "ok": false, "paper": "PPR744753", "sentence": "DCP1a depletion also decreased the interaction between DDX6 and EDC4 and between DDX6 and DCP1b ( Fig 2A ), consistent with the findings reported in Fig 1 .", "subject": "uniprot:P26196", "t": "2026-11-30T22:34:10Z", "trail": [["cheap", "EDC4", false]]}
+{"kind": "verdict", "object": "uniprot:Q8IZD4", "ok": false, "paper": "PPR744753", "sentence": "DCP1a depletion also decreased the interaction between DDX6 and EDC4 and between DDX6 and DCP1b ( Fig 2A ), consistent with the findings reported in Fig 1 .", "subject": "uniprot:P26196", "t": "2026-11-30T22:34:10Z", "trail": [["cheap", "DCP1b", false]]}
+{"kind": "verdict", "object": "uniprot:Q96F86", "ok": false, "paper": "PPR744753", "sentence": "In control cells, DDX6 interacts with EDC3, EDC4, DCP1a, and DCP1b, with no DCP2 being detected ( Fig 2D ).", "subject": "uniprot:P26196", "t": "2026-11-30T22:34:11Z", "trail": [["cheap", "DDX6", false]]}
+{"kind": "verdict", "object": "chebi:17552", "ok": false, "paper": "PPR582532", "sentence": "GDP preferentially binds C-state UCP1, in an upright orientation Multiple trajectories of GDP binding were obtained from Adiabatic Bias Molecular Dynamics (ABMD) simulations.", "subject": "uniprot:P25874", "t": "2026-11-30T22:34:14Z", "trail": [["cheap", "GDP", true], ["cheap", "ATP", false], ["cheap", "dopamine", false], ["mid", "GDP", false]]}
+{"kind": "verdict", "object": "uniprot:P22214", "ok": true, "paper": "PPR928921", "sentence": "SLY1 and SLY2 Form Homo- and Heterodimers.", "subject": "uniprot:P22213", "t": "2026-11-30T22:34:20Z", "trail": [["cheap", "SLY2", true], ["cheap", "ALB", false], ["cheap", "HBB", false], ["mid", "SLY2", true], ["mid", "ALB", false], ["strong", "SLY2", true], ["strong", "GCG", false]]}
+{"candidates": 12, "kind": "turn", "papers": 30, "released": 3, "sealed": 6, "spent": 2.9683, "t": "2026-11-30T22:35:01Z"}
