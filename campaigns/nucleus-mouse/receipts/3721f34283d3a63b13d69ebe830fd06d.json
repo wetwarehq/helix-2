@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37010886",
+  "root": "6c55e5c7353abbbb1fd1d8c95227f266d763306d9b52e94f2394719de6e018cd",
+  "receipt": {
+    "success": true,
+    "transaction": "6c55e5c7353abbbb1fd1d8c95227f266d763306d9b52e94f2394719de6e018cd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f9e62e5f29ffae90d9726bd4a6e350d9f8f4e0e66ca3183da8b6aa57f6bb0be0",
+            "id": "pmid:37010886",
+            "root": "6c55e5c7353abbbb1fd1d8c95227f266d763306d9b52e94f2394719de6e018cd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T20:39:05.207Z"
+          },
+          "sig": "1suZe31EyToBExpFikNpSUTWCNTcR702zsppeMWT1D1gGHQ3UlPJaGtGj9QngvYMFqg7u1zC9PGQCYmFuH_CAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cohesin-independent STAG proteins interact with RNA and R-loops and promote complex loading."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37010886%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:282edb724d30ddccf83b44a738e906eb07c7e948b5442f539548821ff0b08a08"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37010886"
+    }
+  ]
+}

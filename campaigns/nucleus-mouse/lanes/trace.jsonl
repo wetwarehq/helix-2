@@ -1,0 +1,83 @@
+{"chars": 14102, "kind": "distil", "n": 0, "paper": "PPR1249876", "t": "2026-11-30T19:43:06Z"}
+{"chars": 2429, "kind": "distil", "n": 0, "paper": "PPR1219436", "t": "2026-11-30T19:43:35Z"}
+{"chars": 17493, "kind": "distil", "n": 0, "paper": "PPR1224661", "t": "2026-11-30T19:44:02Z"}
+{"chars": 7880, "kind": "distil", "n": 0, "paper": "PPR1214870", "t": "2026-11-30T19:44:24Z"}
+{"kind": "skip", "paper": "PPR1090513", "t": "2026-11-30T19:45:21Z", "why": "no cue window"}
+{"chars": 6063, "kind": "distil", "n": 0, "paper": "PPR1248191", "t": "2026-11-30T19:45:28Z"}
+{"chars": 12986, "kind": "distil", "n": 0, "paper": "PPR1231604", "t": "2026-11-30T19:45:59Z"}
+{"chars": 1219, "kind": "distil", "n": 0, "paper": "PPR1277404", "t": "2026-11-30T19:46:02Z"}
+{"chars": 11809, "kind": "distil", "n": 0, "paper": "PPR1225179", "t": "2026-11-30T19:46:20Z"}
+{"kind": "skip", "paper": "PPR1086772", "t": "2026-11-30T19:47:23Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 10, "released": 0, "sealed": 0, "spent": 0.0112, "t": "2026-11-30T19:47:23Z"}
+{"kind": "skip", "paper": "PPR1054441", "t": "2026-11-30T20:31:55Z", "why": "no cue window"}
+{"chars": 2717, "kind": "distil", "n": 1, "paper": "PPR773533", "t": "2026-11-30T20:31:56Z"}
+{"kind": "skip", "paper": "PPR1059217", "t": "2026-11-30T20:31:58Z", "why": "no cue window"}
+{"chars": 3018, "kind": "distil", "n": 1, "paper": "PPR764345", "t": "2026-11-30T20:31:59Z"}
+{"kind": "skip", "paper": "PPR1027553", "t": "2026-11-30T20:32:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR887273", "t": "2026-11-30T20:32:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR826225", "t": "2026-11-30T20:32:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR803529", "t": "2026-11-30T20:32:00Z", "why": "no cue window"}
+{"chars": 684, "kind": "distil", "n": 0, "paper": "PPR777513", "t": "2026-11-30T20:32:02Z"}
+{"chars": 2311, "kind": "distil", "n": 1, "paper": "PPR892681", "t": "2026-11-30T20:32:03Z"}
+{"code": "unresolved", "gene": "HA", "kind": "refuse", "paper": "PPR892681", "partner": "BSA", "t": "2026-11-30T20:32:04Z"}
+{"chars": 540, "kind": "distil", "n": 0, "paper": "PPR957627", "t": "2026-11-30T20:32:05Z"}
+{"chars": 486, "kind": "distil", "n": 4, "paper": "PPR836071", "t": "2026-11-30T20:32:07Z"}
+{"kind": "skip", "paper": "PPR967735", "t": "2026-11-30T20:32:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR873740", "t": "2026-11-30T20:32:10Z", "why": "no cue window"}
+{"chars": 273, "kind": "distil", "n": 2, "paper": "PPR920086", "t": "2026-11-30T20:32:12Z"}
+{"code": "unresolved", "gene": "Aff3ir-ORF2", "kind": "refuse", "paper": "PPR920086", "partner": "Irf5", "t": "2026-11-30T20:32:13Z"}
+{"code": "unresolved", "gene": "Aff3ir-ORF2", "kind": "refuse", "paper": "PPR920086", "partner": "Irf8", "t": "2026-11-30T20:32:14Z"}
+{"kind": "verdict", "object": "uniprot:Q8CFD5", "ok": false, "paper": "PPR773533", "sentence": "This finding suggested that CSA can indeed interact with LEMD2.", "subject": "uniprot:Q6DVA0", "t": "2026-11-30T20:32:17Z", "trail": [["cheap", "CSA (ERCC8)", true], ["cheap", "ALB", false], ["cheap", "GCG", false], ["strong", "CSA (ERCC8)", false]]}
+{"kind": "verdict", "object": "uniprot:P53762", "ok": false, "paper": "PPR764345", "sentence": "Interestingly, we noted enrichment of ARNT (bHLH) domains but only where ZFHX3 peaks were seen adjacent to H3K27ac and H3K4me3 (i.e., active promoters).", "subject": "uniprot:Q61329", "t": "2026-11-30T20:32:18Z", "trail": [["cheap", "ARNT (bHLH) domains (Arnt)", false]]}
+{"kind": "verdict", "object": "uniprot:P27782", "ok": false, "paper": "PPR836071", "sentence": "To probe potential interactions between RARb or RXRg and LEF1 or SOX2, we used AlphaFold-Multimer 67 to perform in silico predictions of possible protein-protein complexes ( Figure S4 F).", "subject": "uniprot:P22605", "t": "2026-11-30T20:32:19Z", "trail": [["cheap", "Lef1", false]]}
+{"kind": "verdict", "object": "uniprot:P48432", "ok": false, "paper": "PPR836071", "sentence": "To probe potential interactions between RARb or RXRg and LEF1 or SOX2, we used AlphaFold-Multimer 67 to perform in silico predictions of possible protein-protein complexes ( Figure S4 F).", "subject": "uniprot:P22605", "t": "2026-11-30T20:32:20Z", "trail": [["cheap", "Sox2", false]]}
+{"kind": "verdict", "object": "uniprot:P27782", "ok": false, "paper": "PPR836071", "sentence": "These simulations provide evidence that both RARB and RXRG can interact with LEF1 and SOX2.", "subject": "uniprot:P28705", "t": "2026-11-30T20:32:21Z", "trail": [["cheap", "Lef1", false]]}
+{"kind": "verdict", "object": "uniprot:P48432", "ok": false, "paper": "PPR836071", "sentence": "These simulations provide evidence that both RARB and RXRG can interact with LEF1 and SOX2.", "subject": "uniprot:P28705", "t": "2026-11-30T20:32:21Z", "trail": [["cheap", "Sox2", false]]}
+{"candidates": 6, "kind": "turn", "papers": 15, "released": 0, "sealed": 0, "spent": 0.0995, "t": "2026-11-30T20:32:21Z"}
+{"chars": 749, "kind": "distil", "n": 0, "paper": "PPR722293", "t": "2026-11-30T20:37:23Z"}
+{"kind": "skip", "paper": "PPR853797", "t": "2026-11-30T20:37:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR705366", "t": "2026-11-30T20:37:23Z", "why": "no cue window"}
+{"chars": 586, "kind": "distil", "n": 1, "paper": "PPR786312", "t": "2026-11-30T20:37:24Z"}
+{"code": "unresolved", "gene": "Arpc2", "kind": "refuse", "paper": "PPR786312", "partner": "CK666", "t": "2026-11-30T20:37:26Z"}
+{"kind": "skip", "paper": "PPR721583", "t": "2026-11-30T20:37:26Z", "why": "no cue window"}
+{"chars": 1204, "kind": "distil", "n": 0, "paper": "PPR629918", "t": "2026-11-30T20:37:27Z"}
+{"chars": 1628, "kind": "distil", "n": 2, "paper": "PPR685586", "t": "2026-11-30T20:37:29Z"}
+{"kind": "skip", "paper": "PPR761047", "t": "2026-11-30T20:37:32Z", "why": "no cue window"}
+{"chars": 641, "kind": "distil", "n": 0, "paper": "PPR619865", "t": "2026-11-30T20:37:33Z"}
+{"kind": "skip", "paper": "PPR811203", "t": "2026-11-30T20:37:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR619196", "t": "2026-11-30T20:37:33Z", "why": "no cue window"}
+{"chars": 3353, "kind": "distil", "n": 2, "paper": "PPR640462", "t": "2026-11-30T20:37:36Z"}
+{"code": "unresolved", "gene": "SCAF1", "kind": "refuse", "paper": "PPR640462", "partner": "POLR2A", "t": "2026-11-30T20:37:38Z"}
+{"code": "unresolved", "gene": "SCAF1", "kind": "refuse", "paper": "PPR640462", "partner": "POLR2A", "t": "2026-11-30T20:37:38Z"}
+{"chars": 707, "kind": "distil", "n": 1, "paper": "PPR744758", "t": "2026-11-30T20:37:39Z"}
+{"kind": "skip", "paper": "PPR632410", "t": "2026-11-30T20:37:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR564520", "t": "2026-11-30T20:37:41Z", "why": "no cue window"}
+{"chars": 2863, "kind": "distil", "n": 0, "paper": "PPR791051", "t": "2026-11-30T20:37:42Z"}
+{"kind": "skip", "paper": "PPR609525", "t": "2026-11-30T20:37:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR632359", "t": "2026-11-30T20:37:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR759629", "t": "2026-11-30T20:37:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR623211", "t": "2026-11-30T20:37:42Z", "why": "no cue window"}
+{"chars": 2106, "kind": "distil", "n": 0, "paper": "PPR519482", "t": "2026-11-30T20:37:43Z"}
+{"chars": 7229, "kind": "distil", "n": 4, "paper": "PPR286471", "t": "2026-11-30T20:37:45Z"}
+{"kind": "skip", "paper": "PPR659723", "t": "2026-11-30T20:37:49Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR616242", "t": "2026-11-30T20:37:49Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR555015", "t": "2026-11-30T20:37:49Z", "why": "no cue window"}
+{"chars": 2363, "kind": "distil", "n": 3, "paper": "PPR309798", "t": "2026-11-30T20:37:51Z"}
+{"code": "unresolved", "gene": "K-874A", "kind": "refuse", "paper": "PPR309798", "partner": "S1", "t": "2026-11-30T20:37:52Z"}
+{"code": "unresolved", "gene": "K-874A", "kind": "refuse", "paper": "PPR309798", "partner": "S", "t": "2026-11-30T20:37:53Z"}
+{"code": "unresolved", "gene": "K-874A", "kind": "refuse", "paper": "PPR309798", "partner": "S", "t": "2026-11-30T20:37:53Z"}
+{"kind": "skip", "paper": "PPR790509", "t": "2026-11-30T20:37:53Z", "why": "no cue window"}
+{"chars": 1650, "kind": "distil", "n": 2, "paper": "PPR283610", "t": "2026-11-30T20:37:54Z"}
+{"kind": "skip", "paper": "PPR585536", "t": "2026-11-30T20:37:56Z", "why": "no cue window"}
+{"chars": 2126, "kind": "distil", "n": 1, "paper": "PPR436276", "t": "2026-11-30T20:37:57Z"}
+{"code": "unresolved", "gene": "YWHAG", "kind": "refuse", "paper": "PPR436276", "partner": "SARS-CoV-2 N", "t": "2026-11-30T20:37:58Z"}
+{"kind": "verdict", "object": "uniprot:P15314", "ok": false, "paper": "PPR685586", "sentence": "To distinguish between these possibilities, we determined the binding of IRF9 and IRF1 to promoters of clusters 2, 3, 9, and 10 genes (Fig. 3D ).", "subject": "uniprot:Q61179", "t": "2026-11-30T20:37:59Z", "trail": [["cheap", "Irf1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9WVP9", "ok": false, "paper": "PPR685586", "sentence": "Contrasting the strong binding of IRF9 and IRF1 to the Mx2 (cluster 2) and Gbp2 (cluster 9) promoters, respectively, we saw no evidence for direct binding to Lrp11 (cluster 3) and Ptgs2 (cluster 10).", "subject": "uniprot:Q61179", "t": "2026-11-30T20:38:03Z", "trail": [["cheap", "Mx2", true], ["cheap", "CRP", false], ["cheap", "LEP", false], ["strong", "Mx2", false]]}
+{"kind": "verdict", "object": "chebi:64552", "ok": false, "paper": "PPR744758", "sentence": "We found that treating cells with 500 \u03bcM 2HB for 8 hr stimulated binding of C/EBP\u03b2 to both gene promoters ( Figure 4G and H ).", "subject": "uniprot:P28033", "t": "2026-11-30T20:38:03Z", "trail": [["cheap", "2HB (2-hydroxybutyrate)", false]]}
+{"kind": "verdict", "object": "uniprot:O35638", "ok": false, "paper": "PPR286471", "sentence": "Upon RAD21 degradation, we again observed a stronger effect on chromatin-bound SA2 levels compared to SA1, suggesting that SA2 is more sensitive to cohesin loss than SA1.", "subject": "uniprot:Q61550", "t": "2026-11-30T20:38:04Z", "trail": [["cheap", "SA2 (Stag2)", false]]}
+{"kind": "verdict", "object": "uniprot:Q61164", "ok": true, "paper": "PPR286471", "sentence": "Residual SA proteins retained their ability to interact with CTCF in the absence of RAD21 and additionally, the interaction between SA1 and CTCF was further enhanced ( Figure 1c ).", "subject": "uniprot:Q9D3E6", "t": "2026-11-30T20:38:08Z", "trail": [["cheap", "Ctcf", true], ["cheap", "CALM1", false], ["cheap", "HBB", false], ["strong", "Ctcf", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:A3KFM7", "ok": false, "paper": "PPR286471", "sentence": "All the proteins interacted with SA1 in RAD21-control cells and their interaction with SA1 was enriched upon RAD21-degradation, indicating that the association was not dependent on the amino acids contributed by RAD21.", "subject": "uniprot:Q9D3E6", "t": "2026-11-30T20:38:13Z", "trail": [["cheap", "Chd6", true], ["cheap", "CRP", false], ["cheap", "APOA1", false], ["strong", "Chd6", false]]}
+{"kind": "verdict", "object": "uniprot:Q61164", "ok": true, "paper": "PPR286471", "sentence": "Reciprocal coIPs with CTCF confirmed the CTCF-SA interactions in RAD21-depleted cells, including the differences between SA1 and SA2 ( Figure 1d ).", "subject": "uniprot:O35638", "t": "2026-11-30T20:38:19Z", "trail": [["cheap", "Ctcf", true], ["cheap", "CALM1", false], ["cheap", "MB", false], ["strong", "Ctcf", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:P09405", "ok": false, "paper": "PPR283610", "sentence": "Furthermore, STAG1 IP followed by WB in mESCs revealed an interaction with both NCL and Trim28 ( Figure 2 L), suggesting a direct effect of STAG1 on nucleolar structure and rRNA expression.", "subject": "uniprot:Q9D3E6", "t": "2026-11-30T20:38:20Z", "trail": [["cheap", "Ncl", false]]}
+{"kind": "verdict", "object": "uniprot:Q62318", "ok": false, "paper": "PPR283610", "sentence": "Furthermore, STAG1 IP followed by WB in mESCs revealed an interaction with both NCL and Trim28 ( Figure 2 L), suggesting a direct effect of STAG1 on nucleolar structure and rRNA expression.", "subject": "uniprot:Q9D3E6", "t": "2026-11-30T20:38:20Z", "trail": [["cheap", "Trim28", false]]}
+{"candidates": 9, "kind": "turn", "papers": 30, "released": 2, "sealed": 3, "spent": 0.1385, "t": "2026-11-30T20:39:05Z"}
