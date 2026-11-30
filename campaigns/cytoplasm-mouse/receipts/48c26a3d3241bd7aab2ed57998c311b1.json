@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36457029",
+  "root": "f86f25d07599792f35a41c2b17eae575cf991a94332866fc79e81b05d7512bf8",
+  "receipt": {
+    "success": true,
+    "transaction": "f86f25d07599792f35a41c2b17eae575cf991a94332866fc79e81b05d7512bf8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9ee5260432fe2c0a97dea8de3352c6e928053b8501112a7b9c8026c6be86fe62",
+            "id": "pmid:36457029",
+            "root": "f86f25d07599792f35a41c2b17eae575cf991a94332866fc79e81b05d7512bf8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:41:13.230Z"
+          },
+          "sig": "sILGvfxSwYtIg__SDz2uHVm1FU8guZ_F9hDpxb2l3lXlmrKSEWeCbmPmrYAxNOtGKNzptS-R9w06MTCmFQjdDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Identifying novel interactions of the colon-cancer related APC protein with Wnt-pathway nuclear transcription factors."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36457029%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7fee3a4f0af0191ce2c4d876579e6d5b0671d67eca474a6a6f536e7511988b3d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36457029"
+    }
+  ]
+}

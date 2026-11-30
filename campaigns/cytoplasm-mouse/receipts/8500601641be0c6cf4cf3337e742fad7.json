@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36763413",
+  "root": "9d1664cee67413a8c91f0629c86341410d632ab5057de28a4c2d1a47ff39e2fc",
+  "receipt": {
+    "success": true,
+    "transaction": "9d1664cee67413a8c91f0629c86341410d632ab5057de28a4c2d1a47ff39e2fc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aeaef4179c17f8497169815964e59c9426afc8724c7fed103649799fa69830cf",
+            "id": "pmid:36763413",
+            "root": "9d1664cee67413a8c91f0629c86341410d632ab5057de28a4c2d1a47ff39e2fc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:41:14.911Z"
+          },
+          "sig": "-EWsttrND28MHvMQK1v0Z4iJWurqHX7R516S-jY4U2GLE5LIvb3YZfIEzDc8_F2WqmEdPkipCi3JokysZfUpBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nucleotide binding is the critical regulator of ABCG2 conformational transitions."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36763413%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:27e975780fdac757de7ca20369d407d24b5f09d05a162aabb572e22cdef9f720"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36763413"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q7TMS5",
+  "root": "d61ed1fa32a1bb142ca1ac9236d19742b2963c869dcd8c210ab8fe2f6f4ecd9b",
+  "receipt": {
+    "success": true,
+    "transaction": "d61ed1fa32a1bb142ca1ac9236d19742b2963c869dcd8c210ab8fe2f6f4ecd9b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "037cd032bb60d8ab491897c44b0175148dc6fe53d0d65709ea8346a6e1aee395",
+            "id": "uniprot:Q7TMS5",
+            "root": "d61ed1fa32a1bb142ca1ac9236d19742b2963c869dcd8c210ab8fe2f6f4ecd9b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:40:45.009Z"
+          },
+          "sig": "tuowGELCPO5TDZ3bO_HHs_wMTHFSieOx-FMqiCBI3TXqMgzi3BEKTlN8WTdS6ylQAG14Il4GC9PnfikklbBPDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Broad substrate specificity ATP-binding cassette transporter ABCG2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q7TMS5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:05c954b0c732263d2db389a19cde511ff23863e6aa6fad2b9f94917985ffd588"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7TMS5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "657"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q7TMS5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:24be8ee76308afb924abfaf26212411f2b66e53b9ce2534e5c9f88354c88cc39"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7TMS5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:50729"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36763413%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c6eed62631729957f537e7e744d9af77f9e2353475caa11e18e41e4d414ec628"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7TMS5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "hPw-B0NWKKXjrNtXMZQp8SvMoBywkK2pvPhwrNe2f1-z8e4joruwuwV8gbaUAvzAje8KK0F0lCdFDQTqNyFJCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36763413"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36763413%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c6eed62631729957f537e7e744d9af77f9e2353475caa11e18e41e4d414ec628"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7TMS5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "jzIuoy1q3w2s2XGHHDWeMTm7V97L72ph5Ww9C9lSDm3DNwiUA2JXhtn9YKpLgObrA38hwHjUeuPukSOdoy4hBg"
+        }
+      ]
+    }
+  ]
+}

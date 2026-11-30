@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34609282",
+  "root": "88204b59480a7d4ecbfebda248d704cae766ec69f3104b6f5bb152293ec2a6db",
+  "receipt": {
+    "success": true,
+    "transaction": "88204b59480a7d4ecbfebda248d704cae766ec69f3104b6f5bb152293ec2a6db",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b2884af40cca7daa29aecda88f593a5c952692265aad798aa0483a77da291fb1",
+            "id": "pmid:34609282",
+            "root": "88204b59480a7d4ecbfebda248d704cae766ec69f3104b6f5bb152293ec2a6db",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:40:56.571Z"
+          },
+          "sig": "MOQQhlSFHPDm3omhA9ZNA2tch5T3qTUjQu6wgbpcnA4Mu4O_1B22HSOeoefUdyvBws64mfHH4Sp4XJayE-fjCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "\u03b2-Catenin-NF-\u03baB-CFTR interactions in cholangiocytes regulate inflammation and fibrosis during ductular reaction."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34609282%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9caf98fd986fbfa6e62888fc60ed05d1ac2bd61f891b320235b42e489aa7bc91"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34609282"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q61315",
+  "root": "02db0bb531e4da10017fd140e72682ebbd9daf5d6a894eae644b1eae145f7910",
+  "receipt": {
+    "success": true,
+    "transaction": "02db0bb531e4da10017fd140e72682ebbd9daf5d6a894eae644b1eae145f7910",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f68e4b56c494c4649c6c9dc77e0c9f89ceb37773f6562d11ae2640bebd03fa3e",
+            "id": "uniprot:Q61315",
+            "root": "02db0bb531e4da10017fd140e72682ebbd9daf5d6a894eae644b1eae145f7910",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:40:35.845Z"
+          },
+          "sig": "H_3MqRryYn21e9DhJ1kW_q9idFUiXCZQ6ZikURk94-Z4exX6IPVIajFmjZSox0JwAaSE1YBD8GDXEiVoVIFTBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Adenomatous polyposis coli protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q61315.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:286851c0f7da2f9163db4c70a9cde89a99f31dcca02c3ae383ac5d8fd9c9bd30"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q61315"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "2845"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q61315.json",
+        "field": "/sequence/length",
+        "digest": "sha256:749fea29244990c5d170271c9174c55897b02f743c80eeb56c41416049d1e5bb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q61315"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q61473"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36457029%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6f39cc6e235f1724345734c134bf6372403321b094f164f1d606ad38b6452c0d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q61315",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "uFPUDQXPYRTtulSYqWKzNjWa4j1BMWM-dBwGKGzLB2c1aDiyCMmUrO_Cc1DcAhWiUQuzITJR2ewlJIGsSNMEAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36457029"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36457029%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6f39cc6e235f1724345734c134bf6372403321b094f164f1d606ad38b6452c0d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q61315",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "GDoJmxmi6azYg_4LOb4s4cSbWf_ioWJE6SUBGdVOWtbxFX4SPhDaAsVIS8osfKjFaqp1XtOlfmwwW6X8D5tbAA"
+        }
+      ]
+    }
+  ]
+}

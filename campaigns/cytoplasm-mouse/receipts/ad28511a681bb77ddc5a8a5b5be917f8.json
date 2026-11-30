@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34613789",
+  "root": "94ead1ae6430119d577b14ff36ae9d2ed105b3568cc2e6573de203a501140df4",
+  "receipt": {
+    "success": true,
+    "transaction": "94ead1ae6430119d577b14ff36ae9d2ed105b3568cc2e6573de203a501140df4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "944cba70c51dee9ceefebfe67b55864f9ff271daacf7e5783b74ca140cac405f",
+            "id": "pmid:34613789",
+            "root": "94ead1ae6430119d577b14ff36ae9d2ed105b3568cc2e6573de203a501140df4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:41:04.776Z"
+          },
+          "sig": "ZzSOte73yDixxp3Fyhwo1NwpWrZaMnyGcIrC99DH2BekCRq8x4ko8wDeoykGtYL7dNhEwjF4F5SF2I9XT_7JAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CNOT3 interacts with the Aurora B and MAPK/ERK kinases to promote survival of differentiating mesendodermal progenitor cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34613789%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4bffa53c5a68df026f513cadda328d350adc47c9adc24faa5a258cc38eed7d3c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34613789"
+    }
+  ]
+}
