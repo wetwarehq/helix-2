@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39690240",
+  "root": "cebdd5107443047b39fb56f25cec84d093890d38d36d57baf9b10a234700d91c",
+  "receipt": {
+    "success": true,
+    "transaction": "cebdd5107443047b39fb56f25cec84d093890d38d36d57baf9b10a234700d91c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "86289acfa8f2d68c1b7bec4125f846db06bdf8a10e3cb7c72925de54affafda6",
+            "id": "pmid:39690240",
+            "root": "cebdd5107443047b39fb56f25cec84d093890d38d36d57baf9b10a234700d91c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T20:55:47.689Z"
+          },
+          "sig": "BJdtX3Il6Z6KG736yTtp_AF1Qm5UEpdPCFmO4km22RL-nRj5EfpVd8-PJELXVuKwW-2ZkbXS3vkuKdKn6-bTDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular mechanism targeting condensin for chromosome condensation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39690240%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:54553069a3d340a13aef48e69ee311034134087019e364b8060c5c90a8e28151"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39690240"
+    }
+  ]
+}
