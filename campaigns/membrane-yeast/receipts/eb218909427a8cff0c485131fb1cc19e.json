@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37137925",
+  "root": "72bd63593b2102ebc048eaccc1d46f12d1b1ca0bc87ff2492675779799541208",
+  "receipt": {
+    "success": true,
+    "transaction": "72bd63593b2102ebc048eaccc1d46f12d1b1ca0bc87ff2492675779799541208",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3e6e7b63f2ef0e3dfd703de4a34666206ed0585af18ffcfbb9e6ff4c567752f7",
+            "id": "pmid:37137925",
+            "root": "72bd63593b2102ebc048eaccc1d46f12d1b1ca0bc87ff2492675779799541208",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:27:28.719Z"
+          },
+          "sig": "aC1ANHUZ7sOk14yBSXFY909RrkcDerNu9s1OWV8hi8bToqoYBJfMd3bxTR1VYP5I4R4GTSRLXYWjql5QeFQNCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mechanism of assembly, activation and lysine selection by the SIN3B histone deacetylase complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37137925%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:16f93d948918342d2cb2370c710d02d611301268cfb5842306bc7db9868c97f2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37137925"
+    }
+  ]
+}
