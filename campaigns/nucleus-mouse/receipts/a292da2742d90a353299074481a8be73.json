@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P38770",
+  "root": "a0ea20e7277f90e3a5df18aa0f4bc5e5bdf8d910d4fc1b2ec8f5b7b1f677e253",
+  "receipt": {
+    "success": true,
+    "transaction": "a0ea20e7277f90e3a5df18aa0f4bc5e5bdf8d910d4fc1b2ec8f5b7b1f677e253",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0eb3281e9add14c0a6cb587d2f5030456824eb9bb36e04d23ca8266589b1795f",
+            "id": "uniprot:P38770",
+            "root": "a0ea20e7277f90e3a5df18aa0f4bc5e5bdf8d910d4fc1b2ec8f5b7b1f677e253",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:03.649Z"
+          },
+          "sig": "5u3Iedw85A6HUi-WkzIJu1GU4bIxFPNOPifmbBBwdDhANeH4aq8K6qo8qs9sp5PrOR3NLQc5MkbWPgxNr0yjAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nucleus export protein BRL1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P38770.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:4a844587679118d5646e8f2ec5fd034a9e76b6a962aab01bb529b885e3ff4368"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38770"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "471"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P38770.json",
+        "field": "/sequence/length",
+        "digest": "sha256:064c3e311ef63912b0cc91db9681ce2d301c3e76c447febf8faa303de38cc005"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38770"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P53062"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41699387%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5ab906511eca1ce18bf6385c7dbe166b25dfd13310a2eb4a2fddf1e3a2e558d8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38770",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "oLbTv9y8zdgKdo0wCbgnYKRQVvxYy2b2meO2mlJsqLJTcXsmoOo-uO53lrm-KkTlmAd2tKdNHR_YtxiinRlRBw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P34077"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41699387%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5ab906511eca1ce18bf6385c7dbe166b25dfd13310a2eb4a2fddf1e3a2e558d8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38770",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "kT5p2LYM-fiyABtxznxFUywRPDBjMUSGPGZg4eIe4BSXBasGp43dVGrLSaG7SWsZsWnmfl5-kJLWRdNTHTsiBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41699387"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41699387%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5ab906511eca1ce18bf6385c7dbe166b25dfd13310a2eb4a2fddf1e3a2e558d8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38770",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zbTragdQ9wQ7qysXLB7hXWZP6KTLRdO8NI_ADR2W0MWCFplUUftj7TAV_PXBVpS7RAHp5zh_egIZbnGeWEazDQ"
+        }
+      ]
+    }
+  ]
+}

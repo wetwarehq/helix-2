@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q6A4J8",
+  "root": "d18b86d001f2cf7615725fb6351fda14b63aadcde3f2f16f7999067cc7a3ff06",
+  "receipt": {
+    "success": true,
+    "transaction": "d18b86d001f2cf7615725fb6351fda14b63aadcde3f2f16f7999067cc7a3ff06",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "87bd2c1fc2e2070532969c1b7e10e2f285bc861427c385f167f3339cd660df2c",
+            "id": "uniprot:Q6A4J8",
+            "root": "d18b86d001f2cf7615725fb6351fda14b63aadcde3f2f16f7999067cc7a3ff06",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:10.298Z"
+          },
+          "sig": "gFMtD_c5djbOCcig3kNVUHZrOiy_j1JmEEmtZFoCHGIxXS1l2aabgynFVqHuR8soNOYGYhO6nDHAmrZyURDSDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ubiquitin C-terminal hydrolase 7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6A4J8.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7f1449a39beec322c2824a92e8ba914d86d69729bc19bbdc782f84435d1407c9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6A4J8"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1103"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6A4J8.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f0d588a225e6e6ba0501a3f787230abf579f6db2dd55be0fa3450f8acd54e6f3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6A4J8"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q61553"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41786746%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:257af3ed4f2fb3b7a6f53214730ce884cd1c928162d720d66045c18c428313eb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6A4J8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "-o-O0vqHE58TiwsugxAfpQSuD7AT_kvmn0svHcoTu0bYtmOTw4gvLmmY9kBnClxHKzQdXcRDM3Js1yFt6kr6Dg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41786746"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41786746%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:257af3ed4f2fb3b7a6f53214730ce884cd1c928162d720d66045c18c428313eb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6A4J8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1Q4GeV92E-iesOJJLn4Efh_JjzRO239z4dbAMcskoxDfbftUYG9RwcTnUCCdU0JXT3-UBNx9nxprvxepH_ldAQ"
+        }
+      ]
+    }
+  ]
+}

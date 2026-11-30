@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41786746",
+  "root": "8f16079b6b49b7b069a0e5c10fba4759d61860cd717d8deb001816715ad77cf4",
+  "receipt": {
+    "success": true,
+    "transaction": "8f16079b6b49b7b069a0e5c10fba4759d61860cd717d8deb001816715ad77cf4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eac7ac7b9c7ab9ad2018183210518abe701bba7b1adc490fb7d246f8c9daa987",
+            "id": "pmid:41786746",
+            "root": "8f16079b6b49b7b069a0e5c10fba4759d61860cd717d8deb001816715ad77cf4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:14.994Z"
+          },
+          "sig": "D_vwImVORmp0uwiqhooO1aAktnM-rKxjejNWS541tN5xBKddDlyUPCneUnCkrW9mz01sOL_qby-q7LihWNiFAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "USP7 deubiquitinase stabilizes FAN1 to support DNA crosslink repair and suppress CAG repeat expansion."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41786746%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:38ee41a326068487ee0866849633b7334a40b197e01d89fd43596d50f9e0ca4c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41786746"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41699387",
+  "root": "195aaac12bf1f77e6c9c00fcda580491956a364294c29a856740d89f18015bc3",
+  "receipt": {
+    "success": true,
+    "transaction": "195aaac12bf1f77e6c9c00fcda580491956a364294c29a856740d89f18015bc3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1c91544f5a35710974cc3a7b944c2fb36b4979471b7ab60d895d7cc91726ef1c",
+            "id": "pmid:41699387",
+            "root": "195aaac12bf1f77e6c9c00fcda580491956a364294c29a856740d89f18015bc3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:13.074Z"
+          },
+          "sig": "ofOxWXv_UlNm7FLDRFvyw-nZxNTUXx_0pMgI2msuPPogpH21X9Zeh8YCHPSGYnScxo4zlPcCqQtzmM5vgAiACA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Multifunctional roles of Brl1-Brr6 in nuclear envelope fusion during nuclear pore complex biogenesis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41699387%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b16af866187379ee05bf4c28d076965fc97f4ac7c1069d11ad4fa4bd88f45c3c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41699387"
+    }
+  ]
+}
