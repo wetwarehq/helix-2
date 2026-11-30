@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37787041",
+  "root": "ee7903bf81fd3aa297186127ec1fefa8ea5b3a54785cefc579ab4542ad37624c",
+  "receipt": {
+    "success": true,
+    "transaction": "ee7903bf81fd3aa297186127ec1fefa8ea5b3a54785cefc579ab4542ad37624c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cc0e389b58c7a4256a40d60bf07823fd6eec63888c1c33639685c895ebef7aec",
+            "id": "pmid:37787041",
+            "root": "ee7903bf81fd3aa297186127ec1fefa8ea5b3a54785cefc579ab4542ad37624c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:31:04.560Z"
+          },
+          "sig": "G8JdJb61yn4HQRKT0M1uVNcUEZINAh9J6JVNImziQM5iBMW-VyH4lTM27IZTsTnzjBGzqpWYgEHpJloR0kSGAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Integrin \u03b24 promotes DNA damage-related drug resistance in triple-negative breast cancer via TNFAIP2/IQGAP1/RAC1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37787041%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7bc054c2e324424dfcfee72fcd6f8748ac3f13556c3b336f3dcb61fce9626375"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37787041"
+    }
+  ]
+}

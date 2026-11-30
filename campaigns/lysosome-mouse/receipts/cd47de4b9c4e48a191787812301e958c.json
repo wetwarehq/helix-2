@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37132654",
+  "root": "7c981028d3a8c40db0ad5794c685d96540af7d4a15575a0adf039750d5cce4a4",
+  "receipt": {
+    "success": true,
+    "transaction": "7c981028d3a8c40db0ad5794c685d96540af7d4a15575a0adf039750d5cce4a4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "43f5b46286441a7bd2f4d8f45bbf34874f9ecc771d0901cd105ed1c1c64a0d65",
+            "id": "pmid:37132654",
+            "root": "7c981028d3a8c40db0ad5794c685d96540af7d4a15575a0adf039750d5cce4a4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:30:57.097Z"
+          },
+          "sig": "_RUgsapusPqtCa3XCBRb_HdXt5bxnL9jHx109mUIDTulVbZjMR9UTsu1WUpVr93IEEqW33PH8GBgXj5UjJVDAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Pacsin 2-dependent N-cadherin internalization regulates the migration behaviour of malignant cancer cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37132654%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8ab9fe63931b854f5f9faf8e62589d6766a376917d45e278eac661793b1da524"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37132654"
+    }
+  ]
+}

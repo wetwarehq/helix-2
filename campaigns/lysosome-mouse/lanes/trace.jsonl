@@ -121,3 +121,54 @@
 {"kind": "verdict", "object": "uniprot:P08226", "ok": false, "paper": "PPR1034689", "sentence": "LDLR binds specifically to ApoE and, to a lesser extent, apolipoprotein B (ApoB).", "subject": "uniprot:P35951", "t": "2026-11-30T22:25:04Z", "trail": [["cheap", "Apoe", true], ["cheap", "GCG", false], ["cheap", "HBB", false], ["mid", "Apoe", true], ["mid", "GCG", false], ["strong", "Apoe", false]]}
 {"kind": "verdict", "object": "uniprot:P14142", "ok": false, "paper": "PPR952549", "sentence": "This indicates the GLUT4 loop peptide, at least, binds to the substrate binding site of MMP2 and reduces its ability to cleave the substrate.", "subject": "uniprot:P33434", "t": "2026-11-30T22:25:08Z", "trail": [["cheap", "GLUT4 loop peptide (Slc2a4)", true], ["cheap", "LEP", false], ["cheap", "TTR", false], ["mid", "GLUT4 loop peptide (Slc2a4)", false]]}
 {"candidates": 19, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 2.6241, "t": "2026-11-30T22:25:17Z"}
+{"chars": 289, "kind": "distil", "n": 0, "paper": "PPR927789", "t": "2026-11-30T22:28:59Z"}
+{"chars": 935, "kind": "distil", "n": 1, "paper": "PPR1041286", "t": "2026-11-30T22:29:00Z"}
+{"chars": 579, "kind": "distil", "n": 1, "paper": "PPR1224265", "t": "2026-11-30T22:29:02Z"}
+{"code": "unresolved", "gene": "MAPK7", "kind": "refuse", "paper": "PPR1224265", "partner": "INY-06-061", "t": "2026-11-30T22:29:09Z"}
+{"chars": 1514, "kind": "distil", "n": 2, "paper": "PPR1035695", "t": "2026-11-30T22:29:10Z"}
+{"code": "unresolved", "gene": "CEA", "kind": "refuse", "paper": "PPR1035695", "partner": "CEABP1", "t": "2026-11-30T22:29:13Z"}
+{"code": "unresolved", "gene": "CEA", "kind": "refuse", "paper": "PPR1035695", "partner": "CEABP2", "t": "2026-11-30T22:29:13Z"}
+{"kind": "skip", "paper": "PPR949297", "t": "2026-11-30T22:29:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR989792", "t": "2026-11-30T22:29:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR635692", "t": "2026-11-30T22:29:13Z", "why": "no cue window"}
+{"chars": 339, "kind": "distil", "n": 0, "paper": "PPR641678", "t": "2026-11-30T22:29:14Z"}
+{"chars": 1672, "kind": "distil", "n": 2, "paper": "PPR750684", "t": "2026-11-30T22:29:16Z"}
+{"code": "unresolved", "gene": "IGF2R", "kind": "refuse", "paper": "PPR750684", "partner": "PD-L1", "t": "2026-11-30T22:29:17Z"}
+{"chars": 1408, "kind": "distil", "n": 2, "paper": "PPR645618", "t": "2026-11-30T22:29:18Z"}
+{"kind": "skip", "paper": "PPR950644", "t": "2026-11-30T22:29:19Z", "why": "no cue window"}
+{"chars": 652, "kind": "distil", "n": 1, "paper": "PPR872476", "t": "2026-11-30T22:29:20Z"}
+{"chars": 722, "kind": "distil", "n": 0, "paper": "PPR565801", "t": "2026-11-30T22:29:21Z"}
+{"chars": 277, "kind": "distil", "n": 0, "paper": "PPR868112", "t": "2026-11-30T22:29:22Z"}
+{"kind": "skip", "paper": "PPR770744", "t": "2026-11-30T22:29:22Z", "why": "no cue window"}
+{"chars": 4219, "kind": "distil", "n": 1, "paper": "PPR590720", "t": "2026-11-30T22:29:24Z"}
+{"chars": 1432, "kind": "distil", "n": 1, "paper": "PPR702750", "t": "2026-11-30T22:29:26Z"}
+{"code": "unresolved", "gene": "Rab1a", "kind": "refuse", "paper": "PPR702750", "partner": "Lid\u0430", "t": "2026-11-30T22:29:27Z"}
+{"kind": "skip", "paper": "PPR495667", "t": "2026-11-30T22:29:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR915969", "t": "2026-11-30T22:29:27Z", "why": "no full text"}
+{"chars": 2603, "kind": "distil", "n": 3, "paper": "PPR1013553", "t": "2026-11-30T22:29:30Z"}
+{"code": "unresolved", "gene": "nsP1", "kind": "refuse", "paper": "PPR1013553", "partner": "1-palmitoyl-2-oleoyl-sn-glycero-3-phosphoserine", "t": "2026-11-30T22:29:39Z"}
+{"code": "unresolved", "gene": "nsP1", "kind": "refuse", "paper": "PPR1013553", "partner": "1-palmitoyl-2-oleoyl-sn-glycero-3-phosphocholine", "t": "2026-11-30T22:29:40Z"}
+{"code": "unresolved", "gene": "nsP1", "kind": "refuse", "paper": "PPR1013553", "partner": "POPS", "t": "2026-11-30T22:29:40Z"}
+{"kind": "skip", "paper": "PPR983218", "t": "2026-11-30T22:29:40Z", "why": "no cue window"}
+{"chars": 5419, "kind": "distil", "n": 3, "paper": "PPR674971", "t": "2026-11-30T22:29:42Z"}
+{"chars": 2042, "kind": "distil", "n": 1, "paper": "PPR445266", "t": "2026-11-30T22:29:44Z"}
+{"chars": 2774, "kind": "distil", "n": 0, "paper": "PPR923698", "t": "2026-11-30T22:29:45Z"}
+{"chars": 2538, "kind": "distil", "n": 2, "paper": "PPR466655", "t": "2026-11-30T22:29:47Z"}
+{"chars": 929, "kind": "distil", "n": 1, "paper": "PPR529192", "t": "2026-11-30T22:29:50Z"}
+{"chars": 496, "kind": "distil", "n": 1, "paper": "PPR231138", "t": "2026-11-30T22:29:53Z"}
+{"code": "unresolved", "gene": "SPG15", "kind": "refuse", "paper": "PPR231138", "partner": "PI3P", "t": "2026-11-30T22:29:53Z"}
+{"kind": "skip", "paper": "PPR102737", "t": "2026-11-30T22:29:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR575813", "t": "2026-11-30T22:29:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR873107", "t": "2026-11-30T22:29:53Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q9Z1P4", "ok": false, "paper": "PPR1041286", "sentence": "Together, these data demonstrate that LGR5 interacts with EGFR and is augmented by CTX treatment.", "subject": "uniprot:Q01279", "t": "2026-11-30T22:29:58Z", "trail": [["cheap", "Lgr5", true], ["cheap", "ALB", false], ["cheap", "GCG", false], ["mid", "Lgr5", true], ["mid", "ALB", false], ["strong", "Lgr5", false]]}
+{"kind": "verdict", "object": "uniprot:P09535", "ok": false, "paper": "PPR750684", "sentence": "They bind to domain 11 of the IGF2R with different affinities, but all show higher affinities to this domain than wild-type IGF2 ( Figure 2 a).", "subject": "uniprot:Q07113", "t": "2026-11-30T22:30:04Z", "trail": [["cheap", "IGF2", true], ["cheap", "ALB", false], ["cheap", "APOA1", false], ["mid", "IGF2", true], ["mid", "ALB", false], ["strong", "IGF2", false]]}
+{"kind": "verdict", "object": "uniprot:Q61333", "ok": true, "paper": "PPR645618", "sentence": "We found that TNFAIP2 interacts with IQGAP1 ( Figure 4A ).", "subject": "uniprot:Q9JKF1", "t": "2026-11-30T22:30:09Z", "trail": [["cheap", "TNFAIP2", true], ["cheap", "ACTB", false], ["cheap", "TTR", false], ["mid", "TNFAIP2", true], ["mid", "ACTB", false], ["strong", "TNFAIP2", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:Q61333", "ok": false, "paper": "PPR645618", "sentence": "Taken together, these results suggest that TNFAIP2 interacts with ITGB4 and that their interaction is mediated through the N-terminus of TNFAIP2 and the C-terminus of ITGB4.", "subject": "uniprot:A2A863", "t": "2026-11-30T22:30:12Z", "trail": [["cheap", "TNFAIP2", true], ["cheap", "HBB", false], ["cheap", "CALM1", false], ["mid", "TNFAIP2", false]]}
+{"kind": "verdict", "object": "uniprot:P07901", "ok": false, "paper": "PPR872476", "sentence": "Furthermore, we compared the level of interaction between STIP1 and Hsp90 among the KIF5B-KD system in the presence of MG-132 (Fig. 7E ).", "subject": "uniprot:Q60864", "t": "2026-11-30T22:30:17Z", "trail": [["cheap", "Hsp90 (Hsp90aa1)", true], ["cheap", "GCG", false], ["cheap", "ALB", false], ["mid", "Hsp90 (Hsp90aa1)", true], ["mid", "GCG", false], ["strong", "Hsp90 (Hsp90aa1)", false]]}
+{"kind": "verdict", "object": "uniprot:P84091", "ok": false, "paper": "PPR590720", "sentence": "These data show that AP2 binding motifs in iSH2 directly and specifically interact with AP2 complex.", "subject": "uniprot:O08908", "t": "2026-11-30T22:30:22Z", "trail": [["cheap", "AP2 complex (Ap2m1)", true], ["cheap", "INS", false], ["cheap", "GAPDH", false], ["mid", "AP2 complex (Ap2m1)", true], ["mid", "INS", false], ["strong", "AP2 complex (Ap2m1)", false]]}
+{"kind": "verdict", "object": "uniprot:O89051", "ok": false, "paper": "PPR674971", "sentence": "These findings strongly imply an interaction between Itm2b and Trem2 in the formation of these clusters.", "subject": "uniprot:Q99NH8", "t": "2026-11-30T22:30:22Z", "trail": [["cheap", "Itm2b", false]]}
+{"kind": "verdict", "object": "uniprot:Q9DCD6", "ok": false, "paper": "PPR445266", "sentence": "We first set out to determine if endogenous WDFY3 interacts with GABARAP in macrophages.", "subject": "uniprot:Q6VNB8", "t": "2026-11-30T22:30:25Z", "trail": [["cheap", "Gabarap", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["mid", "Gabarap", false]]}
+{"kind": "verdict", "object": "uniprot:Q6P5E4", "ok": false, "paper": "PPR466655", "sentence": "Here, we verified that UGGT1, a reglucosylation enzyme that rescues glycoproteins with minor folding defects with a client preference for large plasma membrane proteins ( 54 , 55 ), interacts with \u03b11 subunit\u2013containing receptors ( Fig. 4 A ), suggesting its potential role in folding glycosylated GABA A receptors.", "subject": "uniprot:P62812", "t": "2026-11-30T22:30:30Z", "trail": [["cheap", "Uggt1", true], ["cheap", "GAPDH", false], ["cheap", "CALM1", false], ["mid", "Uggt1", true], ["mid", "GAPDH", false], ["strong", "Uggt1", false]]}
+{"kind": "verdict", "object": "uniprot:Q99KD5", "ok": false, "paper": "PPR466655", "sentence": "In addition, the interaction between \u03b11 subunit\u2013containing GABA A receptors and UNC45A, an Hsp90 cochaperone, was demonstrated ( Fig. 4 A ).", "subject": "uniprot:P62812", "t": "2026-11-30T22:30:37Z", "trail": [["cheap", "Unc45a", true], ["cheap", "CALM1", false], ["cheap", "ACTB", false], ["mid", "Unc45a", true], ["mid", "CALM1", false], ["strong", "Unc45a", false]]}
+{"kind": "verdict", "object": "uniprot:Q9WVE8", "ok": true, "paper": "PPR529192", "sentence": "Indeed, endogenous N-cadherin in T24 cells bound to GST-tagged pacsin 2 SH3 domain, but not to GST alone ( Fig. 6 C).", "subject": "uniprot:P15116", "t": "2026-11-30T22:30:42Z", "trail": [["cheap", "pacsin 2 (Pacsin2)", true], ["cheap", "HBB", false], ["cheap", "ALB", false], ["mid", "pacsin 2 (Pacsin2)", true], ["mid", "HBB", false], ["strong", "pacsin 2 (Pacsin2)", true], ["strong", "LEP", false]]}
+{"candidates": 11, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 2.7791, "t": "2026-11-30T22:31:04Z"}

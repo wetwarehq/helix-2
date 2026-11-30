@@ -16,6 +16,7 @@
   },
   "cursor": {
     "(\"lysosome\" AND \"mouse\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:PPR AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:\"cc by\" AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\" AND HAS_PUBLISHED_VERSION:Y": "AoIIP6zWUig0MTQ1MDc4Mg==",
-    "(\"lysosome\" AND \"mouse\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIQF1zoyg1MzEzNTgyMg=="
+    "(\"lysosome\" AND \"mouse\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIQF1zoyg1MzEzNTgyMg==",
+    "(\"lysosome\" AND \"mouse\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"AXL2\" OR \"CAMK2B\" OR \"CAPN1\" OR \"KLHL40\" OR \"NAP1\" OR \"PTPRF\" OR \"RAB9A\" OR \"RAC1\" OR \"RNF43\" OR \"TBP\" OR \"TOPBP1\" OR \"cheY\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIQC8yYCg1MDEwMzE1NA=="
   }
 }
