@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41202098",
+  "root": "5b483b0f533df85e0cf2038042887d44d7575cdfd6190352065299a162c33c9c",
+  "receipt": {
+    "success": true,
+    "transaction": "5b483b0f533df85e0cf2038042887d44d7575cdfd6190352065299a162c33c9c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1391a41ee4bd008d34243ae463558a671278e43e4e47061aa012e4298eed63b9",
+            "id": "pmid:41202098",
+            "root": "5b483b0f533df85e0cf2038042887d44d7575cdfd6190352065299a162c33c9c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:46:08.419Z"
+          },
+          "sig": "jwr5AuGOp9-rMP1VeyxohI8Vov3flIQ2AHDcPxlgdRzYS16IbDI34T6K5v2aFCW6l3YjA00kNAjeGto_p4vxCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "KHSRP-mediated decay of axonally localized prenyl-Cdc42 mRNA slows nerve regeneration."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41202098%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:820fe12d9ab853df9f5fc1d636843eefabfe8f0065c031d71495dac97e962665"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41202098"
+    }
+  ]
+}

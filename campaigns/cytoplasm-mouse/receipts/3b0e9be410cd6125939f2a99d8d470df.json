@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41837652",
+  "root": "5e597eb5db59e035b99dd12be3a566f8b3868d44fc1d253cdb6dc54271b3939a",
+  "receipt": {
+    "success": true,
+    "transaction": "5e597eb5db59e035b99dd12be3a566f8b3868d44fc1d253cdb6dc54271b3939a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "32e17c99ee9f643c5c069ecf2e52e70abc07851ad07c2fdbf6cbbd136165977e",
+            "id": "pmid:41837652",
+            "root": "5e597eb5db59e035b99dd12be3a566f8b3868d44fc1d253cdb6dc54271b3939a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:46:10.393Z"
+          },
+          "sig": "c_9WG_gBoO9ECvh4Gwcc5eEZxnrFyVX-Y-yz9joH6xI2uxl1poD656vrrkOBcFY7I03UZX98nO3dS5isk2H4AQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "SARS-CoV-2 nonstructural protein 3 remodels the phosphorylation of target proteins via protein-protein interactions."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41837652%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e1f1b27bd90bf9a316c835d25a17da96397d253939e9bf750a8c7f01293a6238"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41837652"
+    }
+  ]
+}

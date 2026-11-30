@@ -405,3 +405,68 @@
 {"kind": "verdict", "object": "uniprot:Q99MH5", "ok": false, "paper": "PPR484081", "sentence": "Cystin also localizes to the nucleus in a regulatory complex with necdin.", "subject": "uniprot:Q8R4T1", "t": "2026-11-30T23:40:15Z", "trail": [["cheap", "necdin (Nme5)", true], ["cheap", "TTR", false], ["cheap", "LEP", false], ["mid", "necdin (Nme5)", true], ["mid", "TTR", false], ["strong", "necdin (Nme5)", false]]}
 {"kind": "verdict", "object": "uniprot:P63085", "ok": true, "paper": "PPR91015", "sentence": "In vitro pull down of 35 S-labeled CNOT3 with GST-ERK showed that ERK interacts directly with CNOT3 ( Figure 6C ).", "subject": "uniprot:Q8K0V4", "t": "2026-11-30T23:40:22Z", "trail": [["cheap", "ERK (Mapk1)", true], ["cheap", "GAPDH", false], ["cheap", "LEP", false], ["mid", "ERK (Mapk1)", true], ["mid", "GAPDH", false], ["strong", "ERK (Mapk1)", true], ["strong", "MB", false]]}
 {"candidates": 17, "kind": "turn", "papers": 30, "released": 4, "sealed": 8, "spent": 4.6669, "t": "2026-11-30T23:41:15Z"}
+{"chars": 1247, "kind": "distil", "n": 0, "paper": "PPR979808", "t": "2026-11-30T23:44:12Z"}
+{"kind": "skip", "paper": "PPR1100724", "t": "2026-11-30T23:44:12Z", "why": "no cue window"}
+{"chars": 812, "kind": "distil", "n": 0, "paper": "PPR1085921", "t": "2026-11-30T23:44:13Z"}
+{"chars": 2011, "kind": "distil", "n": 2, "paper": "PPR1226695", "t": "2026-11-30T23:44:14Z"}
+{"code": "unresolved", "gene": "KDM5A", "kind": "refuse", "paper": "PPR1226695", "partner": "LANA", "t": "2026-11-30T23:44:16Z"}
+{"code": "unresolved", "gene": "KDM5B", "kind": "refuse", "paper": "PPR1226695", "partner": "LANA", "t": "2026-11-30T23:44:16Z"}
+{"chars": 1236, "kind": "distil", "n": 0, "paper": "PPR600912", "t": "2026-11-30T23:44:17Z"}
+{"chars": 1434, "kind": "distil", "n": 3, "paper": "PPR1015363", "t": "2026-11-30T23:44:19Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR1015363", "partner": "ubiquitin", "t": "2026-11-30T23:44:19Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR1015363", "partner": "ubiquitin", "t": "2026-11-30T23:44:19Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR1015363", "partner": "ubiquitin", "t": "2026-11-30T23:44:19Z"}
+{"chars": 443, "kind": "distil", "n": 0, "paper": "PPR1059116", "t": "2026-11-30T23:44:20Z"}
+{"chars": 575, "kind": "distil", "n": 0, "paper": "PPR1106385", "t": "2026-11-30T23:44:21Z"}
+{"chars": 612, "kind": "distil", "n": 1, "paper": "PPR1222491", "t": "2026-11-30T23:44:23Z"}
+{"code": "unresolved", "gene": "Nano", "kind": "refuse", "paper": "PPR1222491", "partner": "H2A-H2B", "t": "2026-11-30T23:44:23Z"}
+{"kind": "skip", "paper": "PPR961312", "t": "2026-11-30T23:44:23Z", "why": "no cue window"}
+{"chars": 1784, "kind": "distil", "n": 1, "paper": "PPR1023796", "t": "2026-11-30T23:44:24Z"}
+{"chars": 2654, "kind": "distil", "n": 1, "paper": "PPR976409", "t": "2026-11-30T23:44:27Z"}
+{"chars": 485, "kind": "distil", "n": 0, "paper": "PPR1216450", "t": "2026-11-30T23:44:29Z"}
+{"chars": 535, "kind": "distil", "n": 1, "paper": "PPR1032490", "t": "2026-11-30T23:44:30Z"}
+{"code": "unresolved", "gene": "Epha4", "kind": "refuse", "paper": "PPR1032490", "partner": "Mhv68 gH/gL", "t": "2026-11-30T23:44:30Z"}
+{"chars": 1002, "kind": "distil", "n": 2, "paper": "PPR837610", "t": "2026-11-30T23:44:32Z"}
+{"code": "unresolved", "gene": "TLR4", "kind": "refuse", "paper": "PPR837610", "partner": "mVac-50SR", "t": "2026-11-30T23:44:33Z"}
+{"code": "unresolved", "gene": "TLR4", "kind": "refuse", "paper": "PPR837610", "partner": "bVac-50SR", "t": "2026-11-30T23:44:33Z"}
+{"chars": 1783, "kind": "distil", "n": 3, "paper": "PPR1121267", "t": "2026-11-30T23:44:35Z"}
+{"kind": "skip", "paper": "PPR899634", "t": "2026-11-30T23:44:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1213951", "t": "2026-11-30T23:44:36Z", "why": "no cue window"}
+{"chars": 1697, "kind": "distil", "n": 3, "paper": "PPR1072961", "t": "2026-11-30T23:44:39Z"}
+{"code": "unresolved", "gene": "NSP14", "kind": "refuse", "paper": "PPR1072961", "partner": "GpppG", "t": "2026-11-30T23:44:39Z"}
+{"code": "unresolved", "gene": "NSP14", "kind": "refuse", "paper": "PPR1072961", "partner": "C10", "t": "2026-11-30T23:44:39Z"}
+{"code": "unresolved", "gene": "NSP14", "kind": "refuse", "paper": "PPR1072961", "partner": "m7GpppG", "t": "2026-11-30T23:44:40Z"}
+{"kind": "skip", "paper": "PPR1011657", "t": "2026-11-30T23:44:40Z", "why": "no cue window"}
+{"chars": 815, "kind": "distil", "n": 1, "paper": "PPR992822", "t": "2026-11-30T23:44:41Z"}
+{"chars": 1175, "kind": "distil", "n": 1, "paper": "PPR1231610", "t": "2026-11-30T23:44:43Z"}
+{"chars": 4438, "kind": "distil", "n": 2, "paper": "PPR1024652", "t": "2026-11-30T23:44:45Z"}
+{"code": "unresolved", "gene": "N", "kind": "refuse", "paper": "PPR1024652", "partner": "NSP3", "t": "2026-11-30T23:44:45Z"}
+{"chars": 2648, "kind": "distil", "n": 2, "paper": "PPR948096", "t": "2026-11-30T23:44:49Z"}
+{"code": "unresolved", "gene": "PDGFRA", "kind": "refuse", "paper": "PPR948096", "partner": "gHgLgO", "t": "2026-11-30T23:44:50Z"}
+{"code": "unresolved", "gene": "HSPG", "kind": "refuse", "paper": "PPR948096", "partner": "gHgLgO", "t": "2026-11-30T23:44:50Z"}
+{"chars": 339, "kind": "distil", "n": 1, "paper": "PPR1083985", "t": "2026-11-30T23:44:51Z"}
+{"kind": "skip", "paper": "PPR1261775", "t": "2026-11-30T23:44:51Z", "why": "no cue window"}
+{"chars": 2503, "kind": "distil", "n": 2, "paper": "PPR983915", "t": "2026-11-30T23:44:53Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR983915", "t": "2026-11-30T23:44:53Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR983915", "t": "2026-11-30T23:44:53Z"}
+{"chars": 6013, "kind": "distil", "n": 4, "paper": "PPR648815", "t": "2026-11-30T23:44:56Z"}
+{"code": "unresolved", "gene": "GSDMD", "kind": "refuse", "paper": "PPR648815", "partner": "VHH GSDMD-1", "t": "2026-11-30T23:44:57Z"}
+{"code": "unresolved", "gene": "GSDMD", "kind": "refuse", "paper": "PPR648815", "partner": "VHH GSDMD-2", "t": "2026-11-30T23:44:57Z"}
+{"code": "unresolved", "gene": "GSDMD", "kind": "refuse", "paper": "PPR648815", "partner": "VHH GSDMD-6", "t": "2026-11-30T23:44:57Z"}
+{"code": "unresolved", "gene": "GSDMD", "kind": "refuse", "paper": "PPR648815", "partner": "VHH GSDMD-2", "t": "2026-11-30T23:44:57Z"}
+{"chars": 1602, "kind": "distil", "n": 1, "paper": "PPR1017336", "t": "2026-11-30T23:44:58Z"}
+{"code": "unresolved", "gene": "SphK1", "kind": "refuse", "paper": "PPR1017336", "partner": "PF-543", "t": "2026-11-30T23:45:02Z"}
+{"chars": 2146, "kind": "distil", "n": 3, "paper": "PPR803511", "t": "2026-11-30T23:45:05Z"}
+{"kind": "verdict", "object": "uniprot:Q9DBG5", "ok": true, "paper": "PPR1023796", "sentence": "These results suggest that SPG20 interacts with TIP47 in Huh-7.5 cells.", "subject": "uniprot:Q8R1X6", "t": "2026-11-30T23:45:12Z", "trail": [["cheap", "TIP47", true], ["cheap", "HBB", false], ["cheap", "ACTB", false], ["mid", "TIP47", true], ["mid", "HBB", false], ["strong", "TIP47", true], ["strong", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:P60766", "ok": true, "paper": "PPR976409", "sentence": "KHSRP protein binds to a Prenyl-Cdc42 mRNA motif within nt 801\u2013875 and the mRNA is remarkably increased in axons of Khsrp -/- mice.", "subject": "uniprot:Q3U0V1", "t": "2026-11-30T23:45:19Z", "trail": [["cheap", "Prenyl-Cdc42 mRNA (Cdc42)", true], ["cheap", "HBB", false], ["cheap", "GAPDH", false], ["mid", "Prenyl-Cdc42 mRNA (Cdc42)", true], ["mid", "HBB", false], ["strong", "Prenyl-Cdc42 mRNA (Cdc42)", true], ["strong", "MB", false]]}
+{"kind": "verdict", "object": "uniprot:P63085", "ok": false, "paper": "PPR1121267", "sentence": "Nevertheless, the peak EKAR-FAT FRET ratio was offset from talin toward the membrane-proximal region, again indicating that ERK activity concentrates in the assembling region of new adhesions ( Fig. 1 J ).", "subject": "uniprot:Q8VI36", "t": "2026-11-30T23:45:19Z", "trail": [["cheap", "EKAR (Mapk1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q8VI36", "ok": false, "paper": "PPR1121267", "sentence": "Similar results were found with the GIT1-VN173 and MEK1-VC155 BiFC pair ( Fig. 2 D \u2013 F ), indicating that MEK interacts with both paxillin and GIT1 in nascent adhesions.", "subject": "uniprot:P31938", "t": "2026-11-30T23:45:24Z", "trail": [["cheap", "paxillin (Pxn)", true], ["cheap", "INS", false], ["cheap", "APOA1", false], ["mid", "paxillin (Pxn)", true], ["mid", "INS", false], ["strong", "paxillin (Pxn)", false]]}
+{"kind": "verdict", "object": "uniprot:Q68FF6", "ok": false, "paper": "PPR1121267", "sentence": "Similar results were found with the GIT1-VN173 and MEK1-VC155 BiFC pair ( Fig. 2 D \u2013 F ), indicating that MEK interacts with both paxillin and GIT1 in nascent adhesions.", "subject": "uniprot:P31938", "t": "2026-11-30T23:45:27Z", "trail": [["cheap", "Git1", true], ["cheap", "GCG", false], ["cheap", "HBB", false], ["mid", "Git1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9R0M4", "ok": false, "paper": "PPR992822", "sentence": "CTCF-ZF1 interacts with NPC-up-regulated RNAs, such as Podxl and Grb10 .", "subject": "uniprot:Q61164", "t": "2026-11-30T23:45:34Z", "trail": [["cheap", "Podxl RNAs (Podxl)", true], ["cheap", "GCG", false], ["cheap", "ACTB", false], ["mid", "Podxl RNAs (Podxl)", true], ["mid", "GCG", false], ["strong", "Podxl RNAs (Podxl)", false]]}
+{"kind": "verdict", "object": "uniprot:B2RWS6", "ok": false, "paper": "PPR1231610", "sentence": "The best characterized function of the STAT5 TAD is its interaction with the histone acetyltransferases p300/CBP 28 which also catalyze lysine acetylation of STAT5.", "subject": "uniprot:P42230", "t": "2026-11-30T23:45:35Z", "trail": [["cheap", "p300/CBP (Ep300)", false]]}
+{"kind": "verdict", "object": "uniprot:Q14653", "ok": true, "paper": "PPR1024652", "sentence": "We further found that NSP3 interacts with interferon regulatory factor 3 (IRF3), a key transcription factor involved in host type I interferon (IFN-\u03b1/\u03b2) antiviral response.", "subject": "uniprot:Q8N5H7", "t": "2026-11-30T23:45:41Z", "trail": [["cheap", "NSP3", true], ["cheap", "ACTB", false], ["cheap", "CRP", false], ["mid", "NSP3", true], ["mid", "ACTB", false], ["strong", "NSP3", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:P01108", "ok": false, "paper": "PPR1083985", "sentence": "First, using MYC-specific RIP-qPCR, we confirmed that IGF2BP3 directly bound to MYC mRNA ( Figure 5 A).", "subject": "uniprot:Q9CPN8", "t": "2026-11-30T23:45:44Z", "trail": [["cheap", "MYC mRNA (Myc)", true], ["cheap", "INS", false], ["cheap", "APOA1", false], ["mid", "MYC mRNA (Myc)", false]]}
+{"kind": "verdict", "object": "uniprot:Q6ZPR4", "ok": false, "paper": "PPR803511", "sentence": "We found that the levels of FMRP and CYFIP1 bound to Slack were higher in lysates from Slack-R455H mice than those from wild-type mice, with no difference in the levels of total or immunoprecipitated Slack in the two conditions ( Fig. 5, A and C ).", "subject": "uniprot:P35922", "t": "2026-11-30T23:45:45Z", "trail": [["cheap", "Slack (Kcnt1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q6ZPR4", "ok": false, "paper": "PPR803511", "sentence": "We found that the levels of FMRP and CYFIP1 bound to Slack were higher in lysates from Slack-R455H mice than those from wild-type mice, with no difference in the levels of total or immunoprecipitated Slack in the two conditions ( Fig. 5, A and C ).", "subject": "uniprot:Q7TMB8", "t": "2026-11-30T23:45:46Z", "trail": [["cheap", "Slack (Kcnt1)", false]]}
+{"kind": "verdict", "object": "uniprot:P35922", "ok": false, "paper": "PPR803511", "sentence": "Both in cells expressing the wild-type and Slack-R455H mutant channels, however, treatment with niclosamide resulted in higher levels of FMRP, p-FMRP, and CYFIP1 bound to Slack ( Fig. 6, B and D ) but lower levels bound to eIF4E ( Fig. 6, C and D ).", "subject": "uniprot:P63073", "t": "2026-11-30T23:45:47Z", "trail": [["cheap", "FMRP (Fmr1)", false]]}
+{"candidates": 12, "kind": "turn", "papers": 30, "released": 3, "sealed": 6, "spent": 4.835, "t": "2026-11-30T23:46:10Z"}
