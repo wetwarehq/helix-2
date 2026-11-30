@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31974402",
+  "root": "12062008fc79df9f0484d7ddfbc133e828306dc8e0c7862ec2e4de8aa7350686",
+  "receipt": {
+    "success": true,
+    "transaction": "12062008fc79df9f0484d7ddfbc133e828306dc8e0c7862ec2e4de8aa7350686",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7414f3c5b0160818369d70ab19df355e9b3671519d5095413fce5d3859a8f5f0",
+            "id": "pmid:31974402",
+            "root": "12062008fc79df9f0484d7ddfbc133e828306dc8e0c7862ec2e4de8aa7350686",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:45:45.716Z"
+          },
+          "sig": "9AJRKun9UTW_9fyfJILZK1UWOpbGoX0jbyd0A8FONn9EIICyZFVOvgyy1NppL6RVLHLbrZV0GZ4OvFx_st3-Bg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis of p62/SQSTM1 helical filaments and their role in cellular cargo uptake."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31974402%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9818f3d6593d7f56cac92abd20ac3e24b0501bf08aee1931c703a064d6afe608"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31974402"
+    }
+  ]
+}

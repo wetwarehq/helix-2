@@ -320,3 +320,47 @@
 {"kind": "verdict", "object": "uniprot:P47069", "ok": false, "paper": "PPR182230", "sentence": "To confirm the meiotic interaction between H2A.Z and Mps3, we carried out co-immunoprecipitation experiments.", "subject": "uniprot:Q12692", "t": "2026-11-30T22:33:12Z", "trail": [["cheap", "MPS3", false]]}
 {"kind": "verdict", "object": "uniprot:Q12366", "ok": true, "paper": "PPR182230", "sentence": "We used the bimolecular fluorescence complementation technique (BiFC) to further explore the physical interaction between H2A.Z and other LINC-associated components, such as Ndj1.", "subject": "uniprot:Q12692", "t": "2026-11-30T22:33:18Z", "trail": [["cheap", "NDJ1", true], ["cheap", "MB", false], ["cheap", "ALB", false], ["mid", "NDJ1", true], ["mid", "MB", false], ["strong", "NDJ1", true], ["strong", "TTR", false]]}
 {"candidates": 6, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 2.8948, "t": "2026-11-30T22:33:45Z"}
+{"chars": 728, "kind": "distil", "n": 0, "paper": "PPR524563", "t": "2026-11-30T22:44:32Z"}
+{"kind": "skip", "paper": "PPR381009", "t": "2026-11-30T22:44:32Z", "why": "no cue window"}
+{"chars": 686, "kind": "distil", "n": 0, "paper": "PPR338627", "t": "2026-11-30T22:44:33Z"}
+{"chars": 2545, "kind": "distil", "n": 1, "paper": "PPR130680", "t": "2026-11-30T22:44:34Z"}
+{"code": "unresolved", "gene": "TUBA1A", "kind": "refuse", "paper": "PPR130680", "partner": "A1aY1", "t": "2026-11-30T22:44:35Z"}
+{"kind": "skip", "paper": "PPR161924", "t": "2026-11-30T22:44:35Z", "why": "no cue window"}
+{"chars": 673, "kind": "distil", "n": 0, "paper": "PPR351119", "t": "2026-11-30T22:44:36Z"}
+{"kind": "skip", "paper": "PPR116704", "t": "2026-11-30T22:44:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR364467", "t": "2026-11-30T22:44:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR370263", "t": "2026-11-30T22:44:36Z", "why": "no cue window"}
+{"chars": 548, "kind": "distil", "n": 0, "paper": "PPR487245", "t": "2026-11-30T22:44:37Z"}
+{"chars": 571, "kind": "distil", "n": 0, "paper": "PPR245043", "t": "2026-11-30T22:44:38Z"}
+{"kind": "skip", "paper": "PPR515198", "t": "2026-11-30T22:44:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR78288", "t": "2026-11-30T22:44:38Z", "why": "no cue window"}
+{"chars": 1604, "kind": "distil", "n": 1, "paper": "PPR158464", "t": "2026-11-30T22:44:40Z"}
+{"chars": 2047, "kind": "distil", "n": 3, "paper": "PPR82494", "t": "2026-11-30T22:44:42Z"}
+{"code": "unresolved", "gene": "KEAP1", "kind": "refuse", "paper": "PPR82494", "partner": "p62", "t": "2026-11-30T22:44:42Z"}
+{"chars": 1385, "kind": "distil", "n": 1, "paper": "PPR15788", "t": "2026-11-30T22:44:43Z"}
+{"code": "unresolved", "gene": "AtERG2", "kind": "refuse", "paper": "PPR15788", "partner": "18S rRNA", "t": "2026-11-30T22:44:45Z"}
+{"kind": "skip", "paper": "PPR252093", "t": "2026-11-30T22:44:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR83160", "t": "2026-11-30T22:44:45Z", "why": "no cue window"}
+{"chars": 1989, "kind": "distil", "n": 3, "paper": "PPR86594", "t": "2026-11-30T22:44:47Z"}
+{"code": "unresolved", "gene": "CIBN", "kind": "refuse", "paper": "PPR86594", "partner": "CRY2PHR", "t": "2026-11-30T22:44:48Z"}
+{"chars": 661, "kind": "distil", "n": 0, "paper": "PPR81882", "t": "2026-11-30T22:44:50Z"}
+{"chars": 1847, "kind": "distil", "n": 3, "paper": "PPR21462", "t": "2026-11-30T22:44:52Z"}
+{"kind": "skip", "paper": "PPR274963", "t": "2026-11-30T22:44:54Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR489915", "t": "2026-11-30T22:44:54Z", "why": "no cue window"}
+{"chars": 924, "kind": "distil", "n": 1, "paper": "PPR161918", "t": "2026-11-30T22:44:56Z"}
+{"code": "unresolved", "gene": "MREB", "kind": "refuse", "paper": "PPR161918", "partner": "A22", "t": "2026-11-30T22:44:59Z"}
+{"chars": 1437, "kind": "distil", "n": 0, "paper": "PPR464901", "t": "2026-11-30T22:45:02Z"}
+{"chars": 1176, "kind": "distil", "n": 0, "paper": "PPR19594", "t": "2026-11-30T22:45:03Z"}
+{"kind": "skip", "paper": "PPR157798", "t": "2026-11-30T22:45:03Z", "why": "no cue window"}
+{"chars": 1099, "kind": "distil", "n": 0, "paper": "PPR495323", "t": "2026-11-30T22:45:03Z"}
+{"kind": "skip", "paper": "PPR236682", "t": "2026-11-30T22:45:03Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR63480", "t": "2026-11-30T22:45:03Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P07437", "ok": false, "paper": "PPR158464", "sentence": "The increased Tau binding to MT was quantified by computing the pixel coefficient of variation (CV) across the cell, with the lower value indicating a more uniform distribution and a higher value indicating discrete localization ( Fig. S1 A ).", "subject": "uniprot:P10636", "t": "2026-11-30T22:45:08Z", "trail": [["cheap", "MT (TUBB)", true], ["cheap", "CALM1", false], ["cheap", "ACTB", false], ["mid", "MT (TUBB)", true], ["mid", "CALM1", false], ["strong", "MT (TUBB)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9FKA4", "ok": true, "paper": "PPR82494", "sentence": "We found that NBR1\u2013PB1 strongly interacts with p62-PB1 filaments and shortens p62-PB1 filaments on average to less than half the starting length (Fig. 4b, c ).", "subject": "uniprot:Q9SB64", "t": "2026-11-30T22:45:14Z", "trail": [["cheap", "p62-PB1 filaments (p62)", true], ["cheap", "GCG", false], ["cheap", "APOA1", false], ["mid", "p62-PB1 filaments (p62)", true], ["mid", "GCG", false], ["strong", "p62-PB1 filaments (p62)", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:P60953", "ok": false, "paper": "PPR86594", "sentence": "This observation suggests that Scd2 interacts with GTP-locked Cdc42 even when not at the membrane.", "subject": "uniprot:Q86SK9", "t": "2026-11-30T22:45:17Z", "trail": [["cheap", "GTP-locked Cdc42 (CDC42)", true], ["cheap", "LEP", false], ["cheap", "HBB", false], ["mid", "GTP-locked Cdc42 (CDC42)", false]]}
+{"kind": "verdict", "object": "uniprot:Q13153", "ok": false, "paper": "PPR86594", "sentence": "These data indicate that Cdc42-GTP recruits Scd2, either directly or with the help of Pak1, which also binds Scd2 N terminus.", "subject": "uniprot:Q86SK9", "t": "2026-11-30T22:45:17Z", "trail": [["cheap", "PAK1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9SRY3", "ok": true, "paper": "PPR21462", "sentence": "We confirmed such a potential interaction for seedling expressed LRX proteins by co\u2010immunoprecipitating the HA\u2010tagged N\u2010terminal part of LRX4 (LRR4\u2010HA) together with FLAG\u2010tagged RALF1 (Fig 6 B).", "subject": "uniprot:Q9LHF1", "t": "2026-11-30T22:45:23Z", "trail": [["cheap", "FLAG-tagged RALF1 (RALF1)", true], ["cheap", "ACTB", false], ["cheap", "GAPDH", false], ["mid", "FLAG-tagged RALF1 (RALF1)", true], ["mid", "ACTB", false], ["strong", "FLAG-tagged RALF1 (RALF1)", true], ["strong", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:Q9SCZ4", "ok": false, "paper": "PPR21462", "sentence": "Strikingly, LRR4\u2010HA co\u2010immunoprecipitated also with a truncated N\u2010terminal part of FER ( Nterm FER; Fig 6 D), suggesting that a part of the extracellular malectin\u2010like domains is sufficient for the association with LRX4.", "subject": "uniprot:Q9LHF1", "t": "2026-11-30T22:45:28Z", "trail": [["cheap", "a truncated N\u2010terminal part of FER ( Nterm FER) (FER)", true], ["cheap", "CRP", false], ["cheap", "GAPDH", false], ["mid", "a truncated N\u2010terminal part of FER ( Nterm FER) (FER)", true], ["mid", "CRP", false], ["strong", "a truncated N\u2010terminal part of FER ( Nterm FER) (FER)", false]]}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:30850388\"}", "kind": "refused", "page": "pmid:30850388", "status": 400, "t": "2026-11-30T22:45:40Z"}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:30850388\"}", "kind": "refused", "page": "pmid:30850388", "status": 400, "t": "2026-11-30T22:45:41Z"}
+{"candidates": 6, "kind": "turn", "papers": 30, "released": 2, "sealed": 3, "spent": 3.2063, "t": "2026-11-30T22:45:45Z"}
