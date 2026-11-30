@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33538693",
+  "root": "828243429129b0f912e82bad07affc973bade2b4d960b972516a29f5e77c6dec",
+  "receipt": {
+    "success": true,
+    "transaction": "828243429129b0f912e82bad07affc973bade2b4d960b972516a29f5e77c6dec",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8db47d69c3365aac74d7c993429475017d5860feb034ad783c8ab35cc971949d",
+            "id": "pmid:33538693",
+            "root": "828243429129b0f912e82bad07affc973bade2b4d960b972516a29f5e77c6dec",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:11:27.489Z"
+          },
+          "sig": "IQHbmWSjXBtFLJqPs4bqa5uQTJVM5dMncaNRyc-sSXyboqGmi8uD7uOthsWgYlZRTB2amfemxKA9584IeTi2BQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Dimerisation of the PICTS complex via LC8/Cut-up drives co-transcriptional transposon silencing in &lt;i&gt;Drosophila&lt;/i&gt;."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33538693%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ffb38c9430dab3a636634db8ae1264941e60693d3bdb77e3e0f82c10f5756873"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33538693"
+    }
+  ]
+}

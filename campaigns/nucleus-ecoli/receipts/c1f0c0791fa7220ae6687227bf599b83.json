@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q15054",
+  "root": "6f9d64a8fef5421a057df0e98d22cb7230c2fcdcb52ed993757431357fc5bc1f",
+  "receipt": {
+    "success": true,
+    "transaction": "6f9d64a8fef5421a057df0e98d22cb7230c2fcdcb52ed993757431357fc5bc1f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2135b2a6f59ece4b9d96afa80123e558bf1ffea2edeb9488d53d24286ddda94a",
+            "id": "uniprot:Q15054",
+            "root": "6f9d64a8fef5421a057df0e98d22cb7230c2fcdcb52ed993757431357fc5bc1f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:11:11.377Z"
+          },
+          "sig": "CSIIVoN-uZDcat4-XOEZUIL89jXJxIHfcFVMrDyh4QD4OkRA0QSPLGExtTtOGmO5Qp-n8PEWqWGxjJgVnTBiDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA polymerase delta subunit 3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q15054.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:6958f8b56a93059a46daf3702e0783dd6d8f6bfacc3abca4803280dd9ad691bb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15054"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "466"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q15054.json",
+        "field": "/sequence/length",
+        "digest": "sha256:826e27285307a923759de350de081d6218a04f4cff82b20c5ddaa8c60138c066"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15054"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P12004"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32314787%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b9a4e95a6fffba4a1a4d7bb90fa403c7f160b0e0e4f7152ccfe0b24afaef2f5a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15054",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "oBGG6gs55jf4e_KiCbjrDNC0vS251q2Y6laLyeTz5FLTcTDnJoTPVu0vMIbcd-ZAgX-4KzQsCjL1i4CZZrykDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32314787"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32314787%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b9a4e95a6fffba4a1a4d7bb90fa403c7f160b0e0e4f7152ccfe0b24afaef2f5a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15054",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "GFErBQOF--cbH19Xq-639GO4UL5g08BgwxFJZ9c79NWcDd03qvVKJ4--LsJI0ByF3ijq68KRRe_EVgH5m-LpAw"
+        }
+      ]
+    }
+  ]
+}
