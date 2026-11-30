@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36279278",
+  "root": "8d19dd9240bf289212a3b6dd78a80c1c52991a884d16d38105e374aeefb2805e",
+  "receipt": {
+    "success": true,
+    "transaction": "8d19dd9240bf289212a3b6dd78a80c1c52991a884d16d38105e374aeefb2805e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7249bc03e06805c78f42db47160a441c527d53536f551e1b6d3a40cbf143f86c",
+            "id": "pmid:36279278",
+            "root": "8d19dd9240bf289212a3b6dd78a80c1c52991a884d16d38105e374aeefb2805e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:05:22.185Z"
+          },
+          "sig": "DxJ9an3EqibH5fE4ILcwqf-QxilO-F57Z0GfMZdsH7_EF5sKLiLtM4vAs-6T2Vmbj8SM3ir8bKBteaeYD8jHCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CASK and FARP localize two classes of post-synaptic ACh receptors thereby promoting cholinergic transmission."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36279278%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:81c39f610cfa8c18188bc67577869b94154443e029d740979e000788f6c8b63f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36279278"
+    }
+  ]
+}
