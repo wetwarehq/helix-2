@@ -34,7 +34,8 @@ SERVERS = ('SRC:PPR AND (PUBLISHER:"bioRxiv" OR PUBLISHER:"medRxiv") '
 PREPRINTS = 'HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:"cc by" AND ' + SERVERS
 PUBLISHED = 'SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y'
 RANK = ["unread", "metadata-only", "abstract-read", "fulltext-claim-checked", "second-read", "human-oracle"]
-LADDER = {"distil": "anthropic/claude-haiku-5.5", "cheap": "anthropic/claude-haiku-5.5", "strong": "anthropic/claude-sonnet-5.5"}
+LADDER = {"distil": "anthropic/claude-haiku-5.5", "cheap": "anthropic/claude-haiku-5.5",
+          "mid": "google/gemini-3.1-flash-lite", "strong": "anthropic/claude-sonnet-5.5"}
 HERE = Path(__file__).resolve().parent
 ENTITY = re.compile(r"\b(?:[A-Z][A-Za-z]{0,3}[0-9][A-Za-z0-9-]*|[A-Z]{2,}[0-9A-Za-z-]*|[a-z]+-?[0-9]+[a-z]*)\b")
 HEDGE = re.compile(r"\b(hypothesi[sz]ed?|may|might|could|whether|previous(?:ly)?|earlier (?:stud|work|report)\w*|(?:is|are|was|were) known|known to|established|has been (?:shown|reported)|have been (?:shown|reported)|is known)\b", re.I)
@@ -180,7 +181,7 @@ class Frontier:
         body = {"model": model, "max_tokens": max_tokens, "temperature": 0, "usage": {"include": True},
                 "response_format": {"type": "json_object"},
                 "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
-        if rung != "strong":
+        if LADDER[rung].startswith("anthropic/") and rung != "strong":
             body["reasoning"] = {"enabled": False}
         req = urllib.request.Request("https://openrouter.ai/api/v1/chat/completions", data=json.dumps(body).encode(),
                                      headers={"Authorization": "Bearer " + os.environ["OPENROUTER_API_KEY"],
@@ -377,8 +378,11 @@ class Frontier:
         trail = []
         receptor = self.named(c["receptor_gene"], c.get("receptor_as_written"))
         partner_name = self.named(c["partner"], c.get("partner_as_written"))
+        # cheapest rung first, so most candidates die before the dear ones run (research#10): the strong rung
+        # only ever sees what cheap and mid both passed
         steps = [("cheap", partner_name, True)] + [("cheap", d, False) for d in decoys[:2]] + \
-                [("strong", partner_name, True), ("strong", decoys[2] if len(decoys) > 2 else decoys[0], False)]
+                [("mid", partner_name, True), ("mid", decoys[0], False),
+                 ("strong", partner_name, True), ("strong", decoys[2] if len(decoys) > 2 else decoys[0], False)]
         for rung, partner, want in steps:
             got = self.read(rung, c["passage"], receptor, partner)
             trail.append([rung, partner, got])
