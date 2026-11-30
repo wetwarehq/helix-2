@@ -136,8 +136,9 @@ class Frontier:
         self.L = ledger
         self.ppr_live = ppr_live
         # the fleet's other organisms, for papers that study one organism's proteins under another's search terms
+        # (human, then mouse, first: most such papers study them, and a symbol shared across kingdoms resolves there)
         self.orgs = sorted({json.loads(p.read_text())["frontier"]["organism"] for p in self.dir.parent.glob("*/campaign.json")}
-                           - {self.m["frontier"]["organism"]})
+                           - {self.m["frontier"]["organism"]}, key=lambda o: ({9606: 0, 10090: 1}.get(o, 2), o))
         for d in ("lanes", "rna", "receipts"):
             (self.dir / d).mkdir(parents=True, exist_ok=True)
 
