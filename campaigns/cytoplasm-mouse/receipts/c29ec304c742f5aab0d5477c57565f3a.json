@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39792435",
+  "root": "d0f32695ac09815a7de6bd06f7355ac9d66d09b2211633b206c8773c1b52f417",
+  "receipt": {
+    "success": true,
+    "transaction": "d0f32695ac09815a7de6bd06f7355ac9d66d09b2211633b206c8773c1b52f417",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0062d476c2fe82a0ec86ad1dafc90b09813eaf536c64462007a5dc1b425911bf",
+            "id": "pmid:39792435",
+            "root": "d0f32695ac09815a7de6bd06f7355ac9d66d09b2211633b206c8773c1b52f417",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:30:13.329Z"
+          },
+          "sig": "U2Lesq7jxb4iGZdMnLk5c6X5e-e248ErXI7Ms9HCcRHHMCBkyP0-k3Npkz_atEPtrn8iMrY8iUdci8Qz15ECCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Surprising features of nuclear receptor interaction networks revealed by live-cell single-molecule imaging."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39792435%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:54ffa8c32a8cdaad77dc2d64a27a19bb13ea76fc217ff0d95bbf1cc16d7617d3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39792435"
+    }
+  ]
+}

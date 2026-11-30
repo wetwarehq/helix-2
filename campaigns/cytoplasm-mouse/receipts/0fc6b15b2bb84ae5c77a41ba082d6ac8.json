@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41372219",
+  "root": "26c95bbfe5e0a35562f24a0b8e0f77344dc0fd4410975e7f9a07f5e69dba66b4",
+  "receipt": {
+    "success": true,
+    "transaction": "26c95bbfe5e0a35562f24a0b8e0f77344dc0fd4410975e7f9a07f5e69dba66b4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "691ca58424d0f3e1520d28b9397ace96273b76d980a6d5ad6c7dc55addf222b2",
+            "id": "pmid:41372219",
+            "root": "26c95bbfe5e0a35562f24a0b8e0f77344dc0fd4410975e7f9a07f5e69dba66b4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:30:15.548Z"
+          },
+          "sig": "O2M0yBg5zNGtPvWaKy5ZASR_igD5TcoNShSGT46zocOpcN-EmgLyjgL8as41VDdZhZnNr5bZ--MmASAnJUUnDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Identification of a lipid oxygen radical defense pathway and its epigenetic control."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41372219%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ffce2d306cbf22096ba12a924472f3ac6799c75208dc81ca339a31acacd58aae"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41372219"
+    }
+  ]
+}

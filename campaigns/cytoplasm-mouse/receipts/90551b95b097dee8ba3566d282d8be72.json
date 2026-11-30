@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q61751",
+  "root": "ad57137ea2a65f7c86382e419315cf7c515bdaa50feb18cddc4014939f9efa95",
+  "receipt": {
+    "success": true,
+    "transaction": "ad57137ea2a65f7c86382e419315cf7c515bdaa50feb18cddc4014939f9efa95",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3a79f8d70ac5c0de2df2542133e0a0d70bb3b27b2a5e5ac8d852174c064571bc",
+            "id": "uniprot:Q61751",
+            "root": "ad57137ea2a65f7c86382e419315cf7c515bdaa50feb18cddc4014939f9efa95",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:30:11.020Z"
+          },
+          "sig": "4p-43U0t6ApRxN6IxZ7xDO41XkyL-vQqA-YOWV6KyY3nKz8hqwFu0lq4Y9b-xFeEUOKnV738bUGooEPLPKlJBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Zinc finger protein 354A"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q61751.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:23ab5f2007649f4ea0842e86fcc402572ca5253a42e50ae99d0403cca6dc488e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q61751"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "572"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q61751.json",
+        "field": "/sequence/length",
+        "digest": "sha256:5e74cb2ad4e2c9e2d3f59a1e6c8a5d4999df48e5dd69871d2798e0a146b91ee9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q61751"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q62318"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41372219%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6ce754e1fb10688aa84df990116f5bfdf43085550af17634334e9fde0e9a2aae"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q61751",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "0TLS90aJ68SO6nWI4_37uOJQ2YcBHDz6X_DJmUTVOdkq8LaKxcT-SVvLCWVkKWU4oN4xDL10-w8_GtYVWlYcDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41372219"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41372219%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6ce754e1fb10688aa84df990116f5bfdf43085550af17634334e9fde0e9a2aae"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q61751",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "G74sMlVgHeasjiJqAoEsTHFphsG9a3FBpG1hr4EVO01oDNV-0kTuYlbGK9Iy3fW7ceBoAjassRMUfYKPeUyjCA"
+        }
+      ]
+    }
+  ]
+}
