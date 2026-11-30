@@ -1,18 +1,18 @@
 {
   "calls": {
-    "anthropic/claude-haiku-5.5": 9655,
+    "anthropic/claude-haiku-5.5": 9661,
     "anthropic/claude-sonnet-5.5": 1592,
-    "google/gemini-3.1-flash-lite": 1837
+    "google/gemini-3.1-flash-lite": 1839
   },
   "reads": {
-    "cheap": 5330,
-    "mid": 1837,
+    "cheap": 5335,
+    "mid": 1839,
     "strong": 1592
   },
-  "spent": 4.025054949999977,
+  "spent": 4.025671149999977,
   "tokens": {
-    "anthropic/claude-haiku-5.5": 9619848,
+    "anthropic/claude-haiku-5.5": 9623734,
     "anthropic/claude-sonnet-5.5": 1108316,
-    "google/gemini-3.1-flash-lite": 789981
+    "google/gemini-3.1-flash-lite": 790770
   }
 }

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32632011",
+  "root": "4af4fc411d68bba03aae7531a975428e19f5429d7d1a9af66ca371633bab0ff5",
+  "receipt": {
+    "success": true,
+    "transaction": "4af4fc411d68bba03aae7531a975428e19f5429d7d1a9af66ca371633bab0ff5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b65030e9d3ec4ab381dbb8988ea6cfb041e7a8b14b282ac05fb7089f33923503",
+            "id": "pmid:32632011",
+            "root": "4af4fc411d68bba03aae7531a975428e19f5429d7d1a9af66ca371633bab0ff5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:16:29.007Z"
+          },
+          "sig": "0HaOHSPUjM3lPAbMsWf_2HUcaRfjhFZkxEWvN3l5uuxEWL-nnN9IAwDXfTMpvDwSiNDBONvb-7e6nVJenomNBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis for autophagy inhibition by the human Rubicon-Rab7 complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32632011%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d0e43edfd5c63539f8be8dd935256829a7b11c1d393f32048c1268e99881760f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32632011"
+    }
+  ]
+}
