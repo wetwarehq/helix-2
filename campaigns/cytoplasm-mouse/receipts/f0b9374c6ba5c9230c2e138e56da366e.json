@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36572673",
+  "root": "5319e21efb469268191a919332615b475a9fcb830827d7ef1601cebff6500fba",
+  "receipt": {
+    "success": true,
+    "transaction": "5319e21efb469268191a919332615b475a9fcb830827d7ef1601cebff6500fba",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "99d6b98ce812ed0338f3190a8562555737475757a75006ff35ee9e7b4bb03388",
+            "id": "pmid:36572673",
+            "root": "5319e21efb469268191a919332615b475a9fcb830827d7ef1601cebff6500fba",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T20:48:11.524Z"
+          },
+          "sig": "RnqMfDXLlRmYVv7X6D1RzqGlI47U7EzhscJJImbfOBiEHVoQB0rCN-WbtzLOZijopxuOVAqiCjy6a93YU9p2AA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Loss of tumor suppressor WWOX accelerates pancreatic cancer development through promotion of TGF\u03b2/BMP2 signaling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36572673%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e12dc4f7fe3e1b997345dc71adb4fd3b8bfb344a55353e9b476cbfc41ef6037a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36572673"
+    }
+  ]
+}
