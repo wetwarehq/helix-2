@@ -392,3 +392,63 @@
 {"kind": "verdict", "object": "chebi:133511", "ok": false, "paper": "PPR1228403", "sentence": "These spatial dispositions are consistent with AlphaFold3 models of 3-hydroxyoctanoate bound to human HCAR2 ( Fig. S8a and b ) and of (D)-\u03b2-hydroxybutyrate bound to HCAR3 ( Fig. S8c and d ), strongly suggesting that non-ape primate HCAR2/3 receptors may be functionally similar to ape HCAR2.", "subject": "uniprot:Q8TDS4", "t": "2026-11-30T22:48:49Z", "trail": [["cheap", "3-hydroxyoctanoate", false]]}
 {"kind": "verdict", "object": "uniprot:Q9Y4X3", "ok": false, "paper": "PPR1029171", "sentence": "These data indicate that Phe1 and Leu2, and to a lesser extent Leu3, are required for activation of CCR10 and that [3-88]-CCL27 retains the ability to bind CCR10 and can antagonize the response to WT CCL27.", "subject": "uniprot:P46092", "t": "2026-11-30T22:48:54Z", "trail": [["cheap", "CCL27", true], ["cheap", "LEP", false], ["cheap", "HBB", false], ["mid", "CCL27", true], ["mid", "LEP", false], ["strong", "CCL27", false]]}
 {"candidates": 19, "kind": "turn", "papers": 30, "released": 2, "sealed": 2, "spent": 3.3304, "t": "2026-11-30T22:49:16Z"}
+{"chars": 2737, "kind": "distil", "n": 0, "paper": "PPR1045595", "t": "2026-11-30T23:10:16Z"}
+{"chars": 6479, "kind": "distil", "n": 4, "paper": "PPR919666", "t": "2026-11-30T23:10:19Z"}
+{"code": "unresolved", "gene": "BCL2L1", "kind": "refuse", "paper": "PPR919666", "partner": "WEHI-539", "t": "2026-11-30T23:10:21Z"}
+{"code": "unresolved", "gene": "BCL2L1", "kind": "refuse", "paper": "PPR919666", "partner": "A-1155463", "t": "2026-11-30T23:10:23Z"}
+{"kind": "skip", "paper": "PPR1268847", "t": "2026-11-30T23:10:23Z", "why": "no cue window"}
+{"chars": 844, "kind": "distil", "n": 1, "paper": "PPR853190", "t": "2026-11-30T23:10:24Z"}
+{"chars": 895, "kind": "distil", "n": 2, "paper": "PPR1020334", "t": "2026-11-30T23:10:27Z"}
+{"code": "unresolved", "gene": "sle1", "kind": "refuse", "paper": "PPR1020334", "partner": "cxaR", "t": "2026-11-30T23:10:28Z"}
+{"code": "unresolved", "gene": "sle1", "kind": "refuse", "paper": "PPR1020334", "partner": "clpX", "t": "2026-11-30T23:10:28Z"}
+{"kind": "skip", "paper": "PPR1080885", "t": "2026-11-30T23:10:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1224945", "t": "2026-11-30T23:10:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1072332", "t": "2026-11-30T23:10:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1035345", "t": "2026-11-30T23:10:28Z", "why": "no cue window"}
+{"chars": 1119, "kind": "distil", "n": 2, "paper": "PPR562254", "t": "2026-11-30T23:10:30Z"}
+{"code": "unresolved", "gene": "MAP1LC3B", "kind": "refuse", "paper": "PPR562254", "partner": "LIR", "t": "2026-11-30T23:10:32Z"}
+{"chars": 3207, "kind": "distil", "n": 3, "paper": "PPR1032230", "t": "2026-11-30T23:10:34Z"}
+{"code": "unresolved", "gene": "clpC", "kind": "refuse", "paper": "PPR1032230", "partner": "clpP", "t": "2026-11-30T23:10:34Z"}
+{"code": "unresolved", "gene": "clpC", "kind": "refuse", "paper": "PPR1032230", "partner": "clpP", "t": "2026-11-30T23:10:34Z"}
+{"code": "unresolved", "gene": "clpP", "kind": "refuse", "paper": "PPR1032230", "partner": "ADEP1", "t": "2026-11-30T23:10:36Z"}
+{"kind": "skip", "paper": "PPR1265154", "t": "2026-11-30T23:10:36Z", "why": "no cue window"}
+{"chars": 2605, "kind": "distil", "n": 1, "paper": "PPR914786", "t": "2026-11-30T23:10:38Z"}
+{"chars": 390, "kind": "distil", "n": 1, "paper": "PPR950497", "t": "2026-11-30T23:10:40Z"}
+{"chars": 1129, "kind": "distil", "n": 1, "paper": "PPR1063947", "t": "2026-11-30T23:10:42Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR1063947", "t": "2026-11-30T23:10:42Z"}
+{"chars": 1249, "kind": "distil", "n": 2, "paper": "PPR841082", "t": "2026-11-30T23:10:43Z"}
+{"chars": 954, "kind": "distil", "n": 0, "paper": "PPR891729", "t": "2026-11-30T23:10:45Z"}
+{"chars": 791, "kind": "distil", "n": 2, "paper": "PPR1048053", "t": "2026-11-30T23:10:47Z"}
+{"code": "unresolved", "gene": "NRDC", "kind": "refuse", "paper": "PPR1048053", "partner": "SNGH6", "t": "2026-11-30T23:10:48Z"}
+{"chars": 833, "kind": "distil", "n": 0, "paper": "PPR975909", "t": "2026-11-30T23:10:50Z"}
+{"chars": 2377, "kind": "distil", "n": 2, "paper": "PPR1229005", "t": "2026-11-30T23:10:52Z"}
+{"code": "unresolved", "gene": "APE1", "kind": "refuse", "paper": "PPR1229005", "partner": "AP-site analog", "t": "2026-11-30T23:10:53Z"}
+{"code": "unresolved", "gene": "APE1", "kind": "refuse", "paper": "PPR1229005", "partner": "AP-site analog", "t": "2026-11-30T23:10:53Z"}
+{"kind": "skip", "paper": "PPR1082520", "t": "2026-11-30T23:10:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1001753", "t": "2026-11-30T23:10:53Z", "why": "no cue window"}
+{"chars": 869, "kind": "distil", "n": 1, "paper": "PPR876483", "t": "2026-11-30T23:10:54Z"}
+{"chars": 4888, "kind": "distil", "n": 4, "paper": "PPR963822", "t": "2026-11-30T23:10:58Z"}
+{"code": "unresolved", "gene": "CDK2", "kind": "refuse", "paper": "PPR963822", "partner": "E31", "t": "2026-11-30T23:11:01Z"}
+{"code": "unresolved", "gene": "CDK2", "kind": "refuse", "paper": "PPR963822", "partner": "NL-2", "t": "2026-11-30T23:11:07Z"}
+{"code": "unresolved", "gene": "CDK1", "kind": "refuse", "paper": "PPR963822", "partner": "E31", "t": "2026-11-30T23:11:08Z"}
+{"code": "unresolved", "gene": "TP53", "kind": "refuse", "paper": "PPR963822", "partner": "E27", "t": "2026-11-30T23:11:13Z"}
+{"kind": "skip", "paper": "PPR1212009", "t": "2026-11-30T23:11:13Z", "why": "no cue window"}
+{"chars": 361, "kind": "distil", "n": 0, "paper": "PPR936706", "t": "2026-11-30T23:11:14Z"}
+{"chars": 1094, "kind": "distil", "n": 2, "paper": "PPR1079345", "t": "2026-11-30T23:11:17Z"}
+{"code": "unresolved", "gene": "TYMS", "kind": "refuse", "paper": "PPR1079345", "partner": "TYMS", "t": "2026-11-30T23:11:17Z"}
+{"chars": 2270, "kind": "distil", "n": 0, "paper": "PPR998057", "t": "2026-11-30T23:11:18Z"}
+{"chars": 1971, "kind": "distil", "n": 1, "paper": "PPR806910", "t": "2026-11-30T23:11:20Z"}
+{"code": "unresolved", "gene": "AGO2", "kind": "refuse", "paper": "PPR806910", "partner": "AGO2", "t": "2026-11-30T23:11:20Z"}
+{"kind": "skip", "paper": "PPR1092322", "t": "2026-11-30T23:11:20Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q13794", "ok": false, "paper": "PPR919666", "sentence": "Additionally, charged residues E129 and R139 in BCL-xL, along with R135, R142, D146 in PUMABH3 domain, also contribute to the interaction through canonical electrostatic bonds (Fig. 4a ) 27 , 37 .", "subject": "uniprot:Q07817", "t": "2026-11-30T23:11:23Z", "trail": [["cheap", "PUMA (PMAIP1)", true], ["cheap", "GCG", false], ["cheap", "INS", false], ["mid", "PUMA (PMAIP1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q07812", "ok": false, "paper": "PPR919666", "sentence": "Moreover, fold change analysis of the 62 shared interactants revealed that F PUMA co-expression enhanced interaction between G BCL-xL and 23 proteins (Fig. 5e ), including the executioners BAX and BAK (investigated further below).", "subject": "uniprot:Q07817", "t": "2026-11-30T23:11:24Z", "trail": [["cheap", "BAX", false]]}
+{"kind": "verdict", "object": "chebi:17158", "ok": false, "paper": "PPR853190", "sentence": "In silico modeling confirmed A\u03b240 and A\u03b242 stability, showing that methylglyoxal (MGO), a toxic metabolite, interacts with both fibrils, with stronger binding to A\u03b242 (\u22122.6) than A\u03b240 (\u22122.2) ( SI Appendix , Fig. S1 A and B ).", "subject": "uniprot:P05067", "t": "2026-11-30T23:11:29Z", "trail": [["cheap", "methylglyoxal (MGO) (methylglyoxal)", true], ["cheap", "ATP", false], ["cheap", "heparin", false], ["mid", "methylglyoxal (MGO) (methylglyoxal)", true], ["mid", "ATP", false], ["strong", "methylglyoxal (MGO) (methylglyoxal)", false]]}
+{"kind": "verdict", "object": "uniprot:P60896", "ok": false, "paper": "PPR562254", "sentence": "We were able to explain the effect of 84 BRCA2 variants, which were classified as non\u2010functional by the assay, and for which MAVISp predicted effects on protein stability or binding to the binding partner SEM1.", "subject": "uniprot:P51587", "t": "2026-11-30T23:11:33Z", "trail": [["cheap", "SEM1", true], ["cheap", "TTR", false], ["cheap", "CRP", false], ["mid", "SEM1", true], ["mid", "TTR", false], ["strong", "SEM1", false]]}
+{"kind": "verdict", "object": "uniprot:Q13794", "ok": false, "paper": "PPR914786", "sentence": "To determine if MARCHF5 directly interacts with NOXA, we performed co-immunoprecipitations (co-IP).", "subject": "uniprot:Q9NX47", "t": "2026-11-30T23:11:36Z", "trail": [["cheap", "NOXA", true], ["cheap", "GAPDH", false], ["cheap", "LEP", false], ["mid", "NOXA", false]]}
+{"kind": "verdict", "object": "uniprot:P00533", "ok": false, "paper": "PPR950497", "sentence": "fepixnebart, an antibody that inhibits TGFA interaction with its receptor, thereby hindering downstream signaling pathways.", "subject": "uniprot:P01135", "t": "2026-11-30T23:11:37Z", "trail": [["cheap", "its receptor (EGFR)", false]]}
+{"kind": "verdict", "object": "uniprot:Q8IVP5", "ok": false, "paper": "PPR841082", "sentence": "These LIRs have different LC3-binding affinities, with the LIR from FUNDC1 possessing a higher affinity than that from ATG13.", "subject": "uniprot:Q9GZQ8", "t": "2026-11-30T23:11:42Z", "trail": [["cheap", "the LIR from FUNDC1 (FUNDC1)", true], ["cheap", "TTR", false], ["cheap", "ALB", false], ["mid", "the LIR from FUNDC1 (FUNDC1)", true], ["mid", "TTR", false], ["strong", "the LIR from FUNDC1 (FUNDC1)", false]]}
+{"kind": "verdict", "object": "uniprot:O75143", "ok": false, "paper": "PPR841082", "sentence": "These LIRs have different LC3-binding affinities, with the LIR from FUNDC1 possessing a higher affinity than that from ATG13.", "subject": "uniprot:Q9GZQ8", "t": "2026-11-30T23:11:43Z", "trail": [["cheap", "the ATG13 loop (ATG13)", false]]}
+{"kind": "verdict", "object": "uniprot:Q07889", "ok": false, "paper": "PPR1048053", "sentence": "We identify GRB2 (Fig. 4C ) as a low affinity (5.6 \u00b5M) interactor of this peptide, consistent with a previous affinity measurement of 4 \u00b5M 50 .", "subject": "uniprot:P62993", "t": "2026-11-30T23:11:48Z", "trail": [["cheap", "a 14 amino acid minimal binding motif from the protein SOS1 (SOS1)", true], ["cheap", "ACTB", false], ["cheap", "CALM1", false], ["mid", "a 14 amino acid minimal binding motif from the protein SOS1 (SOS1)", true], ["mid", "ACTB", false], ["strong", "a 14 amino acid minimal binding motif from the protein SOS1 (SOS1)", false]]}
+{"kind": "verdict", "object": "uniprot:P99999", "ok": false, "paper": "PPR876483", "sentence": "In vitro, cyt c is known to bind to the Apaf1-WD40 repeats, leading to apoptosome formation 10 , 14 , 17 \u2013 19 , 23 , 40 .", "subject": "uniprot:O14727", "t": "2026-11-30T23:11:53Z", "trail": [["cheap", "cyt c (CYCS)", true], ["cheap", "HBB", false], ["cheap", "CALM1", false], ["mid", "cyt c (CYCS)", true], ["mid", "HBB", false], ["strong", "cyt c (CYCS)", false]]}
+{"kind": "verdict", "object": "uniprot:P04637", "ok": true, "paper": "PPR1079345", "sentence": "These findings suggest a weaker interaction between the TS protein and TP53 mRNA following 5FdUR treatment and a stronger interaction after RTX treatment.", "subject": "uniprot:P04818", "t": "2026-11-30T23:11:58Z", "trail": [["cheap", "TP53 mRNA (TP53)", true], ["cheap", "TTR", false], ["cheap", "APOA1", false], ["mid", "TP53 mRNA (TP53)", true], ["mid", "TTR", false], ["strong", "TP53 mRNA (TP53)", true], ["strong", "ACTB", false]]}
+{"candidates": 11, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.8709, "t": "2026-11-30T23:12:03Z"}

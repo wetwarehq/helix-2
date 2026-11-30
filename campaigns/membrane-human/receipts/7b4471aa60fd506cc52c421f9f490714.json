@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42384741",
+  "root": "a5b2e250ad9a99f135f6571bd61a8818b94c6b525b847b79adebd6a8005fd610",
+  "receipt": {
+    "success": true,
+    "transaction": "a5b2e250ad9a99f135f6571bd61a8818b94c6b525b847b79adebd6a8005fd610",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9715339a4786934f371b3e58c4eca4d796e8eab46bfe13b0c7da1c3137126ee6",
+            "id": "pmid:42384741",
+            "root": "a5b2e250ad9a99f135f6571bd61a8818b94c6b525b847b79adebd6a8005fd610",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:12:02.980Z"
+          },
+          "sig": "RzGFtfgxlm18ADuLLxKAykNPikPsRanUmqqUYWegYYfi27qQaoZCruHZ4LrbdMTdaaIkb-9ESGPRh0CvJflkBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Thymidylate synthase inhibitory drugs induce p53-dependent pathways differently."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42384741%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ab51e00a0fe3fb33cf4891aca40bfa6ae94474bf1453a02e694e72320ca27371"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42384741"
+    }
+  ]
+}

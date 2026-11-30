@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P04818",
+  "root": "d242c906e42b68f4be862dee4bd77f2cbb1b4b4603b16184b1f4d97d0b015110",
+  "receipt": {
+    "success": true,
+    "transaction": "d242c906e42b68f4be862dee4bd77f2cbb1b4b4603b16184b1f4d97d0b015110",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3492d24f92d97518135c4262247438aa10edf02d7dfb70709993b8a39bbaddb1",
+            "id": "uniprot:P04818",
+            "root": "d242c906e42b68f4be862dee4bd77f2cbb1b4b4603b16184b1f4d97d0b015110",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:12:01.053Z"
+          },
+          "sig": "2O8eZeM2QvMd9MjE4NNjsV6SsZH7cXZo0_3olzYP7UppZykET4i-bCN_7II6xXmYAeCoRN6O63qsXfyFWObyBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Thymidylate synthase"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P04818.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:845c8e4c11ed663ee306d29bf0ef23c5f45658536bac70912fad918cbfecf062"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04818"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "313"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P04818.json",
+        "field": "/sequence/length",
+        "digest": "sha256:8efbbe9bc19ad2e043c6cdb187c0a0fedde70b6458443ce0b5648ec04ccf4cdf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04818"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P04637"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42384741%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e9966e0f7aedd9f554f3623ee9b1585a6092c891844c23630c092d52724dc457"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04818",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "36cQQLqRuWjJ0CZZ42QBZhR8NfPJykRKa8_kP7gbP8CKwjgd5oN1NRMW52tMzH4sVYMEXQEedVqBCyBCGJMNCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42384741"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42384741%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e9966e0f7aedd9f554f3623ee9b1585a6092c891844c23630c092d52724dc457"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04818",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "E-7dyi8OEYVXmpFLMwO1paT9hdWmZUGTxM-kerDeNgO4axxy5uQaRm6hyr5SBWmcFYi5iKwN58NUQDLwKM1nBA"
+        }
+      ]
+    }
+  ]
+}
