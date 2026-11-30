@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P76506",
+  "root": "3a7aeb990b38316b5d46332e73ba1b97d6cc5f3be3d61866841955d364d769c2",
+  "receipt": {
+    "success": true,
+    "transaction": "3a7aeb990b38316b5d46332e73ba1b97d6cc5f3be3d61866841955d364d769c2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "681756e99f2e3ddabb50a30918badeaf4f41f409de5c9bea8bf94e1e8a7cf625",
+            "id": "uniprot:P76506",
+            "root": "3a7aeb990b38316b5d46332e73ba1b97d6cc5f3be3d61866841955d364d769c2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:52:22.354Z"
+          },
+          "sig": "fBirNcyI7bCJ-5EeDVPVcsce-hpblnCNJVjPhnM6rYmwF6bnR6aA8iteY7vwBU9LsmGsrpOA-54dAWwOweufAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Intermembrane phospholipid transport system lipoprotein MlaA"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P76506.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:20d2875f5009d768530c7236a77382b265aedff3f20596ce4beed66bf3a567e4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P76506"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "251"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P76506.json",
+        "field": "/sequence/length",
+        "digest": "sha256:c75d3f1f5bcd6914d0331ce5ec17c0db8f2070a2d4285f8e3ff11c6ca19168ff"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P76506"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P06996"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38092770%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ff4a986c2f23bf1c7959c2d6ac01343f063563f401df8c403f7d21812bb8f030"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P76506",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "y7Y3NXKxNdLZCs4MvP4Jtwh8M3fqtofxbpaR-ABK0PnGb7cFxPP6fXRuBUe4z_qrzhsG2dRwyWXFJezIQYurDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38092770"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38092770%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ff4a986c2f23bf1c7959c2d6ac01343f063563f401df8c403f7d21812bb8f030"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P76506",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "pZdxy1_OhxogOxzNyIB4_StwubLlshosD7NeMVhMDkcNWJOzI547m5r1fAxUHG2ZOC6BUhTQATueyXIqqzupCg"
+        }
+      ]
+    }
+  ]
+}

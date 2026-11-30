@@ -240,3 +240,58 @@
 {"kind": "verdict", "object": "uniprot:Q941L0", "ok": false, "paper": "PPR806443", "sentence": "Upon deletion of the CSR, the Gm CesA1 and Gm CesA3 isoforms no longer co-purify in vitro, suggesting that the region is indeed required for inter-isoform interaction ( Figure 5E ).", "subject": "uniprot:O48946", "t": "2026-11-30T21:38:46Z", "trail": [["cheap", "Gm CesA3 (CesA3)", true], ["cheap", "GAPDH", false], ["cheap", "HBB", false], ["strong", "Gm CesA3 (CesA3)", false]]}
 {"kind": "verdict", "object": "uniprot:O48946", "ok": false, "paper": "PPR806443", "sentence": "Further, an N-terminally and CSR truncated Gm CesA3 construct shows only minor, most likely non-specific, interaction with full-length Gm CesA1, suggesting that Gm CesA isoforms interact primarily via their CSR domains ( Figure 5F ).", "subject": "uniprot:Q941L0", "t": "2026-11-30T21:38:47Z", "trail": [["cheap", "full-length Gm CesA1 (CesA1)", false]]}
 {"candidates": 7, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 1.1128, "t": "2026-11-30T21:39:16Z"}
+{"chars": 2782, "kind": "distil", "n": 1, "paper": "PPR913813", "t": "2026-11-30T21:49:57Z"}
+{"chars": 2929, "kind": "distil", "n": 1, "paper": "PPR997333", "t": "2026-11-30T21:50:00Z"}
+{"code": "unresolved", "gene": "pmeR", "kind": "refuse", "paper": "PPR997333", "partner": "IAA-Lys", "t": "2026-11-30T21:50:06Z"}
+{"chars": 2408, "kind": "distil", "n": 1, "paper": "PPR973413", "t": "2026-11-30T21:50:07Z"}
+{"code": "unresolved", "gene": "SOBIR1", "kind": "refuse", "paper": "PPR973413", "partner": "AtMC1", "t": "2026-11-30T21:50:09Z"}
+{"kind": "skip", "paper": "PPR928060", "t": "2026-11-30T21:50:09Z", "why": "no cue window"}
+{"chars": 549, "kind": "distil", "n": 2, "paper": "PPR1040569", "t": "2026-11-30T21:50:11Z"}
+{"code": "unresolved", "gene": "OPT1", "kind": "refuse", "paper": "PPR1040569", "partner": "folinic acid", "t": "2026-11-30T21:50:21Z"}
+{"kind": "skip", "paper": "PPR1216353", "t": "2026-11-30T21:50:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1094967", "t": "2026-11-30T21:50:22Z", "why": "no cue window"}
+{"chars": 964, "kind": "distil", "n": 2, "paper": "PPR841901", "t": "2026-11-30T21:50:24Z"}
+{"code": "unresolved", "gene": "ABCG36", "kind": "refuse", "paper": "PPR841901", "partner": "IBA", "t": "2026-11-30T21:50:25Z"}
+{"code": "unresolved", "gene": "ABCG36", "kind": "refuse", "paper": "PPR841901", "partner": "CLX", "t": "2026-11-30T21:50:26Z"}
+{"chars": 1563, "kind": "distil", "n": 1, "paper": "PPR950653", "t": "2026-11-30T21:50:27Z"}
+{"code": "unresolved", "gene": "RAD51", "kind": "refuse", "paper": "PPR950653", "partner": "DNA", "t": "2026-11-30T21:50:32Z"}
+{"kind": "skip", "paper": "PPR995347", "t": "2026-11-30T21:50:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1052257", "t": "2026-11-30T21:50:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1004271", "t": "2026-11-30T21:50:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR692500", "t": "2026-11-30T21:50:32Z", "why": "no cue window"}
+{"chars": 3000, "kind": "distil", "n": 2, "paper": "PPR777183", "t": "2026-11-30T21:50:35Z"}
+{"code": "unresolved", "gene": "CDC48A", "kind": "refuse", "paper": "PPR777183", "partner": "P-NAD4", "t": "2026-11-30T21:50:38Z"}
+{"code": "unresolved", "gene": "GFP", "kind": "refuse", "paper": "PPR777183", "partner": "GFP", "t": "2026-11-30T21:50:51Z"}
+{"kind": "skip", "paper": "PPR703585", "t": "2026-11-30T21:50:51Z", "why": "no cue window"}
+{"chars": 563, "kind": "distil", "n": 1, "paper": "PPR923763", "t": "2026-11-30T21:50:53Z"}
+{"code": "unresolved", "gene": "SPR2", "kind": "refuse", "paper": "PPR923763", "partner": "TUBULIN", "t": "2026-11-30T21:50:54Z"}
+{"chars": 4254, "kind": "distil", "n": 3, "paper": "PPR909098", "t": "2026-11-30T21:50:57Z"}
+{"code": "unresolved", "gene": "LC3B", "kind": "refuse", "paper": "PPR909098", "partner": "NUP214", "t": "2026-11-30T21:51:01Z"}
+{"code": "unresolved", "gene": "LC3B", "kind": "refuse", "paper": "PPR909098", "partner": "SUMO2", "t": "2026-11-30T21:51:02Z"}
+{"chars": 464, "kind": "distil", "n": 1, "paper": "PPR1121080", "t": "2026-11-30T21:51:04Z"}
+{"code": "unresolved", "gene": "KAI2d3", "kind": "refuse", "paper": "PPR1121080", "partner": "2,4-D-SL", "t": "2026-11-30T21:51:06Z"}
+{"chars": 1702, "kind": "distil", "n": 1, "paper": "PPR488001", "t": "2026-11-30T21:51:08Z"}
+{"code": "unresolved", "gene": "CRY2", "kind": "refuse", "paper": "PPR488001", "partner": "CIBN", "t": "2026-11-30T21:51:23Z"}
+{"chars": 1240, "kind": "distil", "n": 3, "paper": "PPR788413", "t": "2026-11-30T21:51:25Z"}
+{"code": "unresolved", "gene": "GRP7", "kind": "refuse", "paper": "PPR788413", "partner": "eL18y", "t": "2026-11-30T21:51:29Z"}
+{"chars": 2136, "kind": "distil", "n": 2, "paper": "PPR789639", "t": "2026-11-30T21:51:32Z"}
+{"kind": "skip", "paper": "PPR566774", "t": "2026-11-30T21:51:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1025297", "t": "2026-11-30T21:51:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1095002", "t": "2026-11-30T21:51:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR104398", "t": "2026-11-30T21:51:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR944796", "t": "2026-11-30T21:51:34Z", "why": "no cue window"}
+{"chars": 930, "kind": "distil", "n": 0, "paper": "PPR915942", "t": "2026-11-30T21:51:35Z"}
+{"chars": 1896, "kind": "distil", "n": 2, "paper": "PPR503743", "t": "2026-11-30T21:51:36Z"}
+{"chars": 365, "kind": "distil", "n": 0, "paper": "PPR1062998", "t": "2026-11-30T21:51:40Z"}
+{"chars": 2750, "kind": "distil", "n": 3, "paper": "PPR675926", "t": "2026-11-30T21:51:42Z"}
+{"code": "unresolved", "gene": "SPY", "kind": "refuse", "paper": "PPR675926", "partner": "SOFTI", "t": "2026-11-30T21:51:45Z"}
+{"code": "unresolved", "gene": "SPY", "kind": "refuse", "paper": "PPR675926", "partner": "SOFTI-D1", "t": "2026-11-30T21:51:48Z"}
+{"code": "unresolved", "gene": "SPY", "kind": "refuse", "paper": "PPR675926", "partner": "SOFTI-D20", "t": "2026-11-30T21:51:50Z"}
+{"kind": "verdict", "object": "uniprot:O04291", "ok": false, "paper": "PPR913813", "sentence": "Thus, CNA and PHB appear to bind a specific but largely overlapping set of sites, whose selection is guided by both shape and sequence of DNA.", "subject": "uniprot:Q9ZU11", "t": "2026-11-30T21:51:51Z", "trail": [["cheap", "PHB", false]]}
+{"kind": "verdict", "object": "chebi:16856", "ok": false, "paper": "PPR1040569", "sentence": "The docking calculations revealed that folinic acid and GSH bind to yeast OPT1 with the best docking scores of \u22126.72 and \u22124.26, respectively, indicating that they both do bind the transporter and that it had better binding affinities toward folinic acid over GSH.", "subject": "uniprot:Q9FG72", "t": "2026-11-30T21:51:56Z", "trail": [["cheap", "GSH (glutathione)", true], ["cheap", "glucose", false], ["cheap", "biotin", false], ["mid", "GSH (glutathione)", true], ["mid", "glucose", false], ["strong", "GSH (glutathione)", false]]}
+{"kind": "verdict", "object": "uniprot:P40477", "ok": false, "paper": "PPR909098", "sentence": "Using the Atg8-Nup159 AIM1 system as an example, we analyzed the structural effect of the phosphomimetic mutations.", "subject": "uniprot:P38182", "t": "2026-11-30T21:52:00Z", "trail": [["cheap", "Nup159 AIM1 (NUP159)", true], ["cheap", "CRP", false], ["cheap", "HBB", false], ["mid", "Nup159 AIM1 (NUP159)", false]]}
+{"kind": "verdict", "object": "uniprot:Q03251", "ok": false, "paper": "PPR788413", "sentence": "Importantly, this interaction was unaffected by ABA treatment when normalizing the GRP7 or GRP8 protein levels from IP sample to input samples (Fig. 4c ).", "subject": "uniprot:Q03250", "t": "2026-11-30T21:52:00Z", "trail": [["cheap", "GRP8", false]]}
+{"kind": "verdict", "object": "uniprot:B3H7I1", "ok": false, "paper": "PPR789639", "sentence": "Strikingly, the predicted interactions between SCOOP12 and MIK2 all fall within the strongly conserved putative functional sites for ligand recognition on the predicted surface of the LRRs, as delineated in our RCM analysis ( Fig. 3 B ).", "subject": "uniprot:Q8VZG8", "t": "2026-11-30T21:52:05Z", "trail": [["cheap", "SCOOP12", true], ["cheap", "HBB", false], ["cheap", "GAPDH", false], ["mid", "SCOOP12", true], ["mid", "HBB", false], ["strong", "SCOOP12", false]]}
+{"kind": "verdict", "object": "uniprot:P0ADV7", "ok": false, "paper": "PPR503743", "sentence": "We exploited the strong in vivo disulfide crosslinking to trap transient interactions between MlaA Q205C and MlaC V171C and effectively isolated such OmpC-MlaA-MlaC complexes from overexpressing cells, followed by purification on size-exclusion chromatography (SEC) (Supplementary Figure 8A ).", "subject": "uniprot:P76506", "t": "2026-11-30T21:52:09Z", "trail": [["cheap", "MlaC", true], ["cheap", "TTR", false], ["cheap", "HBB", false], ["mid", "MlaC", false]]}
+{"kind": "verdict", "object": "uniprot:P06996", "ok": true, "paper": "PPR503743", "sentence": "While MlaA binds the OmpC trimer at the porin subunit interface in a similar arrangement to that of porin-MlaA complexes 31 , 32 , we did observe a slight downward tilt (~7 degrees) of MlaA pivoted at this contact site ( PDB: 5NUP ) (Fig. 6c ).", "subject": "uniprot:P76506", "t": "2026-11-30T21:52:14Z", "trail": [["cheap", "OmpC", true], ["cheap", "ACTB", false], ["cheap", "CRP", false], ["mid", "OmpC", true], ["mid", "ACTB", false], ["strong", "OmpC", true], ["strong", "CALM1", false]]}
+{"candidates": 7, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 1.6411, "t": "2026-11-30T21:52:28Z"}

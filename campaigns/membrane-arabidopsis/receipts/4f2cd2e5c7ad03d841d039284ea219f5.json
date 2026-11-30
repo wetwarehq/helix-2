@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38092770",
+  "root": "1ed2f3d6656c0ae44c47aed0ec39ec3e2140128180274c6d3a1885f3dff8f2c2",
+  "receipt": {
+    "success": true,
+    "transaction": "1ed2f3d6656c0ae44c47aed0ec39ec3e2140128180274c6d3a1885f3dff8f2c2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4a5c09b5f550f8a782ea40786d683ffeb2249c6854368b907ef4807b3a3644a1",
+            "id": "pmid:38092770",
+            "root": "1ed2f3d6656c0ae44c47aed0ec39ec3e2140128180274c6d3a1885f3dff8f2c2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:52:28.610Z"
+          },
+          "sig": "8DNX1ra2QyClo8OG6E5_EnZlojZ8tEKsERounE6SUOJrupLo0rfo0lxyL2Gdh-3e8wXLYjZnwDl2D0_gVyCADw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular mechanism of phospholipid transport at the bacterial outer membrane interface."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38092770%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:078e8303d3e7f05d0f87f73aafcc88f934a3fd378a81d26bdfae32148614c11f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38092770"
+    }
+  ]
+}
