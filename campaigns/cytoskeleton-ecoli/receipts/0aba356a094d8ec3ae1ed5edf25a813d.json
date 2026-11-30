@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37866628",
+  "root": "349646a3191230011e5c5b085746ca7959aed13b939c170b280e7f0d4b23727e",
+  "receipt": {
+    "success": true,
+    "transaction": "349646a3191230011e5c5b085746ca7959aed13b939c170b280e7f0d4b23727e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0d26344dd37abcaae3ed1e5b247688bd139becd08ef54c153b0dffc04f0b9b61",
+            "id": "pmid:37866628",
+            "root": "349646a3191230011e5c5b085746ca7959aed13b939c170b280e7f0d4b23727e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:27:15.748Z"
+          },
+          "sig": "6LmZPcys6Mk8pQa-4p7rjIQG1nm_UOngY5Mq-fYw8SvLrhkPwarHTg6EdMahi8WZJ6jBQvtLnEtTMeERZVStCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Discovery of FERM domain protein-protein interaction inhibitors for MSN and CD44 as a potential therapeutic approach for Alzheimer's disease."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37866628%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:740dcc4566a865e486e0118888dc307ec73a1eef70ee1da1e98fe747337f8408"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37866628"
+    }
+  ]
+}

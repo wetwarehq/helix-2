@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q16659",
+  "root": "ddd6f36b358b33627718056c23ce07252ddebafe00be5cb0cf47f2483d9c143f",
+  "receipt": {
+    "success": true,
+    "transaction": "ddd6f36b358b33627718056c23ce07252ddebafe00be5cb0cf47f2483d9c143f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "60360a7140e96b5963b1075f8931acb5b2ca5b4be231a57c2f3699dbbe63df94",
+            "id": "uniprot:Q16659",
+            "root": "ddd6f36b358b33627718056c23ce07252ddebafe00be5cb0cf47f2483d9c143f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:27:08.167Z"
+          },
+          "sig": "qgMr_zX_wkjynzhQviZusZiONSPEgDrFLtgJ-5RgQ0nQJ2qPyoJ-_GTsOvx_6rrcRIMpddhEeATNOWbKq61rDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mitogen-activated protein kinase 6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q16659.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7f0badbefeb5bdc6dc3f08c2cb2263c418b4f2b9473b7aa2298012aafe14db70"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q16659"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "721"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q16659.json",
+        "field": "/sequence/length",
+        "digest": "sha256:74de057f768beb42de17ffc4b8a56100f0bed85947ecacaef111e3d3ec997950"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q16659"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P63000"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37057894%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:60cd423cae6982c9b2a6f55ab9fcac0eab5a33be85d392d8ff2454f8807f599b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q16659",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "d_7GA81aGFaDW990hI2VdDCyaaeulGdG4Iz2PTwV8RLvlbtnrzsnnppZ6Ruzpk98_vdXXRoWUirZWpcvNbfEAA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P60953"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37057894%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:60cd423cae6982c9b2a6f55ab9fcac0eab5a33be85d392d8ff2454f8807f599b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q16659",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "0CL9vnLdXO8FvDePWhw-yd9vuE2jgb0OYkt9SB_QJB0I-K3KIMDEE7O54RkQ77oIIqrB3BBnAdGo7LrItmrOAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37057894"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37057894%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:60cd423cae6982c9b2a6f55ab9fcac0eab5a33be85d392d8ff2454f8807f599b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q16659",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "L7Rsfd4ykfoswS2gqjjPukirYRcCBJMNrVqaySkQU3_QmHdQAwHUGDCvDMHQJoLqCshxK0fcxd70quJBGjX6AQ"
+        }
+      ]
+    }
+  ]
+}

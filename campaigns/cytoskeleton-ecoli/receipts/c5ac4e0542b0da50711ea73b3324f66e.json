@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37057894",
+  "root": "9d049cf7b96ac85d02337d7a4e17c4182a6bbed094ca5898ce4fd0d6616c8aa6",
+  "receipt": {
+    "success": true,
+    "transaction": "9d049cf7b96ac85d02337d7a4e17c4182a6bbed094ca5898ce4fd0d6616c8aa6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "26f4720ad22687d097e67340b48ee23034b83d3df6eb38da62f2354aaabd6016",
+            "id": "pmid:37057894",
+            "root": "9d049cf7b96ac85d02337d7a4e17c4182a6bbed094ca5898ce4fd0d6616c8aa6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:27:13.973Z"
+          },
+          "sig": "nmVf3hkZJExzBNh8M87g0Idw2DnGJalf3EjyXgQQOGq2O4HXu4aVPtlCcpBl2jWOMsCjA-8pZDy8LKKhlHKhDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ERK3/MAPK6 dictates CDC42/RAC1 activity and ARP2/3-dependent actin polymerization."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37057894%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ace8ae8e144a01338dd89ceda62a9f107d1579d864834432c2c558a7d17292d2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37057894"
+    }
+  ]
+}

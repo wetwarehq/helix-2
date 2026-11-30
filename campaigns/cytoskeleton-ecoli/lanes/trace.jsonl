@@ -46,3 +46,65 @@
 {"kind": "verdict", "object": "uniprot:Q68DA7", "ok": false, "paper": "PPR616306", "sentence": "FH1-FH2 FMN1 interacting with WW1-WW2 FNBP4 at high affinity, and K D value was calculated as 1.84 nM, k a 0.31*10 6 M \u22121 s \u22121 , and k d 5.705*10 \u22124 s \u22121 .", "subject": "uniprot:Q8N3X1", "t": "2026-11-30T22:56:16Z", "trail": [["cheap", "FH1-FH2 FMN1 (FMN1)", true], ["cheap", "CALM1", false], ["cheap", "APOA1", false], ["mid", "FH1-FH2 FMN1 (FMN1)", false]]}
 {"kind": "verdict", "object": "uniprot:P08670", "ok": true, "paper": "PPR847794", "sentence": "TLR4 binds to both eVim and CitVim but not to BSA (Fig. 8 c).", "subject": "uniprot:O00206", "t": "2026-11-30T22:56:22Z", "trail": [["cheap", "CitVim (VIM)", true], ["cheap", "GCG", false], ["cheap", "CALM1", false], ["mid", "CitVim (VIM)", true], ["mid", "GCG", false], ["strong", "CitVim (VIM)", true], ["strong", "TTR", false]]}
 {"candidates": 3, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.5364, "t": "2026-11-30T22:56:47Z"}
+{"kind": "skip", "paper": "PPR876511", "t": "2026-11-30T23:25:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR968427", "t": "2026-11-30T23:25:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1029202", "t": "2026-11-30T23:25:08Z", "why": "no cue window"}
+{"chars": 4422, "kind": "distil", "n": 4, "paper": "PPR315701", "t": "2026-11-30T23:25:11Z"}
+{"code": "unresolved", "gene": "tir", "kind": "refuse", "paper": "PPR315701", "partner": "SHP-1", "t": "2026-11-30T23:25:13Z"}
+{"code": "unresolved", "gene": "tir", "kind": "refuse", "paper": "PPR315701", "partner": "SH2 domain", "t": "2026-11-30T23:25:13Z"}
+{"code": "unresolved", "gene": "tir", "kind": "refuse", "paper": "PPR315701", "partner": "DMPC", "t": "2026-11-30T23:25:13Z"}
+{"code": "unresolved", "gene": "tir", "kind": "refuse", "paper": "PPR315701", "partner": "DMPC", "t": "2026-11-30T23:25:13Z"}
+{"chars": 4270, "kind": "distil", "n": 4, "paper": "PPR558242", "t": "2026-11-30T23:25:16Z"}
+{"chars": 662, "kind": "distil", "n": 3, "paper": "PPR782760", "t": "2026-11-30T23:25:20Z"}
+{"chars": 836, "kind": "distil", "n": 2, "paper": "PPR739534", "t": "2026-11-30T23:25:23Z"}
+{"chars": 1344, "kind": "distil", "n": 1, "paper": "PPR882532", "t": "2026-11-30T23:25:25Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR882532", "partner": null, "t": "2026-11-30T23:25:25Z"}
+{"chars": 907, "kind": "distil", "n": 2, "paper": "PPR760211", "t": "2026-11-30T23:25:27Z"}
+{"code": "unresolved", "gene": "CCL5", "kind": "refuse", "paper": "PPR760211", "partner": "heparin", "t": "2026-11-30T23:25:27Z"}
+{"code": "unresolved", "gene": "CCL5", "kind": "refuse", "paper": "PPR760211", "partner": "heparin", "t": "2026-11-30T23:25:27Z"}
+{"chars": 712, "kind": "distil", "n": 1, "paper": "PPR560734", "t": "2026-11-30T23:25:28Z"}
+{"chars": 3653, "kind": "distil", "n": 4, "paper": "PPR664541", "t": "2026-11-30T23:25:31Z"}
+{"code": "unresolved", "gene": "MSN", "kind": "refuse", "paper": "PPR664541", "partner": "C3P-pd", "t": "2026-11-30T23:25:33Z"}
+{"code": "unresolved", "gene": "MSN", "kind": "refuse", "paper": "PPR664541", "partner": "C3S1-pd", "t": "2026-11-30T23:25:34Z"}
+{"kind": "skip", "paper": "PPR815532", "t": "2026-11-30T23:25:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR576800", "t": "2026-11-30T23:25:34Z", "why": "no cue window"}
+{"chars": 5366, "kind": "distil", "n": 2, "paper": "PPR778131", "t": "2026-11-30T23:25:36Z"}
+{"code": "unresolved", "gene": "MAPT", "kind": "refuse", "paper": "PPR778131", "partner": "H3", "t": "2026-11-30T23:25:36Z"}
+{"code": "unresolved", "gene": "MAPT", "kind": "refuse", "paper": "PPR778131", "partner": "DNA", "t": "2026-11-30T23:25:36Z"}
+{"kind": "skip", "paper": "PPR946361", "t": "2026-11-30T23:25:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR894819", "t": "2026-11-30T23:25:36Z", "why": "no cue window"}
+{"chars": 1766, "kind": "distil", "n": 0, "paper": "PPR834612", "t": "2026-11-30T23:25:37Z"}
+{"chars": 1219, "kind": "distil", "n": 1, "paper": "PPR563036", "t": "2026-11-30T23:25:38Z"}
+{"chars": 764, "kind": "distil", "n": 0, "paper": "PPR653324", "t": "2026-11-30T23:25:39Z"}
+{"chars": 2091, "kind": "distil", "n": 2, "paper": "PPR494861", "t": "2026-11-30T23:25:41Z"}
+{"kind": "skip", "paper": "PPR612773", "t": "2026-11-30T23:25:42Z", "why": "no cue window"}
+{"chars": 1572, "kind": "distil", "n": 1, "paper": "PPR554351", "t": "2026-11-30T23:25:44Z"}
+{"code": "unresolved", "gene": "ftsZ", "kind": "refuse", "paper": "PPR554351", "partner": "Mb", "t": "2026-11-30T23:25:45Z"}
+{"chars": 1991, "kind": "distil", "n": 1, "paper": "PPR777511", "t": "2026-11-30T23:25:47Z"}
+{"code": "unresolved", "gene": "MRTF-A", "kind": "refuse", "paper": "PPR777511", "partner": "SRF", "t": "2026-11-30T23:25:47Z"}
+{"chars": 2200, "kind": "distil", "n": 2, "paper": "PPR565850", "t": "2026-11-30T23:25:49Z"}
+{"code": "unresolved", "gene": "MAPT", "kind": "refuse", "paper": "PPR565850", "partner": "PHOX15", "t": "2026-11-30T23:25:52Z"}
+{"code": "unresolved", "gene": "MAPT", "kind": "refuse", "paper": "PPR565850", "partner": "PHOX15", "t": "2026-11-30T23:25:52Z"}
+{"chars": 478, "kind": "distil", "n": 0, "paper": "PPR777153", "t": "2026-11-30T23:25:52Z"}
+{"kind": "skip", "paper": "PPR751981", "t": "2026-11-30T23:25:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR439700", "t": "2026-11-30T23:25:52Z", "why": "no cue window"}
+{"chars": 1973, "kind": "distil", "n": 4, "paper": "PPR409556", "t": "2026-11-30T23:25:55Z"}
+{"chars": 6593, "kind": "distil", "n": 4, "paper": "PPR92623", "t": "2026-11-30T23:25:58Z"}
+{"chars": 789, "kind": "distil", "n": 1, "paper": "PPR368182", "t": "2026-11-30T23:26:00Z"}
+{"code": "unresolved", "gene": "EB3", "kind": "refuse", "paper": "PPR368182", "partner": "TUBB", "t": "2026-11-30T23:26:00Z"}
+{"kind": "verdict", "object": "uniprot:P63000", "ok": true, "paper": "PPR558242", "sentence": "By employing purified full-length recombinant proteins, we found that ERK3 directly bound to RAC1 and CDC42 in a nucleotide-independent manner ( Figure 2H and I ).", "subject": "uniprot:Q16659", "t": "2026-11-30T23:26:05Z", "trail": [["cheap", "RAC1", true], ["cheap", "HBB", false], ["cheap", "GAPDH", false], ["mid", "RAC1", true], ["mid", "HBB", false], ["strong", "RAC1", true], ["strong", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:P60953", "ok": true, "paper": "PPR558242", "sentence": "By employing purified full-length recombinant proteins, we found that ERK3 directly bound to RAC1 and CDC42 in a nucleotide-independent manner ( Figure 2H and I ).", "subject": "uniprot:Q16659", "t": "2026-11-30T23:26:10Z", "trail": [["cheap", "CDC42", true], ["cheap", "CRP", false], ["cheap", "APOA1", false], ["mid", "CDC42", true], ["mid", "CRP", false], ["strong", "CDC42", true], ["strong", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:Q92747", "ok": false, "paper": "PPR558242", "sentence": "Indeed, using quantitative ELISAs we found that full-length ERK3 bound to the ARP2/3 complex with high-affinity in vitro ( Figure 6B ).", "subject": "uniprot:Q16659", "t": "2026-11-30T23:26:11Z", "trail": [["cheap", "ARP2/3 complex (ARPC1A)", false]]}
+{"kind": "verdict", "object": "uniprot:O15145", "ok": false, "paper": "PPR558242", "sentence": "The ERK3 kinase domain binds also directly to the Arp3 protein, albeit with low affinity in comparison to the full-length protein ( Figure 6-figure supplement 1A ).", "subject": "uniprot:Q16659", "t": "2026-11-30T23:26:14Z", "trail": [["cheap", "Arp3 protein (ARPC3)", true], ["cheap", "LEP", false], ["cheap", "HBB", false], ["mid", "Arp3 protein (ARPC3)", false]]}
+{"kind": "verdict", "object": "uniprot:P60709", "ok": false, "paper": "PPR782760", "sentence": "Notably, fascin R398, which is essential for bundling activity 26 , forms a salt bridge with actin E100.", "subject": "uniprot:Q16658", "t": "2026-11-30T23:26:19Z", "trail": [["cheap", "actin E100 (ACTB)", true], ["cheap", "INS", false], ["cheap", "CALM1", false], ["mid", "actin E100 (ACTB)", true], ["mid", "INS", false], ["strong", "actin E100 (ACTB)", false]]}
+{"kind": "verdict", "object": "uniprot:P37173", "ok": false, "paper": "PPR739534", "sentence": "However, a similar decrease in the level of binding was observed after the removal of only N-linked glycans (blue line) ( Fig. 3 D ), suggesting that the galectin-3\u2013TGF\u03b2RII interaction is predominantly N-linked glycan-dependent.", "subject": "uniprot:P17931", "t": "2026-11-30T23:26:22Z", "trail": [["cheap", "TGF\u03b2RII subunit (TGFBR2)", true], ["cheap", "APOA1", false], ["cheap", "ACTB", false], ["mid", "TGF\u03b2RII subunit (TGFBR2)", false]]}
+{"kind": "verdict", "object": "uniprot:P06756", "ok": false, "paper": "PPR739534", "sentence": "Target inhibition of the galectin-3 carbohydrate recognition domain (CRD) with GB0139 (blue line) or GB1107 (black line) inhibited the binding of galectin-3 to \u03b1v integrins: \u03b1v\u03b21 ( Fig. 4 A ), \u03b1v\u03b25 ( Fig. 4 B ), and \u03b1v\u03b26 ( Fig. 4 C ) and the TGF\u03b2RII subunit ( Fig. 4 D ) in a concentration-dependent manner.", "subject": "uniprot:P17931", "t": "2026-11-30T23:26:27Z", "trail": [["cheap", "\u03b1v integrins (ITGAV)", true], ["cheap", "GCG", false], ["cheap", "HBB", false], ["mid", "\u03b1v integrins (ITGAV)", true], ["mid", "GCG", false], ["strong", "\u03b1v integrins (ITGAV)", false]]}
+{"kind": "verdict", "object": "chebi:15422", "ok": false, "paper": "PPR560734", "sentence": "Binding was strongly dependent on ATP and was substantially affected by the lipid composition of SLBs ( Figure 3C and Figure 3\u2014figure supplement 3C and D ).", "subject": "uniprot:P0A9X4", "t": "2026-11-30T23:26:28Z", "trail": [["cheap", "ATP", false]]}
+{"kind": "verdict", "object": "uniprot:P16070", "ok": true, "paper": "PPR664541", "sentence": "The interaction between CD44 and MSN is mainly through backbone\u2013backbone hydrogen bonds with the MSN \u03b25 strand.", "subject": "uniprot:P26038", "t": "2026-11-30T23:26:34Z", "trail": [["cheap", "CD44", true], ["cheap", "CALM1", false], ["cheap", "ALB", false], ["mid", "CD44", true], ["mid", "CALM1", false], ["strong", "CD44", true], ["strong", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:P18206", "ok": false, "paper": "PPR563036", "sentence": "Whereas actin binding to talin involves a surface of the folded domains engaging the actin filament, vinculin binding requires the talin rod domain to unfold and expose the VBS helix to enable binding ( 24 ).", "subject": "uniprot:Q9Y490", "t": "2026-11-30T23:26:37Z", "trail": [["cheap", "VCL", true], ["cheap", "TTR", false], ["cheap", "MB", false], ["mid", "VCL", false]]}
+{"kind": "verdict", "object": "uniprot:P19338", "ok": false, "paper": "PPR494861", "sentence": "To confirm the interaction between AFAP and nucleolin, coimmunoprecipitation was performed.", "subject": "uniprot:Q8N556", "t": "2026-11-30T23:26:40Z", "trail": [["cheap", "nucleolin (NCL)", true], ["cheap", "APOA1", false], ["cheap", "LEP", false], ["mid", "nucleolin (NCL)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9HC77", "ok": false, "paper": "PPR409556", "sentence": "The N-terminal stretch of the \u0394loop construct in crystal form 2 (residues 321 to 330 of CPAP) interacts with tubulin in an extended conformation, mostly without forming a regular secondary structure apart a short 3 10 helix from residues 322 to 324.", "subject": "uniprot:P07437", "t": "2026-11-30T23:26:44Z", "trail": [["cheap", "the N-terminal stretch of the \u0394loop construct (residues 321 to 330 of CPAP) (CPAP)", true], ["cheap", "CRP", false], ["cheap", "TTR", false], ["mid", "the N-terminal stretch of the \u0394loop construct (residues 321 to 330 of CPAP) (CPAP)", false]]}
+{"kind": "verdict", "object": "chebi:17552", "ok": false, "paper": "PPR409556", "sentence": "It also interacts with the M-loop residue Arg278 and with GDP ( Fig. 3 A ).", "subject": "uniprot:P07437", "t": "2026-11-30T23:26:49Z", "trail": [["cheap", "GDP", true], ["cheap", "calcium", false], ["cheap", "biotin", false], ["mid", "GDP", true], ["mid", "calcium", false], ["strong", "GDP", false]]}
+{"kind": "verdict", "object": "uniprot:P35221", "ok": false, "paper": "PPR92623", "sentence": "Vinculin forms a stable interaction with \u03b1-catenin VBS at S1 and S2 interfaces", "subject": "uniprot:P18206", "t": "2026-11-30T23:26:52Z", "trail": [["cheap", "\u03b1-catenin (CTNNA1)", true], ["cheap", "TTR", false], ["cheap", "CALM1", false], ["mid", "\u03b1-catenin (CTNNA1)", false]]}
+{"kind": "verdict", "object": "uniprot:P35222", "ok": false, "paper": "PPR92623", "sentence": "In MDCK wt, significant co-precipitation was observed between vinculin wt and \u03b2-catenin (Fig. 2c, d ).", "subject": "uniprot:P18206", "t": "2026-11-30T23:26:57Z", "trail": [["cheap", "\u03b2-catenin (CTNNB1)", true], ["cheap", "INS", false], ["cheap", "GAPDH", false], ["mid", "\u03b2-catenin (CTNNB1)", false]]}
+{"candidates": 15, "kind": "turn", "papers": 30, "released": 3, "sealed": 4, "spent": 4.3694, "t": "2026-11-30T23:27:15Z"}
