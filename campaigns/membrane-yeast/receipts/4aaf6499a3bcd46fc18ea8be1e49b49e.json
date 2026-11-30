@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39304764",
+  "root": "c410e6cd70ca52fbc9fbfe743507c48cb4810ebb431d39d79222c5b46efd1c70",
+  "receipt": {
+    "success": true,
+    "transaction": "c410e6cd70ca52fbc9fbfe743507c48cb4810ebb431d39d79222c5b46efd1c70",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "614278a078efcc0828835718ed2f9b9fc9b26b2d6594cb6204d3d6808c1cf9c2",
+            "id": "pmid:39304764",
+            "root": "c410e6cd70ca52fbc9fbfe743507c48cb4810ebb431d39d79222c5b46efd1c70",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:58:24.862Z"
+          },
+          "sig": "BtJE-2h83p62ZUhqnnkQ76jepN2QfFYdAB_aFZjwE3TnZYUlsFztwWfcnyxbJ6fnoJq0GYhlq9GIaoDXzCayBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-EM structures of the Spo11 core complex bound to DNA."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39304764%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3fc4cb9e5aff41afaad2033a645771a7b228cec4a4c915630eec4b2cefa3612a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39304764"
+    }
+  ]
+}
