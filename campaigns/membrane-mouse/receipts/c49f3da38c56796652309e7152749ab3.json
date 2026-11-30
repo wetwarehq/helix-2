@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41955114",
+  "root": "5daefda6ab71b4124377f0df3543d7fd80832f28c02f2f0124799c738cbceedc",
+  "receipt": {
+    "success": true,
+    "transaction": "5daefda6ab71b4124377f0df3543d7fd80832f28c02f2f0124799c738cbceedc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "57fc4578eae9dd2c9fb84d9d9de8776ec33a1b96273041a4b6fec9edc46f41f8",
+            "id": "pmid:41955114",
+            "root": "5daefda6ab71b4124377f0df3543d7fd80832f28c02f2f0124799c738cbceedc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:36:56.942Z"
+          },
+          "sig": "1pJlvdhPo5jAcc4Vtf7NO4X6N7_03UOMF6iETMEZtAsp6DrtkLV3CtIHfZ6YP1y5FNTIebfrdplmbXGMs_vZCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "MDFIC2 is a sensory neuron-specific PIEZO channel auxiliary subunit."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41955114%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:866156274127e63ac536b130ca3c1df9694bcb7afa7c2b121a9665268ed343d2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41955114"
+    }
+  ]
+}

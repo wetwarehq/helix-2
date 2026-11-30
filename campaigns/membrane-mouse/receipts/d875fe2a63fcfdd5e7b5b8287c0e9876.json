@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9H5I5",
+  "root": "fd748a75fb7cffc1f922c9da61d56e08145863c6cb7eefc6a17c81d11ee44ee6",
+  "receipt": {
+    "success": true,
+    "transaction": "fd748a75fb7cffc1f922c9da61d56e08145863c6cb7eefc6a17c81d11ee44ee6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1c6f6694316e10e132ce9c03cac9b775ad8d2cf3e241e8ad82c6b9e933855470",
+            "id": "uniprot:Q9H5I5",
+            "root": "fd748a75fb7cffc1f922c9da61d56e08145863c6cb7eefc6a17c81d11ee44ee6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:36:55.243Z"
+          },
+          "sig": "ac8j1a4hX05OHHG2sHdoLWgGm49wcxs7Y1vI_2zNUrJNNne8k2-pTH1Oyzv47hHfhqGkQK0dXN21eW7qBlIWBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Piezo-type mechanosensitive ion channel component 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9H5I5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:123cd1c06364245c6435161ba9cdc0f1d2cb42d65995f702220252acb13d82d3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H5I5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "2752"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9H5I5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:e09ffd3535b9d219b9e469202e37b92a4138f8ac920871f3144742d1ba656ae0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H5I5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:A0A1B0GVS7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41955114%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:af62aa79a1b87cc821fd3d5c6240ae6d47b0953eb30fe9f07072cfc6ba78d5d9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H5I5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Pfxgfafg6UR6z0ZkP8lOwfEMGnJKdsKteqADSwxRDqf6bHHlrFp9Ik4rf64zBTYWRHm0vuZmBF2iajn8qbF6Bg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41955114"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41955114%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:af62aa79a1b87cc821fd3d5c6240ae6d47b0953eb30fe9f07072cfc6ba78d5d9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H5I5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ciNRF9pDXtCecutwcibrfD07Ya6hXac00F3Iq-5L1X228pu_sgV-58-DeMZ59mJ-HptBfSoSDN0MCiJz536TCQ"
+        }
+      ]
+    }
+  ]
+}
