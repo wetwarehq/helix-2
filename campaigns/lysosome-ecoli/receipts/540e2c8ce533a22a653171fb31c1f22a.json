@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q6ZNE5",
+  "root": "595d25d7a223fe266ebb51599778cb7f72b90ed33fdc2488705ece39ae677e50",
+  "receipt": {
+    "success": true,
+    "transaction": "595d25d7a223fe266ebb51599778cb7f72b90ed33fdc2488705ece39ae677e50",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a97db83ace5802cdaa2b20b211ee18cda883b53602b73b8a1284c53b21bc448c",
+            "id": "uniprot:Q6ZNE5",
+            "root": "595d25d7a223fe266ebb51599778cb7f72b90ed33fdc2488705ece39ae677e50",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:25:03.024Z"
+          },
+          "sig": "0FaZp5Fmbo3c4mpzO7NqrCnmE67HVJjqI8TDqNQNafrXktDvwD8mb-Ba_9jqApk7EKy0-Mwnr5BYLjAFCQSHDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Beclin 1-associated autophagy-related key regulator"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6ZNE5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:4e37171fecea4238ee5308079f8d2bfba826451038bb31bf4bd810ded079b58b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6ZNE5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "492"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6ZNE5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:23e8b0175874e1bb3b4799e13a6634a8eddb456c1b8675b871e07ec09abc0c07"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6ZNE5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q99570"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43050326%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:71cbeb4abc206066c80f12bfe118e911858d24b4ed0234747d05f06ea257cfc7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6ZNE5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_2CSNmcGg6xl0DH2xd8NLTzT-l--_UQ5QyxHfStjpFo43n5DNi2C7JKUSz6gHPcj0UO_URXdyvfAoYU911A7Bw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:43050326"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43050326%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:71cbeb4abc206066c80f12bfe118e911858d24b4ed0234747d05f06ea257cfc7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6ZNE5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "dYhN9I2URrdMIbzhkkKCm5YCviv86PrWUSH7uytBnHlqwnk0nN3Pj9IfEEFIlaNfrJdhXNX_JM0qrX037T3ECQ"
+        }
+      ]
+    }
+  ]
+}

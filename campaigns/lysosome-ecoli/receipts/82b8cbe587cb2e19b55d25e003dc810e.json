@@ -1,0 +1,44 @@
+{
+  "page": "pmid:43050326",
+  "root": "ff8c78145583d91c3e1e5d4f70cfc70f6fc494002a39c59a8322e94d735f1442",
+  "receipt": {
+    "success": true,
+    "transaction": "ff8c78145583d91c3e1e5d4f70cfc70f6fc494002a39c59a8322e94d735f1442",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4b1857105604035dee53f93d6a14ccfdce6eb40edcc107b1927cd9ae0ca3c524",
+            "id": "pmid:43050326",
+            "root": "ff8c78145583d91c3e1e5d4f70cfc70f6fc494002a39c59a8322e94d735f1442",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:25:24.246Z"
+          },
+          "sig": "K4HYdT9mnuf_4DmD0UEVnvcLVIBgkH6gSOxC6SMauTWJtwKfYM4tHbkLVyHWwAuTfDxrUZAFU-lJXvOge7ObDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis for the selective inhibition of the PI3KC3-C2 complex by Rubicon in endolysosome maturation and mitophagy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43050326%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bb80d40a269e4655e7ebaed92754855eb550482c624841bdc0ae7f9d2d601004"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:43050326"
+    }
+  ]
+}

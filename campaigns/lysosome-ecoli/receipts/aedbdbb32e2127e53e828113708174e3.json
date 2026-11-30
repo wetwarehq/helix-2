@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41083534",
+  "root": "4525dff969d8eb16cb7b5fc21e6441814b6fd5520f694a24b318142bb9b113a8",
+  "receipt": {
+    "success": true,
+    "transaction": "4525dff969d8eb16cb7b5fc21e6441814b6fd5520f694a24b318142bb9b113a8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6b234b0c9b21e5cf1e40386b41c67d51df92340b8e1026460b2cf4c4617941ce",
+            "id": "pmid:41083534",
+            "root": "4525dff969d8eb16cb7b5fc21e6441814b6fd5520f694a24b318142bb9b113a8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:25:19.920Z"
+          },
+          "sig": "5vHgP7w-sBlqx-VNahW4iSMFTN-Z57vj4AcYMWdmCue0t77sDgUXyWZ7ivFbVTK0B_SIQAOs0kOQbcv2EtTmCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Munc13-4 mediates tumor immune evasion by regulating the sorting and secretion of PD-L1 via exosomes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41083534%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e1ecd8a7982fa6158a3b142ca2235d9beec29eead9bd5cf23f8106617f8550b3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41083534"
+    }
+  ]
+}

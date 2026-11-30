@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q70J99",
+  "root": "d9407d7b9a755fe342cac7cbcd039242358a1dc06677fe213fd88d258c95c9bc",
+  "receipt": {
+    "success": true,
+    "transaction": "d9407d7b9a755fe342cac7cbcd039242358a1dc06677fe213fd88d258c95c9bc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "05d3bde195d0c44614b478991c79431d5036bad1dc325300884e7793089c3090",
+            "id": "uniprot:Q70J99",
+            "root": "d9407d7b9a755fe342cac7cbcd039242358a1dc06677fe213fd88d258c95c9bc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:25:09.878Z"
+          },
+          "sig": "_9ItBGF47u8-8eVx7kQ8klV1WQmlWuUvseAGQWelN9DHQVqWOES3b8eH8yAvof9Lmw3CVhdhVTRtlvSAOI1eDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein unc-13 homolog D"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q70J99.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:d69b3487dfee134e5946310731d799149bced8065c837aeabfdb8d92a2f6b55c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q70J99"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1090"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q70J99.json",
+        "field": "/sequence/length",
+        "digest": "sha256:b7768fbb1847758d75c3ee28c3e2391e70c6ee29f7ce19847822bd5a7381ac67"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q70J99"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P51809"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41083534%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f8006f14318215273cf722323564179900671f4cc7ca22504c1ee7b0048c6d81"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q70J99",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "6XnfAXQ-QNXaLWo954pgQK2WKiOkUMWOoYupNlgmUukzUmoAvWbAIbRjQCWBmCT6aN3_WtfFG6ohh1pRJ7CZAg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9NZQ7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41083534%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f8006f14318215273cf722323564179900671f4cc7ca22504c1ee7b0048c6d81"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q70J99",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "N2sCuFS1FLEshSDw4x4KpM4QSNEl9--JTTt3iBxXbBZ94MLSVG2mc9Bxgen8d9-m5kouyepwayHECRE4atGKAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41083534"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41083534%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f8006f14318215273cf722323564179900671f4cc7ca22504c1ee7b0048c6d81"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q70J99",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "tEey_VCDlHLvihW02fGscfHByFzRH1yd8kzXkdIRRiisLhw0EBEVWIcPPkw8efEUbX4tLT3qjGgRKU-prrg-DA"
+        }
+      ]
+    }
+  ]
+}
