@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34739308",
+  "root": "7d227819dbc0f99f5e9a04361b56ee939ccbe7e87817ab3ba447a8156f9b51be",
+  "receipt": {
+    "success": true,
+    "transaction": "7d227819dbc0f99f5e9a04361b56ee939ccbe7e87817ab3ba447a8156f9b51be",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fa62b0d7991a27490ccd26be676df638ca35fa964f8a7a826a242a76f070654a",
+            "id": "pmid:34739308",
+            "root": "7d227819dbc0f99f5e9a04361b56ee939ccbe7e87817ab3ba447a8156f9b51be",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:17:33.267Z"
+          },
+          "sig": "biRLlM69vi-vAYgOPSJbxMmcD9rwMyj-XiKm2vw2dO0NRvMo11j8xgEFEXLqyPSIyoyYJZRPJzy8rUEmSfEfCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Two interacting transcriptional coactivators cooperatively control plant immune responses."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34739308%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ef86c733fde8dfe79fbbcd2cd3cd5e5edde2cb1c5e2b463f52d93b996da170a2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34739308"
+    }
+  ]
+}

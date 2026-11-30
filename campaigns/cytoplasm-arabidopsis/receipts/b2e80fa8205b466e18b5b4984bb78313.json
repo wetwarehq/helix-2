@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36539597",
+  "root": "477ddf784958b9c0cccfd135fa3cced59348556574ad0031664384449401bdc2",
+  "receipt": {
+    "success": true,
+    "transaction": "477ddf784958b9c0cccfd135fa3cced59348556574ad0031664384449401bdc2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ac6dc93819f2f992dc964f282297643214d4e3fcd03792b4a5a9fdea2b4a5e42",
+            "id": "pmid:36539597",
+            "root": "477ddf784958b9c0cccfd135fa3cced59348556574ad0031664384449401bdc2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:17:57.548Z"
+          },
+          "sig": "aXSPF7NMSLXEzoCBvdOFpz4xDy1DjubwJR9mAzPJA1dZdcLnhnP6UWnCF7k7QiuawwlbtqIVCPZymbIvFfkSCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Direct attenuation of Arabidopsis ERECTA signalling by a pair of U-box E3 ligases."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36539597%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d0472b26b08b695f231f7e2ee6b84bddf8726377f7f6b4459709bc0771ae0dd5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36539597"
+    }
+  ]
+}

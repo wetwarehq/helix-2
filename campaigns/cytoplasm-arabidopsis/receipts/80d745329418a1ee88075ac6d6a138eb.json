@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9M0A7",
+  "root": "8168781f263c6fa9c265da8cbaccd3a292985d80c1c7e69af5e3a9ecefe0fff2",
+  "receipt": {
+    "success": true,
+    "transaction": "8168781f263c6fa9c265da8cbaccd3a292985d80c1c7e69af5e3a9ecefe0fff2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b91ebcd831ca2ba0727d9d899f541668b8806113fa524ccb7e8d73fc3d1beac5",
+            "id": "uniprot:Q9M0A7",
+            "root": "8168781f263c6fa9c265da8cbaccd3a292985d80c1c7e69af5e3a9ecefe0fff2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:17:31.241Z"
+          },
+          "sig": "LGIDKg1yeULC8oCdSEbYjQEM6bbrQp5j93AlQHV2vtZ_AfBBXRgjH-4heJP4XX5YCkMQEay-4iKCpULCOkvLAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Gamma-glutamyl peptidase 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9M0A7.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ad07978a3b2f8e2728f3f93ef89643bf134c199ea3533456bd5590b0d16ca4e4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9M0A7"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "250"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9M0A7.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1e472b39b105d349bcd069c4a711b44a2fffb8e274714bb07ecfff69a9a7f67b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9M0A7"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O64511"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37052931%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b0e13f1299eae64392d03e2463acf1c7fbbc20f5d7022ee04780568c6b6948f8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9M0A7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "lILE4015X8nqlZco--iBS_ieaeB8LC7qqISZEEfr6QlCnLk9VFy3417O68gnPIjV5KPJ8IYcAEbihCcVnCA_Ag"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37052931"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37052931%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b0e13f1299eae64392d03e2463acf1c7fbbc20f5d7022ee04780568c6b6948f8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9M0A7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "nzRZ-Afbd4bbesmJ92xJNI-Kda90EjngvX8ITIZJJGexHGhMyKTxcmH0D2ffRBbUlxFzLGCdDDfJ-t_5Z8HMCA"
+        }
+      ]
+    }
+  ]
+}

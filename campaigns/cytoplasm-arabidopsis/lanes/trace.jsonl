@@ -61,3 +61,72 @@
 {"kind": "verdict", "object": "uniprot:P19456", "ok": false, "paper": "PPR935193", "sentence": "Co-IP of substantial AHA2 (and possible other AHAs: Table S2 ) with GFP-PATROL1, but virtually none with the free GFP control (Fig. 1 D), suggests that PATROL1 interacts with AHAs in root cells.", "subject": "uniprot:Q8RX56", "t": "2026-11-30T22:57:46Z", "trail": [["cheap", "AHA2", false]]}
 {"kind": "verdict", "object": "uniprot:Q94F62", "ok": false, "paper": "PPR705028", "sentence": "A marked increase in the coefficient after flg22 treatment for FLS2/FLS2 S938D /FLS2 S938A and BAK1-mCherry ( Figure 2B , Figure 2\u2014source data 2 , Figure 2\u2014figure supplement 2 ) indicated flg22-induced interaction between FLS2-GFP and BAK1-mCherry, irrespective of FLS2 Ser-938 phosphorylation.", "subject": "uniprot:Q9FL28", "t": "2026-11-30T22:57:49Z", "trail": [["cheap", "BAK1-mCherry (BAK1)", true], ["cheap", "LEP", false], ["cheap", "ALB", false], ["mid", "BAK1-mCherry (BAK1)", false]]}
 {"candidates": 11, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.6003, "t": "2026-11-30T22:58:00Z"}
+{"chars": 6907, "kind": "distil", "n": 4, "paper": "PPR189167", "t": "2026-11-30T23:13:50Z"}
+{"code": "unresolved", "gene": "ATC", "kind": "refuse", "paper": "PPR189167", "partner": "N-(phosphonacetyl)-L-aspartate", "t": "2026-11-30T23:13:53Z"}
+{"code": "unresolved", "gene": "ATC", "kind": "refuse", "paper": "PPR189167", "partner": "N-(phosphonacetyl)-L-aspartate", "t": "2026-11-30T23:13:53Z"}
+{"code": "unresolved", "gene": "ATC", "kind": "refuse", "paper": "PPR189167", "partner": "UMP", "t": "2026-11-30T23:13:54Z"}
+{"code": "unresolved", "gene": "ATC", "kind": "refuse", "paper": "PPR189167", "partner": "UMP", "t": "2026-11-30T23:13:54Z"}
+{"kind": "skip", "paper": "PPR999323", "t": "2026-11-30T23:13:54Z", "why": "no cue window"}
+{"chars": 3179, "kind": "distil", "n": 2, "paper": "PPR599150", "t": "2026-11-30T23:13:56Z"}
+{"kind": "skip", "paper": "PPR846594", "t": "2026-11-30T23:13:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR762384", "t": "2026-11-30T23:13:56Z", "why": "no cue window"}
+{"chars": 1015, "kind": "distil", "n": 0, "paper": "PPR989258", "t": "2026-11-30T23:13:57Z"}
+{"kind": "skip", "paper": "PPR1008656", "t": "2026-11-30T23:13:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR960394", "t": "2026-11-30T23:13:57Z", "why": "no cue window"}
+{"chars": 544, "kind": "distil", "n": 0, "paper": "PPR854889", "t": "2026-11-30T23:13:59Z"}
+{"chars": 2461, "kind": "distil", "n": 0, "paper": "PPR563348", "t": "2026-11-30T23:14:01Z"}
+{"chars": 3040, "kind": "distil", "n": 3, "paper": "PPR427836", "t": "2026-11-30T23:14:03Z"}
+{"code": "unresolved", "gene": "IMPa-4", "kind": "refuse", "paper": "PPR427836", "partner": "PSTVd", "t": "2026-11-30T23:14:06Z"}
+{"code": "unresolved", "gene": "VIRP1", "kind": "refuse", "paper": "PPR427836", "partner": "IMPa-4", "t": "2026-11-30T23:14:07Z"}
+{"code": "unresolved", "gene": "VIRP1", "kind": "refuse", "paper": "PPR427836", "partner": "PSTVd", "t": "2026-11-30T23:14:07Z"}
+{"chars": 3394, "kind": "distil", "n": 4, "paper": "PPR507056", "t": "2026-11-30T23:14:10Z"}
+{"code": "unresolved", "gene": "SAG101", "kind": "refuse", "paper": "PPR507056", "partner": "NRG1", "t": "2026-11-30T23:14:12Z"}
+{"code": "unresolved", "gene": "SAG101", "kind": "refuse", "paper": "PPR507056", "partner": "NRG1", "t": "2026-11-30T23:14:12Z"}
+{"kind": "skip", "paper": "PPR989939", "t": "2026-11-30T23:14:12Z", "why": "no cue window"}
+{"chars": 5943, "kind": "distil", "n": 4, "paper": "PPR405663", "t": "2026-11-30T23:14:17Z"}
+{"code": "unresolved", "gene": "BTSL1", "kind": "refuse", "paper": "PPR405663", "partner": "FEP3/IMA1", "t": "2026-11-30T23:14:18Z"}
+{"code": "unresolved", "gene": "BTSL2", "kind": "refuse", "paper": "PPR405663", "partner": "FEP3/IMA1", "t": "2026-11-30T23:14:19Z"}
+{"code": "unresolved", "gene": "BTSL1", "kind": "refuse", "paper": "PPR405663", "partner": "PYE", "t": "2026-11-30T23:14:19Z"}
+{"code": "unresolved", "gene": "BTSL1", "kind": "refuse", "paper": "PPR405663", "partner": "FEP3/IMA1", "t": "2026-11-30T23:14:19Z"}
+{"chars": 6096, "kind": "distil", "n": 2, "paper": "PPR301088", "t": "2026-11-30T23:14:21Z"}
+{"kind": "skip", "paper": "PPR881072", "t": "2026-11-30T23:14:23Z", "why": "no cue window"}
+{"chars": 264, "kind": "distil", "n": 0, "paper": "PPR507230", "t": "2026-11-30T23:14:24Z"}
+{"kind": "skip", "paper": "PPR520156", "t": "2026-11-30T23:14:24Z", "why": "no cue window"}
+{"chars": 2512, "kind": "distil", "n": 2, "paper": "PPR545894", "t": "2026-11-30T23:14:27Z"}
+{"code": "unresolved", "gene": "ASF1A", "kind": "refuse", "paper": "PPR545894", "partner": "H3.1", "t": "2026-11-30T23:14:28Z"}
+{"code": "unresolved", "gene": "ASF1B", "kind": "refuse", "paper": "PPR545894", "partner": "H3.3", "t": "2026-11-30T23:14:29Z"}
+{"chars": 2077, "kind": "distil", "n": 1, "paper": "PPR823764", "t": "2026-11-30T23:14:32Z"}
+{"code": "unresolved", "gene": "RipE1", "kind": "refuse", "paper": "PPR823764", "partner": "NbUCH15", "t": "2026-11-30T23:14:34Z"}
+{"chars": 613, "kind": "distil", "n": 0, "paper": "PPR1003016", "t": "2026-11-30T23:14:35Z"}
+{"kind": "skip", "paper": "PPR827485", "t": "2026-11-30T23:14:35Z", "why": "no cue window"}
+{"chars": 4057, "kind": "distil", "n": 4, "paper": "PPR518389", "t": "2026-11-30T23:14:38Z"}
+{"chars": 2160, "kind": "distil", "n": 2, "paper": "PPR585450", "t": "2026-11-30T23:14:41Z"}
+{"chars": 1793, "kind": "distil", "n": 1, "paper": "PPR334667", "t": "2026-11-30T23:14:46Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR334667", "partner": null, "t": "2026-11-30T23:14:46Z"}
+{"chars": 436, "kind": "distil", "n": 1, "paper": "PPR617640", "t": "2026-11-30T23:14:48Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR617640", "partner": null, "t": "2026-11-30T23:14:48Z"}
+{"chars": 7224, "kind": "distil", "n": 4, "paper": "PPR169319", "t": "2026-11-30T23:14:51Z"}
+{"code": "unresolved", "gene": "EH1.2", "kind": "refuse", "paper": "PPR169319", "partner": "PIP2", "t": "2026-11-30T23:14:51Z"}
+{"code": "unresolved", "gene": "EH1.2", "kind": "refuse", "paper": "PPR169319", "partner": "PA", "t": "2026-11-30T23:14:51Z"}
+{"code": "unresolved", "gene": "SCAMP5", "kind": "refuse", "paper": "PPR169319", "partner": "EH1.1", "t": "2026-11-30T23:14:52Z"}
+{"code": "unresolved", "gene": "SCAMP5", "kind": "refuse", "paper": "PPR169319", "partner": "EH1.2", "t": "2026-11-30T23:14:52Z"}
+{"kind": "skip", "paper": "PPR554885", "t": "2026-11-30T23:14:52Z", "why": "no cue window"}
+{"chars": 451, "kind": "distil", "n": 1, "paper": "PPR560343", "t": "2026-11-30T23:14:55Z"}
+{"code": "unresolved", "gene": "ECT9", "kind": "refuse", "paper": "PPR560343", "partner": "m6A", "t": "2026-11-30T23:14:55Z"}
+{"kind": "skip", "paper": "PPR430210", "t": "2026-11-30T23:14:55Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q92574", "ok": false, "paper": "PPR599150", "sentence": "These results confirmed that DYRK1A physically interacts with the TSC complex.", "subject": "uniprot:Q13627", "t": "2026-11-30T23:15:01Z", "trail": [["cheap", "TSC1", true], ["cheap", "GCG", false], ["cheap", "APOA1", false], ["mid", "TSC1", false]]}
+{"kind": "verdict", "object": "uniprot:P49815", "ok": false, "paper": "PPR599150", "sentence": "Surprisingly, when we used HEPES buffer containing either 0.5% NP40 or 1% Tween 20, we did not detect co-purification of TSC2 with Flag-DYRK1A (data not shown).", "subject": "uniprot:Q13627", "t": "2026-11-30T23:15:09Z", "trail": [["cheap", "TSC2", false]]}
+{"kind": "verdict", "object": "uniprot:P38073", "ok": false, "paper": "PPR507056", "sentence": "We previously reported that NRG1 associates with EDS1 and SAG101 upon TNL-effector recognition in Arabidopsis ( 10 ).", "subject": "uniprot:Q03125", "t": "2026-11-30T23:15:10Z", "trail": [["cheap", "NRG1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9XF23", "ok": true, "paper": "PPR301088", "sentence": "Together, these data demonstrate that NPR1 interacts with EDS1 in vitro and in vivo.", "subject": "uniprot:P93002", "t": "2026-11-30T23:15:23Z", "trail": [["cheap", "EDS1", true], ["cheap", "CALM1", false], ["cheap", "TTR", false], ["mid", "EDS1", true], ["mid", "CALM1", false], ["strong", "EDS1", true], ["strong", "MB", false]]}
+{"kind": "verdict", "object": "uniprot:Q84TI6", "ok": false, "paper": "PPR301088", "sentence": "To test whether EDS1 physically interacts with CDK8, a reciprocal Y2H assay was used and the strong direct EDS1-CDK8 interaction was confirmed ( Fig. 4F ).", "subject": "uniprot:Q9XF23", "t": "2026-11-30T23:15:48Z", "trail": [["cheap", "CDK8", true], ["cheap", "GCG", false], ["cheap", "CRP", false], ["mid", "CDK8", false]]}
+{"kind": "verdict", "object": "uniprot:Q058P4", "ok": true, "paper": "PPR518389", "sentence": "PUB30 and PUB31 bind with ERECTA_CD at a micromolar affinity (Fig. 2b,c ).", "subject": "uniprot:Q42371", "t": "2026-11-30T23:16:03Z", "trail": [["cheap", "PUB30", true], ["cheap", "ALB", false], ["cheap", "APOA1", false], ["mid", "PUB30", true], ["mid", "ALB", false], ["strong", "PUB30", true], ["strong", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:Q9FHN9", "ok": false, "paper": "PPR518389", "sentence": "Indeed, ERECTA strongly associates with PUB30 and PUB31 upon peptide stimulation (Fig. 2d,e ).", "subject": "uniprot:Q42371", "t": "2026-11-30T23:16:06Z", "trail": [["cheap", "PUB31", true], ["cheap", "ACTB", false], ["cheap", "APOA1", false], ["mid", "PUB31", false]]}
+{"kind": "verdict", "object": "uniprot:Q058P4", "ok": false, "paper": "PPR518389", "sentence": "As show in Fig. 4a , the cytosolic domain of BAK1 fused with DNA-binding domain (BD-BAK1_CD) interacts with PUB30/31 (AD-PUB30/31) in the Y2H assays.", "subject": "uniprot:Q94F62", "t": "2026-11-30T23:16:11Z", "trail": [["cheap", "PUB30/31 (PUB30)", true], ["cheap", "ALB", false], ["cheap", "CALM1", false], ["mid", "PUB30/31 (PUB30)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9FHN9", "ok": false, "paper": "PPR518389", "sentence": "The in vitro pull-down assays confirmed the interaction between recombinant PUB30/31 (GST-PUB30/31) with BAK1_CD (MBP-BAK1_CD) (Extended Data Fig. 5a,b ).", "subject": "uniprot:Q94F62", "t": "2026-11-30T23:16:15Z", "trail": [["cheap", "PUB30/31 (PUB31)", true], ["cheap", "HBB", false], ["cheap", "LEP", false], ["mid", "PUB30/31 (PUB31)", false]]}
+{"kind": "verdict", "object": "uniprot:O64511", "ok": true, "paper": "PPR585450", "sentence": "A strong interaction was found between WT PLP and both GGP1 and GGP2 in darkness, while the exposure to blue light (455 nm) minimized this interaction in all tested combinations ( Fig. 4C ).", "subject": "uniprot:Q9M0A7", "t": "2026-11-30T23:16:23Z", "trail": [["cheap", "WT PLP (PLP)", true], ["cheap", "LEP", false], ["cheap", "GAPDH", false], ["mid", "WT PLP (PLP)", true], ["mid", "LEP", false], ["strong", "WT PLP (PLP)", true], ["strong", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:O64511", "ok": false, "paper": "PPR585450", "sentence": "A strong interaction was found between WT PLP and both GGP1 and GGP2 in darkness, while the exposure to blue light (455 nm) minimized this interaction in all tested combinations ( Fig. 4C ).", "subject": "uniprot:Q9M0A6", "t": "2026-11-30T23:16:28Z", "trail": [["cheap", "WT PLP (PLP)", true], ["cheap", "TTR", false], ["cheap", "GCG", false], ["mid", "WT PLP (PLP)", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9M0A7\"}", "kind": "refused", "page": "uniprot:Q9M0A7", "status": 503, "t": "2026-11-30T23:17:19Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:36539597\"}", "kind": "refused", "page": "pmid:36539597", "status": 503, "t": "2026-11-30T23:17:52Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:37052931\"}", "kind": "refused", "page": "pmid:37052931", "status": 503, "t": "2026-11-30T23:18:10Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:37052931\"}", "kind": "refused", "page": "pmid:37052931", "status": 503, "t": "2026-11-30T23:18:21Z"}
+{"candidates": 11, "kind": "turn", "papers": 30, "released": 3, "sealed": 5, "spent": 4.0371, "t": "2026-11-30T23:18:21Z"}

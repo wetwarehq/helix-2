@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P93002",
+  "root": "a4fa7a1b26d967ffa0402d9dc0930354aa4d68f8197007879af13371120d8b13",
+  "receipt": {
+    "success": true,
+    "transaction": "a4fa7a1b26d967ffa0402d9dc0930354aa4d68f8197007879af13371120d8b13",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6fb5db1bd45856f9dc9dcf142294e1495dbc372891942f6da28aba3c06104b27",
+            "id": "uniprot:P93002",
+            "root": "a4fa7a1b26d967ffa0402d9dc0930354aa4d68f8197007879af13371120d8b13",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:16:36.728Z"
+          },
+          "sig": "cmkflpn94cYKpGhNAsQ0vJaGnxslicd1YTG1IUl-hEYoUSgugZRbfPMmj3CGS3WVmwKPNyYbmSqpt-XIIYSeAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Regulatory protein NPR1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P93002.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ad083ed32419ac250277edd29e60ebc4858ca8e56eee08aab26bb6b1751db6e5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P93002"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "593"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P93002.json",
+        "field": "/sequence/length",
+        "digest": "sha256:d4e33e2934280979f580a63f992daa7d0de2cd64a145d5c403a75c3dc5c0004e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P93002"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9XF23"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34739308%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e1b447c22f127eba51cc81345e4418e3f30cb22e54d9c21b89ec268ad60c18ab"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P93002",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "UQATjtZcxQYlbJJ7Cd9X1pdzIOUTXXCj4JDHl3bpJIdKrQ_Ibvrpqdy38qxLu9Hsz8udn963Ku6Rpq-YNjEgBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34739308"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34739308%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e1b447c22f127eba51cc81345e4418e3f30cb22e54d9c21b89ec268ad60c18ab"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P93002",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "76tDctiS2Z_MOyaXQIlnfpt8BgYnoUUk2Q_IlXIdyodFquXt4f3yJB4o_9s2YLJKsQqqkrCjJBpJXEMRpzQaCg"
+        }
+      ]
+    }
+  ]
+}
