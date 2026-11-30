@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q96CX6",
+  "root": "5b185d3c97c62d1156f7d2795ec98debba6b654f1a0733cb3866be0e8b922cb8",
+  "receipt": {
+    "success": true,
+    "transaction": "5b185d3c97c62d1156f7d2795ec98debba6b654f1a0733cb3866be0e8b922cb8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7f859b9fa28cb4706b53f091fa7c20741f4b97423d2766b47475017d49a2699a",
+            "id": "uniprot:Q96CX6",
+            "root": "5b185d3c97c62d1156f7d2795ec98debba6b654f1a0733cb3866be0e8b922cb8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:32:44.560Z"
+          },
+          "sig": "Xwd-ZSdrnhqky4YqDrw1wIRhG4xS_dzIyji6C6L_UE81nhm67LZh1Dh1I0A2NdJB9Z8U_XIwku5eLmowYF1dAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Leucine-rich repeat-containing protein 58"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96CX6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:cb90ce1f6af9277f35bb51dc76e428e8abe14e143964bbeccd50bedd20da5c9c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96CX6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "371"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96CX6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:9b15fed64ef16980f625aeed46ab4cd2c498690551d3a2d1e5254d551d7d6ddf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96CX6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q16878"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42098103%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:4159d7cef1be2e7e5e5c4811607e06837e885de53cca4e201f3a1b34ac96c4a8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96CX6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ROSTCiDQx12jNEyqFSlXWIQEze687fKAPCaBd2C21Q3BzRhussKS5c-c7D-5Rur6ooFiJNTaKtUX6rtmjRgbDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42098103"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42098103%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:4159d7cef1be2e7e5e5c4811607e06837e885de53cca4e201f3a1b34ac96c4a8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96CX6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Z-F3GUFHgFPLtkbLwRlVlH_NPBALVzL3vfqqF7Twdsju7t1dIhRVr3bhHvzJzi1WMul0W3OmH_JtxaGNa7XgDg"
+        }
+      ]
+    }
+  ]
+}

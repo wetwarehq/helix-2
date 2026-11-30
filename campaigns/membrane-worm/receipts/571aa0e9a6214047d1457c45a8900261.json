@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42098103",
+  "root": "5b8c00adba869451d13a560d497061fdfe639a1184bd1d627b5f394fc6bd605c",
+  "receipt": {
+    "success": true,
+    "transaction": "5b8c00adba869451d13a560d497061fdfe639a1184bd1d627b5f394fc6bd605c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6b56c4e4eadbe6b9b387c739e825079baceab98432d3e1b042b8ac01f95404c6",
+            "id": "pmid:42098103",
+            "root": "5b8c00adba869451d13a560d497061fdfe639a1184bd1d627b5f394fc6bd605c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:32:46.733Z"
+          },
+          "sig": "pUvpxw3Hot2bjL3sL1gPGCHHLSPmUPy6QccHkE6FhekqUpP6draW3CCFHXqCcL8vNLGP3JnWCw2eJEJ5uXm0Cg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cysteine availability tunes ubiquitin signaling via inverse stability of LRRC58 E3 ligase and its substrate CDO1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42098103%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3fdb23a013bccc754464b30a5b9576a368959fea14a6e4ea78302e3a1f4ef2e6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42098103"
+    }
+  ]
+}
