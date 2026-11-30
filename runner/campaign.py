@@ -29,8 +29,10 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
-PREPRINTS = ('SRC:PPR AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:"cc by" AND (PUBLISHER:"bioRxiv" OR PUBLISHER:"medRxiv") '
-             'NOT PUB_TYPE:"Preprint-withdrawal" NOT PUB_TYPE:"Preprint-removal"')
+SERVERS = ('SRC:PPR AND (PUBLISHER:"bioRxiv" OR PUBLISHER:"medRxiv") '
+           'NOT PUB_TYPE:"Preprint-withdrawal" NOT PUB_TYPE:"Preprint-removal"')
+PREPRINTS = 'HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:"cc by" AND ' + SERVERS
+PUBLISHED = 'SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y'
 RANK = ["unread", "metadata-only", "abstract-read", "fulltext-claim-checked", "second-read", "human-oracle"]
 LADDER = {"distil": "anthropic/claude-haiku-5.5", "cheap": "anthropic/claude-haiku-5.5", "strong": "anthropic/claude-sonnet-5.5"}
 HERE = Path(__file__).resolve().parent
@@ -180,26 +182,29 @@ class Frontier:
     # ---- crawl: open full-text bioRxiv/medRxiv preprints ---------------------------
     def crawl(self, limit, terms=()):
         f = self.m["frontier"]
-        q = f"({f['query']})" + (" AND (" + " OR ".join(f'"{t}"' for t in terms) + ")" if terms else "") + " AND " + PREPRINTS
-        if not self.ppr_live:
-            q += " AND HAS_PUBLISHED_VERSION:Y"
+        # until ppr: pins are live, search the open-access published versions (their Results carry the cue)
+        # and keep those whose linked preprint is on bioRxiv/medRxiv and not withdrawn
+        q = f"({f['query']})" + (" AND (" + " OR ".join(f'"{t}"' for t in terms) + ")" if terms else "") + " AND " + (
+            PREPRINTS if self.ppr_live else PUBLISHED)
         cursor, out = self.m.setdefault("cursor", {}).get(q, "*"), []
         while len(out) < limit:
             d = get(f"{EPMC}/search?query={urllib.parse.quote(q)}&format=json&resultType=core&pageSize=25&cursorMark={urllib.parse.quote(cursor)}")
             rows = (d or {}).get("resultList", {}).get("result", [])
             if not rows:
                 break
-            oa = self.open_pmids([pm for r in rows if r["id"] not in self.L.papers for pm in [self.published(r)] if pm])
+            if not self.ppr_live:
+                ok = self.server_pprs([x for r in rows for x in [self.preprint(r)] if x])
+                rows = [dict(r, id=self.preprint(r), pin=r.get("pmid"), pmcid=r.get("pmcid")) for r in rows
+                        if self.preprint(r) in ok and r.get("pmid") and r.get("pmcid")]
             for r in rows:
                 if len(out) >= limit:
                     break
                 if r["id"] in self.L.papers:
                     continue
-                pin = r["id"] if self.ppr_live else (self.published(r) if self.published(r) in oa else None)
-                if pin and self.L.claim("papers.jsonl", r["id"], frontier=self.m["id"]):
-                    pmc = oa.get(pin) if not self.ppr_live else None
+                pin = r["id"] if self.ppr_live else r["pin"]
+                if self.L.claim("papers.jsonl", r["id"], frontier=self.m["id"]):
                     out.append({"id": r["id"], "pin": pin, "doi": r.get("doi"), "title": r.get("title", "")[:200],
-                                "text": pmc if isinstance(pmc, str) else r["id"]})
+                                "text": r.get("pmcid") or r["id"]})
             else:
                 rows = None
             if rows is not None:  # stopped mid-page: keep the cursor so the rest is read next turn
@@ -213,24 +218,24 @@ class Frontier:
         return out[:limit]
 
     @staticmethod
-    def published(r):
-        """The PMID Europe PMC links a preprint to ("Preprint of"), or None."""
+    def preprint(r):
+        """The Europe PMC preprint id a published record links to ("Preprint in"), or None."""
         for c in (r.get("commentCorrectionList") or {}).get("commentCorrection", []):
-            if c.get("source") == "MED" and c.get("type") == "Preprint of" and re.fullmatch(r"[1-9][0-9]*", c.get("id", "")):
+            if c.get("source") == "PPR" and c.get("type") == "Preprint in" and re.fullmatch(r"PPR[1-9][0-9]*", c.get("id", "")):
                 return c["id"]
         return None
 
-    def open_pmids(self, pmids):
-        """{pmid: pmcid} for the open-access PMIDs among these, in one Europe PMC query (memoised fleet-wide)."""
-        todo = [pm for pm in dict.fromkeys(pmids) if ("oa:" + pm) not in self.L.cache]
+    def server_pprs(self, pprs):
+        """The ids among these that are bioRxiv/medRxiv preprints, not withdrawn or removed (memoised fleet-wide)."""
+        todo = [x for x in dict.fromkeys(pprs) if ("ppr:" + x) not in self.L.cache]
         if todo:
-            q = "(" + " OR ".join("EXT_ID:" + pm for pm in todo) + ") AND SRC:MED AND OPEN_ACCESS:Y"
+            q = "(" + " OR ".join("EXT_ID:" + x for x in todo) + ") AND " + SERVERS
             d = get(f"{EPMC}/search?query={urllib.parse.quote(q)}&format=json&resultType=idlist&pageSize=100")
             if d is not None:
-                hit = {x.get("pmid"): x.get("pmcid") or True for x in d.get("resultList", {}).get("result", [])}
-                for pm in todo:
-                    self.L.memo("oa:" + pm, lambda pm=pm: hit.get(pm, False))
-        return {pm: self.L.cache["oa:" + pm] for pm in pmids if self.L.cache.get("oa:" + pm)}
+                hit = {x.get("id") for x in d.get("resultList", {}).get("result", [])}
+                for x in todo:
+                    self.L.memo("ppr:" + x, lambda x=x: x in hit)
+        return {x for x in pprs if self.L.cache.get("ppr:" + x)}
 
     @staticmethod
     def fulltext(ref):
