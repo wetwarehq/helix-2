@@ -357,3 +357,32 @@
 {"kind": "verdict", "object": "uniprot:Q9NYB0", "ok": true, "paper": "PPR888527", "sentence": "Collectively, our SEC-MALS and ITC studies demonstrate that Cno RA1 and RA2 both bind activated Rap1 with micromolar affinity, and that RA1 has somewhat higher affinity than RA2.", "subject": "uniprot:Q9NUP1", "t": "2026-11-30T21:51:54Z", "trail": [["cheap", "Cno RA1 (cno)", true], ["cheap", "GCG", false], ["cheap", "ALB", false], ["mid", "Cno RA1 (cno)", true], ["mid", "GCG", false], ["strong", "Cno RA1 (cno)", true], ["strong", "CALM1", false]]}
 {"kind": "verdict", "object": "uniprot:Q07508", "ok": false, "paper": "PPR765809", "sentence": "To further evaluate Epe1 binding, we performed a pulldown-based binding assay using recombinant FLAG-Swi6 and MBP-Epe1 (Supplementary Fig. 3a ).", "subject": "uniprot:P09959", "t": "2026-11-30T21:51:57Z", "trail": [["cheap", "MBP-Epe1 (epe1)", true], ["cheap", "LEP", false], ["cheap", "CRP", false], ["mid", "MBP-Epe1 (epe1)", false]]}
 {"candidates": 9, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 1.6273, "t": "2026-11-30T21:52:21Z"}
+{"kind": "skip", "paper": "PPR642308", "t": "2026-11-30T21:54:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR792525", "t": "2026-11-30T21:54:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1085000", "t": "2026-11-30T21:54:57Z", "why": "no cue window"}
+{"chars": 623, "kind": "distil", "n": 0, "paper": "PPR574310", "t": "2026-11-30T21:54:58Z"}
+{"kind": "skip", "paper": "PPR701967", "t": "2026-11-30T21:54:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1033121", "t": "2026-11-30T21:54:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR657423", "t": "2026-11-30T21:54:58Z", "why": "no cue window"}
+{"chars": 2395, "kind": "distil", "n": 4, "paper": "PPR239412", "t": "2026-11-30T21:55:01Z"}
+{"kind": "skip", "paper": "PPR287848", "t": "2026-11-30T21:55:04Z", "why": "no cue window"}
+{"chars": 646, "kind": "distil", "n": 0, "paper": "PPR639689", "t": "2026-11-30T21:55:05Z"}
+{"kind": "skip", "paper": "PPR314318", "t": "2026-11-30T21:55:05Z", "why": "no cue window"}
+{"chars": 1108, "kind": "distil", "n": 0, "paper": "PPR340084", "t": "2026-11-30T21:55:06Z"}
+{"kind": "skip", "paper": "PPR784925", "t": "2026-11-30T21:55:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR609203", "t": "2026-11-30T21:55:06Z", "why": "no cue window"}
+{"chars": 1018, "kind": "distil", "n": 0, "paper": "PPR101428", "t": "2026-11-30T21:55:07Z"}
+{"kind": "skip", "paper": "PPR271399", "t": "2026-11-30T21:55:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR802178", "t": "2026-11-30T21:55:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR116664", "t": "2026-11-30T21:55:07Z", "why": "no cue window"}
+{"chars": 1679, "kind": "distil", "n": 0, "paper": "PPR56311", "t": "2026-11-30T21:55:08Z"}
+{"chars": 982, "kind": "distil", "n": 1, "paper": "PPR73066", "t": "2026-11-30T21:55:09Z"}
+{"kind": "skip", "paper": "PPR467117", "t": "2026-11-30T21:55:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR54456", "t": "2026-11-30T21:55:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR8528", "t": "2026-11-30T21:55:10Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P36873", "ok": false, "paper": "PPR239412", "sentence": "We confirmed that GSAP interacts with PP1 (PP1\u03b3 encoded by the Ppp1cc gene), PHB, and \u03b4COP by co-IP analysis ( Figs. 1 G and S1 D ).", "subject": "uniprot:A4D1B5", "t": "2026-11-30T21:55:15Z", "trail": [["cheap", "PP1\u03b3 (Ppp1cc)", true], ["cheap", "GCG", false], ["cheap", "ALB", false], ["mid", "PP1\u03b3 (Ppp1cc)", true], ["mid", "GCG", false], ["strong", "PP1\u03b3 (Ppp1cc)", false]]}
+{"kind": "verdict", "object": "uniprot:O00213", "ok": false, "paper": "PPR239412", "sentence": "In addition to PP1, we also confirmed the interaction of Fe65 and GSAP by co-IP assay in the cells ( Fig. 2 B ) and demonstrated that the GSAP-16K domain was sufficient to bind full-length Fe65 ( Fig. 2 C ).", "subject": "uniprot:A4D1B5", "t": "2026-11-30T21:55:18Z", "trail": [["cheap", "Fe65 (APBB1)", true], ["cheap", "MB", false], ["cheap", "TTR", false], ["mid", "Fe65 (APBB1)", false]]}
+{"kind": "verdict", "object": "uniprot:P48444", "ok": true, "paper": "PPR239412", "sentence": "We confirmed that GSAP interacts with PP1 (PP1\u03b3 encoded by the Ppp1cc gene), PHB, and \u03b4COP by co-IP analysis ( Figs. 1 G and S1 D ).", "subject": "uniprot:A4D1B5", "t": "2026-11-30T21:55:23Z", "trail": [["cheap", "\u03b4COP (Arcn1)", true], ["cheap", "MB", false], ["cheap", "HBB", false], ["mid", "\u03b4COP (Arcn1)", true], ["mid", "MB", false], ["strong", "\u03b4COP (Arcn1)", true], ["strong", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:P35232", "ok": false, "paper": "PPR239412", "sentence": "GSAP interacts with the mitochondrial protein PHB, which was observed in MAM and proposed to regulate lipid homeostasis ( Fig. S1 D ; Osman et al., 2009 ; Zhang et al., 2011 ).", "subject": "uniprot:A4D1B5", "t": "2026-11-30T21:55:24Z", "trail": [["cheap", "PHB", false]]}
+{"kind": "verdict", "object": "uniprot:Q9HCU5", "ok": false, "paper": "PPR73066", "sentence": "Our results so far indicate that LTK is an ER-resident receptor tyrosine kinase that regulates ER export. LTK interacts with and phosphorylates Sec12 We next sought to mechanistically uncover how LTK regulates ER export.", "subject": "uniprot:P29376", "t": "2026-11-30T21:55:30Z", "trail": [["cheap", "Sec12", true], ["cheap", "CRP", false], ["cheap", "LEP", false], ["mid", "Sec12", true], ["mid", "CRP", false], ["strong", "Sec12", false]]}
+{"candidates": 5, "kind": "turn", "papers": 23, "released": 1, "sealed": 2, "spent": 1.7154, "t": "2026-11-30T21:55:48Z"}

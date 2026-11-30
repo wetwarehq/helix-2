@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34156424",
+  "root": "62e5fb2c98e7c02f4141513e41e0005ac994c39408f3eb4bb3853d88a2f2b5f0",
+  "receipt": {
+    "success": true,
+    "transaction": "62e5fb2c98e7c02f4141513e41e0005ac994c39408f3eb4bb3853d88a2f2b5f0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4165ee8cfccced23aa119967eb82872772f314bd3d7cb6328f71c180d7b5a022",
+            "id": "pmid:34156424",
+            "root": "62e5fb2c98e7c02f4141513e41e0005ac994c39408f3eb4bb3853d88a2f2b5f0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:55:48.420Z"
+          },
+          "sig": "2oVJPTN7JoJNdcAjxOYch_aTBpk26-xP3YiuEGK_3XnQz9keszicDLT5uIHUj9NunBvRfMIv_sdUi3y5-3quAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "GSAP regulates lipid homeostasis and mitochondrial function associated with Alzheimer's disease."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34156424%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e00c3059aef993b130e8f69f5eb7eb9dc54300661bc667ee69b0199793d98480"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34156424"
+    }
+  ]
+}

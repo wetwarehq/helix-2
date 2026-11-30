@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:A4D1B5",
+  "root": "dd72de76145cae0497302f8425c1ceddd7d9dcdaf2e40249652014515a242f03",
+  "receipt": {
+    "success": true,
+    "transaction": "dd72de76145cae0497302f8425c1ceddd7d9dcdaf2e40249652014515a242f03",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a319356c5a476087e85566f53121376a86f139e06da74e8c39fa22111ac39bbe",
+            "id": "uniprot:A4D1B5",
+            "root": "dd72de76145cae0497302f8425c1ceddd7d9dcdaf2e40249652014515a242f03",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:55:40.150Z"
+          },
+          "sig": "rTRRMRolPh53bS8hDKiFvDwsW_tzBmkO25db9hrNfkGn6kuiWA_axJYMqqInZ-EEYOwQzrCfjW2xbFkufknwAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Gamma-secretase-activating protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/A4D1B5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a86a520d4eda2ab686139fa83a97298aa8c85f3a31aa02d2941390f32bc3c3b9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:A4D1B5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "854"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/A4D1B5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f0cbba2470c7c8706fe77e8d88e947ed8c33100409ffb51ae1af99af7d3077a8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:A4D1B5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P48444"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34156424%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2adbc789ba0f72fde2c87e4a00a4761d0ae25b995757969300a26fa7a419136b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:A4D1B5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "-rSaqsE6uQeTqjyIh9hkjCBowqkNHg2YEx9VMZNzwtx7KM66Xjqmrg84flln-e7-jmcvYgQateadpC4nQZzXDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34156424"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34156424%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2adbc789ba0f72fde2c87e4a00a4761d0ae25b995757969300a26fa7a419136b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:A4D1B5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "3CkeJLIHXT8x2ZV2gfm9tUl49O88MNtWHqEBRMbAcq5LxFa-IrSexB5YAywOPHSDAfGZ3Hm6VugYfA5V0rziBQ"
+        }
+      ]
+    }
+  ]
+}
