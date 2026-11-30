@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36149401",
+  "root": "d8200a1a72a7fb9a6762f923fae9f817f2981d4dde7eac45b568d7517354c1b5",
+  "receipt": {
+    "success": true,
+    "transaction": "d8200a1a72a7fb9a6762f923fae9f817f2981d4dde7eac45b568d7517354c1b5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f3c852592ae4d9e6318e6fd4357f259e66ec74f9b3c921e6334477a291626155",
+            "id": "pmid:36149401",
+            "root": "d8200a1a72a7fb9a6762f923fae9f817f2981d4dde7eac45b568d7517354c1b5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T20:26:23.666Z"
+          },
+          "sig": "ZAbeSzjL_BYLZZ3r1JTGYlRfhQGb1lHnNVhsfvMfWOHA87RXJWHtrLKhyuND89xVEhGUbi8lhNqdU8F5GlHQCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A feed-forward pathway drives LRRK2 kinase membrane recruitment and activation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36149401%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:687db216c52f132078a0d10055071abd81610291135764d88f71bbae80c12dc7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36149401"
+    }
+  ]
+}
