@@ -54,3 +54,57 @@
 {"kind": "verdict", "object": "uniprot:P19838", "ok": false, "paper": "PPR917441", "sentence": "Similarly, NF-\u03baB interacts with the MLL1 HMT complex both in the cytoplasm and the nucleus, and MLL1 disruption has been implicated with reduced NF-\u03baB target gene expression without disrupting NF-\u03baB activation nor its DNA-binding profile 60 .", "subject": "uniprot:Q03164", "t": "2026-11-30T23:28:06Z", "trail": [["cheap", "NF-\u03baB (NFKB1)", false]]}
 {"kind": "verdict", "object": "uniprot:Q13596", "ok": false, "paper": "PPR944716", "sentence": "In contrast, BioID1-SNX27 showed robust labelling of FAM21 and SNX1 entirely consistent with its known direct interaction with these proteins 10 , 29 \u2013 31 , 44 .", "subject": "uniprot:Q96L92", "t": "2026-11-30T23:28:10Z", "trail": [["cheap", "SNX1", true], ["cheap", "CALM1", false], ["cheap", "TTR", false], ["mid", "SNX1", true], ["mid", "CALM1", false], ["strong", "SNX1", false]]}
 {"candidates": 13, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.3917, "t": "2026-11-30T23:28:27Z"}
+{"chars": 1493, "kind": "distil", "n": 1, "paper": "PPR774306", "t": "2026-11-30T23:34:38Z"}
+{"code": "unresolved", "gene": "SMPD1", "kind": "refuse", "paper": "PPR774306", "partner": "ebastine", "t": "2026-11-30T23:34:40Z"}
+{"chars": 512, "kind": "distil", "n": 1, "paper": "PPR699647", "t": "2026-11-30T23:34:41Z"}
+{"code": "unresolved", "gene": "B2M", "kind": "refuse", "paper": "PPR699647", "partner": "NB24", "t": "2026-11-30T23:34:43Z"}
+{"kind": "skip", "paper": "PPR991431", "t": "2026-11-30T23:34:43Z", "why": "no cue window"}
+{"chars": 283, "kind": "distil", "n": 0, "paper": "PPR1124513", "t": "2026-11-30T23:34:44Z"}
+{"kind": "skip", "paper": "PPR1221244", "t": "2026-11-30T23:34:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR961338", "t": "2026-11-30T23:34:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR985658", "t": "2026-11-30T23:34:44Z", "why": "no cue window"}
+{"chars": 432, "kind": "distil", "n": 0, "paper": "PPR983212", "t": "2026-11-30T23:34:45Z"}
+{"chars": 1723, "kind": "distil", "n": 1, "paper": "PPR668853", "t": "2026-11-30T23:34:47Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR668853", "t": "2026-11-30T23:34:47Z"}
+{"kind": "skip", "paper": "PPR1025166", "t": "2026-11-30T23:34:47Z", "why": "no cue window"}
+{"chars": 816, "kind": "distil", "n": 0, "paper": "PPR999233", "t": "2026-11-30T23:34:48Z"}
+{"chars": 4995, "kind": "distil", "n": 3, "paper": "PPR744654", "t": "2026-11-30T23:34:50Z"}
+{"code": "unresolved", "gene": "EGFR", "kind": "refuse", "paper": "PPR744654", "partner": "PF131", "t": "2026-11-30T23:34:52Z"}
+{"code": "unresolved", "gene": "SOAT1", "kind": "refuse", "paper": "PPR744654", "partner": "PF899", "t": "2026-11-30T23:34:54Z"}
+{"code": "unresolved", "gene": "VDAC2", "kind": "refuse", "paper": "PPR744654", "partner": "PF131", "t": "2026-11-30T23:34:54Z"}
+{"chars": 923, "kind": "distil", "n": 1, "paper": "PPR1224147", "t": "2026-11-30T23:34:56Z"}
+{"chars": 2845, "kind": "distil", "n": 2, "paper": "PPR508448", "t": "2026-11-30T23:34:58Z"}
+{"chars": 1988, "kind": "distil", "n": 1, "paper": "PPR811137", "t": "2026-11-30T23:35:00Z"}
+{"chars": 1395, "kind": "distil", "n": 2, "paper": "PPR422654", "t": "2026-11-30T23:35:03Z"}
+{"kind": "skip", "paper": "PPR1280469", "t": "2026-11-30T23:35:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR965191", "t": "2026-11-30T23:35:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1036210", "t": "2026-11-30T23:35:04Z", "why": "no cue window"}
+{"chars": 929, "kind": "distil", "n": 0, "paper": "PPR1065292", "t": "2026-11-30T23:35:05Z"}
+{"chars": 1716, "kind": "distil", "n": 2, "paper": "PPR793282", "t": "2026-11-30T23:35:06Z"}
+{"chars": 849, "kind": "distil", "n": 1, "paper": "PPR738278", "t": "2026-11-30T23:35:08Z"}
+{"code": "unresolved", "gene": "LGALS9", "kind": "refuse", "paper": "PPR738278", "partner": "AG", "t": "2026-11-30T23:35:09Z"}
+{"chars": 644, "kind": "distil", "n": 1, "paper": "PPR915305", "t": "2026-11-30T23:35:11Z"}
+{"chars": 4651, "kind": "distil", "n": 0, "paper": "PPR319025", "t": "2026-11-30T23:35:12Z"}
+{"kind": "skip", "paper": "PPR917317", "t": "2026-11-30T23:35:12Z", "why": "no cue window"}
+{"chars": 4219, "kind": "distil", "n": 4, "paper": "PPR593469", "t": "2026-11-30T23:35:15Z"}
+{"code": "unresolved", "gene": "BST2", "kind": "refuse", "paper": "PPR593469", "partner": "LC3C", "t": "2026-11-30T23:35:16Z"}
+{"chars": 1633, "kind": "distil", "n": 1, "paper": "PPR860530", "t": "2026-11-30T23:35:18Z"}
+{"kind": "skip", "paper": "PPR855505", "t": "2026-11-30T23:35:19Z", "why": "no cue window"}
+{"chars": 328, "kind": "distil", "n": 1, "paper": "PPR444644", "t": "2026-11-30T23:35:20Z"}
+{"chars": 414, "kind": "distil", "n": 0, "paper": "PPR858331", "t": "2026-11-30T23:35:21Z"}
+{"kind": "verdict", "object": "uniprot:P48061", "ok": false, "paper": "PPR1224147", "sentence": "The CXCR7 receptor binds to the ligand CXCL12, which was significantly decreased in senescent (red) astrocytes but significantly increased in senescent (red) neurons (Figure 4C ).", "subject": "uniprot:P25106", "t": "2026-11-30T23:35:25Z", "trail": [["cheap", "ligand CXCL12 (CXCL12)", true], ["cheap", "LEP", false], ["cheap", "CALM1", false], ["mid", "ligand CXCL12 (CXCL12)", true], ["mid", "LEP", false], ["strong", "ligand CXCL12 (CXCL12)", false]]}
+{"kind": "verdict", "object": "uniprot:P63010", "ok": false, "paper": "PPR508448", "sentence": "Overall, our results suggest that mTORC1 inhibition enhances the interaction between p150 Glued and AP-2\u03b2 in different cell types but not because of the canonical function of mTORC1 as a translational enhancer.", "subject": "uniprot:Q14203", "t": "2026-11-30T23:35:26Z", "trail": [["cheap", "AP-2\u03b2 (AP2B1)", false]]}
+{"kind": "verdict", "object": "uniprot:P42566", "ok": true, "paper": "PPR508448", "sentence": "But, the \u03b22 ear interacted with Eps15 protein (541\u2013790 aa fragment fused to GST; [ 63 , 72 ]), which was used as a positive control.", "subject": "uniprot:P63010", "t": "2026-11-30T23:35:32Z", "trail": [["cheap", "Eps15 protein (541\u2013790 aa fragment fused to GST (EPS15)", true], ["cheap", "APOA1", false], ["cheap", "LEP", false], ["mid", "Eps15 protein (541\u2013790 aa fragment fused to GST (EPS15)", true], ["mid", "APOA1", false], ["strong", "Eps15 protein (541\u2013790 aa fragment fused to GST (EPS15)", true], ["strong", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:P01133", "ok": false, "paper": "PPR811137", "sentence": "In the case of EGFR, EGF itself (a naturally pH-dependent binder which is also a CDP) 39 can be used after engineering it to disable signal transduction capabilities.", "subject": "uniprot:P00533", "t": "2026-11-30T23:35:37Z", "trail": [["cheap", "EGF", true], ["cheap", "CRP", false], ["cheap", "MB", false], ["mid", "EGF", true], ["mid", "CRP", false], ["strong", "EGF", false]]}
+{"kind": "verdict", "object": "uniprot:Q10567", "ok": false, "paper": "PPR422654", "sentence": "We found the two large subunits of the AP-1 complex (AP-1\u03b21 and AP-1\u03b3) ( Hirst and Robinson, 1998 ) to be significantly enriched in overexpression condition ( Fig. 2C ) and even more enriched in the KI cells ( Fig. 2D ).", "subject": "uniprot:Q9BXS5", "t": "2026-11-30T23:35:40Z", "trail": [["cheap", "AP-1\u03b21 (AP1B1)", false]]}
+{"kind": "verdict", "object": "uniprot:O43747", "ok": false, "paper": "PPR422654", "sentence": "We found the two large subunits of the AP-1 complex (AP-1\u03b21 and AP-1\u03b3) ( Hirst and Robinson, 1998 ) to be significantly enriched in overexpression condition ( Fig. 2C ) and even more enriched in the KI cells ( Fig. 2D ).", "subject": "uniprot:Q9BXS5", "t": "2026-11-30T23:35:41Z", "trail": [["cheap", "AP-1\u03b3 (AP1G1)", false]]}
+{"kind": "verdict", "object": "uniprot:P01580", "ok": false, "paper": "PPR793282", "sentence": "We propose the C-terminal peptide of the cytokine hIFN \u03b3 (CT-hIFN \u03b3 ) as a suitable candidate for SARS-CoV-2 ORF6 inhibitor.", "subject": "uniprot:Q9QY66", "t": "2026-11-30T23:35:45Z", "trail": [["cheap", "C-terminal peptide of the cytokine hIFN \u03b3 (CT-hIFN \u03b3) (IFNG)", true], ["cheap", "CALM1", false], ["cheap", "TTR", false], ["mid", "C-terminal peptide of the cytokine hIFN \u03b3 (CT-hIFN \u03b3) (IFNG)", false]]}
+{"kind": "verdict", "object": "uniprot:P08581", "ok": false, "paper": "PPR915305", "sentence": "c-Met was identified to be a direct and unique target of IGF2BP3 which functioned in autophagy mediated migration in TNBC, mainly modulating c-Met expression at the protein synthesis process.", "subject": "uniprot:O00425", "t": "2026-11-30T23:35:49Z", "trail": [["cheap", "c-Met (MET)", true], ["cheap", "CRP", false], ["cheap", "ACTB", false], ["mid", "c-Met (MET)", true], ["mid", "CRP", false], ["strong", "c-Met (MET)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9H1Y0", "ok": false, "paper": "PPR593469", "sentence": "By contrast, we revealed a strong interaction between BST2 and both the unconjugated form of ATG5 (ATG5) and ATG5 conjugated to ATG12 (ATG5-ATG12) ( Fig. 1 B , compare lanes 5 to 6).", "subject": "uniprot:Q10589", "t": "2026-11-30T23:35:54Z", "trail": [["cheap", "ATG5", true], ["cheap", "CRP", false], ["cheap", "HBB", false], ["mid", "ATG5", true], ["mid", "CRP", false], ["strong", "ATG5", false]]}
+{"kind": "verdict", "object": "uniprot:Q14457", "ok": false, "paper": "PPR593469", "sentence": "We found through co-immunoprecipitation experiments that BST2 interacts with Beclin 1 and LC3C albeit with low affinity ( Fig. 1 B , compare lanes 7 and 8 to lane 5).", "subject": "uniprot:Q10589", "t": "2026-11-30T23:35:55Z", "trail": [["cheap", "Beclin 1 (BECN1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q10589", "ok": true, "paper": "PPR593469", "sentence": "Binding of ATG5 to the Cytosolic Domain of BST2 Requires BST2 Dimerization.", "subject": "uniprot:Q9H1Y0", "t": "2026-11-30T23:36:01Z", "trail": [["cheap", "BST2", true], ["cheap", "CRP", false], ["cheap", "APOA1", false], ["mid", "BST2", true], ["mid", "CRP", false], ["strong", "BST2", true], ["strong", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:O15350", "ok": false, "paper": "PPR860530", "sentence": "Additionally, by immunoprecipitation assays in whole cell extracts, we demonstrated that p73 interaction with YAP1increases in CLN3-KO cells when compared to Wt cells (Fig. 2J ).", "subject": "uniprot:P46937", "t": "2026-11-30T23:36:05Z", "trail": [["cheap", "p73 (TP73)", true], ["cheap", "CALM1", false], ["cheap", "CRP", false], ["mid", "p73 (TP73)", false]]}
+{"kind": "verdict", "object": "uniprot:P13569", "ok": false, "paper": "PPR444644", "sentence": "Thus it is possible that when [S1S2] spike protein binds ACE2, it causes release of bound CFTR from the ACE2:CFTR complex, leaving CFTR to be destroyed by a subsequent process.", "subject": "uniprot:Q9BYF1", "t": "2026-11-30T23:36:07Z", "trail": [["cheap", "CFTR", false]]}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:38758395\"}", "kind": "refused", "page": "pmid:38758395", "status": 400, "t": "2026-11-30T23:36:24Z"}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:38758395\"}", "kind": "refused", "page": "pmid:38758395", "status": 400, "t": "2026-11-30T23:36:26Z"}
+{"candidates": 13, "kind": "turn", "papers": 30, "released": 2, "sealed": 2, "spent": 4.5883, "t": "2026-11-30T23:36:26Z"}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37155854",
+  "root": "83ea857ec61b531b85ebe5f4612b9c19451d6bf0de1ce8341bf515b5c30ce6fc",
+  "receipt": {
+    "success": true,
+    "transaction": "83ea857ec61b531b85ebe5f4612b9c19451d6bf0de1ce8341bf515b5c30ce6fc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "25dca63fdcc96b8de4a4294aee48c4ec97e67315ff6c7a9a220a231bbd79ad8e",
+            "id": "pmid:37155854",
+            "root": "83ea857ec61b531b85ebe5f4612b9c19451d6bf0de1ce8341bf515b5c30ce6fc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:36:15.626Z"
+          },
+          "sig": "p1nQFPSMG0AR54xMVrH0KLSo_-mTP5b_F8w3atTrXZH7n9uySdE8c9oBl1DjDoRhwzTSnJkCAYaObNj9JgE0Aw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ATG5 selectively engages virus-tethered BST2/tetherin in an LC3C-associated pathway."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37155854%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2288c65c999c3830e5aa0e8e0ad721c562fbcbd68cb5e9f1cced9b8eddeef0a2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37155854"
+    }
+  ]
+}
