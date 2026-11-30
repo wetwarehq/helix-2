@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P13382",
+  "root": "6e013726b747ee6a95e1b970468f2d7dfd905de4eee2200e043accc851e5c256",
+  "receipt": {
+    "success": true,
+    "transaction": "6e013726b747ee6a95e1b970468f2d7dfd905de4eee2200e043accc851e5c256",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "170e13deb2d1e5290d2bb5e86a9e78cc8e107ebd8a612063a3ae3fd597cd3b41",
+            "id": "uniprot:P13382",
+            "root": "6e013726b747ee6a95e1b970468f2d7dfd905de4eee2200e043accc851e5c256",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:26:32.473Z"
+          },
+          "sig": "uvgnOKOgKU25UrZW8aURPzq0CeENtY37Lv7JQicq9B6zhnw2lDUYJj3ZjGnPUWYunmPAXxb2sEyZkuqqIJMCCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA polymerase alpha catalytic subunit A"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P13382.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:aec5feb744dbd499f32f5203a33daf49a0e0759f322c6220a295a9d746614fbd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P13382"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1468"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P13382.json",
+        "field": "/sequence/length",
+        "digest": "sha256:6b6803d3f23f64d048b7d5e5d1b828c90aac1b68bec5c590100122902a400876"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P13382"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P32558"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42789711%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:352ac7e32a305d7c3b2027a132b4e7d4f3112dba1aa8a226957445bea1135d24"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P13382",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HLyt2OZiYVQMaCROhdXSjVSHBBr4qDI0rUTuBc9L2yVQ8x8gRceq1AXSoIdjgePKiDQCY5K9v7Y0U8TyHYp_Bw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42789711"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42789711%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:352ac7e32a305d7c3b2027a132b4e7d4f3112dba1aa8a226957445bea1135d24"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P13382",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "F1ZVuxz3psDpkS5Np7GcdIZTVXo7dCPLxj3NwQaxloc75hB7w5Ub2YM2Fup6dVj91T1Dxmngbn5mOAFx5IWwDw"
+        }
+      ]
+    }
+  ]
+}

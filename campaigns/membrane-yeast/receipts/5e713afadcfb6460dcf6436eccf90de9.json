@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q05468",
+  "root": "5076ebeb3456d7ccec3b8dfe88b20b2cbd09bf7d32d1df99e0b87b34b28683ca",
+  "receipt": {
+    "success": true,
+    "transaction": "5076ebeb3456d7ccec3b8dfe88b20b2cbd09bf7d32d1df99e0b87b34b28683ca",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c853c289ba7f5d11e18f282dda61b7482f3ff7b1abc823ada4ed393e7b338722",
+            "id": "uniprot:Q05468",
+            "root": "5076ebeb3456d7ccec3b8dfe88b20b2cbd09bf7d32d1df99e0b87b34b28683ca",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:27:04.657Z"
+          },
+          "sig": "5vP8RwmsR-3iJhoRBrDt8lbYTQ-vYMj6WFgvtm6dIWu-FgTN-rrKraDJaujnOKSsVFFQbXXZ1Sj5hf1v9VHACg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ribosome quality control complex subunit 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q05468.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c4b2ff726a17a34f1a6db5028f79440b6ccd9939e09d587c2f8a4cebef07917d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q05468"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "723"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q05468.json",
+        "field": "/sequence/length",
+        "digest": "sha256:07e46896ba89f88776fed50a1b7895129f9b9af7d3b8b33ca23af478bb818d6c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q05468"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P49167"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40595698%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:399c6412ec50877aeeebaf743677767d4eae8407ab2a53a30d0dda61c1e86dc3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q05468",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "VBpMBhMFntfw1D-T7FxrKPkeXbtuZg84bwRrrCRjrO8kjyDjXUqzKXJo8wBjdO0Eop1YqN1Q_2pQvNi4mvEiDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40595698"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40595698%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:399c6412ec50877aeeebaf743677767d4eae8407ab2a53a30d0dda61c1e86dc3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q05468",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "UJ3gZ707Mx_3YBP12CRM6WFIIo_EefY8aXeFC5uWror5P6D5oatTUJZqZNOCuylGm3Xce3-bofxmZtle1DdiDg"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42626841",
+  "root": "c01671f7028c463562978d886ba90a1c2804329a0a744513c656ff59ea9378e1",
+  "receipt": {
+    "success": true,
+    "transaction": "c01671f7028c463562978d886ba90a1c2804329a0a744513c656ff59ea9378e1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "58caefe67cba978a1595e8219c60306cdfb45ddee8f328eb9818d8d1444e8ab2",
+            "id": "pmid:42626841",
+            "root": "c01671f7028c463562978d886ba90a1c2804329a0a744513c656ff59ea9378e1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:27:13.355Z"
+          },
+          "sig": "NGlIsdv9pkRkAziHBrzuj_3QijlJsT3yRdy7txJjhDuz7LT6D9HgvRN2y89EeJqFC4URWOzr60UjAa6iVBAHDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Insights into the recruitment of the H3K4me3 reader Spp1 by the meiotic double-strand break protein Mer2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42626841%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:92059dff1da29052cc132d6890970f7d011b1af2cfd1e3c79575a0f8eefe1aef"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42626841"
+    }
+  ]
+}

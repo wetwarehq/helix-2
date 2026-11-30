@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42152683",
+  "root": "1ad681505e5c01e553ebcc0908039e7692ebd4a8e49919b8da3e0b477ef4ad29",
+  "receipt": {
+    "success": true,
+    "transaction": "1ad681505e5c01e553ebcc0908039e7692ebd4a8e49919b8da3e0b477ef4ad29",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9a0e2ac8474fc48edb9f0139748f015ae3079cd3604d059d39c88bc767bf6f0b",
+            "id": "pmid:42152683",
+            "root": "1ad681505e5c01e553ebcc0908039e7692ebd4a8e49919b8da3e0b477ef4ad29",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:27:11.274Z"
+          },
+          "sig": "DLdU0Hx5JIgX99kTCdQXckt9EbvtlW5zP9NLbE-ypnH3eZDgJMYA6bYQudYHx93EvsOlYuN8raC9IfsB2sP2DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Chromatin context-dependent deacetylation by the asymmetric Rpd3L."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42152683%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:dbe5a8254979cc22cd8d36673d7d677a0cfe43c96959e5087f79845a4721e791"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42152683"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40595698",
+  "root": "60650f8ee1eff8cf18d1eacf22eafafc7731212075166a786a329c30f0b8466d",
+  "receipt": {
+    "success": true,
+    "transaction": "60650f8ee1eff8cf18d1eacf22eafafc7731212075166a786a329c30f0b8466d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3ac7df4b8cef699f623f23aba9af7d0bea647a8219cdffd925fd19769789f479",
+            "id": "pmid:40595698",
+            "root": "60650f8ee1eff8cf18d1eacf22eafafc7731212075166a786a329c30f0b8466d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:27:08.105Z"
+          },
+          "sig": "fZ2KdM7z7jnosD-ZMu1IkrmP8MtmRe27x43Qp4UXyRyNBJYb4rtyORFj5qMEZ5H466fmy0X-G1QEwjoGG_qZDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mechanism of nascent chain removal by the ribosome-associated quality control complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40595698%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:28b2d483b17990242e944a54ac53777936ca62fc1b180096a51c8497969baa9c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40595698"
+    }
+  ]
+}

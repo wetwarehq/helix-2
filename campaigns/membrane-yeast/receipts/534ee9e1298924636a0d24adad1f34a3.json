@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P32561",
+  "root": "4cef49a08e996e2bd2aaca57b55fcc0dc7c0199e11ea4ca9d1a5488b15390c21",
+  "receipt": {
+    "success": true,
+    "transaction": "4cef49a08e996e2bd2aaca57b55fcc0dc7c0199e11ea4ca9d1a5488b15390c21",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c9454b90fc7e9b19ad917e7bd343f59ca2d8f5e54755bd290b737fb9f44deaa5",
+            "id": "uniprot:P32561",
+            "root": "4cef49a08e996e2bd2aaca57b55fcc0dc7c0199e11ea4ca9d1a5488b15390c21",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:26:43.572Z"
+          },
+          "sig": "soGdnatcvD15XFAJ0bzMZgfuuhCA8edQtfsjN_hSpdN6AdTaldoqAVvx-MahJJfCZZHUxBPzxUSpEMGLUDaoAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Histone deacetylase RPD3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P32561.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c3bdf50894131684c6b9f62ad015aef597c17ae71d90082a19fba5a074e96999"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32561"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "433"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P32561.json",
+        "field": "/sequence/length",
+        "digest": "sha256:aaf01d71b55e51b1a3051cbb3cdc0646578dcda722b2922072a81f257b1a9821"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32561"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P61830"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42152683%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:11ab012578095644fe22d9f1e9b663eb6f36e88d7c6dcf0e73414c452944f06e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32561",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "lku0kAWkJCJL6rRbdAY3nzoM8RjQBs4XiyvDqfADZPigtkB0z7BPo_5j0fYrB3tz0dwjV5VkgQQoA2WnxQbXBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42152683"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42152683%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:11ab012578095644fe22d9f1e9b663eb6f36e88d7c6dcf0e73414c452944f06e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32561",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "fe42o5ZhtFWeJxHAzhmA-7JlMcNzsdLa9IWpH3u4LLRExBHgWzGpNg-2kAhy5ZqCO0LXLMLjIfpAs756ZnL5Aw"
+        }
+      ]
+    }
+  ]
+}

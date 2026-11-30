@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42789711",
+  "root": "6798e3550261e05a163526cf7db00834a9b0d0224a293cca03da8e25765f29fa",
+  "receipt": {
+    "success": true,
+    "transaction": "6798e3550261e05a163526cf7db00834a9b0d0224a293cca03da8e25765f29fa",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "db82b9abf1af82a133426bbaa62e08ef7d6186b815f68ff295d1153cf4260b27",
+            "id": "pmid:42789711",
+            "root": "6798e3550261e05a163526cf7db00834a9b0d0224a293cca03da8e25765f29fa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:27:17.872Z"
+          },
+          "sig": "jX5TYKpPMHaJnhb8j8zSVqyo_WGWQNQuw_spkSrWHeumZXgvDEY1QuN33l9I2wAakVD_YyGFkdd_dr8jCQSoBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "FACT-(H3-H4) complex stimulates Pol \u03b1 activity to coordinate DNA synthesis with nucleosome assembly."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42789711%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a97d0036d1515137321189055abba86d37644dde4cfd5b7098fefc5f67046e09"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42789711"
+    }
+  ]
+}
