@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8TAT6",
+  "root": "33d38c8ca61a9c29554a24de36a92c12415714124c2aea2d73c28df87bf98b6d",
+  "receipt": {
+    "success": true,
+    "transaction": "33d38c8ca61a9c29554a24de36a92c12415714124c2aea2d73c28df87bf98b6d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "42a8c2bc88e2ad1588d3c02a01b69517df95095b75ffc35ce7dc123a7b2f3799",
+            "id": "uniprot:Q8TAT6",
+            "root": "33d38c8ca61a9c29554a24de36a92c12415714124c2aea2d73c28df87bf98b6d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:58:49.548Z"
+          },
+          "sig": "XcRAunGXfDXhYsOQo9DnlPNh-1qbiCoE2YovxrGJiEc5UAtJ-BwdaL4Ve9nbb1eQH0Db7hCO0XVWEmHEmpMWBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nuclear protein localization protein 4 homolog"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8TAT6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:fff09229af217a6efc67cfe62f7efbc5118518e521557dd2f4eda80012927846"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TAT6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "608"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8TAT6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1de4d95a81eb1780d5c21a880a8be6595306670af426e40872b2a03c5cfb9996"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TAT6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P55072"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33402676%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a9535143fb99b29855517a06b2716cb7dbe226569f992019d3330956bc9b852c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TAT6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "0i4V7cqcB5wECAHuvSH2nc0Sbsu22I_zGMi0rPqNxIbDgGtbdzEKGQWUQghGgDke8x6UtdvIfJ_BpOAygnyJBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33402676"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33402676%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a9535143fb99b29855517a06b2716cb7dbe226569f992019d3330956bc9b852c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TAT6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "wpm9Z79w6pcflQA9fp6r_zKVBFr6hlDyoGH_nVEhx-jhbSk0pi-H1oLcchyiVgoAs9x1zQ0hPJdz01hIF-bJBg"
+        }
+      ]
+    }
+  ]
+}

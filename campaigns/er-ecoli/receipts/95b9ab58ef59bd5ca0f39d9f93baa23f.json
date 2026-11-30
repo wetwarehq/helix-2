@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q99611",
+  "root": "82f74b13daf9cf92e4f2918c91304362897150ece9398695258d01d4538ccacb",
+  "receipt": {
+    "success": true,
+    "transaction": "82f74b13daf9cf92e4f2918c91304362897150ece9398695258d01d4538ccacb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e20fd1fe1bd0ae4a026c875694e600a74939690b9cb627a5ab6444b960868e0e",
+            "id": "uniprot:Q99611",
+            "root": "82f74b13daf9cf92e4f2918c91304362897150ece9398695258d01d4538ccacb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:58:53.147Z"
+          },
+          "sig": "APBXrYf1GtE8HT24BUEFhusTUfJyDXFgHLFpCsrNSqRW7dEol1E3NE_r7SzQYotYqzSE4V3OyIdgniOERZBtCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Selenide, water dikinase 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99611.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:bcf9ddcc4b62387615bfbd10bcd27c96c63d9ff6a97742e8e66fac83e89be964"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99611"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "448"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99611.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a4ecdd704d258aa841bb3f9a1e3b0cafc59bd88810e542f8e7a0519809d78fe7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99611"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q96I15"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33017394%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e0a2bd308600d61f5e05906000212983c79d7dcc5f772a6ffc409e851abebe84"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99611",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "4ZpKSy7NTwKwKg86_bwSRZ3bxOOTisUkF3kNX1hqu8ZLqyJULDybqxYh_Crl6hBENcCvfc6e5p_BVQPSJLCiAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33017394"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33017394%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e0a2bd308600d61f5e05906000212983c79d7dcc5f772a6ffc409e851abebe84"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99611",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "gRwygl1ZDRIJabu8nalVWAJ2mWiQ-BMKyiB4TwF_fmHxAVWyaKic4Ni6jijtN40F4ViaEurdh6q6L1ffzfvcDQ"
+        }
+      ]
+    }
+  ]
+}

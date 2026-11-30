@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33017394",
+  "root": "e76378d469877c5d5f78af77afe65a20175b996958cc8b3d2572ae58ec0ae181",
+  "receipt": {
+    "success": true,
+    "transaction": "e76378d469877c5d5f78af77afe65a20175b996958cc8b3d2572ae58ec0ae181",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e0a7ac4ff4022475585387d4bd6b77541f1dabbc5416e2a16331ce1f91bf6ae5",
+            "id": "pmid:33017394",
+            "root": "e76378d469877c5d5f78af77afe65a20175b996958cc8b3d2572ae58ec0ae181",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:58:54.873Z"
+          },
+          "sig": "XYQdPtXQkXda4WNTbrH1-44IPqw0sVO2JbwgUJtwJJM3biVuJ2OCxR5Ss0hcqxp7GFN2zDoBIWj7TYf7FAIcBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Trypanosomatid selenophosphate synthetase structure, function and interaction with selenocysteine lyase."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33017394%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9e419f0ba83f7d484e641417458d7e74b037c0f0153224af161d52f3a150051d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33017394"
+    }
+  ]
+}

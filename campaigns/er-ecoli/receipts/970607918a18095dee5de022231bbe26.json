@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33402676",
+  "root": "7b46f669eaf64de924e303cb16f82b0da48ebf6c5be2bdb41c08ce4be0c7840c",
+  "receipt": {
+    "success": true,
+    "transaction": "7b46f669eaf64de924e303cb16f82b0da48ebf6c5be2bdb41c08ce4be0c7840c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e20b734dd1ed343656d6206f27f66f349ecaede715ad9e17a2dab189ef56f605",
+            "id": "pmid:33402676",
+            "root": "7b46f669eaf64de924e303cb16f82b0da48ebf6c5be2bdb41c08ce4be0c7840c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:58:56.473Z"
+          },
+          "sig": "MzDATyLajPbi9ey9-gpK_YdrR_AWEoYY8tGBpHQdk1qigek5k5SUrgCcZRsRcR_jkNQFO1Vx8FQa5V57UhMPAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Seesaw conformations of Npl4 in the human p97 complex and the inhibitory mechanism of a disulfiram derivative."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33402676%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1dd8aa6505740d282085739c03815cae8459248db7f1513b80dc3c8b94ca83d5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33402676"
+    }
+  ]
+}
