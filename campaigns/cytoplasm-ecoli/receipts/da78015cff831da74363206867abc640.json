@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P60932",
+  "root": "8da4d99b2eeaa051a6889fd81cf73ee6309fece5b0a62de5a63260cd2dd7b1f1",
+  "receipt": {
+    "success": true,
+    "transaction": "8da4d99b2eeaa051a6889fd81cf73ee6309fece5b0a62de5a63260cd2dd7b1f1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bae485d3b03f1051544a2deae4dd99fac5ed552ff940528b9883d9b9c3a5797f",
+            "id": "uniprot:P60932",
+            "root": "8da4d99b2eeaa051a6889fd81cf73ee6309fece5b0a62de5a63260cd2dd7b1f1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:45:40.283Z"
+          },
+          "sig": "GlEo4HqAx2L863PLmfEMk84So_0JHqLJXG4T8kzybss0fLSukEbA2MXmxHml5j9pE5cNj0cQbaVgq92hKoEeDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Undecaprenyl-diphosphatase"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P60932.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0463ffa6366b195cf45da328989200214f2fb79bef2f932f75cf99e1b8e28b3a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P60932"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "273"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P60932.json",
+        "field": "/sequence/length",
+        "digest": "sha256:303c8bd55875dda240897db158acf70afe4226f300757f3518b86e6817c00022"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P60932"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P0AEJ2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41232670%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7a7d8a6935f858dd32c68b829ff61f1e26d5782fce8ab4c1818f6348f38c5cd8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P60932",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "MIS8zlYzb66MW2qmswgnSSyUzK0GtY-tHTBSY5vr7RaS7ERVIqJV2ZA_GZgnH0YZ7EGPPEPL4GgCKikS0DEeBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41232670"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41232670%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7a7d8a6935f858dd32c68b829ff61f1e26d5782fce8ab4c1818f6348f38c5cd8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P60932",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "wNUC-f9q2Fl4j_an5QzztC6YSppNtgceG8a0KssKGSsH6n1uDE6Jvp23FfQMMCbUht10_MyN3LSQOIcsrqGMCg"
+        }
+      ]
+    }
+  ]
+}

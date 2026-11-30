@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41232670",
+  "root": "a859f00f35a2a15e8528ab62d8f55cf9b881781e56ac10b070b4593fb673b083",
+  "receipt": {
+    "success": true,
+    "transaction": "a859f00f35a2a15e8528ab62d8f55cf9b881781e56ac10b070b4593fb673b083",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "27facbf29b179553b9a631a166b1830bc68c09e400172e47858ce036cdea35fd",
+            "id": "pmid:41232670",
+            "root": "a859f00f35a2a15e8528ab62d8f55cf9b881781e56ac10b070b4593fb673b083",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:45:42.035Z"
+          },
+          "sig": "8TRvdwLGPbimehLu7v59f47J0Uh9iRbwNFp1r39hMy-EwTJo1RgjbUHwLuRRJKap9MwELCS2UlcE0NFl2lu_DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mechanistic insights into enterocin C targeting the undecaprenyl phosphate recycling protein BacA."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41232670%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:165b10b9f12bf05ef8ca4cdd9c3366ce81aa6855b1af4fe62ac8171086dce99d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41232670"
+    }
+  ]
+}
