@@ -384,7 +384,7 @@ def turn(fr, papers=20, pairs=4, terms=()):
         text = texts[p["id"]]
         wins = fr.windows(text) if text else []
         if not wins:
-            fr.log("skip", paper=p["id"], why="no cue window")
+            fr.log("skip", paper=p["id"], why="no cue window" if text else "no full text")
             continue
         try:
             qs = fr.distil(p, wins, pairs)

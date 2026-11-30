@@ -37,7 +37,8 @@ ORGANISMS = [  # (slug, NCBI taxon, name, text term)
     ("zebrafish", 7955, "zebrafish", "zebrafish"), ("fly", 7227, "Drosophila melanogaster", "Drosophila"),
     ("worm", 6239, "Caenorhabditis elegans", "elegans"),
 ]
-CUE_Q = '("binds to" OR "interacts with" OR "in complex with" OR "bound to")'
+# the cue must sit in the Results section, so the full text has a window for the distiller
+CUE_Q = '(RESULTS:"binds to" OR RESULTS:"interacts with" OR RESULTS:"in complex with" OR RESULTS:"bound to" OR RESULTS:"binding to")'
 
 
 def manifests():
@@ -138,9 +139,10 @@ def main():
     frs = []
     for m in ms:
         p = ROOT / "campaigns" / m["id"] / "campaign.json"
-        if not p.exists():
-            p.parent.mkdir(parents=True, exist_ok=True)
-            p.write_text(json.dumps(m, indent=2) + "\n")
+        p.parent.mkdir(parents=True, exist_ok=True)
+        if p.exists():  # keep the crawl cursors, refresh the frontier definition
+            m = {**json.loads(p.read_text()), "frontier": m["frontier"], "gate": m["gate"]}
+        p.write_text(json.dumps(m, indent=2) + "\n")
         frs.append(Frontier(p, ledger, a.ppr_live))
     n = len(frs)
     adj = expander(n, min(a.degree, n - 1 - (n * min(a.degree, n - 1)) % 2), "helix-2") if n > 2 else {i: {j for j in range(n) if j != i} for i in range(n)}
