@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9UPT6",
+  "root": "a0adfe6cad0f705cf8f6593211e1f00591c6681cf9956d02c7857fd3c52577b8",
+  "receipt": {
+    "success": true,
+    "transaction": "a0adfe6cad0f705cf8f6593211e1f00591c6681cf9956d02c7857fd3c52577b8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a428b0709a1835902a6a173736abc2eb35a1866b4782549259deeaa2309d7ea8",
+            "id": "uniprot:Q9UPT6",
+            "root": "a0adfe6cad0f705cf8f6593211e1f00591c6681cf9956d02c7857fd3c52577b8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:42:38.795Z"
+          },
+          "sig": "RaGsBVKUgeIo-_7iwf552XfW9oEaX0kiHhhNAC4T3zlulyplYdh-n81TzU8H9A0S--qvot1px4hPz4mwt_1KAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "C-Jun-amino-terminal kinase-interacting protein 3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UPT6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7f4ec212781f06c352cb1c748bf3bf24a14b980ab78d20158dac72432a0809aa"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UPT6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1336"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UPT6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3c4ee858b268931acbb681e4d072ba08f451b0b58d77f886deb4e8ff584187e1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UPT6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O60282"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35829703%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3f6e2c031a1cf36d1aea4de627da43ccbf20916c1e09439a17f0af3d4c924b6b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UPT6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HSOdUWgpi_9FBrKDM3x-rOWmCgZUfgIiZKMTzrnsA0kAzNKby1AYNr-p7tFdr_V0APtJt3yTf6Fat7Ah1xKKCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35829703"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35829703%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3f6e2c031a1cf36d1aea4de627da43ccbf20916c1e09439a17f0af3d4c924b6b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UPT6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "MsfO7HOXHLI0DDO3N0dV59WLQqd3c6C1bFfqc2B7iWMrz0Wo2U6i0xEuw2vEe6hIwya0DI1YY5VY35XMGHFUBw"
+        }
+      ]
+    }
+  ]
+}

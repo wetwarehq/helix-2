@@ -1,0 +1,12 @@
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.1385, "t": "2026-11-30T20:39:12Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.1538, "t": "2026-11-30T20:45:35Z"}
+{"chars": 5232, "kind": "distil", "n": 4, "paper": "PPR406465", "t": "2026-11-30T21:42:09Z"}
+{"code": "unresolved", "gene": "RILP", "kind": "refuse", "paper": "PPR406465", "partner": "DLIC1", "t": "2026-11-30T21:42:10Z"}
+{"code": "unresolved", "gene": "JIP3", "kind": "refuse", "paper": "PPR406465", "partner": "DLIC1", "t": "2026-11-30T21:42:11Z"}
+{"code": "unresolved", "gene": "JIP4", "kind": "refuse", "paper": "PPR406465", "partner": "DLIC1", "t": "2026-11-30T21:42:12Z"}
+{"chars": 1996, "kind": "distil", "n": 3, "paper": "PPR8414", "t": "2026-11-30T21:42:14Z"}
+{"chars": 450, "kind": "distil", "n": 0, "paper": "PPR80245", "t": "2026-11-30T21:42:17Z"}
+{"kind": "verdict", "object": "uniprot:O60282", "ok": true, "paper": "PPR406465", "sentence": "We conclude that JIP3-RH1 binds to both DLIC and KHC, and that JIP3 V60Q is a separation-of-function mutation that specifically abrogates the interaction between JIP3 and DLIC.", "subject": "uniprot:Q9UPT6", "t": "2026-11-30T21:42:21Z", "trail": [["cheap", "KHC tail (KIF5C)", true], ["cheap", "GCG", false], ["cheap", "CALM1", false], ["strong", "KHC tail (KIF5C)", true], ["strong", "INS", false]]}
+{"kind": "verdict", "object": "uniprot:Q14204", "ok": false, "paper": "PPR8414", "sentence": "Together, these data indicate that Rab45 and CRACR2a can bind to dynein\u2013dynactin and activate dynein motility in vitro.", "subject": "uniprot:Q8IZ41", "t": "2026-11-30T21:42:24Z", "trail": [["cheap", "dynein\u2013dynactin (DYNC1H1)", true], ["cheap", "GAPDH", false], ["cheap", "ACTB", false], ["strong", "dynein\u2013dynactin (DYNC1H1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q14204", "ok": false, "paper": "PPR8414", "sentence": "Together, these data indicate that Rab45 and CRACR2a can bind to dynein\u2013dynactin and activate dynein motility in vitro.", "subject": "uniprot:Q9BSW2", "t": "2026-11-30T21:42:27Z", "trail": [["cheap", "dynein\u2013dynactin (DYNC1H1)", true], ["cheap", "ALB", false], ["cheap", "MB", false], ["strong", "dynein\u2013dynactin (DYNC1H1)", false]]}
+{"candidates": 3, "kind": "turn", "papers": 3, "released": 1, "sealed": 2, "spent": 1.2916, "t": "2026-11-30T21:42:42Z"}

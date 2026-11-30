@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35829703",
+  "root": "594d7b73f689c5dc077c50fe2c0d61a9c267ceb1a55388937daa196b634be8ba",
+  "receipt": {
+    "success": true,
+    "transaction": "594d7b73f689c5dc077c50fe2c0d61a9c267ceb1a55388937daa196b634be8ba",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "152e8a886787a639767f10f9c81c435dcfb9fca23e8c68b3cb6f3e055da7afcd",
+            "id": "pmid:35829703",
+            "root": "594d7b73f689c5dc077c50fe2c0d61a9c267ceb1a55388937daa196b634be8ba",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:42:41.961Z"
+          },
+          "sig": "ly7IpwIrMUobyvu5hY0mw2TQYJ3uB9vy2dwA9rasOfwPFi2ulJYNO2nkP6iU0L7BWxrsaaTuGimb-tORHR3dAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "JIP3 interacts with dynein and kinesin-1 to regulate bidirectional organelle transport."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35829703%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:79f390553c937369e11485aa96727168a32aa84a4ad256a6235b1bd50d7bcfde"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35829703"
+    }
+  ]
+}
