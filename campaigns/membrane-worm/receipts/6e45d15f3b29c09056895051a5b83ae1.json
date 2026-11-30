@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P37748",
+  "root": "ff1504c44cc039d722590da68176a4e5af8be45f19f78920671d69fabc884be7",
+  "receipt": {
+    "success": true,
+    "transaction": "ff1504c44cc039d722590da68176a4e5af8be45f19f78920671d69fabc884be7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "95d23f069fa99b46829738ea9cf347c7e33e8afba85a7fdfea13f59083db34f8",
+            "id": "uniprot:P37748",
+            "root": "ff1504c44cc039d722590da68176a4e5af8be45f19f78920671d69fabc884be7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:39:40.260Z"
+          },
+          "sig": "dwesDqBin1fvQ6dDzT8l0HEzVBXFwCkW2ZodPZVO3r1HpP-V61CTLSeffe3PZoX1Yp644EVslEmnPluTuu7hDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Putative O-antigen polymerase"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P37748.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:977e4cedfca26a46f2d9081a66969366b3edcbe99d8d06b5f7737879d1b92a89"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P37748"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "388"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P37748.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ab5e292db6495899871d889aaab28308f7da8dfc3693a477ee73de9ad894ce44"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P37748"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:67208"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31665645%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9154d7be3ea172ec3a7afcaa8bbf1e5da8de84a6749151252aae3b90b7a0864f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P37748",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ioatVk7Sp-VT2BLQ2RRwKalc_pzWdvQO8VIHoK2V9-dfBjZxVY2-B0wUpR4knUiEAFG1lM7fwL_n5x1ea9VRDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31665645"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31665645%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9154d7be3ea172ec3a7afcaa8bbf1e5da8de84a6749151252aae3b90b7a0864f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P37748",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "7wMnMCvldMlG3h4uaKp_GYnJk9M3DNuxXEjfmD8s9LMZYD4eM_RokZDFjOOsMU0ajuXIRv6yTEmXbHR061SWDg"
+        }
+      ]
+    }
+  ]
+}

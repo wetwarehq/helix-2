@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31665645",
+  "root": "2977eb8f5c095fa558049624d40445d0ea1aa42b9f144724b8d5eccb8a2a5486",
+  "receipt": {
+    "success": true,
+    "transaction": "2977eb8f5c095fa558049624d40445d0ea1aa42b9f144724b8d5eccb8a2a5486",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5a8a572aa103136015205c813683b8c2179b15fe97ce98869c30d2efdf2fd412",
+            "id": "pmid:31665645",
+            "root": "2977eb8f5c095fa558049624d40445d0ea1aa42b9f144724b8d5eccb8a2a5486",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:39:42.434Z"
+          },
+          "sig": "jQWN-hH3Y3Xc0hhrsLmEDcnsAePnngNsTJ3Fw2ut656p2o_qdtdof0i78oXGCz0EUpwU4sjm_QgRRneI60rmCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Systematic Discovery of Endogenous Human Ribonucleoprotein Complexes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31665645%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:15fd5d9f4a7758759efb876c5b01b924d4861db5801cffc2c682c6fe3d6eaf7c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31665645"
+    }
+  ]
+}
