@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39450902",
+  "root": "49a4bded442b6bc06e9523732a76b3651fa0595d02eef6aeeb94d252ba8c0a7c",
+  "receipt": {
+    "success": true,
+    "transaction": "49a4bded442b6bc06e9523732a76b3651fa0595d02eef6aeeb94d252ba8c0a7c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d3820b70164210d19cd6819e7cdf89544ae7ab6b992811a0670ab9121ab37980",
+            "id": "pmid:39450902",
+            "root": "49a4bded442b6bc06e9523732a76b3651fa0595d02eef6aeeb94d252ba8c0a7c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:52:18.141Z"
+          },
+          "sig": "x_ji9HFcynaaLNcvFjIKRAZZCNn7l68eA_jCiP46FDhieCkhGuViIL0bDPrVq5QUPWLPhLL0XmQW3y9czX2ADg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The dual Ras-association domains of Drosophila Canoe have differential roles in linking cell junctions to the cytoskeleton during morphogenesis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39450902%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:444b7620e80357e565d2043ce1ff9cfc078d997906c3e1367f27a908827bf692"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39450902"
+    }
+  ]
+}

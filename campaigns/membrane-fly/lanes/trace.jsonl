@@ -301,3 +301,59 @@
 {"kind": "verdict", "object": "uniprot:Q8NCU7", "ok": true, "paper": "PPR164963", "sentence": "Receptor-type tyrosine-protein phosphatase-like N (PTPRN; insulinoma-associated protein 2 [IA-2]) and PTPRN2; phogrin/IA-2\u03b2/islet cell antigen 512 [ICA512]) bound to both C2CD4A and C2CD4B.", "subject": "uniprot:Q16849", "t": "2026-11-30T21:43:50Z", "trail": [["cheap", "C2CD4A", true], ["cheap", "APOA1", false], ["cheap", "CRP", false], ["strong", "C2CD4A", true], ["strong", "LEP", false]]}
 {"kind": "verdict", "object": "uniprot:Q8NCU7", "ok": true, "paper": "PPR164963", "sentence": "Receptor-type tyrosine-protein phosphatase-like N (PTPRN; insulinoma-associated protein 2 [IA-2]) and PTPRN2; phogrin/IA-2\u03b2/islet cell antigen 512 [ICA512]) bound to both C2CD4A and C2CD4B.", "subject": "uniprot:Q92932", "t": "2026-11-30T21:43:54Z", "trail": [["cheap", "C2CD4A", true], ["cheap", "CRP", false], ["cheap", "HBB", false], ["strong", "C2CD4A", true], ["strong", "TTR", false]]}
 {"candidates": 7, "kind": "turn", "papers": 30, "released": 3, "sealed": 5, "spent": 1.3556, "t": "2026-11-30T21:44:27Z"}
+{"kind": "skip", "paper": "PPR1103987", "t": "2026-11-30T21:49:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR813139", "t": "2026-11-30T21:49:55Z", "why": "no cue window"}
+{"chars": 4020, "kind": "distil", "n": 4, "paper": "PPR1033104", "t": "2026-11-30T21:49:57Z"}
+{"code": "unresolved", "gene": "BmAgo3", "kind": "refuse", "paper": "PPR1033104", "partner": "piR-bmo-796514", "t": "2026-11-30T21:50:02Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR1033104", "t": "2026-11-30T21:50:02Z"}
+{"code": "unresolved", "gene": "Integrin \u03b12b-like", "kind": "refuse", "paper": "PPR1033104", "partner": "GP64", "t": "2026-11-30T21:50:07Z"}
+{"code": "unresolved", "gene": "Integrin \u03b12b-like", "kind": "refuse", "paper": "PPR1033104", "partner": "GP64", "t": "2026-11-30T21:50:07Z"}
+{"chars": 1056, "kind": "distil", "n": 2, "paper": "PPR1029124", "t": "2026-11-30T21:50:09Z"}
+{"chars": 3059, "kind": "distil", "n": 1, "paper": "PPR705801", "t": "2026-11-30T21:50:19Z"}
+{"kind": "skip", "paper": "PPR919605", "t": "2026-11-30T21:50:22Z", "why": "no cue window"}
+{"chars": 4543, "kind": "distil", "n": 1, "paper": "PPR1006575", "t": "2026-11-30T21:50:24Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR1006575", "partner": "", "t": "2026-11-30T21:50:24Z"}
+{"chars": 1586, "kind": "distil", "n": 1, "paper": "PPR1008116", "t": "2026-11-30T21:50:25Z"}
+{"code": "unresolved", "gene": "Anw", "kind": "refuse", "paper": "PPR1008116", "partner": "bt", "t": "2026-11-30T21:50:27Z"}
+{"kind": "skip", "paper": "PPR844622", "t": "2026-11-30T21:50:27Z", "why": "no cue window"}
+{"chars": 3961, "kind": "distil", "n": 4, "paper": "PPR965117", "t": "2026-11-30T21:50:30Z"}
+{"kind": "skip", "paper": "PPR1056231", "t": "2026-11-30T21:50:38Z", "why": "no cue window"}
+{"chars": 1808, "kind": "distil", "n": 4, "paper": "PPR1045593", "t": "2026-11-30T21:50:41Z"}
+{"code": "unresolved", "gene": "MYCBP", "kind": "refuse", "paper": "PPR1045593", "partner": "Sakura", "t": "2026-11-30T21:50:44Z"}
+{"code": "unresolved", "gene": "MYCBP", "kind": "refuse", "paper": "PPR1045593", "partner": "MYCBP", "t": "2026-11-30T21:50:44Z"}
+{"code": "unresolved", "gene": "Sakura", "kind": "refuse", "paper": "PPR1045593", "partner": "MYCBP", "t": "2026-11-30T21:50:44Z"}
+{"kind": "skip", "paper": "PPR1085007", "t": "2026-11-30T21:50:44Z", "why": "no cue window"}
+{"chars": 2058, "kind": "distil", "n": 1, "paper": "PPR1116102", "t": "2026-11-30T21:50:46Z"}
+{"code": "unresolved", "gene": "N16", "kind": "refuse", "paper": "PPR1116102", "partner": "28S rRNA", "t": "2026-11-30T21:50:47Z"}
+{"kind": "skip", "paper": "PPR1079845", "t": "2026-11-30T21:50:47Z", "why": "no cue window"}
+{"chars": 3941, "kind": "distil", "n": 2, "paper": "PPR1218937", "t": "2026-11-30T21:50:48Z"}
+{"code": "unresolved", "gene": "SmGPCR9", "kind": "refuse", "paper": "PPR1218937", "partner": "Sm npp26", "t": "2026-11-30T21:50:54Z"}
+{"code": "unresolved", "gene": "SmGPCR9", "kind": "refuse", "paper": "PPR1218937", "partner": "Sm npp41", "t": "2026-11-30T21:50:54Z"}
+{"chars": 1343, "kind": "distil", "n": 1, "paper": "PPR920052", "t": "2026-11-30T21:50:56Z"}
+{"code": "unresolved", "gene": "sakura", "kind": "refuse", "paper": "PPR920052", "partner": "otu", "t": "2026-11-30T21:50:56Z"}
+{"chars": 1267, "kind": "distil", "n": 0, "paper": "PPR965206", "t": "2026-11-30T21:50:57Z"}
+{"chars": 449, "kind": "distil", "n": 0, "paper": "PPR949129", "t": "2026-11-30T21:50:58Z"}
+{"chars": 2444, "kind": "distil", "n": 1, "paper": "PPR1052347", "t": "2026-11-30T21:50:59Z"}
+{"kind": "skip", "paper": "PPR1126557", "t": "2026-11-30T21:51:03Z", "why": "no cue window"}
+{"chars": 2773, "kind": "distil", "n": 0, "paper": "PPR753557", "t": "2026-11-30T21:51:04Z"}
+{"chars": 491, "kind": "distil", "n": 1, "paper": "PPR930029", "t": "2026-11-30T21:51:05Z"}
+{"chars": 393, "kind": "distil", "n": 0, "paper": "PPR1227885", "t": "2026-11-30T21:51:09Z"}
+{"chars": 3565, "kind": "distil", "n": 2, "paper": "PPR888527", "t": "2026-11-30T21:51:11Z"}
+{"kind": "skip", "paper": "PPR1042725", "t": "2026-11-30T21:51:15Z", "why": "no cue window"}
+{"chars": 2312, "kind": "distil", "n": 2, "paper": "PPR920607", "t": "2026-11-30T21:51:17Z"}
+{"code": "unresolved", "gene": "XPR1", "kind": "refuse", "paper": "PPR920607", "partner": "inositol pyrophosphate InsP8", "t": "2026-11-30T21:51:19Z"}
+{"code": "unresolved", "gene": "XPR1", "kind": "refuse", "paper": "PPR920607", "partner": "inositol pyrophosphate InsP8", "t": "2026-11-30T21:51:19Z"}
+{"kind": "skip", "paper": "PPR1232832", "t": "2026-11-30T21:51:19Z", "why": "no cue window"}
+{"chars": 5411, "kind": "distil", "n": 2, "paper": "PPR765809", "t": "2026-11-30T21:51:21Z"}
+{"code": "unresolved", "gene": "swi6", "kind": "refuse", "paper": "PPR765809", "partner": "H3K9me3 nucleosomes", "t": "2026-11-30T21:51:28Z"}
+{"kind": "skip", "paper": "PPR644101", "t": "2026-11-30T21:51:28Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P14618", "ok": false, "paper": "PPR1029124", "sentence": "These results suggest that Vangl2 tyrosine phosphorylation decreases the amount of the Vangl2-Pk3 complex, likely reducing the signaling activity of Vangl2.", "subject": "uniprot:Q9ULK5", "t": "2026-11-30T21:51:29Z", "trail": [["cheap", "Pk3", false]]}
+{"kind": "verdict", "object": "uniprot:Q13308", "ok": false, "paper": "PPR1029124", "sentence": "We observed that wild-type Vangl2 co-precipitated with PTK7 in lysates of stage 12 Xenopus embryos (Fig. 7A, B ).", "subject": "uniprot:Q9ULK5", "t": "2026-11-30T21:51:34Z", "trail": [["cheap", "the receptor tyrosine kinase PTK7 (PTK7)", true], ["cheap", "HBB", false], ["cheap", "GCG", false], ["mid", "the receptor tyrosine kinase PTK7 (PTK7)", true], ["mid", "HBB", false], ["strong", "the receptor tyrosine kinase PTK7 (PTK7)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9V466", "ok": false, "paper": "PPR705801", "sentence": "We found that Elys and Nup107 reciprocally co-immunoprecipitate each other from protein extracts of S2 cells (Fig. 1e and Supplementary Fig. 3 ), therefore indicating a physical association between these Nups, at least during the interphase.", "subject": "uniprot:Q9VWE6", "t": "2026-11-30T21:51:36Z", "trail": [["cheap", "Nup107", true], ["cheap", "HBB", false], ["cheap", "APOA1", false], ["mid", "Nup107", false]]}
+{"kind": "verdict", "object": "uniprot:O00159", "ok": false, "paper": "PPR965117", "sentence": "We generated complexes of a mouse myo1c construct containing three IQ motifs and calmodulin bound to actin filaments and solved atomic-resolution structures both in the absence and presence of 1 mM MgADP ( Fig. 1 ).", "subject": "uniprot:Q5TD97", "t": "2026-11-30T21:51:41Z", "trail": [["cheap", "actin (Act)", true], ["cheap", "LEP", false], ["cheap", "ACTB", false], ["mid", "actin (Act)", true], ["mid", "LEP", false], ["strong", "actin (Act)", false]]}
+{"kind": "verdict", "object": "uniprot:P10383", "ok": false, "paper": "PPR1045593", "sentence": "Additionally, endogenous MYCBP co-immunoprecipitated with endogenous Otu and Sakura from wild-type ovary lysates ( Fig 2B ), confirming these interactions in vivo.", "subject": "uniprot:Q9VG76", "t": "2026-11-30T21:51:42Z", "trail": [["cheap", "Otu", false]]}
+{"kind": "verdict", "object": "uniprot:P53350", "ok": true, "paper": "PPR1052347", "sentence": "IRS2-WT bound PLK1 in cells in the G 2 /M phase (T/R) and this binding increased in cells enriched in mitosis (T/R/N).", "subject": "uniprot:Q9Y4H2", "t": "2026-11-30T21:51:48Z", "trail": [["cheap", "PLK1", true], ["cheap", "HBB", false], ["cheap", "APOA1", false], ["mid", "PLK1", true], ["mid", "HBB", false], ["strong", "PLK1", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:O60293", "ok": false, "paper": "PPR930029", "sentence": "We next examined if PAXT complex interacts with RNA in codon-optimality dependent manner by performing PABPN1 immunoprecipitation in control and ZFC3H1 depleted reporter cells.", "subject": "uniprot:Q86U42", "t": "2026-11-30T21:51:49Z", "trail": [["cheap", "ZFC3H1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NYB0", "ok": true, "paper": "PPR888527", "sentence": "Collectively, our SEC-MALS and ITC studies demonstrate that Cno RA1 and RA2 both bind activated Rap1 with micromolar affinity, and that RA1 has somewhat higher affinity than RA2.", "subject": "uniprot:Q9NUP1", "t": "2026-11-30T21:51:54Z", "trail": [["cheap", "Cno RA1 (cno)", true], ["cheap", "GCG", false], ["cheap", "ALB", false], ["mid", "Cno RA1 (cno)", true], ["mid", "GCG", false], ["strong", "Cno RA1 (cno)", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:Q07508", "ok": false, "paper": "PPR765809", "sentence": "To further evaluate Epe1 binding, we performed a pulldown-based binding assay using recombinant FLAG-Swi6 and MBP-Epe1 (Supplementary Fig. 3a ).", "subject": "uniprot:P09959", "t": "2026-11-30T21:51:57Z", "trail": [["cheap", "MBP-Epe1 (epe1)", true], ["cheap", "LEP", false], ["cheap", "CRP", false], ["mid", "MBP-Epe1 (epe1)", false]]}
+{"candidates": 9, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 1.6273, "t": "2026-11-30T21:52:21Z"}

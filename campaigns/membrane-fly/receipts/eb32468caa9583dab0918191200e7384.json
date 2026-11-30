@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9Y4H2",
+  "root": "28b2648f32b89d865767bacdcd475c437c9c9d739c4ea5d6d4f06a0da97bc472",
+  "receipt": {
+    "success": true,
+    "transaction": "28b2648f32b89d865767bacdcd475c437c9c9d739c4ea5d6d4f06a0da97bc472",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "808728f7e50b425127ccf9689ed9ca0c41bb7c85c27fba7acd06a2e11fc8768b",
+            "id": "uniprot:Q9Y4H2",
+            "root": "28b2648f32b89d865767bacdcd475c437c9c9d739c4ea5d6d4f06a0da97bc472",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:52:14.314Z"
+          },
+          "sig": "lbduzNr6a-OzU_KrLgpArJyt7tqxIJwu9TBEyosQPoEa5q2BB8Fqz4f-lDOBa4YOnAtB3zQV3QMVl0Vqphe8Cw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Insulin receptor substrate 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y4H2.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f6a9c4d31938e58fd3ef2ae4c4645a7f2b8f860d7699159ed5ecd52b5b40cf56"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y4H2"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1338"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y4H2.json",
+        "field": "/sequence/length",
+        "digest": "sha256:929335bd815765d7b6766e83703418a3e98b7c519a6c9ec2e1400f57a348807b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y4H2"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P53350"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41951610%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cd7814bc219b8876df36c60538035c11d47f48597331c313311f2defb64d0c00"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y4H2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "v4v8OH_b1CGsv4mMWEEMfFI8H6VHclm6TwdL7Rj8loQ-Nh7OiuIhgsOOLE9aPjh9R2vJ3-KVGiH0TiTGVbjHBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41951610"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41951610%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cd7814bc219b8876df36c60538035c11d47f48597331c313311f2defb64d0c00"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y4H2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "0nRqUMv6sZrhCSbO4RxD1r4JGZw9K0WBKuy1s_Nj3PvuoiTp3nIIsYuTw7Qkk1B_4IzUtuawMo_fQdQvn7xOAQ"
+        }
+      ]
+    }
+  ]
+}

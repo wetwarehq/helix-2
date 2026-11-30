@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41951610",
+  "root": "b3191c88735097f3f4bf5544cec1711716e937d3c828db51b41993437c6f1f73",
+  "receipt": {
+    "success": true,
+    "transaction": "b3191c88735097f3f4bf5544cec1711716e937d3c828db51b41993437c6f1f73",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ad62fae96e1c00e3503e2f882638ffef0db5b2e5b689899da50d2b371dd3268c",
+            "id": "pmid:41951610",
+            "root": "b3191c88735097f3f4bf5544cec1711716e937d3c828db51b41993437c6f1f73",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:52:21.581Z"
+          },
+          "sig": "BiesbYzslI-E2aUend4NhHjGDtP3E1Lnb2DJm-HW3Izm4JZZjjWgSus74P-Bblcfg5ZF0JRZQs6kjqtu-RBsAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Interaction of IRS2 with PLK1 protects cells from mitotic stress."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41951610%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2b93e026e6bd27335762e4f9803502b56b41c3acbc315765d4d3aae8f66f29e6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41951610"
+    }
+  ]
+}
