@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P61586",
+  "root": "42877a0c57fe1921c4fdbcff5b74d0c996adaf7865f032875d6457eb4c0caf22",
+  "receipt": {
+    "success": true,
+    "transaction": "42877a0c57fe1921c4fdbcff5b74d0c996adaf7865f032875d6457eb4c0caf22",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a46b2cbdacd636fc16f8d04e2971dd8123fcf82c92d1bf9710334bd79c125917",
+            "id": "uniprot:P61586",
+            "root": "42877a0c57fe1921c4fdbcff5b74d0c996adaf7865f032875d6457eb4c0caf22",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:46:59.982Z"
+          },
+          "sig": "N5ryRvvOxGJun4O6IrJx7p04F7ATVAl189vCzv1VOs_C0uSm-fe5O4bizHjtoA-f_ydFSpjia2bhyL7gBTgYAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Transforming protein RhoA"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P61586.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:008ae2f51ce0f45a33a5fa20885c5f5d28d77141b4a8a54fb73a7bb552893595"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P61586"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "193"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P61586.json",
+        "field": "/sequence/length",
+        "digest": "sha256:684fe39f03758de6a882ae61fa62312b67e5b1e665928cbf3dc3d8f4f53e3562"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P61586"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q16512"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42036044%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:08fcb836980eb4890e7412e4aa8b41356acf18e86b8529b2e55b4e196e09f632"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P61586",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "geHLwXOYST0S82Or-YqFhYgZPM3kZuoB9K-MnGfkcq158WBHKoVl9oxBiU5F9rCE-OQlOXSjfrGt47QLnHTBBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42036044"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42036044%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:08fcb836980eb4890e7412e4aa8b41356acf18e86b8529b2e55b4e196e09f632"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P61586",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "GsTMmvT2BBerrA7Drpwml5TT2pB8KCThBzrLXEwvVAa7_gVN3KdKZX4Q7sTs6iu1v8deAE3mcBxZgf0BiPDzBA"
+        }
+      ]
+    }
+  ]
+}
