@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q15287",
+  "root": "1602fea43c970f00eeaabdee3ac5035104cb619e753e2d432920e42a8754fb4d",
+  "receipt": {
+    "success": true,
+    "transaction": "1602fea43c970f00eeaabdee3ac5035104cb619e753e2d432920e42a8754fb4d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "831655ea821923cc9d392ae69905f5138b99f82e2a4e350810f8e308412fae34",
+            "id": "uniprot:Q15287",
+            "root": "1602fea43c970f00eeaabdee3ac5035104cb619e753e2d432920e42a8754fb4d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:46:13.270Z"
+          },
+          "sig": "olIKscUbvty1Cw4KU8Y7uyoEeKBqINMcMKopAyE9ywGNYfgdZRchowUnqzB0-czur01KyXid3fshxFr0dTd1Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RNA-binding protein with serine-rich domain 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q15287.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:609246699aeb6481d3b0518fdd2852082d8801db2fac230d7b19cbb42ef648e5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15287"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "305"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q15287.json",
+        "field": "/sequence/length",
+        "digest": "sha256:090d3859ff6840b2280f4708cf08cdaed873d967183a4d1deedc1a7964a21eee"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15287"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8TAD8"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37027487%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:792fdd945491f04c23d5849843e55bb12642a5cf2a4ab2ba37d374206098d38e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15287",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "wsJCAyFe22CCaQmQMpYc6_FaDpxwlE6BuhDZoPqAncqbXm0_T6ea8AQDoW2884n65qzuQc_IRhXC49G3XUhIDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37027487"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37027487%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:792fdd945491f04c23d5849843e55bb12642a5cf2a4ab2ba37d374206098d38e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15287",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "x7_ZtOPVY3U-hNa4raaIv_4Q4jCIkjfoT90zYdGr4qI5quE3l0ZpkaUJqiy-H2wxerCTuND0ID-6qIIFP8M6CA"
+        }
+      ]
+    }
+  ]
+}

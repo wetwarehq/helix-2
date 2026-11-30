@@ -1,0 +1,22 @@
+{
+  "campaign": 2,
+  "id": "nucleus-zebrafish",
+  "steward": "mc",
+  "endpoint": "https://getwetware.xyz",
+  "frontier": {
+    "compartment": "nucleus",
+    "locationTerm": "nucleus",
+    "organism": 7955,
+    "organismName": "zebrafish",
+    "query": "\"nucleus\" AND \"zebrafish\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")"
+  },
+  "gate": {
+    "read": "fulltext-claim-checked",
+    "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
+  },
+  "cursor": {
+    "(\"nucleus\" AND \"zebrafish\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:PPR AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:\"cc by\" AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\" AND HAS_PUBLISHED_VERSION:Y": "AoIIP+GuzCg0NjAzNTA0Mw==",
+    "(\"nucleus\" AND \"zebrafish\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIQC/p1ig1MjQ1Mzc0NA==",
+    "(\"nucleus\" AND \"zebrafish\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"CAMK2B\" OR \"CPNE4\" OR \"IHO1\" OR \"RAC1\" OR \"SWI1\" OR \"TRIP13\" OR \"ZIP2\" OR \"cheY\" OR \"melB\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIP9Oy4Sg1MDE3NjAwNQ=="
+  }
+}

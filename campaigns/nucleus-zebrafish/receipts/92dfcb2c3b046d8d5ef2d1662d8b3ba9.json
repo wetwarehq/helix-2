@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39998209",
+  "root": "13cc824eb540f2262fcbe43db18183c979409487ef737f4ec659d952ce7dbe62",
+  "receipt": {
+    "success": true,
+    "transaction": "13cc824eb540f2262fcbe43db18183c979409487ef737f4ec659d952ce7dbe62",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "15f4dab5a59c7295c7d29048862338342a01c35a690d47a6c97c684b33594be7",
+            "id": "pmid:39998209",
+            "root": "13cc824eb540f2262fcbe43db18183c979409487ef737f4ec659d952ce7dbe62",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:46:33.830Z"
+          },
+          "sig": "14t0E1Pc4l7EoAG3Y91kNzBWqNV30_cQO1_DoouIZdbZY3BNFpAkzlrcn50Pe9trnmEozBW0mPG8TtEiKERTDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Heparanase, a host gene that potently restricts retrovirus transcription."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39998209%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5c1bb47f8f06c852d99fa701c10bc49acbf2d97d2c118c76e2c6e2cec7f16b18"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39998209"
+    }
+  ]
+}

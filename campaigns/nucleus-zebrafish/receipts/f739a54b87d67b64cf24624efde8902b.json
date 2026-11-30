@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37027487",
+  "root": "965ed918549400ba0ca7d09ff6ea6b34d0164a0c1a8f49d3831dd9c5799108cc",
+  "receipt": {
+    "success": true,
+    "transaction": "965ed918549400ba0ca7d09ff6ea6b34d0164a0c1a8f49d3831dd9c5799108cc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "54f42eb282552e9335d200e96f57359b9a938ea6482214e502e63045a5e9a344",
+            "id": "pmid:37027487",
+            "root": "965ed918549400ba0ca7d09ff6ea6b34d0164a0c1a8f49d3831dd9c5799108cc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:46:32.102Z"
+          },
+          "sig": "Lq7nD7j5mL2nHNhxV5nHdjzHKq1BvgR1WyammemYoUlG0hqFAMm7PBzNxZ22-Voi4CGEiJxAnPykVEMZJOs1DQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A molecular brake that modulates spliceosome pausing at detained introns contributes to neurodegeneration."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37027487%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8e7aaa246ee9cde932480ad0d8c0c6a4d8e88ce25ff061898baa92f4b72bd2c4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37027487"
+    }
+  ]
+}
