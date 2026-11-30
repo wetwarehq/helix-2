@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36598941",
+  "root": "750632fa9f4d012577943ad2099821d456ae2a18c4264ea37bc5f18d25bfd140",
+  "receipt": {
+    "success": true,
+    "transaction": "750632fa9f4d012577943ad2099821d456ae2a18c4264ea37bc5f18d25bfd140",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "62fd367d6420bc0852723b3f46baa132aa2f1d80bd70548205bd1ed9eba3d10e",
+            "id": "pmid:36598941",
+            "root": "750632fa9f4d012577943ad2099821d456ae2a18c4264ea37bc5f18d25bfd140",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:13:42.958Z"
+          },
+          "sig": "8E39kYozKKjDhb8GYvj92M22JS_fx3hyd2-hRSZUFnxlBJQSumkS3OWxpgjoj8De4bxRD2gLJp0yHFvv_H8jBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Oligomer-to-monomer transition underlies the chaperone function of AAGAB in AP1/AP2 assembly."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36598941%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5802229d35687682f40ed247cdcdfc26b201369e7a6b2ff964be118cdc5dd720"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36598941"
+    }
+  ]
+}

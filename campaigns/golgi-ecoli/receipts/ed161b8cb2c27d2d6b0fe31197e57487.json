@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q6PD74",
+  "root": "8195cc70138a39cd155be97880b099e8c08ec8ab1cd6be277fce1292696455b6",
+  "receipt": {
+    "success": true,
+    "transaction": "8195cc70138a39cd155be97880b099e8c08ec8ab1cd6be277fce1292696455b6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1710c0a54077b9f4040c9c25a326d3968199e71a945f28cb75a92c908dfff4e5",
+            "id": "uniprot:Q6PD74",
+            "root": "8195cc70138a39cd155be97880b099e8c08ec8ab1cd6be277fce1292696455b6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:13:39.691Z"
+          },
+          "sig": "dJ4XSZ29kH8e6fHNhedMZTPFowt3-Ud7rurZoCeshLsuh4Ow3jW8bw_OGP7cEO2PTTtMxTykPCMOnW1-FH7_AA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Alpha- and gamma-adaptin-binding protein p34"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6PD74.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:37054247141c747c05150fde66a51314777d4b9f8ab6a16d4bc6ce718996458d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6PD74"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "315"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6PD74.json",
+        "field": "/sequence/length",
+        "digest": "sha256:377adeb4cd4096adc7ca64b533938cffc6294a9b3534f883b2336a26252cda9a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6PD74"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O43747"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36598941%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a4f8bbe659af739182cfe47b8adef9dfca6012292c82020707a43fba2d985ee2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6PD74",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "67rnRnh-VwqjlA-dh7rz98pbONydIeX95FGxx-XH9NHOYWdqKMTyElIkRwPH4QKXSQ9nFoUULj5nfAl_G8jsAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36598941"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36598941%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a4f8bbe659af739182cfe47b8adef9dfca6012292c82020707a43fba2d985ee2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6PD74",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "7OdbBfJa09vkdiUD_w8YIgKHMkJqzE6SmSLor8hfdjs3_XGvejwOGppi5Ss7dmD_th_ragCe23y0Ph-RjaIJBw"
+        }
+      ]
+    }
+  ]
+}
