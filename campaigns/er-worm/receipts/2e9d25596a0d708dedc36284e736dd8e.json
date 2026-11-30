@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40475291",
+  "root": "1bf91254ecc3ca47d847d355f10baa23e7fd2aa7b43192d6256633b1bbe2006d",
+  "receipt": {
+    "success": true,
+    "transaction": "1bf91254ecc3ca47d847d355f10baa23e7fd2aa7b43192d6256633b1bbe2006d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d87d4484d0c2112bde998b9e66da92ce0c4bd801daba8227465d4308effba835",
+            "id": "pmid:40475291",
+            "root": "1bf91254ecc3ca47d847d355f10baa23e7fd2aa7b43192d6256633b1bbe2006d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:02:24.088Z"
+          },
+          "sig": "UqSYCD1TM8qxQ_JDBF51ho5M6dADznKM18zTY4GsqVClrydbBjajOLPhC8I55fNjQ82cN80jLSQx_FukrhS1Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Autism-Associated PTCHD1 Missense Variants Bind to the SNARE-Associated Protein SNAPIN but Exhibit Impaired Subcellular Trafficking."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40475291%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c54015078a2aa9c7710c1d0f03de0f9f23f735718a7cb31b121dd948587dd3f8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40475291"
+    }
+  ]
+}

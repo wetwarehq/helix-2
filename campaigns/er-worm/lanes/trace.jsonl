@@ -1,0 +1,42 @@
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.1496, "t": "2026-11-30T20:42:47Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.161, "t": "2026-11-30T20:48:21Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.1667, "t": "2026-11-30T20:52:53Z"}
+{"chars": 2027, "kind": "distil", "n": 2, "paper": "PPR464881", "t": "2026-11-30T22:01:24Z"}
+{"chars": 539, "kind": "distil", "n": 1, "paper": "PPR495327", "t": "2026-11-30T22:01:28Z"}
+{"chars": 456, "kind": "distil", "n": 0, "paper": "PPR482814", "t": "2026-11-30T22:01:30Z"}
+{"kind": "skip", "paper": "PPR336949", "t": "2026-11-30T22:01:30Z", "why": "no cue window"}
+{"chars": 848, "kind": "distil", "n": 1, "paper": "PPR392593", "t": "2026-11-30T22:01:32Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR392593", "partner": "ATP", "t": "2026-11-30T22:01:32Z"}
+{"kind": "skip", "paper": "PPR85277", "t": "2026-11-30T22:01:32Z", "why": "no cue window"}
+{"chars": 551, "kind": "distil", "n": 0, "paper": "PPR21526", "t": "2026-11-30T22:01:33Z"}
+{"kind": "skip", "paper": "PPR853701", "t": "2026-11-30T22:01:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR26167", "t": "2026-11-30T22:01:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1052196", "t": "2026-11-30T22:01:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR883736", "t": "2026-11-30T22:01:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR819503", "t": "2026-11-30T22:01:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1063926", "t": "2026-11-30T22:01:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR785825", "t": "2026-11-30T22:01:33Z", "why": "no cue window"}
+{"chars": 539, "kind": "distil", "n": 0, "paper": "PPR954187", "t": "2026-11-30T22:01:34Z"}
+{"kind": "skip", "paper": "PPR1111581", "t": "2026-11-30T22:01:34Z", "why": "no cue window"}
+{"chars": 757, "kind": "distil", "n": 1, "paper": "PPR813555", "t": "2026-11-30T22:01:35Z"}
+{"chars": 3703, "kind": "distil", "n": 1, "paper": "PPR670313", "t": "2026-11-30T22:01:41Z"}
+{"code": "unresolved", "gene": "psa", "kind": "refuse", "paper": "PPR670313", "partner": "PQ peptide", "t": "2026-11-30T22:01:45Z"}
+{"kind": "skip", "paper": "PPR944008", "t": "2026-11-30T22:01:45Z", "why": "no cue window"}
+{"chars": 614, "kind": "distil", "n": 0, "paper": "PPR877139", "t": "2026-11-30T22:01:46Z"}
+{"chars": 1005, "kind": "distil", "n": 1, "paper": "PPR1026818", "t": "2026-11-30T22:01:48Z"}
+{"code": "unresolved", "gene": "tir1", "kind": "refuse", "paper": "PPR1026818", "partner": "5-phenyl-indole-3-acetic acid", "t": "2026-11-30T22:01:48Z"}
+{"chars": 491, "kind": "distil", "n": 1, "paper": "PPR680572", "t": "2026-11-30T22:01:50Z"}
+{"code": "unresolved", "gene": "myrf-1", "kind": "refuse", "paper": "PPR680572", "partner": "lin-4 promoter", "t": "2026-11-30T22:01:51Z"}
+{"chars": 436, "kind": "distil", "n": 0, "paper": "PPR854689", "t": "2026-11-30T22:01:52Z"}
+{"kind": "skip", "paper": "PPR1028763", "t": "2026-11-30T22:01:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR816101", "t": "2026-11-30T22:01:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1230946", "t": "2026-11-30T22:01:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1095507", "t": "2026-11-30T22:01:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1046970", "t": "2026-11-30T22:01:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR971810", "t": "2026-11-30T22:01:53Z", "why": "no cue window"}
+{"chars": 458, "kind": "distil", "n": 0, "paper": "PPR954380", "t": "2026-11-30T22:01:53Z"}
+{"kind": "verdict", "object": "uniprot:P14867", "ok": false, "paper": "PPR464881", "sentence": "As demonstrated by normalized \u03b11 intensity over FLAG, comparing to WT EMC3, significant decrease of the interaction of mutant EMC3 and \u03b11 subunits was observed, to an extent of 0.48 with R31A, or 0.40 with R180A, respectively ( Figure 4 E).", "subject": "uniprot:Q9P0I2", "t": "2026-11-30T22:01:58Z", "trail": [["cheap", "\u03b11 subunits (GABRA1)", true], ["cheap", "TTR", false], ["cheap", "GAPDH", false], ["mid", "\u03b11 subunits (GABRA1)", true], ["mid", "TTR", false], ["strong", "\u03b11 subunits (GABRA1)", false]]}
+{"kind": "verdict", "object": "uniprot:P14867", "ok": false, "paper": "PPR464881", "sentence": "Comparing to WT EMC6, its variants led to significant decrease of its interaction with \u03b11 subunits, to an extent of 0.72 with D27A, or 0.55 with N22A, respectively ( Figure 4 F).", "subject": "uniprot:Q9BV81", "t": "2026-11-30T22:02:04Z", "trail": [["cheap", "\u03b11 subunits (GABRA1)", true], ["cheap", "TTR", false], ["cheap", "GCG", false], ["mid", "\u03b11 subunits (GABRA1)", true], ["mid", "TTR", false], ["strong", "\u03b11 subunits (GABRA1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9UBP0", "ok": false, "paper": "PPR495327", "sentence": "Moreover, the human ortholog of atlastin-1 interacts with spastin, a MT-severing ATPase, within tubular ER membranes in neurons ( Park et al, 2010 ), molecularly linking ER shaping and MT dynamics.", "subject": "uniprot:Q8WXF7", "t": "2026-11-30T22:02:07Z", "trail": [["cheap", "spastin (SPAST)", true], ["cheap", "ACTB", false], ["cheap", "GCG", false], ["mid", "spastin (SPAST)", false]]}
+{"kind": "verdict", "object": "uniprot:O95295", "ok": true, "paper": "PPR813555", "sentence": "Subsequent sequencing of positive clones from the screen of loop 1 against an adult human brain cDNA library indicated a highly successful bait-prey interaction between this region of PTCHD1 and SNAPIN, with 17 hits, compared with the next-highest candidate protein, with 2 hits ( Table S1 ).", "subject": "uniprot:Q96NR3", "t": "2026-11-30T22:02:13Z", "trail": [["cheap", "SNAPIN", true], ["cheap", "CALM1", false], ["cheap", "ALB", false], ["mid", "SNAPIN", true], ["mid", "CALM1", false], ["strong", "SNAPIN", true], ["strong", "TTR", false]]}
+{"candidates": 4, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 1.895, "t": "2026-11-30T22:02:24Z"}
