@@ -311,3 +311,64 @@
 {"kind": "verdict", "object": "uniprot:O00629", "ok": true, "paper": "PPR700444", "sentence": "We biochemically confirmed the interaction of overexpressed GFP-ZNF512B and GFP-ZNF512B_K423A with Karyopherin Subunit Alpha 4 (KPNA4), a chaperone that also binds protein aggregates ( 59 ), and URB1 Ribosome Biogenesis Homolog (URB1), a protein that enables RNA binding activity ( 60 ), demonstrating the validity of our approach ( Supplementary Figure S3H ).", "subject": "uniprot:Q96KM6", "t": "2026-11-30T23:35:59Z", "trail": [["cheap", "Karyopherin Subunit Alpha 4 (KPNA4) (KPNA4)", true], ["cheap", "LEP", false], ["cheap", "APOA1", false], ["mid", "Karyopherin Subunit Alpha 4 (KPNA4) (KPNA4)", true], ["mid", "LEP", false], ["strong", "Karyopherin Subunit Alpha 4 (KPNA4) (KPNA4)", true], ["strong", "CALM1", false]]}
 {"kind": "verdict", "object": "uniprot:O60287", "ok": true, "paper": "PPR700444", "sentence": "We biochemically confirmed the interaction of overexpressed GFP-ZNF512B and GFP-ZNF512B_K423A with Karyopherin Subunit Alpha 4 (KPNA4), a chaperone that also binds protein aggregates ( 59 ), and URB1 Ribosome Biogenesis Homolog (URB1), a protein that enables RNA binding activity ( 60 ), demonstrating the validity of our approach ( Supplementary Figure S3H ).", "subject": "uniprot:Q96KM6", "t": "2026-11-30T23:36:05Z", "trail": [["cheap", "URB1 Ribosome Biogenesis Homolog (URB1) (URB1)", true], ["cheap", "GAPDH", false], ["cheap", "ALB", false], ["mid", "URB1 Ribosome Biogenesis Homolog (URB1) (URB1)", true], ["mid", "GAPDH", false], ["strong", "URB1 Ribosome Biogenesis Homolog (URB1) (URB1)", true], ["strong", "TTR", false]]}
 {"candidates": 6, "kind": "turn", "papers": 30, "released": 2, "sealed": 2, "spent": 4.5883, "t": "2026-11-30T23:36:40Z"}
+{"chars": 511, "kind": "distil", "n": 0, "paper": "PPR1226319", "t": "2026-11-30T23:51:10Z"}
+{"chars": 466, "kind": "distil", "n": 0, "paper": "PPR1062975", "t": "2026-11-30T23:51:12Z"}
+{"chars": 1379, "kind": "distil", "n": 1, "paper": "PPR791087", "t": "2026-11-30T23:51:13Z"}
+{"code": "unresolved", "gene": "CSTF2", "kind": "refuse", "paper": "PPR791087", "partner": "TDP-43", "t": "2026-11-30T23:51:14Z"}
+{"kind": "skip", "paper": "PPR923481", "t": "2026-11-30T23:51:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1225116", "t": "2026-11-30T23:51:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1212439", "t": "2026-11-30T23:51:14Z", "why": "no cue window"}
+{"chars": 436, "kind": "distil", "n": 1, "paper": "PPR1083319", "t": "2026-11-30T23:51:15Z"}
+{"kind": "skip", "paper": "PPR1229827", "t": "2026-11-30T23:51:16Z", "why": "no cue window"}
+{"chars": 570, "kind": "distil", "n": 1, "paper": "PPR1214880", "t": "2026-11-30T23:51:17Z"}
+{"code": "unresolved", "gene": "STAT4", "kind": "refuse", "paper": "PPR1214880", "partner": "SLC47A1 DNA promoter", "t": "2026-11-30T23:51:19Z"}
+{"kind": "skip", "paper": "PPR974532", "t": "2026-11-30T23:51:19Z", "why": "no cue window"}
+{"chars": 1665, "kind": "distil", "n": 3, "paper": "PPR905024", "t": "2026-11-30T23:51:21Z"}
+{"chars": 1838, "kind": "distil", "n": 2, "paper": "PPR959329", "t": "2026-11-30T23:51:25Z"}
+{"code": "unresolved", "gene": "TRF1", "kind": "refuse", "paper": "PPR959329", "partner": "telomeric DNA", "t": "2026-11-30T23:51:27Z"}
+{"chars": 4014, "kind": "distil", "n": 3, "paper": "PPR982661", "t": "2026-11-30T23:51:30Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR982661", "t": "2026-11-30T23:51:30Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR982661", "t": "2026-11-30T23:51:30Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR982661", "t": "2026-11-30T23:51:30Z"}
+{"chars": 1463, "kind": "distil", "n": 4, "paper": "PPR1008502", "t": "2026-11-30T23:51:32Z"}
+{"code": "unresolved", "gene": "SKIDA1", "kind": "refuse", "paper": "PPR1008502", "partner": "PRC2", "t": "2026-11-30T23:51:33Z"}
+{"kind": "skip", "paper": "PPR1009980", "t": "2026-11-30T23:51:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1064364", "t": "2026-11-30T23:51:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1247049", "t": "2026-11-30T23:51:33Z", "why": "no cue window"}
+{"chars": 624, "kind": "distil", "n": 0, "paper": "PPR862422", "t": "2026-11-30T23:51:35Z"}
+{"chars": 4028, "kind": "distil", "n": 3, "paper": "PPR835271", "t": "2026-11-30T23:51:37Z"}
+{"code": "unresolved", "gene": "PPIA", "kind": "refuse", "paper": "PPR835271", "partner": "CA", "t": "2026-11-30T23:51:37Z"}
+{"code": "unresolved", "gene": "PPIA", "kind": "refuse", "paper": "PPR835271", "partner": "CA", "t": "2026-11-30T23:51:37Z"}
+{"code": "unresolved", "gene": "CPSF6", "kind": "refuse", "paper": "PPR835271", "partner": "CA", "t": "2026-11-30T23:51:37Z"}
+{"kind": "skip", "paper": "PPR1225692", "t": "2026-11-30T23:51:37Z", "why": "no cue window"}
+{"chars": 445, "kind": "distil", "n": 0, "paper": "PPR1217047", "t": "2026-11-30T23:51:38Z"}
+{"kind": "skip", "paper": "PPR1216154", "t": "2026-11-30T23:51:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1085042", "t": "2026-11-30T23:51:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR641536", "t": "2026-11-30T23:51:38Z", "why": "no cue window"}
+{"chars": 2055, "kind": "distil", "n": 0, "paper": "PPR962502", "t": "2026-11-30T23:51:39Z"}
+{"kind": "skip", "paper": "PPR1213135", "t": "2026-11-30T23:51:39Z", "why": "no cue window"}
+{"chars": 3418, "kind": "distil", "n": 4, "paper": "PPR503099", "t": "2026-11-30T23:51:41Z"}
+{"code": "unresolved", "gene": "IRF9", "kind": "refuse", "paper": "PPR503099", "partner": "S", "t": "2026-11-30T23:51:42Z"}
+{"chars": 2150, "kind": "distil", "n": 2, "paper": "PPR1068319", "t": "2026-11-30T23:51:44Z"}
+{"code": "unresolved", "gene": "ADCY", "kind": "refuse", "paper": "PPR1068319", "partner": "forskolin", "t": "2026-11-30T23:51:45Z"}
+{"code": "unresolved", "gene": "PRKCA", "kind": "refuse", "paper": "PPR1068319", "partner": "phorbol 12-myristate 13-acetate", "t": "2026-11-30T23:51:47Z"}
+{"chars": 5360, "kind": "distil", "n": 3, "paper": "PPR934569", "t": "2026-11-30T23:51:49Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR934569", "t": "2026-11-30T23:51:49Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR934569", "t": "2026-11-30T23:51:49Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR934569", "t": "2026-11-30T23:51:49Z"}
+{"chars": 4654, "kind": "distil", "n": 4, "paper": "PPR914711", "t": "2026-11-30T23:51:52Z"}
+{"code": "unresolved", "gene": "POGZ", "kind": "refuse", "paper": "PPR914711", "partner": "HP1\u03b1", "t": "2026-11-30T23:51:54Z"}
+{"code": "unresolved", "gene": "CHAMP1", "kind": "refuse", "paper": "PPR914711", "partner": "HP1\u03b1", "t": "2026-11-30T23:51:54Z"}
+{"kind": "verdict", "object": "uniprot:P15529", "ok": false, "paper": "PPR1083319", "sentence": "Cells were transfected with a A1-Halo-MS2-coat-protein (MCP) that binds the MS2 sequence repeats and 24 h later were infected for 4 h.", "subject": "uniprot:P06748", "t": "2026-11-30T23:51:54Z", "trail": [["cheap", "A1-Halo-MS2-coat-protein (MCP) (MCP)", false]]}
+{"kind": "verdict", "object": "uniprot:O75419", "ok": false, "paper": "PPR905024", "sentence": "Importantly, a FLAG-tagged, truncated version of USP37 lacking the PH domain (\u2206PH) was unable to bind CDC45 and MCM2, whereas full-length (FL) USP37 readily bound them (Fig. 3e ).", "subject": "uniprot:Q86T82", "t": "2026-11-30T23:51:59Z", "trail": [["cheap", "CDC45", true], ["cheap", "LEP", false], ["cheap", "GAPDH", false], ["mid", "CDC45", true], ["mid", "LEP", false], ["strong", "CDC45", false]]}
+{"kind": "verdict", "object": "uniprot:P33993", "ok": true, "paper": "PPR905024", "sentence": "Importantly, a FLAG-tagged, truncated version of USP37 lacking the PH domain (\u2206PH) was unable to bind CDC45 and MCM2, whereas full-length (FL) USP37 readily bound them (Fig. 3e ).", "subject": "uniprot:Q86T82", "t": "2026-11-30T23:52:04Z", "trail": [["cheap", "MCM2", true], ["cheap", "APOA1", false], ["cheap", "GCG", false], ["mid", "MCM2", true], ["mid", "APOA1", false], ["strong", "MCM2", true], ["strong", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:Q9BSI4", "ok": false, "paper": "PPR959329", "sentence": "Since TRF1 and TRF2 can directly bind to telomeric DNA, but also associate with TIN2, it is possible that their indirect recruitment via TIN2 would still allow them to bind to telomeres if all binding sites on telomeric DNA are occupied.", "subject": "uniprot:P54274", "t": "2026-11-30T23:52:06Z", "trail": [["cheap", "TIN2", false]]}
+{"kind": "verdict", "object": "uniprot:Q1XH10", "ok": false, "paper": "PPR1008502", "sentence": "Coimmunoprecipitation assays validated the interaction between SKIDA1 and EZH2 ( Figure 2 F-I; supplemental Figure 2 A), as well as weaker interactions with SUZ12 and MTF2.", "subject": "uniprot:Q15910", "t": "2026-11-30T23:52:06Z", "trail": [["cheap", "SKIDA1", false]]}
+{"kind": "verdict", "object": "uniprot:Q1XH10", "ok": false, "paper": "PPR1008502", "sentence": "Coimmunoprecipitation assays validated the interaction between SKIDA1 and EZH2 ( Figure 2 F-I; supplemental Figure 2 A), as well as weaker interactions with SUZ12 and MTF2.", "subject": "uniprot:Q15022", "t": "2026-11-30T23:52:07Z", "trail": [["cheap", "SKIDA1", false]]}
+{"kind": "verdict", "object": "uniprot:Q1XH10", "ok": false, "paper": "PPR1008502", "sentence": "Coimmunoprecipitation assays validated the interaction between SKIDA1 and EZH2 ( Figure 2 F-I; supplemental Figure 2 A), as well as weaker interactions with SUZ12 and MTF2.", "subject": "uniprot:Q9Y483", "t": "2026-11-30T23:52:08Z", "trail": [["cheap", "SKIDA1", false]]}
+{"kind": "verdict", "object": "uniprot:P52630", "ok": false, "paper": "PPR503099", "sentence": "Our results showed that while IRF9-WT was able to robustly coimmunoprecipitate with S or STAT2-CCD, the interaction between IRF9-WT and IRF9-(4T) was reduced to background levels.", "subject": "uniprot:Q00978", "t": "2026-11-30T23:52:11Z", "trail": [["cheap", "STAT2", true], ["cheap", "MB", false], ["cheap", "CRP", false], ["mid", "STAT2", false]]}
+{"kind": "verdict", "object": "uniprot:Q00978", "ok": false, "paper": "PPR503099", "sentence": "The results demonstrated that while the interaction between STAT1 and STAT2 remained unaffected by the S protein ( Fig. 4A ), the S protein strongly inhibited the binding of STAT2 to IRF9 under the same conditions ( Fig. 4B ).", "subject": "uniprot:P52630", "t": "2026-11-30T23:52:16Z", "trail": [["cheap", "IRF9", true], ["cheap", "ACTB", false], ["cheap", "GAPDH", false], ["mid", "IRF9", true], ["mid", "ACTB", false], ["strong", "IRF9", false]]}
+{"kind": "verdict", "object": "uniprot:P52630", "ok": false, "paper": "PPR503099", "sentence": "The results demonstrated that while the interaction between STAT1 and STAT2 remained unaffected by the S protein ( Fig. 4A ), the S protein strongly inhibited the binding of STAT2 to IRF9 under the same conditions ( Fig. 4B ).", "subject": "uniprot:P42224", "t": "2026-11-30T23:52:18Z", "trail": [["cheap", "STAT2", false]]}
+{"kind": "verdict", "object": "uniprot:Q7Z3K3", "ok": true, "paper": "PPR914711", "sentence": "This approach enabled us to predict a high-confidence interaction between the CHAMP1 N-terminal ZnF domain (1\u201387 aa) and the structured C-terminus of POGZ (1021\u20131410 aa) (Fig. 1a, b ).", "subject": "uniprot:Q96JM3", "t": "2026-11-30T23:52:24Z", "trail": [["cheap", "POGZ", true], ["cheap", "ALB", false], ["cheap", "ACTB", false], ["mid", "POGZ", true], ["mid", "ALB", false], ["strong", "POGZ", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:Q15047", "ok": false, "paper": "PPR914711", "sentence": "A strong interaction between SETDB1 and the Zn-fingers (type 2\u20137) of POGZ was predicted (iPTM = 0.85) (Fig. 5d ).", "subject": "uniprot:Q7Z3K3", "t": "2026-11-30T23:52:24Z", "trail": [["cheap", "SETDB1", false]]}
+{"candidates": 12, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 5.0671, "t": "2026-11-30T23:52:34Z"}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q96JM3",
+  "root": "cda0db29b43c81ac1686907dc7a95a3d0f88e64ba1450cafbd9c1747738e182b",
+  "receipt": {
+    "success": true,
+    "transaction": "cda0db29b43c81ac1686907dc7a95a3d0f88e64ba1450cafbd9c1747738e182b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "46dd00de5a013b83345199f40b4573d98158eef2098bf51d0a7bf2744c366f30",
+            "id": "uniprot:Q96JM3",
+            "root": "cda0db29b43c81ac1686907dc7a95a3d0f88e64ba1450cafbd9c1747738e182b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:52:30.683Z"
+          },
+          "sig": "cl7GZ3AsL7wkVxkA2xHkYEncwpZxFL_kICfgGPNCVjNw3atS_D_JmgEv7xh22mq6KdZ935aMsZ83wuxjejBLDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Chromosome alignment-maintaining phosphoprotein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96JM3.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a5635c3a45118164d35e047fd3db837604666f7e4e30ba9d854b9472497d17a2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96JM3"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "812"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96JM3.json",
+        "field": "/sequence/length",
+        "digest": "sha256:313c938e0103b56b43632b702e3e63447fab1f90a4fe890ca5abb7a6cf8830ee"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96JM3"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q7Z3K3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39962076%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:950e99242d80a661526b571b8b25ca241f00b006ce01f6bc9b9b399d17c559a8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96JM3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "6NaGb1d396sIXG6fpr49OuyIRZ_0G9SuJxQkwgBZe8vCMHB-JSrgrMH0hxxNIOnj0Pqyfp_G6hOHIAFUHOkZDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39962076"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39962076%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:950e99242d80a661526b571b8b25ca241f00b006ce01f6bc9b9b399d17c559a8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96JM3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "pw632LaFgOx_bYWHCqwIW7sif6BB8ifC-CLjlUBXZAq9I76ym1x0ZabIrqj01as-4TbqYsejDeSfDiQx0IbPDA"
+        }
+      ]
+    }
+  ]
+}

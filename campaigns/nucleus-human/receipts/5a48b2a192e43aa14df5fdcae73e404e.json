@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39962076",
+  "root": "4de64e56cf9f6b765cf0c0f398db9355e4654bc5a6b515f4488d5e24aa6a3f73",
+  "receipt": {
+    "success": true,
+    "transaction": "4de64e56cf9f6b765cf0c0f398db9355e4654bc5a6b515f4488d5e24aa6a3f73",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8c12af08562477e6650d9fb57fa4a3fafd6cfa4733ce0f5432a4bda8da331412",
+            "id": "pmid:39962076",
+            "root": "4de64e56cf9f6b765cf0c0f398db9355e4654bc5a6b515f4488d5e24aa6a3f73",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:52:32.490Z"
+          },
+          "sig": "-3CtZkbM0GCAV3nq60LgWiaxaGooH4pKwQltKq-N7KUmnqKWYmV42VwKOGPgUrPbAOb3-7JYrBpDnR6kcGWMDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CHAMP1 complex directs heterochromatin assembly and promotes homology-directed DNA repair."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39962076%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:99734f060b8938f9615bce54895cdda2a10b12c326829a9eb4369eea27f3d9f0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39962076"
+    }
+  ]
+}
