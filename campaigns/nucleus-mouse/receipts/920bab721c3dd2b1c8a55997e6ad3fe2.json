@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41193657",
+  "root": "e9295953c906264916cc132be5b0ec99c7819be4265bba476d94d8465574f731",
+  "receipt": {
+    "success": true,
+    "transaction": "e9295953c906264916cc132be5b0ec99c7819be4265bba476d94d8465574f731",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "29ad4ff6694b8d88f94eee61f872022f1cff625255b3e6823ddc1f442e78229f",
+            "id": "pmid:41193657",
+            "root": "e9295953c906264916cc132be5b0ec99c7819be4265bba476d94d8465574f731",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:34:08.952Z"
+          },
+          "sig": "f_jupsgjC_Cl2Rb5rxf5Z_QNdfHt9Svlb1lT5T7u3r2MN1ASwLkhdSkAJLjT2HwHljAdH9vSxLzihQd9f5nCBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Genome-scale CRISPR screens identify PTGES3 as a direct modulator of androgen receptor function in advanced prostate cancer."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41193657%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1f090afc5c9336c59d6801ffc9cc214f9728afd6976cd8914834d87e005251b1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41193657"
+    }
+  ]
+}

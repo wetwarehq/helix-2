@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41003242",
+  "root": "e3405ab47d60e3a7b5487afd0b7461f4b2f228943b92b9df45e0f76757a0fb8a",
+  "receipt": {
+    "success": true,
+    "transaction": "e3405ab47d60e3a7b5487afd0b7461f4b2f228943b92b9df45e0f76757a0fb8a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7ed192b4bb646ae2e9f36ebe4eb1103718af306f7e79050999e80298616902b7",
+            "id": "pmid:41003242",
+            "root": "e3405ab47d60e3a7b5487afd0b7461f4b2f228943b92b9df45e0f76757a0fb8a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:34:07.095Z"
+          },
+          "sig": "IMt4xbYARSTbJG2cDFrafynMXrVwRzdkx80sNI3PUcyAz-xsN4HDzX2YMQfXWqfb91LKmZ_mgRpmgJFmRq-5BQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Unconventional binding of calmodulin to CHK2 kinase inhibits catalytic activity."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41003242%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:50f2e0db2efeff8d2ec31b528f4bf05976dcc600b6bff0c0635c6f895065ada4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41003242"
+    }
+  ]
+}
