@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30947807",
+  "root": "7b90195e397d8ed4ef6a3b19b8f82cf91bb6c70b117637a69084537e8035a883",
+  "receipt": {
+    "success": true,
+    "transaction": "7b90195e397d8ed4ef6a3b19b8f82cf91bb6c70b117637a69084537e8035a883",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "19063f2746e72fd7e8bac3b4c8b47505625b43ffeeb9599b829064d914c79718",
+            "id": "pmid:30947807",
+            "root": "7b90195e397d8ed4ef6a3b19b8f82cf91bb6c70b117637a69084537e8035a883",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:14:24.449Z"
+          },
+          "sig": "yzNO3fMEZR7k0xl6HJjNhI9u2E-SUzXDRs5DF9jzRjBGlHs-XPJqNo-kRDGEeLoR-f5QY8pTjPfHRZJ435BmCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Optogenetic control shows that kinetic proofreading regulates the activity of the T cell receptor."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30947807%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a6f43ba26589b0f7977699e25e6dfe40f358d13ce10bfcf974afd615abaffe38"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30947807"
+    }
+  ]
+}
