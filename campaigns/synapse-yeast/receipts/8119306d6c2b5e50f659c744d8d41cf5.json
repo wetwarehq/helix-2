@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32371600",
+  "root": "94a0117d9e94e562bfec41916f98eeb749175a44a7d205d64d0fb43f81f8262b",
+  "receipt": {
+    "success": true,
+    "transaction": "94a0117d9e94e562bfec41916f98eeb749175a44a7d205d64d0fb43f81f8262b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "88ac5702382a496ecd9db287d3597355ba43249a55b551d1919ba4160a79b2eb",
+            "id": "pmid:32371600",
+            "root": "94a0117d9e94e562bfec41916f98eeb749175a44a7d205d64d0fb43f81f8262b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:26:28.892Z"
+          },
+          "sig": "xnN3PjZiBO71-qI9yBFhocrVXb0wHFome3yLuJ-f60eKXCTczgNeULgaImbmCdqiWO4DxMyh5UbRuRvG2gPBBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Access to PCNA by Srs2 and Elg1 Controls the Choice between Alternative Repair Pathways in Saccharomyces cerevisiae."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32371600%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:06b28660cf5b4ed23c3a8142b772e42e613651a0f1ce5f9348f556ca76b53f1a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32371600"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.1091, "t": "2026-11-30T20:34:27Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.1385, "t": "2026-11-30T20:39:11Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.1538, "t": "2026-11-30T20:45:35Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.1648, "t": "2026-11-30T20:50:22Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.1667, "t": "2026-11-30T20:52:53Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.1874, "t": "2026-11-30T20:57:02Z"}
+{"kind": "skip", "paper": "PPR926422", "t": "2026-11-30T21:42:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR864516", "t": "2026-11-30T21:42:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR925601", "t": "2026-11-30T21:42:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR45164", "t": "2026-11-30T21:42:07Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 4, "released": 0, "sealed": 0, "spent": 1.2732, "t": "2026-11-30T21:42:07Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 1.6857, "t": "2026-11-30T21:53:52Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 2.0896, "t": "2026-11-30T22:07:47Z"}
+{"chars": 1072, "kind": "distil", "n": 2, "paper": "PPR690039", "t": "2026-11-30T22:16:50Z"}
+{"chars": 6633, "kind": "distil", "n": 4, "paper": "PPR427016", "t": "2026-11-30T22:16:56Z"}
+{"code": "unresolved", "gene": "REC114", "kind": "refuse", "paper": "PPR427016", "partner": "TOPOVIBL", "t": "2026-11-30T22:16:57Z"}
+{"code": "unresolved", "gene": "REC114", "kind": "refuse", "paper": "PPR427016", "partner": "TOPOVIBL", "t": "2026-11-30T22:16:57Z"}
+{"code": "unresolved", "gene": "REC114", "kind": "refuse", "paper": "PPR427016", "partner": "TOPOVIBL", "t": "2026-11-30T22:16:57Z"}
+{"chars": 2061, "kind": "distil", "n": 1, "paper": "PPR45422", "t": "2026-11-30T22:16:59Z"}
+{"kind": "skip", "paper": "PPR193819", "t": "2026-11-30T22:17:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR161455", "t": "2026-11-30T22:17:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR421680", "t": "2026-11-30T22:17:00Z", "why": "no cue window"}
+{"chars": 509, "kind": "distil", "n": 0, "paper": "PPR24570", "t": "2026-11-30T22:17:01Z"}
+{"chars": 2083, "kind": "distil", "n": 2, "paper": "PPR311524", "t": "2026-11-30T22:17:02Z"}
+{"kind": "verdict", "object": "chebi:52646", "ok": false, "paper": "PPR690039", "sentence": "In Schizosaccharomyces pombe and mammalian cells, LMB is capable of binding directly to CRM1 inhibiting nuclear export, but S . cerevisiae cells are resistant to LMB because the wild-type budding yeast Crm1 does not bind to the drug.", "subject": "uniprot:P30822", "t": "2026-11-30T22:17:07Z", "trail": [["cheap", "LMB (Leptomycin B)", true], ["cheap", "ATP", false], ["cheap", "heparin", false], ["mid", "LMB (Leptomycin B)", true], ["mid", "ATP", false], ["strong", "LMB (Leptomycin B)", false]]}
+{"kind": "verdict", "object": "uniprot:Q8N7Z5", "ok": false, "paper": "PPR427016", "sentence": "REC114 partners Mouse REC114 directly interacts also with MEI4 25 and ANKRD31 27 .", "subject": "uniprot:Q7Z4M0", "t": "2026-11-30T22:17:13Z", "trail": [["cheap", "ANKRD31", true], ["cheap", "CALM1", false], ["cheap", "ALB", false], ["mid", "ANKRD31", true], ["mid", "CALM1", false], ["strong", "ANKRD31", false]]}
+{"kind": "verdict", "object": "uniprot:P29467", "ok": false, "paper": "PPR45422", "sentence": "Conversely, when co-expressed with REC114, the N-terminal fragment (1-127) of MEI4 was soluble and could be co-purified with REC114 on Strep-Tactin resin ( Fig 5A , lane 4), providing the first biochemical evidence of a direct interaction between REC114 and MEI4.", "subject": "uniprot:P32841", "t": "2026-11-30T22:17:17Z", "trail": [["cheap", "Mei4", true], ["cheap", "LEP", false], ["cheap", "GCG", false], ["mid", "Mei4", false]]}
+{"kind": "verdict", "object": "uniprot:P20050", "ok": false, "paper": "PPR311524", "sentence": "They propose a very interesting model that cytoplasmic Pch2 \u201cunbuckles\u201d Hop1 from its closure motif thereby allowing it to bind to unsynapsed chromosomes after it enters the nucleus.", "subject": "uniprot:P38126", "t": "2026-11-30T22:17:18Z", "trail": [["cheap", "HOP1", false]]}
+{"candidates": 4, "kind": "turn", "papers": 8, "released": 0, "sealed": 0, "spent": 2.3477, "t": "2026-11-30T22:17:18Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 2.653, "t": "2026-11-30T22:27:20Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 3.0287, "t": "2026-11-30T22:36:59Z"}
+{"kind": "skip", "paper": "PPR912540", "t": "2026-11-30T23:25:25Z", "why": "no cue window"}
+{"chars": 4111, "kind": "distil", "n": 4, "paper": "PPR127125", "t": "2026-11-30T23:25:27Z"}
+{"kind": "skip", "paper": "PPR704535", "t": "2026-11-30T23:25:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR652035", "t": "2026-11-30T23:25:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR405107", "t": "2026-11-30T23:25:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR448750", "t": "2026-11-30T23:25:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR227071", "t": "2026-11-30T23:25:28Z", "why": "no cue window"}
+{"chars": 866, "kind": "distil", "n": 3, "paper": "PPR171301", "t": "2026-11-30T23:25:30Z"}
+{"code": "unresolved", "gene": "PTC1", "kind": "refuse", "paper": "PPR171301", "partner": "SKB5", "t": "2026-11-30T23:25:31Z"}
+{"code": "unresolved", "gene": "PTC1", "kind": "refuse", "paper": "PPR171301", "partner": "POM1", "t": "2026-11-30T23:25:34Z"}
+{"kind": "skip", "paper": "PPR111894", "t": "2026-11-30T23:25:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR462553", "t": "2026-11-30T23:25:34Z", "why": "no cue window"}
+{"chars": 811, "kind": "distil", "n": 1, "paper": "PPR459888", "t": "2026-11-30T23:25:35Z"}
+{"kind": "skip", "paper": "PPR726348", "t": "2026-11-30T23:25:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR480056", "t": "2026-11-30T23:25:39Z", "why": "no cue window"}
+{"chars": 1020, "kind": "distil", "n": 1, "paper": "PPR95630", "t": "2026-11-30T23:25:40Z"}
+{"chars": 598, "kind": "distil", "n": 1, "paper": "PPR410042", "t": "2026-11-30T23:25:42Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR410042", "t": "2026-11-30T23:25:42Z"}
+{"chars": 3474, "kind": "distil", "n": 1, "paper": "PPR108659", "t": "2026-11-30T23:25:44Z"}
+{"kind": "skip", "paper": "PPR393625", "t": "2026-11-30T23:25:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR459949", "t": "2026-11-30T23:25:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR211123", "t": "2026-11-30T23:25:45Z", "why": "no cue window"}
+{"chars": 1615, "kind": "distil", "n": 0, "paper": "PPR564443", "t": "2026-11-30T23:25:46Z"}
+{"chars": 3857, "kind": "distil", "n": 1, "paper": "PPR79443", "t": "2026-11-30T23:25:47Z"}
+{"kind": "skip", "paper": "PPR26286", "t": "2026-11-30T23:25:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR309719", "t": "2026-11-30T23:25:48Z", "why": "no cue window"}
+{"chars": 4507, "kind": "distil", "n": 3, "paper": "PPR540225", "t": "2026-11-30T23:25:50Z"}
+{"kind": "skip", "paper": "PPR215273", "t": "2026-11-30T23:25:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR778215", "t": "2026-11-30T23:25:50Z", "why": "no cue window"}
+{"chars": 1716, "kind": "distil", "n": 0, "paper": "PPR363117", "t": "2026-11-30T23:25:52Z"}
+{"kind": "skip", "paper": "PPR94486", "t": "2026-11-30T23:25:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR22228", "t": "2026-11-30T23:25:52Z", "why": "no cue window"}
+{"chars": 757, "kind": "distil", "n": 0, "paper": "PPR63467", "t": "2026-11-30T23:25:53Z"}
+{"kind": "verdict", "object": "uniprot:P25454", "ok": false, "paper": "PPR127125", "sentence": "Our own yeast two-hybrid results identified the interaction between Srs2 and Rad52 in a \u0394rad51 strain, again implying that this interaction is independent of Rad51 ( Fig. 4A ).", "subject": "uniprot:P12954", "t": "2026-11-30T23:25:56Z", "trail": [["cheap", "RAD51", true], ["cheap", "ALB", false], ["cheap", "INS", false], ["mid", "RAD51", false]]}
+{"kind": "verdict", "object": "uniprot:P06778", "ok": true, "paper": "PPR127125", "sentence": "Furthermore, we found that Srs2 binds both Rad51 and Rad52.", "subject": "uniprot:P12954", "t": "2026-11-30T23:26:02Z", "trail": [["cheap", "RAD52", true], ["cheap", "INS", false], ["cheap", "APOA1", false], ["mid", "RAD52", true], ["mid", "INS", false], ["strong", "RAD52", true], ["strong", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:P07884", "ok": false, "paper": "PPR171301", "sentence": "These data establish that Ptc1 localizes to cell poles through interaction with two independent proteins, Skb5 and Mod5.", "subject": "uniprot:P35182", "t": "2026-11-30T23:26:02Z", "trail": [["cheap", "MOD5", false]]}
+{"kind": "verdict", "object": "uniprot:Q9H2D6", "ok": false, "paper": "PPR459888", "sentence": "Rai14 \u0394ANK , which was able to interact with and was upregulated by Tara ( Figure 3\u2014figure supplement 1B and C ), failed to increase dendritic spine density compared to Rai14 and Tara co-expressing dendrites.", "subject": "uniprot:Q9P0K7", "t": "2026-11-30T23:26:03Z", "trail": [["cheap", "TARA", false]]}
+{"kind": "verdict", "object": "chebi:26034", "ok": false, "paper": "PPR95630", "sentence": "Vam7 directly binds PI3P on the vacuolar membrane to initiate fusion 35 .", "subject": "uniprot:P32912", "t": "2026-11-30T23:26:06Z", "trail": [["cheap", "PI3P (phosphatidylinositol 3-phosphate)", true], ["cheap", "zinc", false], ["cheap", "biotin", false], ["mid", "PI3P (phosphatidylinositol 3-phosphate)", false]]}
+{"kind": "verdict", "object": "uniprot:O00555", "ok": false, "paper": "PPR108659", "sentence": "These particular amino acids have been shown to contribute to the binding pocket of type I RIM1 , which exhibit shifts in heteronuclear single quantum coherence spectra upon binding to Ca V 2 .1 C-terminal peptides ( Kaeser et al. 2011 ).", "subject": "uniprot:Q86UR5", "t": "2026-11-30T23:26:11Z", "trail": [["cheap", "Ca V 2 .1 C-terminal peptides (CACNA1A)", true], ["cheap", "CRP", false], ["cheap", "TTR", false], ["mid", "Ca V 2 .1 C-terminal peptides (CACNA1A)", true], ["mid", "CRP", false], ["strong", "Ca V 2 .1 C-terminal peptides (CACNA1A)", false]]}
+{"kind": "verdict", "object": "uniprot:P16861", "ok": false, "paper": "PPR79443", "sentence": "Regions outside of the Pfk2 N-terminus also interact with Pfk1 in both crystal structures to form a heterooctamer with four Pfk2 and four Pfk1 molecules.", "subject": "uniprot:P16862", "t": "2026-11-30T23:26:15Z", "trail": [["cheap", "PFK1", true], ["cheap", "CALM1", false], ["cheap", "LEP", false], ["mid", "PFK1", true], ["mid", "CALM1", false], ["strong", "PFK1", false]]}
+{"kind": "verdict", "object": "uniprot:P15873", "ok": false, "paper": "PPR540225", "sentence": "This Rad51 interhomolog recombination pathway is specifically promoted by the conserved 5\u2019-3\u2019 helicase PIF1 and its paralog, RRM3 and requires Pif1 helicase activity and its interaction with PCNA.", "subject": "uniprot:P07271", "t": "2026-11-30T23:26:16Z", "trail": [["cheap", "PCNA (POL30)", false]]}
+{"kind": "verdict", "object": "uniprot:P25454", "ok": false, "paper": "PPR540225", "sentence": "These results show that constitutively allowing Rad54 to interact with Rad51 during meiosis results in strand exchange events that trigger a delay during prophase I.", "subject": "uniprot:P32863", "t": "2026-11-30T23:26:17Z", "trail": [["cheap", "RAD51", false]]}
+{"candidates": 9, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.3083, "t": "2026-11-30T23:26:28Z"}
