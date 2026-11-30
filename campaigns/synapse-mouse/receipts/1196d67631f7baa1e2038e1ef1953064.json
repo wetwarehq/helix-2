@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39591990",
+  "root": "29da9403c22a7fffa601ee331aa2a8e5c96de396a949e1409bee91dc93208a61",
+  "receipt": {
+    "success": true,
+    "transaction": "29da9403c22a7fffa601ee331aa2a8e5c96de396a949e1409bee91dc93208a61",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0d8ef70aef22043e4e44e9a302d66a9a06cdaa2d960d2a9796b0dc6c88d156b4",
+            "id": "pmid:39591990",
+            "root": "29da9403c22a7fffa601ee331aa2a8e5c96de396a949e1409bee91dc93208a61",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:03:23.988Z"
+          },
+          "sig": "HgBowydTBh6hKnO90Qy1b1z2nK47iIP2g8Hbm25En2T-COWss0DPqjzKsmP7qXpw68Ug0v_XSXmYGTgZG5EdDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The structure of an amyloid precursor protein/talin complex indicates a mechanical basis of Alzheimer's disease."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39591990%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:952556db24f50d7084a58ba0f8b3fdf3ff549decbdcb1e0b20d820b67f8cd516"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39591990"
+    }
+  ]
+}

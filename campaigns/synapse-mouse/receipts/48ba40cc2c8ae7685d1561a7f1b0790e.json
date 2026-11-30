@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P12023",
+  "root": "c279cc8dbafc8b1bab8760f65dd7b425b2fdd6a4fa8c4c30132dbe09481b04b8",
+  "receipt": {
+    "success": true,
+    "transaction": "c279cc8dbafc8b1bab8760f65dd7b425b2fdd6a4fa8c4c30132dbe09481b04b8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ec1102325c85875a6db2f658400ac043aad419fb7fcf15865139021753645dce",
+            "id": "uniprot:P12023",
+            "root": "c279cc8dbafc8b1bab8760f65dd7b425b2fdd6a4fa8c4c30132dbe09481b04b8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:03:05.892Z"
+          },
+          "sig": "2ucIXdcsdd9ONPz8zeE_Ao1Vz7t0DmSVn_c4NIdiDgOUou_5cR81yGlMbl7vxmMF2_LMt-VCUWKE_GwVlqLYCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Amyloid-beta precursor protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P12023.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a8775bce742155f1618c7aed1411075220d32c6f6c7d6f0e4fd972a6dd230575"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P12023"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "770"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P12023.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ca0cec7f60085f0289aaea5cbfbdd84ad2ba05148de121075dab1c636682a566"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P12023"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P26039"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39591990%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:8a13adc88f6362a9359cec11315d03ffab956339b9782bc15feb33c5111082ef"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P12023",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "K80_kq3NjZK_XPFo_7DBiI7TLYOYz39a-sAlNjOq_d9DO8rAy0Y70Z72yLKr075N1FoTjUWR617uzwgVzbBuDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39591990"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39591990%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:8a13adc88f6362a9359cec11315d03ffab956339b9782bc15feb33c5111082ef"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P12023",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Myw9Oq1oDguLmDs5kBAEh6Y-nwkr_Vs7Vyjh9ie46axwP6Emi0_iSqJ7r8U1zgcNhNGwyiyf9dsD55qffddNBA"
+        }
+      ]
+    }
+  ]
+}

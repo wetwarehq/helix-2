@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41672969",
+  "root": "a548bc8cd43bf24e98fb5dd181dcf3110477a714abf6b2ea48ec2a5b2acd4078",
+  "receipt": {
+    "success": true,
+    "transaction": "a548bc8cd43bf24e98fb5dd181dcf3110477a714abf6b2ea48ec2a5b2acd4078",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "40d19ab1164452069dda51c1c137114fcb8667c61618bff629a8e816d3ef6af1",
+            "id": "pmid:41672969",
+            "root": "a548bc8cd43bf24e98fb5dd181dcf3110477a714abf6b2ea48ec2a5b2acd4078",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:03:30.329Z"
+          },
+          "sig": "9S2oHiRHECBdGOVpNLsYaSXS73YYxshpHe49LvakK-L28FDI_0zzRaxcZfm64MfXF9LNlAgwRmkuGwYH3zp6Dg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Diverse and location-specific roles of PlexinA2, PlexinA4, and NCAM in developing hippocampal mossy fibers."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41672969%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:85964d24f176e4cbd5a4d28e31956319a424d80aef9d36f3a727bc3442211d33"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41672969"
+    }
+  ]
+}
