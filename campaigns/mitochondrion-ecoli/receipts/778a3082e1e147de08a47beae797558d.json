@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38951622",
+  "root": "56028a2456257846e65a7060d61f432eb4e90fdb98e6f1915bbef762eb64463b",
+  "receipt": {
+    "success": true,
+    "transaction": "56028a2456257846e65a7060d61f432eb4e90fdb98e6f1915bbef762eb64463b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "03b741f596f11a6d020b5bfa915b279e31b7bb1b09564dd223e1e5461e968ef9",
+            "id": "pmid:38951622",
+            "root": "56028a2456257846e65a7060d61f432eb4e90fdb98e6f1915bbef762eb64463b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:16.271Z"
+          },
+          "sig": "GofTN_1VNRyryY58FWoN04p4zHpI5gnwj0PiAsvWAWM262ogpB4q4KF3BYi0GAUYh6zrjTQE5ux3oSlQviqgBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Asymmetric apical domain states of mitochondrial Hsp60 coordinate substrate engagement and chaperonin assembly."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38951622%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:14cdf9d4fa59b9d8e27e43311275dcedfc286a49a98553170ac2e2a1770f336e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38951622"
+    }
+  ]
+}

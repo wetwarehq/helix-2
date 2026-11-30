@@ -179,3 +179,61 @@
 {"kind": "verdict", "object": "uniprot:P38646", "ok": true, "paper": "PPR853661", "sentence": "We observed that upon addition of ADP, the affinity between GRPEL1 and mtHSP70 increased ~approximately 20\u2010fold, with a determined K D value of 13.4 nM, which is even lower than that previously observed with bacterial GrpE and DnaK (Harrison et al., 1997 ; Srivastava et al., 2017 ).", "subject": "uniprot:Q9HAV7", "t": "2026-11-30T21:32:21Z", "trail": [["cheap", "mtHSP70 (HSPA9)", true], ["cheap", "ALB", false], ["cheap", "APOA1", false], ["strong", "mtHSP70 (HSPA9)", true], ["strong", "CALM1", false]]}
 {"kind": "verdict", "object": "uniprot:P35268", "ok": false, "paper": "PPR1032939", "sentence": "The first half of this helix interacts with uL22 through residues L149, K150, R153, and K157, while the second half interacts with 23S rRNA through K160 and R163 ( Bingel-Erlenmeyer et al. 2008 ; Akbar et al. 2021 ).", "subject": "uniprot:Q99988", "t": "2026-11-30T21:32:25Z", "trail": [["cheap", "uL22 (RPL22)", true], ["cheap", "GAPDH", false], ["cheap", "CRP", false], ["strong", "uL22 (RPL22)", false]]}
 {"candidates": 8, "kind": "turn", "papers": 30, "released": 5, "sealed": 7, "spent": 0.8431, "t": "2026-11-30T21:33:38Z"}
+{"chars": 1103, "kind": "distil", "n": 2, "paper": "PPR1228085", "t": "2026-11-30T21:37:46Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR1228085", "partner": "ubiquinone", "t": "2026-11-30T21:37:47Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR1228085", "partner": "", "t": "2026-11-30T21:37:47Z"}
+{"chars": 1605, "kind": "distil", "n": 1, "paper": "PPR1052326", "t": "2026-11-30T21:37:48Z"}
+{"kind": "skip", "paper": "PPR832423", "t": "2026-11-30T21:37:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1209452", "t": "2026-11-30T21:37:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1229413", "t": "2026-11-30T21:37:50Z", "why": "no cue window"}
+{"chars": 2814, "kind": "distil", "n": 2, "paper": "PPR987845", "t": "2026-11-30T21:37:52Z"}
+{"chars": 2814, "kind": "distil", "n": 1, "paper": "PPR794422", "t": "2026-11-30T21:37:56Z"}
+{"code": "unresolved", "gene": "ADCK5", "kind": "refuse", "paper": "PPR794422", "partner": "Lipids in the BTL", "t": "2026-11-30T21:37:59Z"}
+{"kind": "skip", "paper": "PPR1065062", "t": "2026-11-30T21:37:59Z", "why": "no cue window"}
+{"chars": 1449, "kind": "distil", "n": 2, "paper": "PPR1055450", "t": "2026-11-30T21:38:01Z"}
+{"chars": 448, "kind": "distil", "n": 0, "paper": "PPR1045474", "t": "2026-11-30T21:38:05Z"}
+{"kind": "skip", "paper": "PPR1226051", "t": "2026-11-30T21:38:05Z", "why": "no cue window"}
+{"chars": 757, "kind": "distil", "n": 2, "paper": "PPR996609", "t": "2026-11-30T21:38:06Z"}
+{"kind": "skip", "paper": "PPR996629", "t": "2026-11-30T21:38:11Z", "why": "no cue window"}
+{"chars": 2169, "kind": "distil", "n": 4, "paper": "PPR706867", "t": "2026-11-30T21:38:13Z"}
+{"kind": "skip", "paper": "PPR973272", "t": "2026-11-30T21:38:20Z", "why": "no cue window"}
+{"chars": 3667, "kind": "distil", "n": 1, "paper": "PPR793605", "t": "2026-11-30T21:38:22Z"}
+{"code": "unresolved", "gene": "SOD2", "kind": "refuse", "paper": "PPR793605", "partner": "dioxygen species", "t": "2026-11-30T21:38:23Z"}
+{"chars": 1639, "kind": "distil", "n": 1, "paper": "PPR849668", "t": "2026-11-30T21:38:24Z"}
+{"code": "unresolved", "gene": "LIG1", "kind": "refuse", "paper": "PPR849668", "partner": "LIG1", "t": "2026-11-30T21:38:25Z"}
+{"kind": "skip", "paper": "PPR841293", "t": "2026-11-30T21:38:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1224404", "t": "2026-11-30T21:38:25Z", "why": "no cue window"}
+{"chars": 1218, "kind": "distil", "n": 0, "paper": "PPR958010", "t": "2026-11-30T21:38:26Z"}
+{"chars": 1697, "kind": "distil", "n": 1, "paper": "PPR1217100", "t": "2026-11-30T21:38:27Z"}
+{"code": "unresolved", "gene": "PKII", "kind": "refuse", "paper": "PPR1217100", "partner": "ACP", "t": "2026-11-30T21:38:45Z"}
+{"kind": "skip", "paper": "PPR1217245", "t": "2026-11-30T21:38:45Z", "why": "no cue window"}
+{"chars": 1487, "kind": "distil", "n": 3, "paper": "PPR554345", "t": "2026-11-30T21:38:48Z"}
+{"code": "unresolved", "gene": "nuoI", "kind": "refuse", "paper": "PPR554345", "partner": "Fe-S cluster N6b", "t": "2026-11-30T21:38:49Z"}
+{"code": "unresolved", "gene": "nuoH", "kind": "refuse", "paper": "PPR554345", "partner": "MQ9", "t": "2026-11-30T21:38:51Z"}
+{"code": "unresolved", "gene": "nuoB", "kind": "refuse", "paper": "PPR554345", "partner": "MQ9", "t": "2026-11-30T21:38:55Z"}
+{"kind": "skip", "paper": "PPR621666", "t": "2026-11-30T21:38:55Z", "why": "no cue window"}
+{"chars": 1467, "kind": "distil", "n": 1, "paper": "PPR982485", "t": "2026-11-30T21:38:57Z"}
+{"code": "unresolved", "gene": "unknown", "kind": "refuse", "paper": "PPR982485", "partner": "Hoechst 33342", "t": "2026-11-30T21:39:03Z"}
+{"chars": 1086, "kind": "distil", "n": 1, "paper": "PPR882878", "t": "2026-11-30T21:39:04Z"}
+{"code": "unresolved", "gene": "FASTKD5", "kind": "refuse", "paper": "PPR882878", "partner": "RNA", "t": "2026-11-30T21:39:05Z"}
+{"chars": 3238, "kind": "distil", "n": 1, "paper": "PPR660675", "t": "2026-11-30T21:39:07Z"}
+{"chars": 2717, "kind": "distil", "n": 2, "paper": "PPR858700", "t": "2026-11-30T21:39:10Z"}
+{"code": "unresolved", "gene": "ROCKET", "kind": "refuse", "paper": "PPR858700", "partner": "CDL", "t": "2026-11-30T21:39:13Z"}
+{"code": "unresolved", "gene": "GlpG", "kind": "refuse", "paper": "PPR858700", "partner": "CDL", "t": "2026-11-30T21:39:14Z"}
+{"chars": 4150, "kind": "distil", "n": 3, "paper": "PPR656242", "t": "2026-11-30T21:39:16Z"}
+{"code": "unresolved", "gene": "AAC2", "kind": "refuse", "paper": "PPR656242", "partner": "CL", "t": "2026-11-30T21:39:18Z"}
+{"code": "unresolved", "gene": "AAC2", "kind": "refuse", "paper": "PPR656242", "partner": "CATR", "t": "2026-11-30T21:39:18Z"}
+{"code": "unresolved", "gene": "AAC2", "kind": "refuse", "paper": "PPR656242", "partner": "phosphatidylglycerol", "t": "2026-11-30T21:39:19Z"}
+{"kind": "skip", "paper": "PPR805224", "t": "2026-11-30T21:39:19Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P07437", "ok": false, "paper": "PPR1052326", "sentence": "Tau is expressed at high levels in neurons, where it binds to and stabilizes microtubules, creating a relatively stable cellular architecture for maintaining a lifelong synaptic network.", "subject": "uniprot:P10636", "t": "2026-11-30T21:39:20Z", "trail": [["cheap", "microtubules (TUBB)", false]]}
+{"kind": "verdict", "object": "uniprot:Q8WYR4", "ok": false, "paper": "PPR987845", "sentence": "Under these conditions, Strep-Tsa1 and His 6 -Tsa2 were successfully copurified irrespective of the order of the tandem-affinity purification, supporting an interaction between recombinant Tsa1 and Tsa2 in E. coli (Fig. 1a and Supplementary Fig. 1b,c ).", "subject": "uniprot:Q16553", "t": "2026-11-30T21:39:23Z", "trail": [["cheap", "His 6 -Tsa2 (tsa2)", true], ["cheap", "LEP", false], ["cheap", "APOA1", false], ["strong", "His 6 -Tsa2 (tsa2)", false]]}
+{"kind": "verdict", "object": "uniprot:Q16553", "ok": true, "paper": "PPR987845", "sentence": "Recombinant Strep-Tsa1\u2013His 6 -Tsa2-EPEA hetero-oligomers were produced and purified using tandem Ni-NTA and StrepTactin affinity chromatography, and three different fractions were collected for analysis.", "subject": "uniprot:Q8WYR4", "t": "2026-11-30T21:39:28Z", "trail": [["cheap", "Strep-Tsa1 (tsa1)", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["strong", "Strep-Tsa1 (tsa1)", true], ["strong", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:P0ABC3", "ok": false, "paper": "PPR1055450", "sentence": "Notably, under non-reducing conditions, the HflK and HflC bands merged into a single high-molecular-weight species that failed to migrate into the gel, consistent with the formation of a larger HflK/C assembly stabilized by disulfide bonds.", "subject": "uniprot:P0ABC7", "t": "2026-11-30T21:39:31Z", "trail": [["cheap", "hflC", true], ["cheap", "LEP", false], ["cheap", "GCG", false], ["strong", "hflC", false]]}
+{"kind": "verdict", "object": "uniprot:P0ABC7", "ok": false, "paper": "PPR1055450", "sentence": "The ratio of band intensities on SDS-PAGE for the HflK and HflC mutants relative to FtsH was comparable to that of HflK/C WT , indicating that disulfide bond formation did not significantly affect the interaction between FtsH and HflK/C.", "subject": "uniprot:P0AAI3", "t": "2026-11-30T21:39:33Z", "trail": [["cheap", "hflK", false]]}
+{"kind": "verdict", "object": "uniprot:Q8NE86", "ok": false, "paper": "PPR996609", "sentence": "TMBIM5 is a Ca 2+ /H + exchanger in the inner mitochondrial membrane 14 \u2013 16 and interacts with the MCUC 17 .", "subject": "uniprot:Q9H3K2", "t": "2026-11-30T21:39:33Z", "trail": [["cheap", "MCUC (MCU)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y6H1", "ok": false, "paper": "PPR996609", "sentence": "Both proteins also interact with CHCHD2 20 , 25 , a component of the MICOS.", "subject": "uniprot:Q9H3K2", "t": "2026-11-30T21:39:34Z", "trail": [["cheap", "CHCHD2", false]]}
+{"kind": "verdict", "object": "chebi:16761", "ok": true, "paper": "PPR706867", "sentence": "Thermal shift assays confirmed that ADP, ATP, and AMP-PNP, each in the presence of Mg 2+ , bind and stabilize monomeric Ph PINK1 (fig. S1).", "subject": "uniprot:Q9BXM7", "t": "2026-11-30T21:39:41Z", "trail": [["cheap", "ADP", true], ["cheap", "biotin", false], ["cheap", "heparin", false], ["strong", "ADP", true], ["strong", "calcium", false]]}
+{"kind": "verdict", "object": "chebi:47785", "ok": false, "paper": "PPR706867", "sentence": "Thermal shift assays confirmed that ADP, ATP, and AMP-PNP, each in the presence of Mg 2+ , bind and stabilize monomeric Ph PINK1 (fig. S1).", "subject": "uniprot:Q9BXM7", "t": "2026-11-30T21:39:45Z", "trail": [["cheap", "AMP-PNP", true], ["cheap", "cholesterol", false], ["cheap", "zinc", false], ["strong", "AMP-PNP", false]]}
+{"kind": "verdict", "object": "chebi:15422", "ok": false, "paper": "PPR706867", "sentence": "Thermal shift assays confirmed that ADP, ATP, and AMP-PNP, each in the presence of Mg 2+ , bind and stabilize monomeric Ph PINK1 (fig. S1).", "subject": "uniprot:Q9BXM7", "t": "2026-11-30T21:39:49Z", "trail": [["cheap", "ATP", true], ["cheap", "dopamine", false], ["cheap", "cholesterol", false], ["strong", "ATP", false]]}
+{"kind": "verdict", "object": "uniprot:P40926", "ok": true, "paper": "PPR660675", "sentence": "However, when mtHsp60 is incubated with chemically denatured FITC-mtMDH (FITC-mtMDH denat ), the A 495 peak shifts to an elution volume corresponding to that of mtHsp60 heptamers, indicating that mtHsp60 stably binds unfolded mtMDH.", "subject": "uniprot:P10809", "t": "2026-11-30T21:39:53Z", "trail": [["cheap", "unfolded mtMDH (MDH2)", true], ["cheap", "HBB", false], ["cheap", "MB", false], ["strong", "unfolded mtMDH (MDH2)", true], ["strong", "TTR", false]]}
+{"candidates": 11, "kind": "turn", "papers": 30, "released": 3, "sealed": 6, "spent": 1.2706, "t": "2026-11-30T21:40:21Z"}

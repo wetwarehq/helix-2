@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P10809",
+  "root": "7804b23e98cd0348d622c98b7891fe866f38202b81128c19bb5d1daffd5014f0",
+  "receipt": {
+    "success": true,
+    "transaction": "7804b23e98cd0348d622c98b7891fe866f38202b81128c19bb5d1daffd5014f0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e05cc4cc66d874a8561ccbfea210218b6f07aafa508d0f8b29a93408e4ca80b5",
+            "id": "uniprot:P10809",
+            "root": "7804b23e98cd0348d622c98b7891fe866f38202b81128c19bb5d1daffd5014f0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:39:57.426Z"
+          },
+          "sig": "VEOXWQqwjbEpH6iXGhMn1kBpglvlJiqMxkvRxxruWKnypKFcA1AjvfDlbWcFtUwMHlEEeg5O163N11tdQyGTBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "60 kDa heat shock protein, mitochondrial"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P10809.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:45a4504a36d2204cec944fb9e71cb7b4757e07e9e90a8389c0455f2137d8ce73"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10809"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "573"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P10809.json",
+        "field": "/sequence/length",
+        "digest": "sha256:5b4afb8d2ed60a5777760a1cd17fb91b7c940c125cc7f74ae40b75df92036e5b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10809"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P40926"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38951622%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f666147aa9dd84f6249844d7565afa53d0e0dbfca30102f616553e195746ff6c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10809",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "LfltthunQ3ubPN3dZZZQpnMfqghAESO8bF1KFF9LFW1Oq4cYOeui3_w-A-XSsbOIozRBU6sDqQbdBJ8wjKxtCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38951622"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38951622%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f666147aa9dd84f6249844d7565afa53d0e0dbfca30102f616553e195746ff6c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10809",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "JxLzTaf8aBHwL_8N-MoebKkQzzSGKSMUBBf3RVT2Eb2Ev0C5WMNXagwG5YAKCZS3TRwJR69LjjFK5w8_PjIPCA"
+        }
+      ]
+    }
+  ]
+}

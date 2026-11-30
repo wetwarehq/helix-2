@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38241364",
+  "root": "006976dcc3a333ad65fb0865e147acecc470f82e6ab116891aaf1045e3a73d97",
+  "receipt": {
+    "success": true,
+    "transaction": "006976dcc3a333ad65fb0865e147acecc470f82e6ab116891aaf1045e3a73d97",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "49206cfeea4d42ebb72ba7f39f6419aa244b7216af329ce18f089c156236624c",
+            "id": "pmid:38241364",
+            "root": "006976dcc3a333ad65fb0865e147acecc470f82e6ab116891aaf1045e3a73d97",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:13.811Z"
+          },
+          "sig": "nakGD3ihonkTnxmsXnDWpZG7OChiRaEKwkFSA5D_zYnMHWeFEO8BpIdMPO3__HoKo9s0HBBKrMbbTkPx5gVZAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Interaction of PINK1 with nucleotides and kinetin."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38241364%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:003888cec8383461b30950779ee6e30ce9c0ee626089096ba6200bf961ab8acd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38241364"
+    }
+  ]
+}
