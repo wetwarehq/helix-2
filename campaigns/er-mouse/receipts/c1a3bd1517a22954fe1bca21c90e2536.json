@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38963323",
+  "root": "f2ba279661fb2355b1f50d710a08d5e8e0d15aeffb5791c13fd73111e47c245c",
+  "receipt": {
+    "success": true,
+    "transaction": "f2ba279661fb2355b1f50d710a08d5e8e0d15aeffb5791c13fd73111e47c245c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bd7f09d8563a68b698954a2ca85332b8e9ce8112b4130b740b455a59e803c63f",
+            "id": "pmid:38963323",
+            "root": "f2ba279661fb2355b1f50d710a08d5e8e0d15aeffb5791c13fd73111e47c245c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:34:49.438Z"
+          },
+          "sig": "PF4onz9dui-ayLa15HL9VVZRhWapSGJ4AhUCxdTh3Up1NWEOdlp5oY2QijXfrUuz4htbVc-dEtPTshiADDk8CA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Hsp47 promotes biogenesis of multi-subunit neuroreceptors in the endoplasmic reticulum."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38963323%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ebb1b56c32b5045e291dd59c45c91fdfa3863b5d4b66fe0215cff0ef2fd3f8ce"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38963323"
+    }
+  ]
+}

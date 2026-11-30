@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40202782",
+  "root": "831a22920547ffa591dbf061bc7bd756026ab129be27399476a92770c2a94498",
+  "receipt": {
+    "success": true,
+    "transaction": "831a22920547ffa591dbf061bc7bd756026ab129be27399476a92770c2a94498",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4be94e042d04072c3b8cdd4514b76241563c7a647fd22057f23fcf68da449b35",
+            "id": "pmid:40202782",
+            "root": "831a22920547ffa591dbf061bc7bd756026ab129be27399476a92770c2a94498",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:35:02.524Z"
+          },
+          "sig": "jiic_7CkYTWlUGnd3-TU75RQjiUzKf7LRTwnM0fsP-vvPK8_sUeltYs8CUWtgGcLfTSYQ01R4vjiUzP0_0BeBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cytosolic and endoplasmic reticulum chaperones inhibit wt-p53 to increase cancer cells' survival by refluxing ER-proteins to the cytosol."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40202782%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:aeac4d03755a92e046f96af2721e2eb2d1d69082129d4a032f89f6f44ea9726e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40202782"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38467638",
+  "root": "af8b886a9834c4ee93f847283d0bef92af8e4f5284510beedc4b874794b11bd7",
+  "receipt": {
+    "success": true,
+    "transaction": "af8b886a9834c4ee93f847283d0bef92af8e4f5284510beedc4b874794b11bd7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6a3a4b84ca1d0ce082917e901a850519be45b3937839ba8deb49376c0efec69b",
+            "id": "pmid:38467638",
+            "root": "af8b886a9834c4ee93f847283d0bef92af8e4f5284510beedc4b874794b11bd7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:34:47.492Z"
+          },
+          "sig": "sVVM8YHvUAAv4Yl9GsQ12R7qEwj51p68BoD85wul9fAJsvPbxnBvKZqQtItiXj26bycvruAj_fEZNDr8eaVoBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Substrate recognition mechanism of the endoplasmic reticulum-associated ubiquitin ligase Doa10."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38467638%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:795929e9945af8f572d0ed72dfe72c3ebca1d70aaf3125a0f149b311bd70f9ff"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38467638"
+    }
+  ]
+}
