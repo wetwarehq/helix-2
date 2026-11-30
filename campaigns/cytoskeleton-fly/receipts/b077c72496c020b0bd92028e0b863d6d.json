@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40390040",
+  "root": "806b100afd381ed30b65ab57490a81c1710c4fb84976a826d94c02aa2f934eed",
+  "receipt": {
+    "success": true,
+    "transaction": "806b100afd381ed30b65ab57490a81c1710c4fb84976a826d94c02aa2f934eed",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2af693d472a512f5da168655f1970ff60f6d6dbac5bc66a700ba13ab410b2427",
+            "id": "pmid:40390040",
+            "root": "806b100afd381ed30b65ab57490a81c1710c4fb84976a826d94c02aa2f934eed",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:38:27.030Z"
+          },
+          "sig": "AkwnzArKAbz2rN3VQYIigcY-chYEo-c2HFuKNHXA7rz0S3Xhx1c91kKX52YpYd84PJYmiRy08erABuqRKlx1BQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Erbin interacts with NHERF1 and Ezrin to stabilize a membrane ErbB2 signaling complex in HER2-positive breast cancer."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40390040%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1c895ff1807977cdfa068e2ee466c5257a26e8ac925c14440ed70bacd5599bda"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40390040"
+    }
+  ]
+}
