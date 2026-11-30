@@ -262,3 +262,123 @@
 {"kind": "verdict", "object": "uniprot:Q9LTJ1", "ok": false, "paper": "PPR705168", "sentence": "In line with this prediction, we found that MBD5 and MBD6 pull down each other in IP-MS data in wild type, but not in the acd15 acd21 double-mutant background, indicating that ACD15/ACD21 facilitate interaction between two MBD5/6 proteins ( Fig. 2A and fig. S2L).", "subject": "uniprot:Q9SNC0", "t": "2026-11-30T21:39:44Z", "trail": [["cheap", "MBD6", true], ["cheap", "CRP", false], ["cheap", "ACTB", false], ["strong", "MBD6", false]]}
 {"kind": "verdict", "object": "uniprot:P17844", "ok": false, "paper": "PPR653892", "sentence": "To further investigate the mechanism of RPL24 involvement in miR biogenesis we immunoprecipitated (IP) a FLAG-tagged RPL24 followed by MS analysis to identify interacting proteins.", "subject": "uniprot:P83731", "t": "2026-11-30T21:39:45Z", "trail": [["cheap", "DDX5", false]]}
 {"candidates": 11, "kind": "turn", "papers": 30, "released": 3, "sealed": 5, "spent": 1.2706, "t": "2026-11-30T21:40:12Z"}
+{"kind": "skip", "paper": "PPR838506", "t": "2026-11-30T21:49:56Z", "why": "no cue window"}
+{"chars": 2614, "kind": "distil", "n": 3, "paper": "PPR748601", "t": "2026-11-30T21:49:58Z"}
+{"code": "unresolved", "gene": "EIN2", "kind": "refuse", "paper": "PPR748601", "partner": "E2", "t": "2026-11-30T21:50:03Z"}
+{"code": "unresolved", "gene": "EIN2", "kind": "refuse", "paper": "PPR748601", "partner": "E3", "t": "2026-11-30T21:50:07Z"}
+{"chars": 672, "kind": "distil", "n": 0, "paper": "PPR949979", "t": "2026-11-30T21:50:08Z"}
+{"chars": 510, "kind": "distil", "n": 1, "paper": "PPR891653", "t": "2026-11-30T21:50:09Z"}
+{"kind": "skip", "paper": "PPR1032392", "t": "2026-11-30T21:50:16Z", "why": "no cue window"}
+{"chars": 1774, "kind": "distil", "n": 1, "paper": "PPR836022", "t": "2026-11-30T21:50:17Z"}
+{"code": "unresolved", "gene": "WRKY75", "kind": "refuse", "paper": "PPR836022", "partner": "SR3G promoter", "t": "2026-11-30T21:50:19Z"}
+{"chars": 699, "kind": "distil", "n": 0, "paper": "PPR811171", "t": "2026-11-30T21:50:20Z"}
+{"chars": 4187, "kind": "distil", "n": 4, "paper": "PPR776545", "t": "2026-11-30T21:50:23Z"}
+{"code": "unresolved", "gene": "CDCA7", "kind": "refuse", "paper": "PPR776545", "partner": "hemimethylated DNA", "t": "2026-11-30T21:50:24Z"}
+{"code": "unresolved", "gene": "CDCA7", "kind": "refuse", "paper": "PPR776545", "partner": "hemimethylated DNA", "t": "2026-11-30T21:50:24Z"}
+{"code": "unresolved", "gene": "CDCA7", "kind": "refuse", "paper": "PPR776545", "partner": "hemimethylated DNA", "t": "2026-11-30T21:50:24Z"}
+{"code": "unresolved", "gene": "CDCA7", "kind": "refuse", "paper": "PPR776545", "partner": "hemimethylated CpG", "t": "2026-11-30T21:50:25Z"}
+{"kind": "skip", "paper": "PPR1020976", "t": "2026-11-30T21:50:25Z", "why": "no cue window"}
+{"chars": 1065, "kind": "distil", "n": 0, "paper": "PPR913499", "t": "2026-11-30T21:50:26Z"}
+{"chars": 1272, "kind": "distil", "n": 4, "paper": "PPR548753", "t": "2026-11-30T21:50:29Z"}
+{"code": "unresolved", "gene": "G3BP1", "kind": "refuse", "paper": "PPR548753", "partner": "G3BP1", "t": "2026-11-30T21:50:29Z"}
+{"kind": "skip", "paper": "PPR1037510", "t": "2026-11-30T21:50:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1059649", "t": "2026-11-30T21:50:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR906291", "t": "2026-11-30T21:50:36Z", "why": "no cue window"}
+{"chars": 2156, "kind": "distil", "n": 4, "paper": "PPR930724", "t": "2026-11-30T21:50:38Z"}
+{"code": "unresolved", "gene": "NbMYB42", "kind": "refuse", "paper": "PPR930724", "partner": "P3 probe", "t": "2026-11-30T21:50:40Z"}
+{"code": "unresolved", "gene": "NbARF18La", "kind": "refuse", "paper": "PPR930724", "partner": "P2 probe", "t": "2026-11-30T21:50:42Z"}
+{"code": "unresolved", "gene": "NbARF18Lb", "kind": "refuse", "paper": "PPR930724", "partner": "P2 probe", "t": "2026-11-30T21:50:42Z"}
+{"code": "unresolved", "gene": "NbARF18La", "kind": "refuse", "paper": "PPR930724", "partner": "NbARF18Lb", "t": "2026-11-30T21:50:42Z"}
+{"kind": "skip", "paper": "PPR818696", "t": "2026-11-30T21:50:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1083554", "t": "2026-11-30T21:50:42Z", "why": "no cue window"}
+{"chars": 3532, "kind": "distil", "n": 1, "paper": "PPR882418", "t": "2026-11-30T21:50:44Z"}
+{"code": "unresolved", "gene": "MLA13", "kind": "refuse", "paper": "PPR882418", "partner": "AVRA13-1", "t": "2026-11-30T21:50:53Z"}
+{"kind": "skip", "paper": "PPR749913", "t": "2026-11-30T21:50:53Z", "why": "no cue window"}
+{"chars": 1311, "kind": "distil", "n": 1, "paper": "PPR744726", "t": "2026-11-30T21:50:55Z"}
+{"chars": 2369, "kind": "distil", "n": 4, "paper": "PPR1048031", "t": "2026-11-30T21:50:59Z"}
+{"code": "unresolved", "gene": "PILS3", "kind": "refuse", "paper": "PPR1048031", "partner": "DER2.1", "t": "2026-11-30T21:51:04Z"}
+{"kind": "skip", "paper": "PPR981679", "t": "2026-11-30T21:51:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR827666", "t": "2026-11-30T21:51:04Z", "why": "no cue window"}
+{"chars": 650, "kind": "distil", "n": 0, "paper": "PPR938766", "t": "2026-11-30T21:51:05Z"}
+{"kind": "skip", "paper": "PPR949206", "t": "2026-11-30T21:51:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR985623", "t": "2026-11-30T21:51:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR927091", "t": "2026-11-30T21:51:05Z", "why": "no cue window"}
+{"chars": 641, "kind": "distil", "n": 0, "paper": "PPR904113", "t": "2026-11-30T21:51:06Z"}
+{"chars": 552, "kind": "distil", "n": 0, "paper": "PPR971400", "t": "2026-11-30T21:51:07Z"}
+{"kind": "skip", "paper": "PPR760873", "t": "2026-11-30T21:51:07Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P52901", "ok": false, "paper": "PPR748601", "sentence": "The result showed that EIN2-C physically interacts with PDC subunits only in the nucleus after ethylene treatment ( Fig. 1, F to H ).", "subject": "uniprot:Q9S814", "t": "2026-11-30T21:51:12Z", "trail": [["cheap", "PDC subunits (E1-2) (E1)", true], ["cheap", "ALB", false], ["cheap", "INS", false], ["mid", "PDC subunits (E1-2) (E1)", true], ["mid", "ALB", false], ["strong", "PDC subunits (E1-2) (E1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q12834", "ok": false, "paper": "PPR891653", "sentence": "Consistent with this possibility, a Mad2-binding motif is present in P. papillatum Cdc20 ( Fig. 7A ), which is predicted by AF3 to interact with Mad2 (iPTM: 0.66).", "subject": "uniprot:Q13257", "t": "2026-11-30T21:51:15Z", "trail": [["cheap", "CDC20", true], ["cheap", "CALM1", false], ["cheap", "INS", false], ["mid", "CDC20", false]]}
+{"kind": "verdict", "object": "uniprot:P16083", "ok": false, "paper": "PPR548753", "sentence": "The highest scoring interaction, of similar strength to the consistent co-elution of proteasome components, was an N-terminal proteoform of Ubiquitin-specific protease 15 (USP15) specifically co-eluting with several other proteins: quinone reductase 2 (NQO2), Transport and Golgi organization protein 2 (TANGO2), and alpha-hemoglobin-stabilizing protein (AHSP).", "subject": "uniprot:Q9Y4E8", "t": "2026-11-30T21:51:16Z", "trail": [["cheap", "quinone reductase 2 (NQO2) (NQO2)", false]]}
+{"kind": "verdict", "object": "uniprot:Q6ICL3", "ok": false, "paper": "PPR548753", "sentence": "The highest scoring interaction, of similar strength to the consistent co-elution of proteasome components, was an N-terminal proteoform of Ubiquitin-specific protease 15 (USP15) specifically co-eluting with several other proteins: quinone reductase 2 (NQO2), Transport and Golgi organization protein 2 (TANGO2), and alpha-hemoglobin-stabilizing protein (AHSP).", "subject": "uniprot:Q9Y4E8", "t": "2026-11-30T21:51:17Z", "trail": [["cheap", "Transport and Golgi organization protein 2 (TANGO2) (TANGO2)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NZD4", "ok": false, "paper": "PPR548753", "sentence": "The highest scoring interaction, of similar strength to the consistent co-elution of proteasome components, was an N-terminal proteoform of Ubiquitin-specific protease 15 (USP15) specifically co-eluting with several other proteins: quinone reductase 2 (NQO2), Transport and Golgi organization protein 2 (TANGO2), and alpha-hemoglobin-stabilizing", "subject": "uniprot:Q9Y4E8", "t": "2026-11-30T21:51:17Z", "trail": [["cheap", "alpha-hemoglobin-stabilizing protein (AHSP) (AHSP)", false]]}
+{"kind": "verdict", "object": "uniprot:Q6WWW4", "ok": false, "paper": "PPR744726", "sentence": "To evaluate direct interaction between UPL3 and BZR1, we performed a bimolecular fluorescence complementation assay.", "subject": "uniprot:Q8S307", "t": "2026-11-30T21:51:20Z", "trail": [["cheap", "UPL3", true], ["cheap", "ALB", false], ["cheap", "INS", false], ["mid", "UPL3", false]]}
+{"kind": "verdict", "object": "uniprot:Q9LW77", "ok": false, "paper": "PPR1048031", "sentence": "This analysis suggested direct interactions between PILS3 and HRD1A/B, as well as with DERLIN proteins like DER1 and DER2.1 ( Fig. 2D ).", "subject": "uniprot:Q9C9K5", "t": "2026-11-30T21:51:21Z", "trail": [["cheap", "HRD1A", false]]}
+{"kind": "verdict", "object": "uniprot:Q6NPT7", "ok": false, "paper": "PPR1048031", "sentence": "This analysis suggested direct interactions between PILS3 and HRD1A/B, as well as with DERLIN proteins like DER1 and DER2.1 ( Fig. 2D ).", "subject": "uniprot:Q9C9K5", "t": "2026-11-30T21:51:24Z", "trail": [["cheap", "HRD1B", true], ["cheap", "HBB", false], ["cheap", "LEP", false], ["mid", "HRD1B", false]]}
+{"kind": "verdict", "object": "uniprot:Q8VZU9", "ok": false, "paper": "PPR1048031", "sentence": "This analysis suggested direct interactions between PILS3 and HRD1A/B, as well as with DERLIN proteins like DER1 and DER2.1 ( Fig. 2D ).", "subject": "uniprot:Q9C9K5", "t": "2026-11-30T21:51:24Z", "trail": [["cheap", "DER1", false]]}
+{"candidates": 9, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 1.5049, "t": "2026-11-30T21:51:24Z"}
+{"chars": 684, "kind": "distil", "n": 4, "paper": "PPR753539", "t": "2026-11-30T22:01:21Z"}
+{"code": "unresolved", "gene": "MUTE", "kind": "refuse", "paper": "PPR753539", "partner": "Stomidazolone", "t": "2026-11-30T22:01:24Z"}
+{"code": "unresolved", "gene": "SPCH", "kind": "refuse", "paper": "PPR753539", "partner": "Stomidazolone", "t": "2026-11-30T22:01:24Z"}
+{"code": "unresolved", "gene": "FAMA", "kind": "refuse", "paper": "PPR753539", "partner": "Stomidazolone", "t": "2026-11-30T22:01:25Z"}
+{"code": "unresolved", "gene": "SCRM", "kind": "refuse", "paper": "PPR753539", "partner": "Stomidazolone", "t": "2026-11-30T22:01:26Z"}
+{"chars": 845, "kind": "distil", "n": 0, "paper": "PPR717839", "t": "2026-11-30T22:01:27Z"}
+{"chars": 730, "kind": "distil", "n": 1, "paper": "PPR893434", "t": "2026-11-30T22:01:28Z"}
+{"code": "unresolved", "gene": "PARP1", "kind": "refuse", "paper": "PPR893434", "partner": "", "t": "2026-11-30T22:01:28Z"}
+{"kind": "skip", "paper": "PPR966772", "t": "2026-11-30T22:01:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR930721", "t": "2026-11-30T22:01:28Z", "why": "no cue window"}
+{"chars": 2177, "kind": "distil", "n": 4, "paper": "PPR608803", "t": "2026-11-30T22:01:31Z"}
+{"code": "unresolved", "gene": "ZmFERL", "kind": "refuse", "paper": "PPR608803", "partner": "ZmRALF2", "t": "2026-11-30T22:01:33Z"}
+{"code": "unresolved", "gene": "LLG", "kind": "refuse", "paper": "PPR608803", "partner": "ZmRALF2", "t": "2026-11-30T22:01:34Z"}
+{"code": "unresolved", "gene": "ZmPEX2", "kind": "refuse", "paper": "PPR608803", "partner": "ZmRALF3", "t": "2026-11-30T22:01:37Z"}
+{"code": "unresolved", "gene": "AtLRX9-11", "kind": "refuse", "paper": "PPR608803", "partner": "ZmRALF2", "t": "2026-11-30T22:01:38Z"}
+{"kind": "skip", "paper": "PPR1048046", "t": "2026-11-30T22:01:38Z", "why": "no cue window"}
+{"chars": 3142, "kind": "distil", "n": 1, "paper": "PPR659245", "t": "2026-11-30T22:01:40Z"}
+{"code": "unresolved", "gene": "RAP1", "kind": "refuse", "paper": "PPR659245", "partner": "PI(3,4,5)P3", "t": "2026-11-30T22:01:40Z"}
+{"chars": 5492, "kind": "distil", "n": 2, "paper": "PPR383871", "t": "2026-11-30T22:01:41Z"}
+{"chars": 2095, "kind": "distil", "n": 2, "paper": "PPR963476", "t": "2026-11-30T22:01:50Z"}
+{"code": "unresolved", "gene": "ARF9", "kind": "refuse", "paper": "PPR963476", "partner": "IAA", "t": "2026-11-30T22:01:51Z"}
+{"code": "unresolved", "gene": "ARF9", "kind": "refuse", "paper": "PPR963476", "partner": "IAA", "t": "2026-11-30T22:01:51Z"}
+{"chars": 463, "kind": "distil", "n": 1, "paper": "PPR1228156", "t": "2026-11-30T22:01:53Z"}
+{"chars": 1796, "kind": "distil", "n": 3, "paper": "PPR495151", "t": "2026-11-30T22:01:57Z"}
+{"kind": "skip", "paper": "PPR940251", "t": "2026-11-30T22:02:01Z", "why": "no cue window"}
+{"chars": 2036, "kind": "distil", "n": 1, "paper": "PPR770214", "t": "2026-11-30T22:02:02Z"}
+{"code": "unresolved", "gene": "PYE", "kind": "refuse", "paper": "PPR770214", "partner": "OLV", "t": "2026-11-30T22:02:04Z"}
+{"chars": 4528, "kind": "distil", "n": 1, "paper": "PPR844519", "t": "2026-11-30T22:02:05Z"}
+{"chars": 1022, "kind": "distil", "n": 1, "paper": "PPR877667", "t": "2026-11-30T22:02:09Z"}
+{"chars": 823, "kind": "distil", "n": 1, "paper": "PPR999024", "t": "2026-11-30T22:02:12Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR999024", "partner": null, "t": "2026-11-30T22:02:12Z"}
+{"chars": 732, "kind": "distil", "n": 2, "paper": "PPR790532", "t": "2026-11-30T22:02:14Z"}
+{"code": "unresolved", "gene": "MpaLYR", "kind": "refuse", "paper": "PPR790532", "partner": "chito-pentaose", "t": "2026-11-30T22:02:20Z"}
+{"code": "unresolved", "gene": "MpaLYR", "kind": "refuse", "paper": "PPR790532", "partner": "chito-heptaose", "t": "2026-11-30T22:02:22Z"}
+{"chars": 3274, "kind": "distil", "n": 2, "paper": "PPR571967", "t": "2026-11-30T22:02:24Z"}
+{"code": "unresolved", "gene": "UBP5", "kind": "refuse", "paper": "PPR571967", "partner": "PWO1", "t": "2026-11-30T22:02:26Z"}
+{"kind": "skip", "paper": "PPR926278", "t": "2026-11-30T22:02:26Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR976264", "t": "2026-11-30T22:02:26Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR960501", "t": "2026-11-30T22:02:26Z", "why": "no cue window"}
+{"chars": 4793, "kind": "distil", "n": 1, "paper": "PPR822841", "t": "2026-11-30T22:02:28Z"}
+{"code": "unresolved", "gene": "CmLhcr1", "kind": "refuse", "paper": "PPR822841", "partner": "PSI", "t": "2026-11-30T22:02:31Z"}
+{"chars": 1410, "kind": "distil", "n": 1, "paper": "PPR949268", "t": "2026-11-30T22:02:33Z"}
+{"chars": 5033, "kind": "distil", "n": 4, "paper": "PPR659255", "t": "2026-11-30T22:02:37Z"}
+{"code": "unresolved", "gene": "SSB1", "kind": "refuse", "paper": "PPR659255", "partner": "ssDNA", "t": "2026-11-30T22:02:38Z"}
+{"code": "unresolved", "gene": "SSB1", "kind": "refuse", "paper": "PPR659255", "partner": "R-loop", "t": "2026-11-30T22:02:41Z"}
+{"code": "unresolved", "gene": "SOSS1", "kind": "refuse", "paper": "PPR659255", "partner": "RNAPII", "t": "2026-11-30T22:02:43Z"}
+{"code": "unresolved", "gene": "SOSS1", "kind": "refuse", "paper": "PPR659255", "partner": "RNAPII", "t": "2026-11-30T22:02:43Z"}
+{"chars": 430, "kind": "distil", "n": 0, "paper": "PPR624875", "t": "2026-11-30T22:02:43Z"}
+{"chars": 480, "kind": "distil", "n": 0, "paper": "PPR1116052", "t": "2026-11-30T22:02:44Z"}
+{"chars": 2212, "kind": "distil", "n": 1, "paper": "PPR659238", "t": "2026-11-30T22:02:46Z"}
+{"code": "unresolved", "gene": "ORC1", "kind": "refuse", "paper": "PPR659238", "partner": "dsDNA", "t": "2026-11-30T22:02:47Z"}
+{"kind": "skip", "paper": "PPR612721", "t": "2026-11-30T22:02:47Z", "why": "no cue window"}
+{"chars": 383, "kind": "distil", "n": 0, "paper": "PPR926411", "t": "2026-11-30T22:02:48Z"}
+{"kind": "verdict", "object": "uniprot:Q9UKA9", "ok": true, "paper": "PPR383871", "sentence": "We confirmed interaction between AGO2 and PTBP2 (a splicing factor), and between AGO2 and SMARCA5 (a chromatin remodeler) by coimmunoprecipitation in nuclear fractions from whole testis ( Supplemental Fig. S1D ).", "subject": "uniprot:Q9UKV8", "t": "2026-11-30T22:02:53Z", "trail": [["cheap", "Ptbp2", true], ["cheap", "HBB", false], ["cheap", "CRP", false], ["mid", "Ptbp2", true], ["mid", "HBB", false], ["strong", "Ptbp2", true], ["strong", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:O60264", "ok": false, "paper": "PPR383871", "sentence": "We confirmed interaction between AGO2 and PTBP2 (a splicing factor), and between AGO2 and SMARCA5 (a chromatin remodeler) by coimmunoprecipitation in nuclear fractions from whole testis ( Supplemental Fig. S1D ).", "subject": "uniprot:Q9UKV8", "t": "2026-11-30T22:02:54Z", "trail": [["cheap", "Smarca5", false]]}
+{"kind": "verdict", "object": "uniprot:Q86X24", "ok": false, "paper": "PPR1228156", "sentence": "Unexpectedly, we observed binding between SYCP1 Cterm -HORMAD1, suggesting an interaction between these Nematostella proteins that is not observed in their mammalian orthologs (fig. S13).", "subject": "uniprot:Q15431", "t": "2026-11-30T22:02:58Z", "trail": [["cheap", "HORMAD1", true], ["cheap", "MB", false], ["cheap", "HBB", false], ["mid", "HORMAD1", false]]}
+{"kind": "verdict", "object": "uniprot:P42698", "ok": false, "paper": "PPR495151", "sentence": "Yeast two-hybrid and in vitro pull-down assays using full-length SWAP1, SFPS, and RRC1 indicated that SWAP1 physically interacts with both SFPS and RRC1 ( SI Appendix , Fig. S9 ).", "subject": "uniprot:O49570", "t": "2026-11-30T22:03:01Z", "trail": [["cheap", "SFPS", true], ["cheap", "TTR", false], ["cheap", "GAPDH", false], ["mid", "SFPS", false]]}
+{"kind": "verdict", "object": "uniprot:Q9C5J3", "ok": true, "paper": "PPR495151", "sentence": "Yeast two-hybrid and in vitro pull-down assays using full-length SWAP1, SFPS, and RRC1 indicated that SWAP1 physically interacts with both SFPS and RRC1 ( SI Appendix , Fig. S9 ).", "subject": "uniprot:O49570", "t": "2026-11-30T22:03:06Z", "trail": [["cheap", "RRC1", true], ["cheap", "GAPDH", false], ["cheap", "CRP", false], ["mid", "RRC1", true], ["mid", "GAPDH", false], ["strong", "RRC1", true], ["strong", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:P14713", "ok": false, "paper": "PPR495151", "sentence": "Immunoprecipitation of SWAP1-GFP followed by probing for native phyB indicated that SWAP1 did interact with the Pfr form of phyB under the in vivo condition, albeit in a light-dependent manner ( Fig. 6 B ).", "subject": "uniprot:O49570", "t": "2026-11-30T22:03:09Z", "trail": [["cheap", "PHYB", true], ["cheap", "CRP", false], ["cheap", "MB", false], ["mid", "PHYB", false]]}
+{"kind": "verdict", "object": "uniprot:F4JEX5", "ok": true, "paper": "PPR844519", "sentence": "Further, XRCC2 physically interacts with FIGL1 and partially counteracts FIGL1 activity for RAD51 focus formation.", "subject": "uniprot:Q682D3", "t": "2026-11-30T22:03:15Z", "trail": [["cheap", "FIGL1", true], ["cheap", "GCG", false], ["cheap", "TTR", false], ["mid", "FIGL1", true], ["mid", "GCG", false], ["strong", "FIGL1", true], ["strong", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:Q9FG77", "ok": false, "paper": "PPR877667", "sentence": "We were unable to detect any interaction between SCRM and WRKY2 (Fig. S2c,d ), whereas the previously published interaction of the SCRM\u2010SPCH heterodimer as a control was readily detectable.", "subject": "uniprot:Q9LSE2", "t": "2026-11-30T22:03:16Z", "trail": [["cheap", "WRKY2", false]]}
+{"kind": "verdict", "object": "uniprot:O22207", "ok": true, "paper": "PPR571967", "sentence": "Yeast two-hybrid (Y2H) assays not only confirmed the interaction of UBP5 with PWO1 but also revealed its interaction with the PRC2 HMT subunit SWINGER (SWN) \u0394SET (SWN clone lacking the SET domain 19 ); (Fig. 1d ).", "subject": "uniprot:Q9ZSM8", "t": "2026-11-30T22:03:21Z", "trail": [["cheap", "UBP5", true], ["cheap", "HBB", false], ["cheap", "GAPDH", false], ["mid", "UBP5", true], ["mid", "HBB", false], ["strong", "UBP5", true], ["strong", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:Q9SNB4", "ok": false, "paper": "PPR949268", "sentence": "The STRING analysis suggested a putative interaction between ZAT12 and the cold\u2010upregulated circadian clock component LUX (Figure 3d ).", "subject": "uniprot:Q42410", "t": "2026-11-30T22:03:22Z", "trail": [["cheap", "the cold\u2010upregulated circadian clock component LUX (LUX)", false]]}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:36282917\"}", "kind": "refused", "page": "pmid:36282917", "status": 400, "t": "2026-11-30T22:04:10Z"}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:36282917\"}", "kind": "refused", "page": "pmid:36282917", "status": 400, "t": "2026-11-30T22:04:17Z"}
+{"candidates": 10, "kind": "turn", "papers": 30, "released": 4, "sealed": 7, "spent": 2.0643, "t": "2026-11-30T22:04:31Z"}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36109149",
+  "root": "ce83f67180767a9c7d9233ae82581f3be84e45556aa24072930bf4b5188aa014",
+  "receipt": {
+    "success": true,
+    "transaction": "ce83f67180767a9c7d9233ae82581f3be84e45556aa24072930bf4b5188aa014",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1217b176a9ac8ade3590198c85996bbec2aae759e80067550d62d2deff014f62",
+            "id": "pmid:36109149",
+            "root": "ce83f67180767a9c7d9233ae82581f3be84e45556aa24072930bf4b5188aa014",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:04:07.419Z"
+          },
+          "sig": "em5qJYIS4GJajFIYii55QXDEBiJtRCxs61xAg2TkeVlBmGP3AgjbrKndPapZqSh3rE5XfVIZJLkCwqh9yfj6CQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Widespread association of the Argonaute protein AGO2 with meiotic chromatin suggests a distinct nuclear function in mammalian male reproduction."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36109149%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:14b31e2b6e2ff878576949bbeb2dd66048fef1d37fbda5c3d43b1de99647e3a8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36109149"
+    }
+  ]
+}

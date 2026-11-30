@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39420761",
+  "root": "bb029bc3044d4a1a0948e929140de62162a2df49eca3ca24875d9913f3c48562",
+  "receipt": {
+    "success": true,
+    "transaction": "bb029bc3044d4a1a0948e929140de62162a2df49eca3ca24875d9913f3c48562",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6784bdfab8b9b182224ed94f69b44f03359843198184fe84e51a94579371c724",
+            "id": "pmid:39420761",
+            "root": "bb029bc3044d4a1a0948e929140de62162a2df49eca3ca24875d9913f3c48562",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:04:31.330Z"
+          },
+          "sig": "YAiEo102hv_WaPdVjuVSMY2YQvShgMrS797k9TiBw_c7BHrl3mVfHKe4t2xT6WhB_OYRZQhyEyohz7pSzQtPBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "FIGL1 attenuates meiotic interhomolog repair and is counteracted by the RAD51 paralog XRCC2 and the chromosome axis protein ASY1 during meiosis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39420761%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ced15290351a085de3db2fab21812a190e46edf83f2bbc99a8649fd7dfab3908"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39420761"
+    }
+  ]
+}

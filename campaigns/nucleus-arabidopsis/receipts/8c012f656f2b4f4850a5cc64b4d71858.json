@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38253560",
+  "root": "196c7048786147e919ab2c7ba78dc890f123816b3b71a0de38a1c0aebef23632",
+  "receipt": {
+    "success": true,
+    "transaction": "196c7048786147e919ab2c7ba78dc890f123816b3b71a0de38a1c0aebef23632",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2791881476b9216a06b0ac2d399d35ce8c276fe731a5cd865ec1a28ba9f71770",
+            "id": "pmid:38253560",
+            "root": "196c7048786147e919ab2c7ba78dc890f123816b3b71a0de38a1c0aebef23632",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:04:28.423Z"
+          },
+          "sig": "AWfU8Xpvk3TAOqUtxLafxId5JIuGh9WMAoviD31HXz1mvYdeLuzStI3UO9wpp_2HWETQtLOfQGvgnrlRq2oMBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The UBP5 histone H2A deubiquitinase counteracts PRCs-mediated repression to regulate Arabidopsis development."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38253560%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2da6756d1ab371e65fb51f5a78206fe3d834ec032959f2b6e2816f3318aa793c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38253560"
+    }
+  ]
+}
