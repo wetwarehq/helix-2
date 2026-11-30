@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39012827",
+  "root": "4b1d21f23e27d6c6622b563a8d0501989a23967dce6e714ed384aa22b47fc8ee",
+  "receipt": {
+    "success": true,
+    "transaction": "4b1d21f23e27d6c6622b563a8d0501989a23967dce6e714ed384aa22b47fc8ee",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fecb7e81938e0d4f7e5b7019ce7172f6a766ca4d12564383bc5570b5d93e419b",
+            "id": "pmid:39012827",
+            "root": "4b1d21f23e27d6c6622b563a8d0501989a23967dce6e714ed384aa22b47fc8ee",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:35:12.146Z"
+          },
+          "sig": "AJy1o6k9Nyy_WGq3GoXgfS9H0j_y81TTibMT2hT1B1D0MudU1bYxJSyHBiTR1r7zh4SZpJd7JWV5_BtNLHiqCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "GIGANTEA adjusts the response to shade at dusk by directly impinging on PHYTOCHROME INTERACTING FACTOR 7 function."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39012827%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b6fef30ab7eb1655f0312e9776748dbca5627e808e78175c858f5db28772a7ce"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39012827"
+    }
+  ]
+}

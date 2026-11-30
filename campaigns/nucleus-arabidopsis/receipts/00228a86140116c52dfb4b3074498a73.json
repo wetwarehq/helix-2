@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40498077",
+  "root": "bad460644ba6266971d767bd83f847a706f985d6f44f4a42bafb9a588f649be8",
+  "receipt": {
+    "success": true,
+    "transaction": "bad460644ba6266971d767bd83f847a706f985d6f44f4a42bafb9a588f649be8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "239012e424cecb6f1ffec5a27b89af1c1b9581be960292c9c428955da63bc8be",
+            "id": "pmid:40498077",
+            "root": "bad460644ba6266971d767bd83f847a706f985d6f44f4a42bafb9a588f649be8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:35:13.913Z"
+          },
+          "sig": "d7k71fPjZy6GQzMP7tNxpBf4UL31_Mp8LyBGbWJ26Mg3vYwOmAMg4cSGDcfNW0RocDaBHd40lCcKJ_lsiPLeBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "KIF2C condensation concentrates PLK1 and phosphorylated BRCA2 on kinetochore microtubules in mitosis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40498077%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:727c76cdbed37e7f888b87e72451fab8af10f8886e289c5a2535acdfef798fdd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40498077"
+    }
+  ]
+}

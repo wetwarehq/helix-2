@@ -121,3 +121,91 @@
 {"kind": "post_error", "page": "uniprot:A9QM73", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:79\n  if (res.status !== 200) throw new Error(`${url}: ${res.status}`);\n                                ^\n\nError: https://rest.uniprot.org/uniprotkb/A9QM73.json: 429\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:79:33)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:28\n\nNode.js v24.22.2\n", "t": "2026-11-30T21:15:30Z"}
 {"kind": "post_error", "page": "uniprot:A9QM73", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:79\n  if (res.status !== 200) throw new Error(`${url}: ${res.status}`);\n                                ^\n\nError: https://rest.uniprot.org/uniprotkb/A9QM73.json: 429\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:79:33)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:28\n\nNode.js v24.22.2\n", "t": "2026-11-30T21:15:31Z"}
 {"candidates": 5, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 0.3986, "t": "2026-11-30T21:15:35Z"}
+{"kind": "skip", "paper": "PPR1050766", "t": "2026-11-30T21:19:43Z", "why": "no cue window"}
+{"chars": 3377, "kind": "distil", "n": 4, "paper": "PPR827607", "t": "2026-11-30T21:19:45Z"}
+{"code": "unresolved", "gene": "AGL6", "kind": "refuse", "paper": "PPR827607", "partner": "FROSTY2", "t": "2026-11-30T21:20:46Z"}
+{"chars": 2738, "kind": "distil", "n": 0, "paper": "PPR1224835", "t": "2026-11-30T21:20:47Z"}
+{"kind": "skip", "paper": "PPR1012804", "t": "2026-11-30T21:20:47Z", "why": "no cue window"}
+{"chars": 4477, "kind": "distil", "n": 1, "paper": "PPR769283", "t": "2026-11-30T21:20:48Z"}
+{"code": "unresolved", "gene": "MBD1", "kind": "refuse", "paper": "PPR769283", "partner": "MBD1", "t": "2026-11-30T21:20:50Z"}
+{"kind": "skip", "paper": "PPR1231257", "t": "2026-11-30T21:20:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR835279", "t": "2026-11-30T21:20:50Z", "why": "no cue window"}
+{"chars": 2548, "kind": "distil", "n": 1, "paper": "PPR1068248", "t": "2026-11-30T21:20:51Z"}
+{"code": "unresolved", "gene": "IPMK", "kind": "refuse", "paper": "PPR1068248", "partner": "compound 1", "t": "2026-11-30T21:21:30Z"}
+{"chars": 5071, "kind": "distil", "n": 3, "paper": "PPR1067829", "t": "2026-11-30T21:21:32Z"}
+{"code": "unresolved", "gene": "ULP1d", "kind": "refuse", "paper": "PPR1067829", "partner": "\u03b1KNL2", "t": "2026-11-30T21:22:03Z"}
+{"code": "unresolved", "gene": "SUMO3", "kind": "refuse", "paper": "PPR1067829", "partner": "\u03b1KNL2", "t": "2026-11-30T21:23:55Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR1067829", "t": "2026-11-30T21:23:55Z"}
+{"kind": "skip", "paper": "PPR1087654", "t": "2026-11-30T21:23:55Z", "why": "no cue window"}
+{"chars": 793, "kind": "distil", "n": 0, "paper": "PPR852398", "t": "2026-11-30T21:23:56Z"}
+{"kind": "skip", "paper": "PPR1227376", "t": "2026-11-30T21:23:56Z", "why": "no cue window"}
+{"chars": 414, "kind": "distil", "n": 1, "paper": "PPR1231549", "t": "2026-11-30T21:23:58Z"}
+{"code": "unresolved", "gene": "SAL1", "kind": "refuse", "paper": "PPR1231549", "partner": "X57", "t": "2026-11-30T21:25:59Z"}
+{"chars": 417, "kind": "distil", "n": 0, "paper": "PPR1079495", "t": "2026-11-30T21:26:00Z"}
+{"chars": 1835, "kind": "distil", "n": 3, "paper": "PPR821328", "t": "2026-11-30T21:26:03Z"}
+{"kind": "skip", "paper": "PPR1228236", "t": "2026-11-30T21:26:26Z", "why": "no cue window"}
+{"chars": 3556, "kind": "distil", "n": 4, "paper": "PPR800869", "t": "2026-11-30T21:26:29Z"}
+{"kind": "skip", "paper": "PPR1096857", "t": "2026-11-30T21:31:04Z", "why": "no cue window"}
+{"chars": 606, "kind": "distil", "n": 0, "paper": "PPR1042603", "t": "2026-11-30T21:31:05Z"}
+{"chars": 4346, "kind": "distil", "n": 4, "paper": "PPR837705", "t": "2026-11-30T21:31:08Z"}
+{"chars": 1895, "kind": "distil", "n": 0, "paper": "PPR976340", "t": "2026-11-30T21:31:11Z"}
+{"chars": 808, "kind": "distil", "n": 3, "paper": "PPR1230443", "t": "2026-11-30T21:31:14Z"}
+{"code": "unresolved", "gene": "TIR1", "kind": "refuse", "paper": "PPR1230443", "partner": "AUX/IAA", "t": "2026-11-30T21:31:16Z"}
+{"code": "unresolved", "gene": "IAA", "kind": "refuse", "paper": "PPR1230443", "partner": "ARF", "t": "2026-11-30T21:31:18Z"}
+{"chars": 4621, "kind": "distil", "n": 0, "paper": "PPR874849", "t": "2026-11-30T21:31:19Z"}
+{"chars": 7411, "kind": "distil", "n": 3, "paper": "PPR662902", "t": "2026-11-30T21:31:21Z"}
+{"code": "unresolved", "gene": "BCP4", "kind": "refuse", "paper": "PPR662902", "partner": "H2AX", "t": "2026-11-30T21:31:34Z"}
+{"code": "unresolved", "gene": "NBS1", "kind": "refuse", "paper": "PPR662902", "partner": "BCP4", "t": "2026-11-30T21:31:37Z"}
+{"code": "unresolved", "gene": "BCP4", "kind": "refuse", "paper": "PPR662902", "partner": "H2AX", "t": "2026-11-30T21:31:37Z"}
+{"kind": "skip", "paper": "PPR972554", "t": "2026-11-30T21:31:37Z", "why": "no cue window"}
+{"chars": 1155, "kind": "distil", "n": 0, "paper": "PPR1064985", "t": "2026-11-30T21:31:38Z"}
+{"kind": "skip", "paper": "PPR852401", "t": "2026-11-30T21:31:38Z", "why": "no cue window"}
+{"chars": 2604, "kind": "distil", "n": 1, "paper": "PPR545742", "t": "2026-11-30T21:31:39Z"}
+{"code": "unresolved", "gene": "DXO1", "kind": "refuse", "paper": "PPR545742", "partner": "RNMT1", "t": "2026-11-30T21:31:47Z"}
+{"kind": "skip", "paper": "PPR782766", "t": "2026-11-30T21:31:47Z", "why": "no full text"}
+{"chars": 1054, "kind": "distil", "n": 0, "paper": "PPR969383", "t": "2026-11-30T21:31:48Z"}
+{"chars": 3815, "kind": "distil", "n": 4, "paper": "PPR868173", "t": "2026-11-30T21:31:51Z"}
+{"code": "unresolved", "gene": "HUB2", "kind": "refuse", "paper": "PPR868173", "partner": "SnRK2.4", "t": "2026-11-30T21:31:56Z"}
+{"code": "unresolved", "gene": "HUB2", "kind": "refuse", "paper": "PPR868173", "partner": "SnRK2.6", "t": "2026-11-30T21:31:56Z"}
+{"chars": 2759, "kind": "distil", "n": 1, "paper": "PPR905025", "t": "2026-11-30T21:31:58Z"}
+{"code": "unresolved", "gene": "LUX", "kind": "refuse", "paper": "PPR905025", "partner": "DNA", "t": "2026-11-30T21:31:59Z"}
+{"chars": 4468, "kind": "distil", "n": 1, "paper": "PPR634832", "t": "2026-11-30T21:32:01Z"}
+{"kind": "skip", "paper": "PPR1088612", "t": "2026-11-30T21:32:03Z", "why": "no cue window"}
+{"chars": 4802, "kind": "distil", "n": 4, "paper": "PPR807627", "t": "2026-11-30T21:32:06Z"}
+{"kind": "skip", "paper": "PPR1223230", "t": "2026-11-30T21:32:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1074402", "t": "2026-11-30T21:32:36Z", "why": "no cue window"}
+{"chars": 383, "kind": "distil", "n": 0, "paper": "PPR905789", "t": "2026-11-30T21:32:37Z"}
+{"chars": 2146, "kind": "distil", "n": 1, "paper": "PPR727686", "t": "2026-11-30T21:32:39Z"}
+{"code": "unresolved", "gene": "SR45", "kind": "refuse", "paper": "PPR727686", "partner": "RiSP7", "t": "2026-11-30T21:32:40Z"}
+{"chars": 1703, "kind": "distil", "n": 1, "paper": "PPR844930", "t": "2026-11-30T21:32:41Z"}
+{"chars": 2526, "kind": "distil", "n": 3, "paper": "PPR841854", "t": "2026-11-30T21:32:47Z"}
+{"code": "unresolved", "gene": "NBR1", "kind": "refuse", "paper": "PPR841854", "partner": "ATG8", "t": "2026-11-30T21:32:51Z"}
+{"code": "unresolved", "gene": "SidK", "kind": "refuse", "paper": "PPR841854", "partner": "VHA-A", "t": "2026-11-30T21:32:53Z"}
+{"chars": 2384, "kind": "distil", "n": 3, "paper": "PPR981808", "t": "2026-11-30T21:32:56Z"}
+{"code": "unresolved", "gene": "VDD", "kind": "refuse", "paper": "PPR981808", "partner": "GDE1", "t": "2026-11-30T21:32:58Z"}
+{"code": "unresolved", "gene": "VDD", "kind": "refuse", "paper": "PPR981808", "partner": "GDE1", "t": "2026-11-30T21:33:00Z"}
+{"kind": "skip", "paper": "PPR854939", "t": "2026-11-30T21:33:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1020313", "t": "2026-11-30T21:33:00Z", "why": "no cue window"}
+{"chars": 5432, "kind": "distil", "n": 2, "paper": "PPR851289", "t": "2026-11-30T21:33:01Z"}
+{"chars": 2466, "kind": "distil", "n": 1, "paper": "PPR667846", "t": "2026-11-30T21:33:07Z"}
+{"chars": 2793, "kind": "distil", "n": 3, "paper": "PPR984350", "t": "2026-11-30T21:34:12Z"}
+{"kind": "verdict", "object": "uniprot:P51587", "ok": false, "paper": "PPR837705", "sentence": "Phosphorylated BRCA2 167-260 binds directly to the N -terminal domains of KIF2C and KIF2A The sequences of the two depolymerases KIF2C and KIF2A are 53% identical ( Supplementary Fig. S1B ).", "subject": "uniprot:Q99661", "t": "2026-11-30T21:34:18Z", "trail": [["cheap", "BRCA2 167-260 (BRCA2)", true], ["cheap", "TTR", false], ["cheap", "LEP", false], ["strong", "BRCA2 167-260 (BRCA2)", false]]}
+{"kind": "verdict", "object": "uniprot:P51587", "ok": true, "paper": "PPR837705", "sentence": "We also showed that phosphorylated BRCA2 167-260 interacts with the N -terminal domain of KIF2A (KIF2A Nt) through the same BRCA2 region (Fig. 2B ).", "subject": "uniprot:O00139", "t": "2026-11-30T21:34:23Z", "trail": [["cheap", "BRCA2 167-260 (BRCA2)", true], ["cheap", "LEP", false], ["cheap", "CRP", false], ["strong", "BRCA2 167-260 (BRCA2)", true], ["strong", "MB", false]]}
+{"kind": "verdict", "object": "chebi:22676", "ok": false, "paper": "PPR1230443", "sentence": "Canonical auxin signaling involves the binding of an auxin molecule to a single TIR/AFB receptor molecule ( Kepinski and Leyser 2005 ), with the resulting auxin-TIR/AFB complex binding to an AUX/IAA protein ( Kepinski and Leyser 2004 ), forming an auxin-TIR/AFB-AUX/IAA complex in which the AUX/IAA protein can be ubiquitinated, tagging it for degradation ( Fig. 3a ).", "subject": "uniprot:Q570C0", "t": "2026-11-30T21:34:26Z", "trail": [["cheap", "an auxin molecule (auxin)", true], ["cheap", "glucose", false], ["cheap", "zinc", false], ["strong", "an auxin molecule (auxin)", false]]}
+{"kind": "verdict", "object": "uniprot:Q8RXD6", "ok": false, "paper": "PPR868173", "sentence": "Importantly, we find the interaction between TAP\u2010HUB2 and HUB1 as unchanging when quantified in the presence or absence of RAF24, suggesting that the phosphorylation of HUB2 is not vital for heterodimer formation between HUB1 and HUB2 (Fig. 6a ).", "subject": "uniprot:Q9C895", "t": "2026-11-30T21:34:30Z", "trail": [["cheap", "HUB1", true], ["cheap", "ACTB", false], ["cheap", "GAPDH", false], ["strong", "HUB1", false]]}
+{"kind": "verdict", "object": "uniprot:O23629", "ok": false, "paper": "PPR868173", "sentence": "However, TAP\u2010HUB2 is able to immunoprecipitate significantly more H2B (AT5G22880) in raf24\u20102 plants relative to WT Col\u20100, implying that RAF24\u2010induced phosphorylation of HUB2 dampens its affinity for H2B as a substrate, suggesting a mechanism by which RAF24 suppresses H2Bub1.", "subject": "uniprot:Q9C895", "t": "2026-11-30T21:34:31Z", "trail": [["cheap", "H2B (AT5G22880) (H2B)", false]]}
+{"kind": "verdict", "object": "uniprot:Q570R7", "ok": true, "paper": "PPR634832", "sentence": "We confirmed the interaction between GI and PIF7 through several complementary approaches including yeast two-hybrid (Y2H) assays ( Fig. 2 A ), in vitro pull-downs ( Fig. 2 B ), and through in vivo coimmunoprecipitations (coIPs) in Arabidopsis thaliana transgenic lines expressing tagged protein versions of PIF7 and GI ( Fig. 2 C ).", "subject": "uniprot:Q9SQI2", "t": "2026-11-30T21:34:34Z", "trail": [["cheap", "PIF7", true], ["cheap", "ACTB", false], ["cheap", "GAPDH", false], ["strong", "PIF7", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:Q9SI18", "ok": false, "paper": "PPR807627", "sentence": "Located between PAP1-PPR N and PAP1-PPR C , PAP1 contains a unique domain (residues 394\u2013782) that binds PAP11, the \u03b2'-clamp including \u03b2'CH, and \u03b2'' of the PEP core (Fig. 6a, c ).", "subject": "uniprot:Q8LAL2", "t": "2026-11-30T21:34:35Z", "trail": [["cheap", "PAP11", false]]}
+{"kind": "verdict", "object": "uniprot:Q84JF5", "ok": false, "paper": "PPR807627", "sentence": "The SET domain of PAP7 is bound to the PEP core through \u03b2'' and the \u03c9 subunit and contacts PAP8, while its C-terminal domain interacts with the N terminus of PAP1 (Fig. 6d ).", "subject": "uniprot:Q9XI19", "t": "2026-11-30T21:34:39Z", "trail": [["cheap", "PAP7", true], ["cheap", "TTR", false], ["cheap", "CALM1", false], ["strong", "PAP7", false]]}
+{"kind": "verdict", "object": "uniprot:Q9ZQ81", "ok": false, "paper": "PPR807627", "sentence": "PAP4 interacts with PAP9 using the same interface as in the PAP9 homodimer 48 (Supplementary Fig. 7a ).", "subject": "uniprot:Q9LU85", "t": "2026-11-30T21:34:42Z", "trail": [["cheap", "PAP9", true], ["cheap", "CRP", false], ["cheap", "ALB", false], ["strong", "PAP9", false]]}
+{"kind": "verdict", "object": "uniprot:F4IHY7", "ok": false, "paper": "PPR807627", "sentence": "In addition, the C-terminal helix of PAP8 contacts PAP5, and one layer of \u03b2-sheets contacts PAP7.", "subject": "uniprot:Q9XI19", "t": "2026-11-30T21:34:45Z", "trail": [["cheap", "PAP5", true], ["cheap", "APOA1", false], ["cheap", "CRP", false], ["strong", "PAP5", false]]}
+{"kind": "verdict", "object": "uniprot:Q9ZNS0", "ok": false, "paper": "PPR844930", "sentence": "Previous studies have shown that prion-like domains (PrDs) in PLT3 mediate the interaction with WOX5 (Fig. 6A ) (Burkart et al, 2022 ).", "subject": "uniprot:Q8H1D2", "t": "2026-11-30T21:34:46Z", "trail": [["cheap", "PLT3", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y4P8", "ok": false, "paper": "PPR841854", "sentence": "During autophagy, the mammalian ATG16L1 coiled-coil domain interacts with the phosphatidylinositol 3-phosphate binding protein WIPI2 to conjugate LC3/ATG8 to the growing phagophore 22 , 23 .", "subject": "uniprot:Q676U5", "t": "2026-11-30T21:34:47Z", "trail": [["cheap", "WIPI2", false]]}
+{"kind": "verdict", "object": "uniprot:Q9XIB5", "ok": false, "paper": "PPR981808", "sentence": "Meanwhile, REM8, together with REM19, localized to a subset of group 2 of CLSY3 CLSY4-dependent siRNA loci (Fig. 3b\u2013d,h and Extended Data Fig. 3a,e ), where the CLSY3/4\u2013Pol IV complex became enriched in the absence of GDE1 .", "subject": "uniprot:Q8H2D1", "t": "2026-11-30T21:34:47Z", "trail": [["cheap", "REM19", false]]}
+{"kind": "verdict", "object": "uniprot:O24646", "ok": false, "paper": "PPR851289", "sentence": "3.9. MYC3/MYC4 Physically Interact With HY5 As MYC3 and MYC4 genetically interact and regulate HY5 protein stability to control seedling photomorphogenic growth, we wanted to check if MYC3/MYC4 physically interacts with HY5 and regulates its function and protein stability.", "subject": "uniprot:Q9FIP9", "t": "2026-11-30T21:34:50Z", "trail": [["cheap", "HY5", true], ["cheap", "APOA1", false], ["cheap", "MB", false], ["strong", "HY5", false]]}
+{"kind": "verdict", "object": "uniprot:O24646", "ok": false, "paper": "PPR851289", "sentence": "3.9. MYC3/MYC4 Physically Interact With HY5 As MYC3 and MYC4 genetically interact and regulate HY5 protein stability to control seedling photomorphogenic growth, we wanted to check if MYC3/MYC4 physically interacts with HY5 and regulates its function and protein stability.", "subject": "uniprot:O49687", "t": "2026-11-30T21:34:53Z", "trail": [["cheap", "HY5", true], ["cheap", "GCG", false], ["cheap", "INS", false], ["strong", "HY5", false]]}
+{"kind": "verdict", "object": "uniprot:Q8WWH5", "ok": false, "paper": "PPR667846", "sentence": "However, let-7 was unaffected by PUS1 knockdown, consistent with its interaction with dyskerin (DKC1) and TruB1 instead 20 , 21 .", "subject": "uniprot:O60832", "t": "2026-11-30T21:34:54Z", "trail": [["cheap", "TruB1", false]]}
+{"kind": "verdict", "object": "uniprot:P53859", "ok": false, "paper": "PPR984350", "sentence": "To recruit the exosome to its cytoplasmic targets, Ski7 binds directly Csl4, Mtr3, and Rrp43 ( Keidel et al. , 2023 ).", "subject": "uniprot:Q08491", "t": "2026-11-30T21:34:57Z", "trail": [["cheap", "CSL4", true], ["cheap", "ACTB", false], ["cheap", "GCG", false], ["strong", "CSL4", false]]}
+{"kind": "verdict", "object": "uniprot:P48240", "ok": false, "paper": "PPR984350", "sentence": "To recruit the exosome to its cytoplasmic targets, Ski7 binds directly Csl4, Mtr3, and Rrp43 ( Keidel et al. , 2023 ).", "subject": "uniprot:Q08491", "t": "2026-11-30T21:35:00Z", "trail": [["cheap", "MTR3", true], ["cheap", "HBB", false], ["cheap", "APOA1", false], ["strong", "MTR3", false]]}
+{"kind": "verdict", "object": "uniprot:P25359", "ok": false, "paper": "PPR984350", "sentence": "To recruit the exosome to its cytoplasmic targets, Ski7 binds directly Csl4, Mtr3, and Rrp43 ( Keidel et al. , 2023 ).", "subject": "uniprot:Q08491", "t": "2026-11-30T21:35:03Z", "trail": [["cheap", "RRP43", true], ["cheap", "INS", false], ["cheap", "CALM1", false], ["strong", "RRP43", false]]}
+{"candidates": 19, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 1.0042, "t": "2026-11-30T21:35:14Z"}
