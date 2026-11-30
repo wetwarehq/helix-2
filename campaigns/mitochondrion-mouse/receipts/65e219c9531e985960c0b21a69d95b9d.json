@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31816055",
+  "root": "dbc0c7d1ef4b9cc2706e7b33bf71c55ec78eb9068598bdd566f32f8451a6cae1",
+  "receipt": {
+    "success": true,
+    "transaction": "dbc0c7d1ef4b9cc2706e7b33bf71c55ec78eb9068598bdd566f32f8451a6cae1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7c8e7e4615ad1b6fadb3c888899aabc53c30ffbba795af71b1d7c35fcfce2ffe",
+            "id": "pmid:31816055",
+            "root": "dbc0c7d1ef4b9cc2706e7b33bf71c55ec78eb9068598bdd566f32f8451a6cae1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:11:26.474Z"
+          },
+          "sig": "LRyEihtc88VWutv_73ng3JBYwPI47vhc1_OSwF9mUTAmJjUNTdD9Ouo7Ldq_Yc4sD3h40kG5SNsmQcOVafMrDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Relief of talin autoinhibition triggers a force-independent association with vinculin."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31816055%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b4c3a6e624655ecad35423d4bfd10b1db146fec1fddf17728ffbac9203c9c70a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31816055"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35550247",
+  "root": "29928a62362212eb5099ac4e83107563158ad4216986a66fb8ea7675d09ce2a3",
+  "receipt": {
+    "success": true,
+    "transaction": "29928a62362212eb5099ac4e83107563158ad4216986a66fb8ea7675d09ce2a3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9eed96b0f4b5567e3c91c84916cb3b8d4291ab0fb26700dd0ad458e53e205586",
+            "id": "pmid:35550247",
+            "root": "29928a62362212eb5099ac4e83107563158ad4216986a66fb8ea7675d09ce2a3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:11:38.078Z"
+          },
+          "sig": "3vbTMyAQkVDZitCB6NCFTf3v-7AFbo5hwoKHYvTmhVIRqy51FLpJ5Q3p-Ho1QCKP1G1nMAzDhXLf1K1bp1jhDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "FER-mediated phosphorylation and PIK3R2 recruitment on IRS4 promotes AKT activation and tumorigenesis in ovarian cancer cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35550247%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:55feb8a6516525b83f360737c739eb01e21f48d2f502367dfbb4a5efa8f2b601"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35550247"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33177079",
+  "root": "c48e32d06511638a55f4580ac7a3e48b77ff77bd35b01f61f5284215e0b10d3e",
+  "receipt": {
+    "success": true,
+    "transaction": "c48e32d06511638a55f4580ac7a3e48b77ff77bd35b01f61f5284215e0b10d3e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "51f71040bfe58f1e9588e53cee11264a53f040a083e14ec7560adad84a9910f5",
+            "id": "pmid:33177079",
+            "root": "c48e32d06511638a55f4580ac7a3e48b77ff77bd35b01f61f5284215e0b10d3e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:11:32.125Z"
+          },
+          "sig": "0ircA0JJ-RScH8AfXK9MljTHqQ_Y-35TSAn5NPlA7_28bqeqvfiIGYqNQCpBAqpvuqG99qThfVbIcmKuE0JaAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "LRRK2 mediates tubulation and vesicle sorting from lysosomes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33177079%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a57ad3dbdb985a97ab868902b7a743e002d0363995d30cd48fc4550336bb1442"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33177079"
+    }
+  ]
+}
