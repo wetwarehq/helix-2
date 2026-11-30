@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35551737",
+  "root": "1ab4d519e56e53ae7bb7ccf3aaf546c745a83aa38e3a85a02f969431d8f19109",
+  "receipt": {
+    "success": true,
+    "transaction": "1ab4d519e56e53ae7bb7ccf3aaf546c745a83aa38e3a85a02f969431d8f19109",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e04f2b687c22ae192729c1ced4362dd2580737f9d9fc785424f991a59396ace4",
+            "id": "pmid:35551737",
+            "root": "1ab4d519e56e53ae7bb7ccf3aaf546c745a83aa38e3a85a02f969431d8f19109",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:31:02.473Z"
+          },
+          "sig": "sRGP9MS80wpvnFblrZptpLIPUexm5WITey5qUfCjDLbI62AvWdamz6cqWcA1Lm2s2StsZobtxjqGvLQKixeDBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Inositol polyphosphate multikinase physically binds to the SWI/SNF complex and modulates BRG1 occupancy in mouse embryonic stem cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35551737%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3b97a8572d4a0031637641427404429187fb0d401aca6b98f6ce709415c10a35"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35551737"
+    }
+  ]
+}
