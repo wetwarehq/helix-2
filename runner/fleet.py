@@ -128,6 +128,7 @@ def main():
     ap.add_argument("--degree", type=int, default=6)
     ap.add_argument("--only", help="comma-separated frontier slugs (calibration)")
     ap.add_argument("--cycles", type=int, default=10_000)
+    ap.add_argument("--dry", type=int, default=8, help="retire a frontier after this many turns with no release")
     ap.add_argument("--ppr-live", action="store_true", help="pin preprints as ppr: (needs helix#23 deployed)")
     a = ap.parse_args()
 
@@ -153,7 +154,7 @@ def main():
     rng = random.Random(7)
     t0, commits, dry = time.time(), 0, {i: 0 for i in range(n)}
     for cyc in range(a.cycles):
-        live = [i for i in range(n) if dry[i] < 3]
+        live = [i for i in range(n) if dry[i] < a.dry]
         if not live:
             break
         batch = rng.sample(live, min(a.workers, len(live)))
