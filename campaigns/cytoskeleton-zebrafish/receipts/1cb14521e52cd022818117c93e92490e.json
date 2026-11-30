@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8IVV2",
+  "root": "f7f70109fe5e0462a590adb62c780bce1146c26be4937678bef5b67d83687bd5",
+  "receipt": {
+    "success": true,
+    "transaction": "f7f70109fe5e0462a590adb62c780bce1146c26be4937678bef5b67d83687bd5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "83e31772e52ea29d810efc4bb4ca9603ef04c2bf93c9e187e39a29ff3fe775ed",
+            "id": "uniprot:Q8IVV2",
+            "root": "f7f70109fe5e0462a590adb62c780bce1146c26be4937678bef5b67d83687bd5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:57:19.263Z"
+          },
+          "sig": "XIwt98LgqEoekr7xd4HEU0VUXGyfqLk5gzRz9tTRId7p8qxHD75uZFP0LuoTjNlHnnnso6DZxR3mHCcKPbG5Bw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Lipoxygenase homology domain-containing protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8IVV2.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:960cf14b4b0ab3a625b5583be522a5b1ae4b2740ccd4b4cb3a555d8f133f6032"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IVV2"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "2067"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8IVV2.json",
+        "field": "/sequence/length",
+        "digest": "sha256:374224fbb80782ef115a8d70d85f9ff5d5022d2c003a7821fd1d51e288d55770"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IVV2"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q16665"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35705030%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2b99f68459e51577bc32e24ed6ddb0124fad75a5e5385829d2f74e788c929e78"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IVV2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "wfHyKfXlxqVy4SvP4H3zhIBctrDzcz2FfhFnvPd5HeAxk5W8UwHQ8Pb7n2CgN6KwUquE7gRN7Lh91uYTYlc2DQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35705030"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35705030%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2b99f68459e51577bc32e24ed6ddb0124fad75a5e5385829d2f74e788c929e78"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IVV2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zT6tf63x1H71eIiiqNA56AzGfv-nIXkTNhzILx6UUExLrQHmbq_OMeh1y7nfTxyoW4RQwlE2QJYogwhTt0DMBg"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35705030",
+  "root": "ebaea0784b51645b9fea3cdcbfde18a88875032a71c75fa1bad7de6040e08ace",
+  "receipt": {
+    "success": true,
+    "transaction": "ebaea0784b51645b9fea3cdcbfde18a88875032a71c75fa1bad7de6040e08ace",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a4fb87d47715de057d3c33319b0cd8d84df044d86d3757ffbdda63c3aa96d77c",
+            "id": "pmid:35705030",
+            "root": "ebaea0784b51645b9fea3cdcbfde18a88875032a71c75fa1bad7de6040e08ace",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:57:25.195Z"
+          },
+          "sig": "mrlMawwiYeFQU9hTocNOqRgsmj4pA7Jpg06p32_qT17lfJb1A86GAiOH2E7ZH2FHPlvNeI1aeGCFI75E1dItDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Oncofusion-driven de novo enhancer assembly promotes malignancy in Ewing sarcoma via aberrant expression of the stereociliary protein LOXHD1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35705030%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8e802e4779628c6354947cf99f8cf4feae9fa30f5b8a8de9cb436386ab5ca66a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35705030"
+    }
+  ]
+}

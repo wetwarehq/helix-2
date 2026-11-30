@@ -1,0 +1,92 @@
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.1496, "t": "2026-11-30T20:42:56Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.161, "t": "2026-11-30T20:48:14Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.2107, "t": "2026-11-30T21:02:19Z"}
+{"chars": 594, "kind": "distil", "n": 0, "paper": "PPR951888", "t": "2026-11-30T22:01:23Z"}
+{"kind": "skip", "paper": "PPR985670", "t": "2026-11-30T22:01:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1023897", "t": "2026-11-30T22:01:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR990136", "t": "2026-11-30T22:01:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR892091", "t": "2026-11-30T22:01:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR952876", "t": "2026-11-30T22:01:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR819499", "t": "2026-11-30T22:01:23Z", "why": "no cue window"}
+{"chars": 423, "kind": "distil", "n": 0, "paper": "PPR930695", "t": "2026-11-30T22:01:24Z"}
+{"kind": "skip", "paper": "PPR1002554", "t": "2026-11-30T22:01:24Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR898287", "t": "2026-11-30T22:01:24Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1015495", "t": "2026-11-30T22:01:24Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR534929", "t": "2026-11-30T22:01:24Z", "why": "no cue window"}
+{"chars": 2752, "kind": "distil", "n": 2, "paper": "PPR961638", "t": "2026-11-30T22:01:26Z"}
+{"kind": "skip", "paper": "PPR758134", "t": "2026-11-30T22:01:29Z", "why": "no cue window"}
+{"chars": 653, "kind": "distil", "n": 1, "paper": "PPR596021", "t": "2026-11-30T22:01:31Z"}
+{"kind": "skip", "paper": "PPR971866", "t": "2026-11-30T22:01:32Z", "why": "no cue window"}
+{"chars": 470, "kind": "distil", "n": 0, "paper": "PPR811798", "t": "2026-11-30T22:01:33Z"}
+{"chars": 1826, "kind": "distil", "n": 3, "paper": "PPR644031", "t": "2026-11-30T22:01:35Z"}
+{"kind": "skip", "paper": "PPR957538", "t": "2026-11-30T22:01:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR830648", "t": "2026-11-30T22:01:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1227972", "t": "2026-11-30T22:01:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR970953", "t": "2026-11-30T22:01:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR826186", "t": "2026-11-30T22:01:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR962531", "t": "2026-11-30T22:01:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR204340", "t": "2026-11-30T22:01:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR983210", "t": "2026-11-30T22:01:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1019273", "t": "2026-11-30T22:01:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR965119", "t": "2026-11-30T22:01:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR847791", "t": "2026-11-30T22:01:43Z", "why": "no cue window"}
+{"chars": 4036, "kind": "distil", "n": 4, "paper": "PPR1091889", "t": "2026-11-30T22:01:46Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR1091889", "t": "2026-11-30T22:01:47Z"}
+{"kind": "verdict", "object": "uniprot:Q7Z406", "ok": false, "paper": "PPR961638", "sentence": "SEPT9 interacts with nonmuscle myosin IIC and regulates junctional localization of this actin motor.", "subject": "uniprot:Q9UHD8", "t": "2026-11-30T22:01:50Z", "trail": [["cheap", "nonmuscle myosin IIC (MYH14)", true], ["cheap", "GCG", false], ["cheap", "ALB", false], ["mid", "nonmuscle myosin IIC (MYH14)", false]]}
+{"kind": "verdict", "object": "uniprot:Q16181", "ok": false, "paper": "PPR961638", "sentence": "We then confirmed that NMIIC coimmunoprecipitated with the SEPT9-mNeonGreen, along with a known SEPT9 interactor, SEPT7, which served as a positive control ( Figure 7H ).", "subject": "uniprot:Q9UHD8", "t": "2026-11-30T22:01:52Z", "trail": [["cheap", "SEPT7", false]]}
+{"kind": "verdict", "object": "uniprot:P61586", "ok": false, "paper": "PPR596021", "sentence": "Using this construct, Co-IP assays showed a significant ~40% decrease in the interaction between DAAM1-\u0394DAD and RHOA upon microexon removal (Fig. 5c, d and S 10e\u2013g ), which was further confirmed by a Nano Bioluminescence Resonance Energy Transfer (NanoBRET) protein-protein interaction assay 51 (Fig. S 10h ).", "subject": "uniprot:Q9Y4D1", "t": "2026-11-30T22:01:54Z", "trail": [["cheap", "rhoa", true], ["cheap", "HBB", false], ["cheap", "GAPDH", false], ["mid", "rhoa", false]]}
+{"kind": "verdict", "object": "uniprot:Q13099", "ok": false, "paper": "PPR644031", "sentence": "HsDAW1 interacted with HsIFT88 when both proteins were ectopically expressed in HEK293T cells ( Fig. 7C ), consistent with HsDAW1 function as an IFT cargo adaptor.", "subject": "uniprot:Q8N136", "t": "2026-11-30T22:01:55Z", "trail": [["cheap", "IFT (IFT88)", false]]}
+{"kind": "verdict", "object": "uniprot:P36404", "ok": false, "paper": "PPR644031", "sentence": "HsDAW1 interacted with HsARL2 in a GTP-dependent manner ( Fig. 7A ), but HsDAW1 interaction with HsARL3 was not affected by GTP ( Fig. 7B ).", "subject": "uniprot:Q8N136", "t": "2026-11-30T22:02:00Z", "trail": [["cheap", "HsARL2 (ARL2)", true], ["cheap", "CALM1", false], ["cheap", "TTR", false], ["mid", "HsARL2 (ARL2)", true], ["mid", "CALM1", false], ["strong", "HsARL2 (ARL2)", false]]}
+{"kind": "verdict", "object": "uniprot:Q1MTE5", "ok": false, "paper": "PPR644031", "sentence": "HsDAW1 interaction with HsARL3 was not affected by GTP ( Fig. 7B ).", "subject": "uniprot:Q1LV15", "t": "2026-11-30T22:02:00Z", "trail": [["cheap", "HsARL3 (ARL3)", false]]}
+{"kind": "verdict", "object": "uniprot:Q13153", "ok": false, "paper": "PPR1091889", "sentence": "NISCH C185 S-glutathionylation disrupts its interaction with PAK1 and Rac1, thereby activating the LIMK1-cofilin downstream pathways and increasing cancer cell migration and invasion in oxidative stress.", "subject": "uniprot:Q9Y2I1", "t": "2026-11-30T22:02:05Z", "trail": [["cheap", "PAK1", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["mid", "PAK1", true], ["mid", "HBB", false], ["strong", "PAK1", false]]}
+{"kind": "verdict", "object": "uniprot:P63000", "ok": false, "paper": "PPR1091889", "sentence": "NISCH C185 S-glutathionylation disrupts its interaction with PAK1 and Rac1, thereby activating the LIMK1-cofilin downstream pathways and increasing cancer cell migration and invasion in oxidative stress.", "subject": "uniprot:Q9Y2I1", "t": "2026-11-30T22:02:10Z", "trail": [["cheap", "RAC1", true], ["cheap", "GCG", false], ["cheap", "ACTB", false], ["mid", "RAC1", true], ["mid", "GCG", false], ["strong", "RAC1", false]]}
+{"candidates": 8, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 1.8801, "t": "2026-11-30T22:02:10Z"}
+{"kind": "skip", "paper": "PPR1045537", "t": "2026-11-30T22:55:30Z", "why": "no cue window"}
+{"chars": 1511, "kind": "distil", "n": 1, "paper": "PPR912168", "t": "2026-11-30T22:55:32Z"}
+{"kind": "skip", "paper": "PPR862370", "t": "2026-11-30T22:55:32Z", "why": "no cue window"}
+{"chars": 4829, "kind": "distil", "n": 2, "paper": "PPR762492", "t": "2026-11-30T22:55:34Z"}
+{"code": "unresolved", "gene": "CXCR4", "kind": "refuse", "paper": "PPR762492", "partner": "AGR1.137", "t": "2026-11-30T22:55:38Z"}
+{"code": "unresolved", "gene": "CXCR4", "kind": "refuse", "paper": "PPR762492", "partner": "AGR1.135", "t": "2026-11-30T22:55:40Z"}
+{"kind": "skip", "paper": "PPR868202", "t": "2026-11-30T22:55:40Z", "why": "no cue window"}
+{"chars": 2347, "kind": "distil", "n": 2, "paper": "PPR559982", "t": "2026-11-30T22:55:42Z"}
+{"kind": "skip", "paper": "PPR851754", "t": "2026-11-30T22:55:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR830053", "t": "2026-11-30T22:55:45Z", "why": "no cue window"}
+{"chars": 1288, "kind": "distil", "n": 1, "paper": "PPR287208", "t": "2026-11-30T22:55:46Z"}
+{"kind": "skip", "paper": "PPR1021650", "t": "2026-11-30T22:55:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR905020", "t": "2026-11-30T22:55:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR638394", "t": "2026-11-30T22:55:47Z", "why": "no cue window"}
+{"chars": 3336, "kind": "distil", "n": 4, "paper": "PPR553420", "t": "2026-11-30T22:55:49Z"}
+{"code": "unresolved", "gene": "STPG1A", "kind": "refuse", "paper": "PPR553420", "partner": "tubulin", "t": "2026-11-30T22:55:51Z"}
+{"code": "unresolved", "gene": "ODF3L", "kind": "refuse", "paper": "PPR553420", "partner": "TUBB", "t": "2026-11-30T22:55:53Z"}
+{"chars": 561, "kind": "distil", "n": 1, "paper": "PPR706706", "t": "2026-11-30T22:55:55Z"}
+{"kind": "skip", "paper": "PPR830877", "t": "2026-11-30T22:55:56Z", "why": "no cue window"}
+{"chars": 3048, "kind": "distil", "n": 4, "paper": "PPR778466", "t": "2026-11-30T22:56:00Z"}
+{"chars": 423, "kind": "distil", "n": 2, "paper": "PPR856700", "t": "2026-11-30T22:56:05Z"}
+{"kind": "skip", "paper": "PPR987252", "t": "2026-11-30T22:56:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR647961", "t": "2026-11-30T22:56:09Z", "why": "no cue window"}
+{"chars": 698, "kind": "distil", "n": 0, "paper": "PPR1019254", "t": "2026-11-30T22:56:10Z"}
+{"kind": "skip", "paper": "PPR518916", "t": "2026-11-30T22:56:10Z", "why": "no cue window"}
+{"chars": 1275, "kind": "distil", "n": 0, "paper": "PPR904131", "t": "2026-11-30T22:56:11Z"}
+{"kind": "skip", "paper": "PPR876426", "t": "2026-11-30T22:56:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR507057", "t": "2026-11-30T22:56:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR419748", "t": "2026-11-30T22:56:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR626590", "t": "2026-11-30T22:56:11Z", "why": "no cue window"}
+{"chars": 1978, "kind": "distil", "n": 1, "paper": "PPR490835", "t": "2026-11-30T22:56:12Z"}
+{"code": "unresolved", "gene": "cdh1", "kind": "refuse", "paper": "PPR490835", "partner": "19A11", "t": "2026-11-30T22:56:17Z"}
+{"kind": "skip", "paper": "PPR615052", "t": "2026-11-30T22:56:17Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR567111", "t": "2026-11-30T22:56:17Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR472336", "t": "2026-11-30T22:56:17Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P05362", "ok": false, "paper": "PPR912168", "sentence": "These results strongly support a role for \u03b1L\u03b22 integrin binding to ICAM-1 in mediating cell\u2013cell adhesions among macrophages in M1 clusters.", "subject": "uniprot:P20701", "t": "2026-11-30T22:56:22Z", "trail": [["cheap", "ICAM-1 (ICAM1)", true], ["cheap", "INS", false], ["cheap", "MB", false], ["mid", "ICAM-1 (ICAM1)", true], ["mid", "INS", false], ["strong", "ICAM-1 (ICAM1)", false]]}
+{"kind": "verdict", "object": "uniprot:O75182", "ok": false, "paper": "PPR559982", "sentence": "We found MYT1L interacts with SIN3B as well as HDAC2 in the mouse cortex, whereas no direct interaction between MYT1L and HDAC1, HDAC3, HDAC4, or MEF2A was observed ( Fig. 4 E).", "subject": "uniprot:Q9UL68", "t": "2026-11-30T22:56:26Z", "trail": [["cheap", "Sin3b", true], ["cheap", "CRP", false], ["cheap", "APOA1", false], ["mid", "Sin3b", true], ["mid", "CRP", false], ["strong", "Sin3b", false]]}
+{"kind": "verdict", "object": "uniprot:Q92769", "ok": false, "paper": "PPR559982", "sentence": "We found MYT1L interacts with SIN3B as well as HDAC2 in the mouse cortex, whereas no direct interaction between MYT1L and HDAC1, HDAC3, HDAC4, or MEF2A was observed ( Fig. 4 E).", "subject": "uniprot:Q9UL68", "t": "2026-11-30T22:56:31Z", "trail": [["cheap", "Hdac2", true], ["cheap", "INS", false], ["cheap", "MB", false], ["mid", "Hdac2", true], ["mid", "INS", false], ["strong", "Hdac2", false]]}
+{"kind": "verdict", "object": "uniprot:Q16665", "ok": true, "paper": "PPR287208", "sentence": "In addition, co-transfection of HA-tagged HIF1\u03b1 and Myc-tagged LOXHD1 in 293T fibroblasts grown under hypoxic conditions, followed by immunoprecipitation with MYC-tag LOXHD1, was able to pulldown HA-tagged HIF1\u03b1 ( Figure 6I ), suggesting a direct physical interaction between these two proteins.", "subject": "uniprot:Q8IVV2", "t": "2026-11-30T22:56:37Z", "trail": [["cheap", "HIF1\u03b1 (HIF1A)", true], ["cheap", "APOA1", false], ["cheap", "GCG", false], ["mid", "HIF1\u03b1 (HIF1A)", true], ["mid", "APOA1", false], ["strong", "HIF1\u03b1 (HIF1A)", true], ["strong", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:P07437", "ok": false, "paper": "PPR553420", "sentence": "For STPG2 the PG-rich motif has a five-residue pattern, consisting of P-G-P-x-Y, and forms a similar structure bound to microtubules (Supplementary Fig. 4 F, G).", "subject": "uniprot:Q8N412", "t": "2026-11-30T22:56:44Z", "trail": [["cheap", "microtubules (TUBB)", true], ["cheap", "APOA1", false], ["cheap", "ALB", false], ["mid", "microtubules (TUBB)", true], ["mid", "APOA1", false], ["strong", "microtubules (TUBB)", false]]}
+{"kind": "verdict", "object": "uniprot:P07437", "ok": false, "paper": "PPR553420", "sentence": "The helix-turn-helix motif of TtCFAP77 is positioned on the \u03b2-tubulin C-terminus of PF A11 (Fig. 5C(iii) ).", "subject": "uniprot:Q6ZQR2", "t": "2026-11-30T22:56:47Z", "trail": [["cheap", "the \u03b2-tubulin C-terminus of PF A11 (TUBB)", true], ["cheap", "GCG", false], ["cheap", "GAPDH", false], ["mid", "the \u03b2-tubulin C-terminus of PF A11 (TUBB)", false]]}
+{"kind": "verdict", "object": "uniprot:Q1LVZ2", "ok": false, "paper": "PPR706706", "sentence": "These results suggest that p120-catenin and MARCH2 binding to VE-cadherin can occur simultaneously, but ubiquitination of the cadherin tail causes p120-catenin dissociation and VE-cadherin endocytosis.", "subject": "uniprot:Q68SP4", "t": "2026-11-30T22:56:47Z", "trail": [["cheap", "march2", false]]}
+{"kind": "verdict", "object": "uniprot:O14983", "ok": false, "paper": "PPR778466", "sentence": "Notably, the presence of the CCDC78 mutation was able to abolish the interactions with SERCA1 and apparently to decrease the interaction with CASQ1 ( Figure 5 e).", "subject": "uniprot:A2IDD5", "t": "2026-11-30T22:56:54Z", "trail": [["cheap", "SERCA1 (ATP2A1)", true], ["cheap", "GCG", false], ["cheap", "CALM1", false], ["mid", "SERCA1 (ATP2A1)", true], ["mid", "GCG", false], ["strong", "SERCA1 (ATP2A1)", false]]}
+{"kind": "verdict", "object": "uniprot:P31415", "ok": false, "paper": "PPR778466", "sentence": "Notably, the presence of the CCDC78 mutation was able to abolish the interactions with SERCA1 and apparently to decrease the interaction with CASQ1 ( Figure 5 e).", "subject": "uniprot:A2IDD5", "t": "2026-11-30T22:56:54Z", "trail": [["cheap", "CASQ1", false]]}
+{"kind": "verdict", "object": "uniprot:P68133", "ok": false, "paper": "PPR778466", "sentence": "Once again, the CCDC78 mutation appeared to decrease the interaction between CCDC78 and ACTA1 ( Figure 7 f,g).", "subject": "uniprot:A2IDD5", "t": "2026-11-30T22:56:59Z", "trail": [["cheap", "ACTA1", true], ["cheap", "ALB", false], ["cheap", "HBB", false], ["mid", "ACTA1", true], ["mid", "ALB", false], ["strong", "ACTA1", false]]}
+{"kind": "verdict", "object": "uniprot:P12882", "ok": false, "paper": "PPR778466", "sentence": "We then confirmed by WB the interaction of CCDC78 with MYH1, ACTN2, and ACTA1 in the analyzed muscle samples.", "subject": "uniprot:A2IDD5", "t": "2026-11-30T22:57:02Z", "trail": [["cheap", "MYH1", false]]}
+{"kind": "verdict", "object": "uniprot:Q5U651", "ok": false, "paper": "PPR856700", "sentence": "Rasip1 and Krit1 (CCM1), another key regulator of Rho GTPases, bind to different sites on the cytoplasmic domain of Heg1, a transmembrane protein (Fig. 8A ) 30 , 31 .", "subject": "uniprot:Q9ULI3", "t": "2026-11-30T22:57:07Z", "trail": [["cheap", "rasip1", true], ["cheap", "CRP", false], ["cheap", "GAPDH", false], ["mid", "rasip1", true], ["mid", "CRP", false], ["strong", "rasip1", false]]}
+{"kind": "verdict", "object": "uniprot:O00522", "ok": false, "paper": "PPR856700", "sentence": "Rasip1 and Krit1 (CCM1), another key regulator of Rho GTPases, bind to different sites on the cytoplasmic domain of Heg1, a transmembrane protein (Fig. 8A ) 30 , 31 .", "subject": "uniprot:Q9ULI3", "t": "2026-11-30T22:57:11Z", "trail": [["cheap", "heg1", true], ["cheap", "GAPDH", false], ["cheap", "CALM1", false], ["mid", "heg1", true], ["mid", "GAPDH", false], ["strong", "heg1", false]]}
+{"candidates": 13, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.5763, "t": "2026-11-30T22:57:25Z"}
