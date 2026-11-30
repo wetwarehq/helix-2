@@ -206,3 +206,86 @@
 {"kind": "verdict", "object": "uniprot:P30731", "ok": true, "paper": "PPR678799", "sentence": "Using a bioluminescence resonance energy transfer (BRET)-based assay in HEK293 cells, we observed a physical and specific interaction between GPR83 and MC3R (Supplementary Fig. 16 and Supplementary Table 29 ).", "subject": "uniprot:P33033", "t": "2026-11-30T22:38:22Z", "trail": [["cheap", "GPR83", true], ["cheap", "MB", false], ["cheap", "GAPDH", false], ["mid", "GPR83", true], ["mid", "MB", false], ["strong", "GPR83", true], ["strong", "ALB", false]]}
 {"kind": "verdict", "object": "uniprot:Q9WTL8", "ok": false, "paper": "PPR287904", "sentence": "ChIP-qPCR analysis of regions encompassing E-box sequences in the promoter regions of SERT confirmed BMAL1 binding to these sites in HC11 cells.", "subject": "uniprot:Q60857", "t": "2026-11-30T22:38:23Z", "trail": [["cheap", "Bmal1", false]]}
 {"candidates": 2, "kind": "turn", "papers": 20, "released": 1, "sealed": 2, "spent": 3.0423, "t": "2026-11-30T22:38:49Z"}
+{"kind": "skip", "paper": "PPR1228620", "t": "2026-11-30T23:04:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR963503", "t": "2026-11-30T23:04:47Z", "why": "no cue window"}
+{"chars": 531, "kind": "distil", "n": 0, "paper": "PPR977160", "t": "2026-11-30T23:04:49Z"}
+{"chars": 589, "kind": "distil", "n": 1, "paper": "PPR1083992", "t": "2026-11-30T23:04:50Z"}
+{"code": "unresolved", "gene": "CD19", "kind": "refuse", "paper": "PPR1083992", "partner": "CD3", "t": "2026-11-30T23:04:52Z"}
+{"kind": "skip", "paper": "PPR975404", "t": "2026-11-30T23:04:52Z", "why": "no cue window"}
+{"chars": 1037, "kind": "distil", "n": 1, "paper": "PPR778637", "t": "2026-11-30T23:04:53Z"}
+{"kind": "skip", "paper": "PPR917365", "t": "2026-11-30T23:04:54Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1122763", "t": "2026-11-30T23:04:54Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1018745", "t": "2026-11-30T23:04:54Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1027949", "t": "2026-11-30T23:04:54Z", "why": "no cue window"}
+{"chars": 1492, "kind": "distil", "n": 1, "paper": "PPR831449", "t": "2026-11-30T23:04:55Z"}
+{"code": "unresolved", "gene": "Gria2", "kind": "refuse", "paper": "PPR831449", "partner": "Gria2", "t": "2026-11-30T23:04:55Z"}
+{"kind": "skip", "paper": "PPR731764", "t": "2026-11-30T23:04:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1042629", "t": "2026-11-30T23:04:55Z", "why": "no cue window"}
+{"chars": 835, "kind": "distil", "n": 2, "paper": "PPR79902", "t": "2026-11-30T23:04:57Z"}
+{"kind": "skip", "paper": "PPR703253", "t": "2026-11-30T23:04:57Z", "why": "no cue window"}
+{"chars": 359, "kind": "distil", "n": 1, "paper": "PPR844870", "t": "2026-11-30T23:04:58Z"}
+{"kind": "skip", "paper": "PPR882944", "t": "2026-11-30T23:05:00Z", "why": "no cue window"}
+{"chars": 2956, "kind": "distil", "n": 0, "paper": "PPR1120285", "t": "2026-11-30T23:05:01Z"}
+{"kind": "skip", "paper": "PPR586149", "t": "2026-11-30T23:05:01Z", "why": "no cue window"}
+{"chars": 1110, "kind": "distil", "n": 0, "paper": "PPR943950", "t": "2026-11-30T23:05:02Z"}
+{"kind": "skip", "paper": "PPR969606", "t": "2026-11-30T23:05:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR984513", "t": "2026-11-30T23:05:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR996623", "t": "2026-11-30T23:05:02Z", "why": "no cue window"}
+{"chars": 569, "kind": "distil", "n": 0, "paper": "PPR1041100", "t": "2026-11-30T23:05:03Z"}
+{"chars": 5718, "kind": "distil", "n": 2, "paper": "PPR818669", "t": "2026-11-30T23:05:05Z"}
+{"kind": "skip", "paper": "PPR913550", "t": "2026-11-30T23:05:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1025213", "t": "2026-11-30T23:05:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1097646", "t": "2026-11-30T23:05:06Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR994648", "t": "2026-11-30T23:05:06Z", "why": "no cue window"}
+{"chars": 1527, "kind": "distil", "n": 1, "paper": "PPR844911", "t": "2026-11-30T23:05:08Z"}
+{"code": "unresolved", "gene": "Gabra1", "kind": "refuse", "paper": "PPR844911", "partner": "PIP2", "t": "2026-11-30T23:05:08Z"}
+{"kind": "verdict", "object": "chebi:116314", "ok": false, "paper": "PPR778637", "sentence": "Oleamide is a fatty acid amide, which interacts with cannabinoid receptors and other neurotransmitter systems, 29 and can potentially stimulate neurogenesis.", "subject": "uniprot:P47746", "t": "2026-11-30T23:05:08Z", "trail": [["cheap", "oleamide", false]]}
+{"kind": "verdict", "object": "uniprot:B2RWS6", "ok": false, "paper": "PPR79902", "sentence": "3.2. Mouse DYRK1A Interacts with the Chromatin Remodelers EP300 and CREBBP in the Brain We analyzed the chromatin remodeler protein\u2013protein interaction in order to unravel any possible molecular changes involved in cognition.", "subject": "uniprot:Q61214", "t": "2026-11-30T23:05:09Z", "trail": [["cheap", "Ep300", false]]}
+{"kind": "verdict", "object": "uniprot:P45481", "ok": false, "paper": "PPR79902", "sentence": "3.2. Mouse DYRK1A Interacts with the Chromatin Remodelers EP300 and CREBBP in the Brain We analyzed the chromatin remodeler protein\u2013protein interaction in order to unravel any possible molecular changes involved in cognition.", "subject": "uniprot:Q61214", "t": "2026-11-30T23:05:10Z", "trail": [["cheap", "Crebbp", false]]}
+{"kind": "verdict", "object": "uniprot:O54908", "ok": false, "paper": "PPR844870", "sentence": "The activation triggered by Wnt3a was fully blocked by DKK-1 (an inhibitor of Wnt signalling binding to the LRP6 co-receptor) but not by tropicamide.", "subject": "uniprot:O88572", "t": "2026-11-30T23:05:10Z", "trail": [["cheap", "DKK-1 (Dkk1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q8VEL9", "ok": false, "paper": "PPR818669", "sentence": "Our results suggest a model whereby Rem2 interacts with CaMKII at synapses to limit LTP.", "subject": "uniprot:P11798", "t": "2026-11-30T23:05:11Z", "trail": [["cheap", "Rem2", false]]}
+{"candidates": 5, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 3.7143, "t": "2026-11-30T23:05:11Z"}
+{"kind": "skip", "paper": "PPR966771", "t": "2026-11-30T23:13:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1212291", "t": "2026-11-30T23:13:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1008064", "t": "2026-11-30T23:13:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1072072", "t": "2026-11-30T23:13:28Z", "why": "no cue window"}
+{"chars": 1234, "kind": "distil", "n": 2, "paper": "PPR319801", "t": "2026-11-30T23:13:30Z"}
+{"kind": "skip", "paper": "PPR1094112", "t": "2026-11-30T23:13:32Z", "why": "no cue window"}
+{"chars": 6162, "kind": "distil", "n": 1, "paper": "PPR780200", "t": "2026-11-30T23:13:33Z"}
+{"kind": "skip", "paper": "PPR1227092", "t": "2026-11-30T23:13:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1101947", "t": "2026-11-30T23:13:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1129104", "t": "2026-11-30T23:13:35Z", "why": "no cue window"}
+{"chars": 989, "kind": "distil", "n": 1, "paper": "PPR998135", "t": "2026-11-30T23:13:36Z"}
+{"code": "unresolved", "gene": "Prkaca", "kind": "refuse", "paper": "PPR998135", "partner": "KT5720", "t": "2026-11-30T23:13:37Z"}
+{"kind": "skip", "paper": "PPR945782", "t": "2026-11-30T23:13:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR860525", "t": "2026-11-30T23:13:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR990781", "t": "2026-11-30T23:13:37Z", "why": "no cue window"}
+{"chars": 995, "kind": "distil", "n": 1, "paper": "PPR1025643", "t": "2026-11-30T23:13:38Z"}
+{"code": "unresolved", "gene": "Prdm9", "kind": "refuse", "paper": "PPR1025643", "partner": "histone H3", "t": "2026-11-30T23:13:39Z"}
+{"chars": 412, "kind": "distil", "n": 0, "paper": "PPR934049", "t": "2026-11-30T23:13:40Z"}
+{"kind": "skip", "paper": "PPR912225", "t": "2026-11-30T23:13:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR990809", "t": "2026-11-30T23:13:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1031720", "t": "2026-11-30T23:13:40Z", "why": "no cue window"}
+{"chars": 1278, "kind": "distil", "n": 1, "paper": "PPR1025988", "t": "2026-11-30T23:13:42Z"}
+{"code": "unresolved", "gene": "Itgam", "kind": "refuse", "paper": "PPR1025988", "partner": "C3bi", "t": "2026-11-30T23:13:44Z"}
+{"chars": 375, "kind": "distil", "n": 0, "paper": "PPR1029305", "t": "2026-11-30T23:13:45Z"}
+{"chars": 775, "kind": "distil", "n": 1, "paper": "PPR927320", "t": "2026-11-30T23:13:47Z"}
+{"kind": "skip", "paper": "PPR1215670", "t": "2026-11-30T23:13:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1058058", "t": "2026-11-30T23:13:47Z", "why": "no cue window"}
+{"chars": 382, "kind": "distil", "n": 0, "paper": "PPR773119", "t": "2026-11-30T23:13:48Z"}
+{"chars": 3017, "kind": "distil", "n": 3, "paper": "PPR539944", "t": "2026-11-30T23:13:50Z"}
+{"kind": "skip", "paper": "PPR723944", "t": "2026-11-30T23:13:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1026764", "t": "2026-11-30T23:13:53Z", "why": "no cue window"}
+{"chars": 4787, "kind": "distil", "n": 3, "paper": "PPR524451", "t": "2026-11-30T23:13:55Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR524451", "t": "2026-11-30T23:13:56Z"}
+{"kind": "skip", "paper": "PPR853252", "t": "2026-11-30T23:13:56Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q61831", "ok": false, "paper": "PPR319801", "sentence": "After expression of the full-length GluK2 together with JNK3 and pull-down of GluK2, we observed a clear Co-IP of JNK3 ( Fig. 5 Bi ).", "subject": "uniprot:P39087", "t": "2026-11-30T23:14:13Z", "trail": [["cheap", "JNK3 (Mapk10)", true], ["cheap", "GCG", false], ["cheap", "CALM1", false], ["mid", "JNK3 (Mapk10)", false]]}
+{"kind": "verdict", "object": "uniprot:P70175", "ok": false, "paper": "PPR319801", "sentence": "As expected, this cytosolic region, which harbors a PDZ-binding motif at its distal C terminus, also interacts with SAP102 via classical ligand\u2013PDZ domain interactions that rely on the most C-terminal residues (see Fig. S6 ; see also ( 31 , 32 , 33 )).", "subject": "uniprot:P39087", "t": "2026-11-30T23:14:21Z", "trail": [["cheap", "SAP102 (Dlg3)", true], ["cheap", "TTR", false], ["cheap", "LEP", false], ["mid", "SAP102 (Dlg3)", true], ["mid", "TTR", false], ["strong", "SAP102 (Dlg3)", false]]}
+{"kind": "verdict", "object": "uniprot:Q924A0", "ok": false, "paper": "PPR780200", "sentence": "Specifically, the Val580 of TCF4 displayed better interaction with CAG\u2013CAG, whereas Met135 or Met125, present in the corresponding position within the sequence of NEUROD2 and NEUROG2, respectively, interacted with higher score with the CAT\u2013CAT E-box sequence ( Supplementary Figure S6C and D ).", "subject": "uniprot:Q62414", "t": "2026-11-30T23:14:22Z", "trail": [["cheap", "Tcf4", false]]}
+{"kind": "verdict", "object": "uniprot:P27782", "ok": false, "paper": "PPR927320", "sentence": "LEF1 is a member of the TCF/LEF transcription factor family that binds to \u03b2-catenin to mediate the canonical Wnt response 68 .", "subject": "uniprot:Q02248", "t": "2026-11-30T23:14:23Z", "trail": [["cheap", "Lef1", false]]}
+{"kind": "verdict", "object": "chebi:16336", "ok": false, "paper": "PPR539944", "sentence": "This analysis confirmed the interaction between NCAN and endogenous HA ( Figure 2f ).", "subject": "uniprot:P55066", "t": "2026-11-30T23:14:26Z", "trail": [["cheap", "HA (hyaluronic acid)", true], ["cheap", "calcium", false], ["cheap", "serotonin", false], ["mid", "HA (hyaluronic acid)", false]]}
+{"kind": "verdict", "object": "uniprot:Q80YX1", "ok": true, "paper": "PPR539944", "sentence": "Co-immunoprecipitation followed by immunoblot analysis showed that the C-terminal half, but not the N-terminal half of NCAN, is bound to TNC ( Figure 3b ).", "subject": "uniprot:P55066", "t": "2026-11-30T23:14:34Z", "trail": [["cheap", "Tnc", true], ["cheap", "ALB", false], ["cheap", "CALM1", false], ["mid", "Tnc", true], ["mid", "ALB", false], ["strong", "Tnc", true], ["strong", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:P55066", "ok": true, "paper": "PPR539944", "sentence": "(2) The hexamer of TNC secreted from radial glial cells cross-links NCAN through the interaction between the FNIII-4 domain of TNC and the CLD of NCAN ( Figure 4e ).", "subject": "uniprot:Q80YX1", "t": "2026-11-30T23:14:43Z", "trail": [["cheap", "CLD of NCAN (Ncan)", true], ["cheap", "TTR", false], ["cheap", "HBB", false], ["mid", "CLD of NCAN (Ncan)", true], ["mid", "TTR", false], ["strong", "CLD of NCAN (Ncan)", true], ["strong", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:Q6PHU5", "ok": false, "paper": "PPR524451", "sentence": "SorCS1-Fc interacted with NRX1\u03b2 and 2\u03b2 regardless of S4 insertion but not with NRX1\u03b1, 2\u03b1, 3\u03b1, or NRX3\u03b2.", "subject": "uniprot:Q9CS84", "t": "2026-11-30T23:14:49Z", "trail": [["cheap", "SorCS1-Fc (Sort1)", true], ["cheap", "GCG", false], ["cheap", "CALM1", false], ["mid", "SorCS1-Fc (Sort1)", true], ["mid", "GCG", false], ["strong", "SorCS1-Fc (Sort1)", false]]}
+{"kind": "post_error", "page": "uniprot:P55066", "stderr": "',\n        syscall: 'connect',\n        address: '172.67.185.129',\n        port: 443\n      },\n      Error: connect ENETUNREACH 2606:4700:3030::6815:33c8:443 - Local (:::0)\n          at internalConnectMultiple (node:net:1564:16)\n          at Timeout.internalConnectMultipleTimeout (node:net:2188:5)\n          at listOnTimeout (node:internal/timers:687:11)\n          at process.processTimers (node:internal/timers:618:7) {\n        errno: -101,\n        code: 'ENETUNREACH',\n        syscall: 'connect',\n        address: '2606:4700:3030::6815:33c8',\n        port: 443\n      }\n    ]\n  }\n}\n\nNode.js v24.22.2\n", "t": "2026-11-30T23:14:58Z"}
+{"candidates": 8, "kind": "turn", "papers": 30, "released": 2, "sealed": 3, "spent": 4.0087, "t": "2026-11-30T23:15:52Z"}

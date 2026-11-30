@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P55066",
+  "root": "42ae1265212bd4aadd920ca37f34099eb5483c939e91ba107c1ef79d01092877",
+  "receipt": {
+    "success": true,
+    "transaction": "42ae1265212bd4aadd920ca37f34099eb5483c939e91ba107c1ef79d01092877",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c8d6110d0522d3860cf9069bd2bf02cef6933db6b7a27a4f5531857defff06e0",
+            "id": "uniprot:P55066",
+            "root": "42ae1265212bd4aadd920ca37f34099eb5483c939e91ba107c1ef79d01092877",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:15:26.664Z"
+          },
+          "sig": "sBv66BvftqhFxWG8fhc7_nSdHoBbxWp6DBlLKuuyJzsbh2GbWsG6MM6nserbZFhaSEizAJg-mlLyhRLO9ypZBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Neurocan core protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P55066.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e32805fd5f39040e6d38614c55da59a6b55acd2310e9a03f4678b41998b8c50f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P55066"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1268"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P55066.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3bad45f2cc9f047e72cd5cf44eabbd27bfa3228302bb26be4c0a02a06fcdd9d9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P55066"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q80YX1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38512724%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f7282fdaec61de302a671c12138521994f9f09a96caa572c3376e613084142f9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P55066",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "xjioYPjhRrKRyCZzoxo8OrOdZo8ftINW-67Rf46jbP_rJaMUWtcbu9jgFNNUP5pmIbxjEnEeyemZPZwNMzxUAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38512724"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38512724%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f7282fdaec61de302a671c12138521994f9f09a96caa572c3376e613084142f9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P55066",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2Wzma3tr_xpE3xZSF9xgYITQsGluum6mHTDQbN45tvzQpml7VXlsBSB1P7Q8CbURKBq0cnQc8WVFAXcMQChoAQ"
+        }
+      ]
+    }
+  ]
+}

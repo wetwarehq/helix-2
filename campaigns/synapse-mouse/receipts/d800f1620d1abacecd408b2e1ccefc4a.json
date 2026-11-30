@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38512724",
+  "root": "9402414b758dcc84a41e393c8bc0b633db9d4c293b7790a36581589a97a85f0f",
+  "receipt": {
+    "success": true,
+    "transaction": "9402414b758dcc84a41e393c8bc0b633db9d4c293b7790a36581589a97a85f0f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "14836e738c1aab62fcec2db2c068e87a21ef3d0dcc25a462dedefc5c26b6c110",
+            "id": "pmid:38512724",
+            "root": "9402414b758dcc84a41e393c8bc0b633db9d4c293b7790a36581589a97a85f0f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:15:52.116Z"
+          },
+          "sig": "RGoH2kkIm-ti4_8uTDvzS6SM-TspIZudNXnYH8dTIXFug2NPP_vlxRb3mCbktMVyhnYA1fvgjAlXzjE5EtYoBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Assembly of neuron- and radial glial-cell-derived extracellular matrix molecules promotes radial migration of developing cortical neurons."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38512724%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4ed70f4c7359ae122a873e5751c98c2e4c3b389a92fb12e2e0dc97c409e0341e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38512724"
+    }
+  ]
+}
