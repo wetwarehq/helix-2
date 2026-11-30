@@ -107,3 +107,46 @@
 {"kind": "verdict", "object": "uniprot:P38726", "ok": false, "paper": "PPR431801", "sentence": "Indeed, this assay demonstrates that purified yeast Pex5 can directly interact with the Pxp3 targeting peptide as strongly as it binds the PTS1 of a known cargo protein, Idp3 (Fig 3D ).", "subject": "uniprot:P35056", "t": "2026-11-30T22:46:13Z", "trail": [["cheap", "Pxp3 targeting peptide (PXP3)", true], ["cheap", "APOA1", false], ["cheap", "HBB", false], ["mid", "Pxp3 targeting peptide (PXP3)", false]]}
 {"kind": "verdict", "object": "uniprot:P35056", "ok": true, "paper": "PPR431801", "sentence": "Overall, our results indicate that Glr1 directly interacts with the N\u2032 of Pex5 (1\u2013299) and depends on the Pex5 PTS1\u2010binding domain for in vivo targeting.", "subject": "uniprot:P41921", "t": "2026-11-30T22:46:19Z", "trail": [["cheap", "PEX5", true], ["cheap", "ACTB", false], ["cheap", "GAPDH", false], ["mid", "PEX5", true], ["mid", "ACTB", false], ["strong", "PEX5", true], ["strong", "CALM1", false]]}
 {"candidates": 16, "kind": "turn", "papers": 30, "released": 4, "sealed": 7, "spent": 3.3033, "t": "2026-11-30T22:46:52Z"}
+{"kind": "skip", "paper": "PPR933875", "t": "2026-11-30T22:55:13Z", "why": "no cue window"}
+{"chars": 1337, "kind": "distil", "n": 2, "paper": "PPR528246", "t": "2026-11-30T22:55:15Z"}
+{"code": "unresolved", "gene": "HSP104", "kind": "refuse", "paper": "PPR528246", "partner": "ATP", "t": "2026-11-30T22:55:16Z"}
+{"code": "unresolved", "gene": "HSP104", "kind": "refuse", "paper": "PPR528246", "partner": "HSP104", "t": "2026-11-30T22:55:16Z"}
+{"kind": "skip", "paper": "PPR902981", "t": "2026-11-30T22:55:16Z", "why": "no cue window"}
+{"chars": 2530, "kind": "distil", "n": 1, "paper": "PPR519327", "t": "2026-11-30T22:55:18Z"}
+{"code": "unresolved", "gene": "TDH3", "kind": "refuse", "paper": "PPR519327", "partner": "tRNA", "t": "2026-11-30T22:55:19Z"}
+{"kind": "skip", "paper": "PPR1012603", "t": "2026-11-30T22:55:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1033465", "t": "2026-11-30T22:55:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR738060", "t": "2026-11-30T22:55:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR520139", "t": "2026-11-30T22:55:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR752680", "t": "2026-11-30T22:55:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR794471", "t": "2026-11-30T22:55:19Z", "why": "no cue window"}
+{"chars": 635, "kind": "distil", "n": 1, "paper": "PPR470468", "t": "2026-11-30T22:55:20Z"}
+{"code": "unresolved", "gene": "PGS1", "kind": "refuse", "paper": "PPR470468", "partner": "diacylglycerol", "t": "2026-11-30T22:55:21Z"}
+{"kind": "skip", "paper": "PPR954453", "t": "2026-11-30T22:55:21Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR590079", "t": "2026-11-30T22:55:21Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR550098", "t": "2026-11-30T22:55:21Z", "why": "no cue window"}
+{"chars": 638, "kind": "distil", "n": 1, "paper": "PPR576399", "t": "2026-11-30T22:55:22Z"}
+{"kind": "skip", "paper": "PPR853717", "t": "2026-11-30T22:55:24Z", "why": "no cue window"}
+{"chars": 4260, "kind": "distil", "n": 3, "paper": "PPR434705", "t": "2026-11-30T22:55:26Z"}
+{"kind": "skip", "paper": "PPR929965", "t": "2026-11-30T22:55:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR587488", "t": "2026-11-30T22:55:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR334945", "t": "2026-11-30T22:55:30Z", "why": "no cue window"}
+{"chars": 1281, "kind": "distil", "n": 0, "paper": "PPR659977", "t": "2026-11-30T22:55:32Z"}
+{"kind": "skip", "paper": "PPR903323", "t": "2026-11-30T22:55:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR368197", "t": "2026-11-30T22:55:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR917383", "t": "2026-11-30T22:55:32Z", "why": "no cue window"}
+{"chars": 2113, "kind": "distil", "n": 3, "paper": "PPR623127", "t": "2026-11-30T22:55:34Z"}
+{"code": "unresolved", "gene": "MEMO1", "kind": "refuse", "paper": "PPR623127", "partner": "iron", "t": "2026-11-30T22:55:36Z"}
+{"code": "unresolved", "gene": "MEMO1", "kind": "refuse", "paper": "PPR623127", "partner": "copper", "t": "2026-11-30T22:55:38Z"}
+{"kind": "skip", "paper": "PPR829998", "t": "2026-11-30T22:55:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1250621", "t": "2026-11-30T22:55:38Z", "why": "no cue window"}
+{"chars": 570, "kind": "distil", "n": 0, "paper": "PPR706806", "t": "2026-11-30T22:55:39Z"}
+{"kind": "skip", "paper": "PPR863648", "t": "2026-11-30T22:55:39Z", "why": "no cue window"}
+{"chars": 720, "kind": "distil", "n": 1, "paper": "PPR576363", "t": "2026-11-30T22:55:40Z"}
+{"kind": "verdict", "object": "uniprot:P00163", "ok": false, "paper": "PPR576399", "sentence": "Cbp3 has a direct, physical interaction with Cyt b , and some Cbp3-specific residues involved in this interaction have been identified, that is, Gln-183, Lys-185, Asp-188, Glu-195, and Lys-215 ( Ndi et al, 2019 ).", "subject": "uniprot:P21560", "t": "2026-11-30T22:55:46Z", "trail": [["cheap", "Cyt b (CYTB)", true], ["cheap", "CRP", false], ["cheap", "HBB", false], ["mid", "Cyt b (CYTB)", true], ["mid", "CRP", false], ["strong", "Cyt b (CYTB)", false]]}
+{"kind": "verdict", "object": "uniprot:P38334", "ok": true, "paper": "PPR434705", "sentence": "Trs120 interacts with Trs20 in a manner that is remarkably similar to the interaction between Trs85 and Trs20 in TRAPPIII (fig. S5, B and E).", "subject": "uniprot:Q04183", "t": "2026-11-30T22:55:51Z", "trail": [["cheap", "TRS20", true], ["cheap", "ACTB", false], ["cheap", "CRP", false], ["mid", "TRS20", true], ["mid", "ACTB", false], ["strong", "TRS20", true], ["strong", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:P32613", "ok": false, "paper": "PPR434705", "sentence": "Trs130 interacts with Tca17 (fig. S6) in a manner identical to that recently predicted computationally ( 35 ), at the site of a mutation in the human Tca17 paralog TRAPPC2L that disrupts this interaction and is associated with a neurodevelopmental disorder ( 36 ).", "subject": "uniprot:Q03660", "t": "2026-11-30T22:55:56Z", "trail": [["cheap", "TCA17", true], ["cheap", "TTR", false], ["cheap", "ALB", false], ["mid", "TCA17", true], ["mid", "TTR", false], ["strong", "TCA17", false]]}
+{"kind": "verdict", "object": "uniprot:P51996", "ok": false, "paper": "PPR434705", "sentence": "The structure of the TRAPPII-Rab11/Ypt32 activation intermediate supports this proposal, as we now observe that Trs120 makes multiple direct contacts with Rab11/Ypt32 on a surface of the GTPase that is distal to its interaction with the core ( Fig. 3A ).", "subject": "uniprot:Q04183", "t": "2026-11-30T22:55:59Z", "trail": [["cheap", "Rab11/Ypt32 (YPT32)", true], ["cheap", "ACTB", false], ["cheap", "ALB", false], ["mid", "Rab11/Ypt32 (YPT32)", false]]}
+{"kind": "verdict", "object": "chebi:16856", "ok": false, "paper": "PPR623127", "sentence": "A glutathione molecule was also found in the MEMO1-Fe structure, close to the iron-binding site, with the glutathione glycine carboxyl forming an electrostatic interaction with H192.", "subject": "uniprot:Q9Y316", "t": "2026-11-30T22:56:05Z", "trail": [["cheap", "glutathione", true], ["cheap", "dopamine", false], ["cheap", "serotonin", false], ["mid", "glutathione", true], ["mid", "dopamine", false], ["strong", "glutathione", false]]}
+{"kind": "verdict", "object": "uniprot:O14746", "ok": false, "paper": "PPR576363", "sentence": "To validate the interaction with NOP58, we performed a co-immunoprecipitation (Co-IP) assay of Tb TERT and detected Tb TERT and NOP58 through western blotting ( Figure 4B top).", "subject": "uniprot:Q9Y2X3", "t": "2026-11-30T22:56:06Z", "trail": [["cheap", "Tb TERT (TERT)", false]]}
+{"candidates": 6, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 3.4651, "t": "2026-11-30T22:56:08Z"}

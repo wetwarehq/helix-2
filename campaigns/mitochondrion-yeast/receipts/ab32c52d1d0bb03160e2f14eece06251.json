@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35559680",
+  "root": "b219facfbb006c213abf21d39c5bd20352ab86ca24acf3a5a06f8c1238fb3cd1",
+  "receipt": {
+    "success": true,
+    "transaction": "b219facfbb006c213abf21d39c5bd20352ab86ca24acf3a5a06f8c1238fb3cd1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b7ec42c5f02e78de3b7510b1519c0ec78b8f543b26b7fecaec8231f7449c374a",
+            "id": "pmid:35559680",
+            "root": "b219facfbb006c213abf21d39c5bd20352ab86ca24acf3a5a06f8c1238fb3cd1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:56:08.405Z"
+          },
+          "sig": "VYqTZjG1VhyrVkYT0b_ezVASWkB6E3rSqI4eEL0LQj3_Srva-v_c700w06Jbi6MiEjrzyz-zVjXZ6ksysYhsDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structure of a TRAPPII-Rab11 activation intermediate reveals GTPase substrate selection mechanisms."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35559680%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cbacf390a577e4d8ab6cfe692b370abf7639be0c35e3be70b24be3d7de1eecc9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35559680"
+    }
+  ]
+}
