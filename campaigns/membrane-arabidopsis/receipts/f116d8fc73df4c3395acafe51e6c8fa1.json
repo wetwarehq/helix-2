@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P30366",
+  "root": "585b11f15713643a96e2d0504fbc7605a9fa449d679865a9c33299abc36ff4dc",
+  "receipt": {
+    "success": true,
+    "transaction": "585b11f15713643a96e2d0504fbc7605a9fa449d679865a9c33299abc36ff4dc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ace34807444cc076fef356e6ead0241566946bd1e6fa3e3ec8561673e76d3fb7",
+            "id": "uniprot:P30366",
+            "root": "585b11f15713643a96e2d0504fbc7605a9fa449d679865a9c33299abc36ff4dc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:17:11.600Z"
+          },
+          "sig": "zkzcZUN0Qbu2sRhLozXK90aY_xG-FUxkSUymQBJRtZYm62l2jLl7GTteFimFsXFp5KxPgRMVtDncNYqo_nkrCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Serine/threonine-protein phosphatase PP1 isozyme 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P30366.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:6004cbeb1400a5d7b2a1458b93760598daeda7c5c4e33f1950831844f8ce810d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P30366"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "318"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P30366.json",
+        "field": "/sequence/length",
+        "digest": "sha256:aae02129362d611717b6c00ad8d73bf820a0f6d88fca8e515cafe78d3a335965"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P30366"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9LV37"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41567881%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b723eecafee18c999956664cc01633e520908db731d995ce1da57f35aa239cc1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P30366",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ar58cWxOUzmXsx4ixA0ImFwPlzWe71mHJFLVR8KLDgKpTUwhWwL-ByP0LQT8f9AFyt5NhVN8_mlfqznWAe5WBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41567881"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41567881%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b723eecafee18c999956664cc01633e520908db731d995ce1da57f35aa239cc1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P30366",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "NiNUSq3ZBlL5FXEX6Pu8QVk9vmewaG6znG5BZlsdbmLj98rLpEMFSDfT8SO-Nj5dj2DkxgHdkGWmSBjIhJnIBQ"
+        }
+      ]
+    }
+  ]
+}

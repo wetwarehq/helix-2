@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q84JK8",
+  "root": "8bb68398e3cb639a8abb92431136813fa0dcef33e06b92c091af89b3f5430502",
+  "receipt": {
+    "success": true,
+    "transaction": "8bb68398e3cb639a8abb92431136813fa0dcef33e06b92c091af89b3f5430502",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "370de9a9177996a8675ca5c68047910dac535340185ca4cc23847eeee01d2760",
+            "id": "uniprot:Q84JK8",
+            "root": "8bb68398e3cb639a8abb92431136813fa0dcef33e06b92c091af89b3f5430502",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:17:42.171Z"
+          },
+          "sig": "nH3orwOvIc1nByJgiu5OQEIgqfCLFuI0aeHDXeM6DptkCq98OHMVGwfkJntNm70vq8QBAy_lqThms9iHfTNiDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Probable membrane-associated kinase regulator 6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q84JK8.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ef17d0d5c264acdb52a322b03bbc30d3c750a47a9211e1ef71e2e5728b85711e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q84JK8"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "235"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q84JK8.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0a2d643bfd24a028cd236e76575d828424ccffbfa47392bd09d8ca9dc85e2f8d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q84JK8"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9C6B8"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42902013%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:47dc4d95969f162177536cc7a9d01675c127dbfed48e65b545a36f76aca9f305"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q84JK8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "yor23VI74R98Pi1nhJFCyml-wGe2HKVqZXTseJtcvvYFjzR-m9a5kDeS45KGHlrDBQ4zWIOZBOORNYCz8Hv_DQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42902013"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42902013%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:47dc4d95969f162177536cc7a9d01675c127dbfed48e65b545a36f76aca9f305"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q84JK8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Gr-KL56UOLSlElHJBpqqVnbdh6p6z4-EpvVDaok-lNlo_gOhYC1Y1saiCLJ2Kjd0rT8G956c9inWJStS4TAlAg"
+        }
+      ]
+    }
+  ]
+}

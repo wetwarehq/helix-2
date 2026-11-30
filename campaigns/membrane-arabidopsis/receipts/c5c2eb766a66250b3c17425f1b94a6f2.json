@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q39011",
+  "root": "2f287e14f5e192ba7b6372f65d38070f2c5fa173500a1e3b54147bc7f6974ec5",
+  "receipt": {
+    "success": true,
+    "transaction": "2f287e14f5e192ba7b6372f65d38070f2c5fa173500a1e3b54147bc7f6974ec5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "edaf2742006cfa4244dd581aeefd83ba906003e2a531880933d8adcfd779fa73",
+            "id": "uniprot:Q39011",
+            "root": "2f287e14f5e192ba7b6372f65d38070f2c5fa173500a1e3b54147bc7f6974ec5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:17:28.678Z"
+          },
+          "sig": "OKWuplfLohoqtyALKymaqCjWed0kG02VTSkUuK6NWWuLE6mxBk7DxeBYWlZQ06v0NfU4Mjhdq8yH5s-laZp2Cg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Shaggy-related protein kinase eta"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q39011.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e99ea0cd3092093e5d705712d23715d702193c12a6d2c43c33fc780d6d86b154"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q39011"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "380"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q39011.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2af4dd48399a5cf64c23fc7933e11aaf6171d80001b4b1377498ae6056b1acbf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q39011"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9T074"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42665660%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d4368226fb7acf4625e171f4b6cbbda79b718f0e179d70d40919c0aad69e5645"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q39011",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "h3y2V5HkwUbVKZS137ZHBxaTbgEYR0ylbdf_0q70pZfTk-7ta1bUVoycEvo7AvI5tmxOw3gIpxj18xTsrB2eDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42665660"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42665660%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d4368226fb7acf4625e171f4b6cbbda79b718f0e179d70d40919c0aad69e5645"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q39011",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "8rTe0t8Cw06lVnE119BjuGZru4ribF0U3RnNwxYDW-WXu4PJyip_ICGKru_CjXo6eYswMt2JVVRTyn4H5d9ZCg"
+        }
+      ]
+    }
+  ]
+}

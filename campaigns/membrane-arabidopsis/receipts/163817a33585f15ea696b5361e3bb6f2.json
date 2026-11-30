@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39587083",
+  "root": "1ab2c796468605b5a356e65e5f4130808587b522fa13688911ffde86f518c859",
+  "receipt": {
+    "success": true,
+    "transaction": "1ab2c796468605b5a356e65e5f4130808587b522fa13688911ffde86f518c859",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "778fbd2dac96bd2acd7500866af5f92312897350efd98100598cf8d8a4edcaee",
+            "id": "pmid:39587083",
+            "root": "1ab2c796468605b5a356e65e5f4130808587b522fa13688911ffde86f518c859",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:32:47.822Z"
+          },
+          "sig": "Wt8PnNmOg1ppEQLZM9RP4OUiTwImHEDBJfifnnVFzQ5LPiHuX4dFncHPJo1tab6JVJbXThIqrB5GZ0mvxvr9Cg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis for Retriever-SNX17 assembly and endosomal sorting."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39587083%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ffb57e8fd31ca9b3bd12cc656500ed27e6339533b8ebb2451324f0ca3cb39c76"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39587083"
+    }
+  ]
+}
