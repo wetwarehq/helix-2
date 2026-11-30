@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O95866",
+  "root": "b0535ccf69d9ec097fc7d9fdce3cb610f75e9953bfe6f35adf479afcf94dbb11",
+  "receipt": {
+    "success": true,
+    "transaction": "b0535ccf69d9ec097fc7d9fdce3cb610f75e9953bfe6f35adf479afcf94dbb11",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1669bb104d996a54548bf53adeac0bd9894a67acf026c3dad7b63e4bf1ea9215",
+            "id": "uniprot:O95866",
+            "root": "b0535ccf69d9ec097fc7d9fdce3cb610f75e9953bfe6f35adf479afcf94dbb11",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:47:13.130Z"
+          },
+          "sig": "T17B2p4l64mxPkiq6vg9qHLmW_MMcHGKjwLf_tyt9jA0a8PudE5rQ_t7_536Lt2CBKzmAChsvh9VKsPzDER7Cg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Megakaryocyte and platelet inhibitory receptor G6b"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O95866.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:76d518434b75ceb0d2cfc6913c17d53d6b68e5cdcf6fba8890e8d5df6d24a99e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O95866"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "241"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O95866.json",
+        "field": "/sequence/length",
+        "digest": "sha256:749fc650cacb0f06547520d53c31505c8156e0a3be07073eddb2ef3ad9e383ba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O95866"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P98160"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31436532%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7d1856d3fa8d0c71397160dbaabfda5514cbe2ee464804c19cdbaf8e1b6d5fa1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O95866",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "pYbKNXBhxGsqfplhvpJib3BWgjKMAbRO-4YwKUH42pvQWQr9ySS6IYbxRIXW9xOTEHZ-4LzJf55Mdgtf0_cFAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31436532"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31436532%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7d1856d3fa8d0c71397160dbaabfda5514cbe2ee464804c19cdbaf8e1b6d5fa1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O95866",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "lrvw8P_3ziJAGjKd49_9u18cYAH1M6EMLQ3yUXuJbXXjbG-fbKs-PUh_Z6Vtq6GppvWxWD7hp73gZ9_j8GKACA"
+        }
+      ]
+    }
+  ]
+}

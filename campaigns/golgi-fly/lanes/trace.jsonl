@@ -542,3 +542,52 @@
 {"kind": "verdict", "object": "uniprot:P33176", "ok": false, "paper": "PPR12101", "sentence": "Overall, our results suggest that MAP7 recruits kinesin-1 to the microtubule through a transient, ionic interaction between coiled-coil domains, but does not remain stably bound to kinesin-1 as it translocates along the microtubule, consistent with a previously proposed hypothesis 16 .", "subject": "uniprot:Q14244", "t": "2026-11-30T23:04:36Z", "trail": [["cheap", "kinesin-1 (KIF5B)", false]]}
 {"kind": "verdict", "object": "uniprot:Q8NF91", "ok": true, "paper": "PPR252774", "sentence": "PCR amplification was successful from myogenin-precipitated DNA but not from IgG1 control ( Figure 2K ), indicating that myogenin binds the \u03b1-isoform promoter in Syne1 .", "subject": "uniprot:P15173", "t": "2026-11-30T23:04:43Z", "trail": [["cheap", "Syne1 \u03b1-isoform promoter (Syne1)", true], ["cheap", "APOA1", false], ["cheap", "LEP", false], ["mid", "Syne1 \u03b1-isoform promoter (Syne1)", true], ["mid", "APOA1", false], ["strong", "Syne1 \u03b1-isoform promoter (Syne1)", true], ["strong", "CALM1", false]]}
 {"candidates": 5, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 3.7318, "t": "2026-11-30T23:05:30Z"}
+{"kind": "skip", "paper": "PPR106689", "t": "2026-11-30T23:42:34Z", "why": "no cue window"}
+{"chars": 606, "kind": "distil", "n": 1, "paper": "PPR276924", "t": "2026-11-30T23:42:35Z"}
+{"kind": "skip", "paper": "PPR283655", "t": "2026-11-30T23:42:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR188531", "t": "2026-11-30T23:42:35Z", "why": "no cue window"}
+{"chars": 1714, "kind": "distil", "n": 1, "paper": "PPR257683", "t": "2026-11-30T23:42:36Z"}
+{"code": "unresolved", "gene": "TUBG1", "kind": "refuse", "paper": "PPR257683", "partner": "C53", "t": "2026-11-30T23:42:36Z"}
+{"kind": "skip", "paper": "PPR499507", "t": "2026-11-30T23:42:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR183342", "t": "2026-11-30T23:42:36Z", "why": "no cue window"}
+{"chars": 882, "kind": "distil", "n": 0, "paper": "PPR285749", "t": "2026-11-30T23:42:37Z"}
+{"kind": "skip", "paper": "PPR395828", "t": "2026-11-30T23:42:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR687097", "t": "2026-11-30T23:42:37Z", "why": "no cue window"}
+{"chars": 419, "kind": "distil", "n": 0, "paper": "PPR434036", "t": "2026-11-30T23:42:38Z"}
+{"kind": "skip", "paper": "PPR432378", "t": "2026-11-30T23:42:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR170291", "t": "2026-11-30T23:42:38Z", "why": "no cue window"}
+{"chars": 1410, "kind": "distil", "n": 2, "paper": "PPR104218", "t": "2026-11-30T23:42:40Z"}
+{"code": "unresolved", "gene": "SMG", "kind": "refuse", "paper": "PPR104218", "partner": "SLMB", "t": "2026-11-30T23:42:41Z"}
+{"code": "unresolved", "gene": "SMG", "kind": "refuse", "paper": "PPR104218", "partner": "CG14317", "t": "2026-11-30T23:42:41Z"}
+{"chars": 1968, "kind": "distil", "n": 0, "paper": "PPR103386", "t": "2026-11-30T23:42:42Z"}
+{"chars": 688, "kind": "distil", "n": 1, "paper": "PPR210816", "t": "2026-11-30T23:42:44Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR210816", "partner": null, "t": "2026-11-30T23:42:44Z"}
+{"chars": 593, "kind": "distil", "n": 0, "paper": "PPR13235", "t": "2026-11-30T23:42:45Z"}
+{"kind": "skip", "paper": "PPR645640", "t": "2026-11-30T23:42:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR355596", "t": "2026-11-30T23:42:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR382027", "t": "2026-11-30T23:42:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR109323", "t": "2026-11-30T23:42:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR79815", "t": "2026-11-30T23:42:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR141156", "t": "2026-11-30T23:42:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR109971", "t": "2026-11-30T23:42:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR55507", "t": "2026-11-30T23:42:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR30130", "t": "2026-11-30T23:42:45Z", "why": "no cue window"}
+{"chars": 1521, "kind": "distil", "n": 0, "paper": "PPR15699", "t": "2026-11-30T23:42:46Z"}
+{"chars": 562, "kind": "distil", "n": 1, "paper": "PPR517243", "t": "2026-11-30T23:42:47Z"}
+{"kind": "skip", "paper": "PPR76603", "t": "2026-11-30T23:42:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR429734", "t": "2026-11-30T23:42:48Z", "why": "no cue window"}
+{"kind": "verdict", "object": "chebi:37530", "ok": false, "paper": "PPR276924", "sentence": "This interaction is mediated by a series of highly conserved residues that are postulated to interact with phosphate groups and the inositol ring of phosphatidylinositol 4-phosphate located in the cytosolic leaflet of the Golgi membrane 44 , set of residues that are also conserved in both copies of GOLPH3 in birds (Figs. 3 , 4 , 5 and Supplementary Figs. 1 and 3 ).", "subject": "uniprot:Q9VQ93", "t": "2026-11-30T23:42:49Z", "trail": [["cheap", "phosphatidylinositol 4-phosphate", false]]}
+{"kind": "verdict", "object": "uniprot:O14745", "ok": false, "paper": "PPR517243", "sentence": "NHERF1 immunosignals partially co-localized with those for LRP2 (arrowheads in a and b), suggesting transient interaction with the receptor as it sorts between the plasma membrane and endocytic compartments.", "subject": "uniprot:P98164", "t": "2026-11-30T23:42:55Z", "trail": [["cheap", "NHERF1", true], ["cheap", "ALB", false], ["cheap", "CRP", false], ["mid", "NHERF1", true], ["mid", "ALB", false], ["strong", "NHERF1", false]]}
+{"candidates": 2, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 4.6718, "t": "2026-11-30T23:42:55Z"}
+{"kind": "skip", "paper": "PPR415968", "t": "2026-11-30T23:46:49Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR614168", "t": "2026-11-30T23:46:49Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR456488", "t": "2026-11-30T23:46:49Z", "why": "no cue window"}
+{"chars": 6958, "kind": "distil", "n": 2, "paper": "PPR74032", "t": "2026-11-30T23:46:51Z"}
+{"code": "unresolved", "gene": "MPIG6B", "kind": "refuse", "paper": "PPR74032", "partner": "heparin", "t": "2026-11-30T23:46:52Z"}
+{"kind": "skip", "paper": "PPR105637", "t": "2026-11-30T23:46:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR86533", "t": "2026-11-30T23:46:52Z", "why": "no cue window"}
+{"chars": 874, "kind": "distil", "n": 2, "paper": "PPR347885", "t": "2026-11-30T23:46:54Z"}
+{"kind": "verdict", "object": "uniprot:P98160", "ok": true, "paper": "PPR74032", "sentence": "mG6b-B-Fc bound robustly to perlecan, but not to bovine serum albumin (BSA) (control) or other ECM molecules, including collagen I and IV, various forms of laminin (111, 411, 421, 511 and 521), fibronectin or the related and recombinantly expressed HSPGs syndecan-2 or agrin ( Figure 2A ).", "subject": "uniprot:O95866", "t": "2026-11-30T23:47:00Z", "trail": [["cheap", "perlecan (HSPG2)", true], ["cheap", "HBB", false], ["cheap", "ACTB", false], ["mid", "perlecan (HSPG2)", true], ["mid", "HBB", false], ["strong", "perlecan (HSPG2)", true], ["strong", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:P15692", "ok": false, "paper": "PPR347885", "sentence": "NPCs also produced VEGFB and VEGFA, which bind to VEGF receptors (FLT1, ADRB2, NRP1, and NRP2) in both NPCs and immune cells, especially macrophages.", "subject": "uniprot:O14786", "t": "2026-11-30T23:47:01Z", "trail": [["cheap", "VEGFA", false]]}
+{"kind": "verdict", "object": "uniprot:P49765", "ok": false, "paper": "PPR347885", "sentence": "NPCs also produced VEGFB and VEGFA, which bind to VEGF receptors (FLT1, ADRB2, NRP1, and NRP2) in both NPCs and immune cells, especially macrophages.", "subject": "uniprot:P17948", "t": "2026-11-30T23:47:06Z", "trail": [["cheap", "VEGFB", true], ["cheap", "INS", false], ["cheap", "CALM1", false], ["mid", "VEGFB", true], ["mid", "INS", false], ["strong", "VEGFB", false]]}
+{"candidates": 3, "kind": "turn", "papers": 7, "released": 1, "sealed": 2, "spent": 4.8528, "t": "2026-11-30T23:47:18Z"}

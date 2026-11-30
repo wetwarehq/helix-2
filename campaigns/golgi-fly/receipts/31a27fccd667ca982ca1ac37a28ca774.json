@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31436532",
+  "root": "a37fea7b67c2f76e6588e5c3ecff17a0f8f541faa247278670adec9d14447ac5",
+  "receipt": {
+    "success": true,
+    "transaction": "a37fea7b67c2f76e6588e5c3ecff17a0f8f541faa247278670adec9d14447ac5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e887425b717ece7acdab2593ad3a21503b5c814958be42eae969fcf46067cb60",
+            "id": "pmid:31436532",
+            "root": "a37fea7b67c2f76e6588e5c3ecff17a0f8f541faa247278670adec9d14447ac5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:47:18.788Z"
+          },
+          "sig": "_ynw8lWtxbNPj2yzMPftUPJ5b_gCob0SBodl3y2daakDj2zNz8R-67-siJRAB6WDzGTpbxHtqtatJivJrREzCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Heparan sulfates are critical regulators of the inhibitory megakaryocyte-platelet receptor G6b-B."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31436532%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b5bd1eeb761776bfbde99142448b14f2194c87ad70c0c9d50a2b13df6e153fc7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31436532"
+    }
+  ]
+}
