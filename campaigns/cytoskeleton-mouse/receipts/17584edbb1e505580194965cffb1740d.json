@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40309925",
+  "root": "6f36d56e66ee49f44cefdae42fd27d47200443aac31fa2ebd496df375541968a",
+  "receipt": {
+    "success": true,
+    "transaction": "6f36d56e66ee49f44cefdae42fd27d47200443aac31fa2ebd496df375541968a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5488a7026ea5cb3a698242531d48c6980bdd9066eaca5f65025880ed5d5c1461",
+            "id": "pmid:40309925",
+            "root": "6f36d56e66ee49f44cefdae42fd27d47200443aac31fa2ebd496df375541968a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:42:40.608Z"
+          },
+          "sig": "cHmvtkjipGJJp2GgCfh9MpVCjpD7DnfPoFinzuBUGMoJJ_L25--Byfhn7mcfyEtdflIKgotpVip49bY4kICHCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The phosphorylation of Pak1 by Erk1/2 to drive cell migration requires Arl4D acting as a scaffolding protein."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40309925%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:312be927a39571f35c5a0c259fb3db3c4e3d0277d88ae6ff28d1f7fa4e8e185e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40309925"
+    }
+  ]
+}

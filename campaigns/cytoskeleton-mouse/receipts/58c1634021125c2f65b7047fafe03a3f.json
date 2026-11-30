@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35700329",
+  "root": "68cde02fa6e6cc89bc7176835fcd0db4faee89099a2125d0af1e1e583d5b4487",
+  "receipt": {
+    "success": true,
+    "transaction": "68cde02fa6e6cc89bc7176835fcd0db4faee89099a2125d0af1e1e583d5b4487",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f28cb5e3f3c5f87d0799fd5d328892e55976708b75069c10673e944f55025912",
+            "id": "pmid:35700329",
+            "root": "68cde02fa6e6cc89bc7176835fcd0db4faee89099a2125d0af1e1e583d5b4487",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:42:28.542Z"
+          },
+          "sig": "C3dfoLQ80ws4kWy8rafC7rOilXOG8heps7cAozYXimdkj82dgIcmt8vyD3HWuCW-VaS1VWnUVhrNRQtHTFcSAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Androglobin, a chimeric mammalian globin, is required for male fertility."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35700329%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4e16ea6334ba427846f97764e724943870672e44ac8033e3f4a5966dbed68624"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35700329"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q99PE9",
+  "root": "f1f2b261002c2fe18c7b304986770405d221f4af5eb78db4ee3cba62b759fca0",
+  "receipt": {
+    "success": true,
+    "transaction": "f1f2b261002c2fe18c7b304986770405d221f4af5eb78db4ee3cba62b759fca0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1eca1e3b68b554f93515db93f87b07363ee6ea4692896e74b5893e88a56e0b88",
+            "id": "uniprot:Q99PE9",
+            "root": "f1f2b261002c2fe18c7b304986770405d221f4af5eb78db4ee3cba62b759fca0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:42:07.095Z"
+          },
+          "sig": "WERdiP0-jODSWtOuYksHCYJYJnNt8IrVNzxpEFN81q5x5n-OTx9PUePIY2pasBwSxZ6PYE4TPvHLZmkEJbGzAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ADP-ribosylation factor-like protein 4D"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99PE9.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:3a53b68252662028f7a6829b43ed98e0c40d81a4d55372e2499a45d8c2c03931"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99PE9"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "201"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99PE9.json",
+        "field": "/sequence/length",
+        "digest": "sha256:43974ed74066b207c30ffd0fed5146762e6c60745ac977004bc14507c7c42b50"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99PE9"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q63844"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40309925%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a41d6df6050257a3585d172f24eeccc7d976d894f07d97466d6df09444f9eeed"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99PE9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Q4fioVPSFZOnb_nJZ-1Kq4Jd5q_9H9Bg2A9PmCHzNpnGgd0pDSB9d_6H8L69y1Yb21Sy0QJaWH5SuEvF2-U6CQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40309925"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40309925%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a41d6df6050257a3585d172f24eeccc7d976d894f07d97466d6df09444f9eeed"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99PE9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "uavNk3wrZ-NM4wkWX2B6uJfSEeWkXj03K79huhmS3Ouu1ssKz0T5HpmPuroxiLGYQ3YW7JvwQmrsU8zmRr6VBQ"
+        }
+      ]
+    }
+  ]
+}

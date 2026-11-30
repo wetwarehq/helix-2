@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33416861",
+  "root": "cfc9ff4cd6b080c01f13b8c16d75dc67baac22a9159c1ead5fb72d2d46676063",
+  "receipt": {
+    "success": true,
+    "transaction": "cfc9ff4cd6b080c01f13b8c16d75dc67baac22a9159c1ead5fb72d2d46676063",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e04e059a4f4be3110fdce156f2c903ae5bf3e9d2ebbde66196a79913f347f38b",
+            "id": "pmid:33416861",
+            "root": "cfc9ff4cd6b080c01f13b8c16d75dc67baac22a9159c1ead5fb72d2d46676063",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:42:10.249Z"
+          },
+          "sig": "XluviS-sKp68dyVbp-a5b9wcphszXdERBDgy985KTYlxBSCdWSoVcHqPUtaLZuM80Zw3lHYr6R9SLzpEQzDgCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A septin GTPase scaffold of dynein-dynactin motors triggers retrograde lysosome transport."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33416861%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:af2a8b69172b24e6b9cf8a872632cf3a70b3eeb172fef923060a21ae91f34024"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33416861"
+    }
+  ]
+}

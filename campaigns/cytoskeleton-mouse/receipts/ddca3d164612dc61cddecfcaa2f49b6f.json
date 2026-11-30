@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33726789",
+  "root": "9cd96aab306a06b70d0543bdfa48a6d89b6eadc514aff4683185452a52a8e9ba",
+  "receipt": {
+    "success": true,
+    "transaction": "9cd96aab306a06b70d0543bdfa48a6d89b6eadc514aff4683185452a52a8e9ba",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2d2f3b02e43aed86f503f8175804e0a5117edc58eb756097270c296fce870b8e",
+            "id": "pmid:33726789",
+            "root": "9cd96aab306a06b70d0543bdfa48a6d89b6eadc514aff4683185452a52a8e9ba",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:42:19.245Z"
+          },
+          "sig": "x7LL6GJSb7ql7VW3V_LsvvA0xxJ8KkseaWDP8aX9rNCwsYN2lrxAbnUYM49CeCMrG49SKkQdTjd3XsY8zdKoDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The C. elegans homolog of human panic-disorder risk gene TMEM132D orchestrates neuronal morphogenesis through the WAVE-regulatory complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33726789%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e90669b52854d906d3f9cbcd9a1762676fb54ed378871ddd766a5c589907f70e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33726789"
+    }
+  ]
+}

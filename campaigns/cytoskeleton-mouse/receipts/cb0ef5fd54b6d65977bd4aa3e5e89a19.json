@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38719752",
+  "root": "9db7c99314547bd117b159149bbb18d579298242fac91fbe7173f0746008d432",
+  "receipt": {
+    "success": true,
+    "transaction": "9db7c99314547bd117b159149bbb18d579298242fac91fbe7173f0746008d432",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a3e8164ba42df2dfaf1d9c3dfd616ffc54dcdf2a412e634ecd365926d0957e6f",
+            "id": "pmid:38719752",
+            "root": "9db7c99314547bd117b159149bbb18d579298242fac91fbe7173f0746008d432",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:42:31.313Z"
+          },
+          "sig": "z-jbwj6zfljRrnD8EGha4gxL49rcSUbxXLMlwfSRqH_QqJsbrp34n_ALWQwtMMccbghc23PuOn4FOtAuKIJfAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The concerted action of SEPT9 and EPLIN modulates the adhesion and migration of human fibroblasts."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38719752%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5a3e9f059fa665b9bfe46a7a568e1ea5c566790e33b87720268a333ea9d0c022"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38719752"
+    }
+  ]
+}
