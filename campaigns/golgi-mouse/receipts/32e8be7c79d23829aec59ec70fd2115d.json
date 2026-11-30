@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39002678",
+  "root": "4db333261c5cf38f4f6da619251c7a1d2c7b1633db385e6b31dd03b52889c433",
+  "receipt": {
+    "success": true,
+    "transaction": "4db333261c5cf38f4f6da619251c7a1d2c7b1633db385e6b31dd03b52889c433",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c34c10a99d8d0055bdf2c6156d7fa4b51e611cfaff66d93ebc2ab5f199b53b22",
+            "id": "pmid:39002678",
+            "root": "4db333261c5cf38f4f6da619251c7a1d2c7b1633db385e6b31dd03b52889c433",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:09.599Z"
+          },
+          "sig": "66vesx3RjZn5N-_kFfWfirwdTuugO4QlJxXv2MOAf2ppnvbbQgfx1Q1PHDPMrOFGJgpO19iN0fptPk2-9XOPBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "GGA1 interacts with the endosomal Na+/H+ exchanger NHE6 governing localization to the endosome compartment."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39002678%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e7ff0c4a365190641770d0d88fe09898b8c233c41d9e933cefbbf6cdea0379ab"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39002678"
+    }
+  ]
+}

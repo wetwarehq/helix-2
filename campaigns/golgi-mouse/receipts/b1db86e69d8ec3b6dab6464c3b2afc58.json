@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8R0H9",
+  "root": "5868859b4507e6e86dfedc36b4642abd52748962a994f37c9f530a86a577b551",
+  "receipt": {
+    "success": true,
+    "transaction": "5868859b4507e6e86dfedc36b4642abd52748962a994f37c9f530a86a577b551",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "68accaaec779cf579144f182002138b340311253163b74f4ced94e921a807541",
+            "id": "uniprot:Q8R0H9",
+            "root": "5868859b4507e6e86dfedc36b4642abd52748962a994f37c9f530a86a577b551",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:04.237Z"
+          },
+          "sig": "XaMViA0t5ZIKCE0H5mO6GnJLMbCspW3X0QIUJ_AGqiUoCdKyZ8xQbA0yJ9wo8GU6gn4zUFfk2GSEH2GFPXE0CQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ADP-ribosylation factor-binding protein GGA1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8R0H9.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:82a075e07322c72f03a477c1f50c4b3503e52641a7ea99b971c67bfc7c0db9f3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8R0H9"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "635"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8R0H9.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2618182c3894875e16eeafa6c24e1fe926150ebc6403980c2cb1bbff192d296d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8R0H9"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:A1L3P4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39002678%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:711cdde3ddc03d0120dd88e05a267c4bbc5e77443ef9a2d92d59d1d070948d51"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8R0H9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "cKJuFBVFHYFrZSWRA8HYSDV0DqpArR7VFtLkKp-tT26SDaS96Bp-FTipoHvbbsxzuLzd_7qwUrxA8S3yewOIAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39002678"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39002678%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:711cdde3ddc03d0120dd88e05a267c4bbc5e77443ef9a2d92d59d1d070948d51"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8R0H9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "EkN1SccdAEwQ8H-bpDt-TmANe0kN5UjlOQCS-0ci25HgjHVIwOLjr0lyNNqO9KqvGKEZ8XCX7B09P2cy3bBCDA"
+        }
+      ]
+    }
+  ]
+}

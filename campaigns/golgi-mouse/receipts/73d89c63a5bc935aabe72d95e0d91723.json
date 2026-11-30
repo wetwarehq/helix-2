@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41717013",
+  "root": "084f2e7e84ce5691a119e3e6b352507282a97b09ecde47c7ac0817468af7e612",
+  "receipt": {
+    "success": true,
+    "transaction": "084f2e7e84ce5691a119e3e6b352507282a97b09ecde47c7ac0817468af7e612",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c4df51685fc07481bc4c6658f4693bd7cbad84ddb4777b6f902e554b271572fb",
+            "id": "pmid:41717013",
+            "root": "084f2e7e84ce5691a119e3e6b352507282a97b09ecde47c7ac0817468af7e612",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:13.237Z"
+          },
+          "sig": "BXPa-3EddS5vmcnCPtXddn7Gppf-DzCoNOX4qXZp4D52nBLSON2D9FdiKG0pZUCL9fSJtnwzzvLMaAu9KMMSAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The microcephaly-associated protein YIPF5 differentially regulates ER export."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41717013%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5ede006cf798446e086c9f4aabdbb1c4e6402b01d8412b2d27e6acc9619789f3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41717013"
+    }
+  ]
+}

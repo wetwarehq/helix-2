@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39865938",
+  "root": "39f6b11d19ca2ddbbc52d19b32bc7b8206d3887a2425f221f65200c5a13b1a2d",
+  "receipt": {
+    "success": true,
+    "transaction": "39f6b11d19ca2ddbbc52d19b32bc7b8206d3887a2425f221f65200c5a13b1a2d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0da8870a4765067e5b47866816b7822c6a950b17d4c8accc099be105fb86d5a2",
+            "id": "pmid:39865938",
+            "root": "39f6b11d19ca2ddbbc52d19b32bc7b8206d3887a2425f221f65200c5a13b1a2d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:11.322Z"
+          },
+          "sig": "RGs8IGE_ojNqBQdRGjQiIX38jYiE-rP7iI-iDhd3uSqF99YP8oi2hdCj-AGefjSoWdDlXfboXKrh-QEWD_SwDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "\u03b3-secretase facilitates retromer-mediated retrograde transport."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39865938%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ec1887ed7bd8ff813dee186df8b2b465fb4b9c48edaa5cfaea927370dc36e542"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39865938"
+    }
+  ]
+}
