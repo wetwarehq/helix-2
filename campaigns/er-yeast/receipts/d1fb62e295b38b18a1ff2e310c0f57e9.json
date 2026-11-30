@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P00359",
+  "root": "00c584d9ec72db991674b5ca3ff8f9ac67d8f74384f6d256a1343f2f2362ff36",
+  "receipt": {
+    "success": true,
+    "transaction": "00c584d9ec72db991674b5ca3ff8f9ac67d8f74384f6d256a1343f2f2362ff36",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d019d7e4d6d114271e2007559bb2b1886a09137bed93bb86e16ce2e3b838c528",
+            "id": "uniprot:P00359",
+            "root": "00c584d9ec72db991674b5ca3ff8f9ac67d8f74384f6d256a1343f2f2362ff36",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:58:57.918Z"
+          },
+          "sig": "glEYq98NNH53vv1u2tcj2Jghsil2W321otUpF0zoOIv0EkIioiEOxD0w4DQgZ7RA4UCxPQ9jyI01rBCD3qA7Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Glyceraldehyde-3-phosphate dehydrogenase 3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P00359.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:6f294d52e44102308dff7396c39d611b0b810c67edec7de46dbed219b791c0ac"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P00359"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "332"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P00359.json",
+        "field": "/sequence/length",
+        "digest": "sha256:7104741a92e73eb6c5d69cd04cf0afbe50a8796a010d8fa25daaf79e5e173bf3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P00359"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P00445"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34969852%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3e917ab25e4f75d6c91a512f183fb9ca84d8c75125334078155bb7f95dfeb6dc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P00359",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HVjXNHCKcLgVZr2ySZBwCegDnUKe2Lhn8efNU6HnhCTOIsG9szGLrzh2hhFx_O0JwI-bkLymlF6k0PH09eNzBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34969852"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34969852%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3e917ab25e4f75d6c91a512f183fb9ca84d8c75125334078155bb7f95dfeb6dc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P00359",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Lfyel9v6s9YGn4IRZVO-r7FCikhOGhi0rJyqk7ma-jaDU2E_AivG6ogGm8Jm7-g0uIrH3NAOsldfqTGT8mrNCg"
+        }
+      ]
+    }
+  ]
+}

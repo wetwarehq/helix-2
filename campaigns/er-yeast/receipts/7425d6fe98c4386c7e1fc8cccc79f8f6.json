@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34969852",
+  "root": "fdbc1d8f8be49c4443634017af7ee8d67b8583351858abf6df90aa4a56446a0e",
+  "receipt": {
+    "success": true,
+    "transaction": "fdbc1d8f8be49c4443634017af7ee8d67b8583351858abf6df90aa4a56446a0e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1fc86966b6fe26d036fef5a33a3893c38d82d25bb2a20976586cde0621ee9a57",
+            "id": "pmid:34969852",
+            "root": "fdbc1d8f8be49c4443634017af7ee8d67b8583351858abf6df90aa4a56446a0e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:58:59.437Z"
+          },
+          "sig": "06UMlGNs5hoaaZPSnYuZ-Da-cyqy25bDjiximz2aLsNnUgAmJo0fo04J9LybdD8DCg49o7O-mqlLvi2M-YQABg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Sod1 integrates oxygen availability to redox regulate NADPH production and the thiol redoxome."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34969852%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2e8664768f31397a1372d00187820ec4590480e08cf67526ca9d7442f603ae01"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34969852"
+    }
+  ]
+}

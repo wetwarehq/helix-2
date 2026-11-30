@@ -54,3 +54,57 @@
 {"kind": "verdict", "object": "uniprot:O60200", "ok": true, "paper": "PPR85551", "sentence": "Secondary structure prediction revealed that this segment is disordered.", "subject": "uniprot:Q05776", "t": "2026-11-30T23:52:16Z", "trail": [["cheap", "MDM35", true], ["cheap", "INS", false], ["cheap", "CALM1", false], ["mid", "MDM35", true], ["mid", "INS", false], ["strong", "MDM35", true], ["strong", "APOA1", false]]}
 {"kind": "verdict", "object": "uniprot:P38736", "ok": false, "paper": "PPR426269", "sentence": "Together, these data suggest that Glo3 can weakly bind Gos1 but unlike COPI, this interaction is not stabilized by the presence of Ub.", "subject": "uniprot:P38682", "t": "2026-11-30T23:52:16Z", "trail": [["cheap", "GOS1", false]]}
 {"candidates": 2, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.0446, "t": "2026-11-30T23:52:21Z"}
+{"chars": 2137, "kind": "distil", "n": 3, "paper": "PPR198550", "t": "2026-11-30T23:57:30Z"}
+{"code": "unresolved", "gene": "YAP1", "kind": "refuse", "paper": "PPR198550", "partner": "cyclo[E-LYLAYPAH-K]", "t": "2026-11-30T23:57:32Z"}
+{"code": "unresolved", "gene": "YAP1", "kind": "refuse", "paper": "PPR198550", "partner": "QLYLAYPAHK", "t": "2026-11-30T23:57:35Z"}
+{"code": "unresolved", "gene": "YAP1", "kind": "refuse", "paper": "PPR198550", "partner": "cyclo[E-VQCRGKGEQ-K]", "t": "2026-11-30T23:57:38Z"}
+{"chars": 594, "kind": "distil", "n": 0, "paper": "PPR102719", "t": "2026-11-30T23:57:39Z"}
+{"chars": 3785, "kind": "distil", "n": 2, "paper": "PPR379446", "t": "2026-11-30T23:57:41Z"}
+{"chars": 4690, "kind": "distil", "n": 4, "paper": "PPR9886", "t": "2026-11-30T23:57:45Z"}
+{"chars": 1704, "kind": "distil", "n": 2, "paper": "PPR173227", "t": "2026-11-30T23:57:48Z"}
+{"code": "unresolved", "gene": "CDC50B", "kind": "refuse", "paper": "PPR173227", "partner": "ATP2", "t": "2026-11-30T23:57:50Z"}
+{"code": "unresolved", "gene": "CDC50A", "kind": "refuse", "paper": "PPR173227", "partner": "ATP2", "t": "2026-11-30T23:57:50Z"}
+{"chars": 5695, "kind": "distil", "n": 2, "paper": "PPR452808", "t": "2026-11-30T23:57:52Z"}
+{"code": "unresolved", "gene": "SFL1", "kind": "refuse", "paper": "PPR452808", "partner": "MRS DNA zip code", "t": "2026-11-30T23:57:54Z"}
+{"code": "unresolved", "gene": "HMS2", "kind": "refuse", "paper": "PPR452808", "partner": "MRS DNA zip code", "t": "2026-11-30T23:57:54Z"}
+{"chars": 1410, "kind": "distil", "n": 4, "paper": "PPR114249", "t": "2026-11-30T23:57:57Z"}
+{"kind": "skip", "paper": "PPR656424", "t": "2026-11-30T23:57:59Z", "why": "no cue window"}
+{"chars": 1581, "kind": "distil", "n": 1, "paper": "PPR627441", "t": "2026-11-30T23:58:01Z"}
+{"code": "unresolved", "gene": "TLD1", "kind": "refuse", "paper": "PPR627441", "partner": "triacylglycerol", "t": "2026-11-30T23:58:02Z"}
+{"kind": "skip", "paper": "PPR82794", "t": "2026-11-30T23:58:02Z", "why": "no cue window"}
+{"chars": 658, "kind": "distil", "n": 0, "paper": "PPR509338", "t": "2026-11-30T23:58:03Z"}
+{"kind": "skip", "paper": "PPR388191", "t": "2026-11-30T23:58:03Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR277445", "t": "2026-11-30T23:58:03Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR249480", "t": "2026-11-30T23:58:03Z", "why": "no cue window"}
+{"chars": 2858, "kind": "distil", "n": 0, "paper": "PPR215467", "t": "2026-11-30T23:58:04Z"}
+{"kind": "skip", "paper": "PPR729988", "t": "2026-11-30T23:58:04Z", "why": "no cue window"}
+{"chars": 1652, "kind": "distil", "n": 0, "paper": "PPR647314", "t": "2026-11-30T23:58:05Z"}
+{"chars": 983, "kind": "distil", "n": 1, "paper": "PPR293056", "t": "2026-11-30T23:58:06Z"}
+{"kind": "skip", "paper": "PPR628007", "t": "2026-11-30T23:58:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR653239", "t": "2026-11-30T23:58:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR235083", "t": "2026-11-30T23:58:06Z", "why": "no cue window"}
+{"chars": 1134, "kind": "distil", "n": 2, "paper": "PPR562409", "t": "2026-11-30T23:58:08Z"}
+{"chars": 1120, "kind": "distil", "n": 1, "paper": "PPR77755", "t": "2026-11-30T23:58:12Z"}
+{"chars": 678, "kind": "distil", "n": 1, "paper": "PPR151698", "t": "2026-11-30T23:58:14Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR151698", "partner": "CONA", "t": "2026-11-30T23:58:15Z"}
+{"chars": 1712, "kind": "distil", "n": 1, "paper": "PPR353317", "t": "2026-11-30T23:58:16Z"}
+{"code": "unresolved", "gene": "HO-2", "kind": "refuse", "paper": "PPR353317", "partner": "heme", "t": "2026-11-30T23:58:17Z"}
+{"kind": "skip", "paper": "PPR387104", "t": "2026-11-30T23:58:17Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR297206", "t": "2026-11-30T23:58:17Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR554394", "t": "2026-11-30T23:58:17Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR467933", "t": "2026-11-30T23:58:17Z", "why": "no cue window"}
+{"chars": 427, "kind": "distil", "n": 0, "paper": "PPR359120", "t": "2026-11-30T23:58:18Z"}
+{"kind": "verdict", "object": "uniprot:P25587", "ok": false, "paper": "PPR379446", "sentence": "While sei1\u2206 cells had markedly decreased Ldb16 protein levels, mutants of the lumenal \u03b1-helix had normal or slightly decreased amounts of Ldb16, indicating this region is not required for binding and stabilization of Ldb16 by Sei1 (Extended Data Fig. 4e ) 22 .", "subject": "uniprot:Q06058", "t": "2026-11-30T23:58:19Z", "trail": [["cheap", "LDB16", false]]}
+{"kind": "verdict", "object": "uniprot:P32915", "ok": false, "paper": "PPR9886", "sentence": "In WT, we identified 38 bona fide Sbh1 interactors, including those that have previously been reported such as Ost4, Sec61, Spc2, Ssb1, Sss1, and Yop1 52 , 55 \u2013 57 (Fig. 4c ).", "subject": "uniprot:P52870", "t": "2026-11-30T23:58:24Z", "trail": [["cheap", "SEC61", true], ["cheap", "APOA1", false], ["cheap", "LEP", false], ["mid", "SEC61", true], ["mid", "APOA1", false], ["strong", "SEC61", false]]}
+{"kind": "verdict", "object": "uniprot:P40318", "ok": false, "paper": "PPR9886", "sentence": "These include the membrane-embedded ubiquitin-protein ligase Doa10 which is part of the ERAD Doa10 complex 58 , 59 .", "subject": "uniprot:P52870", "t": "2026-11-30T23:58:28Z", "trail": [["cheap", "DOA10", true], ["cheap", "GCG", false], ["cheap", "LEP", false], ["mid", "DOA10", true], ["mid", "GCG", false], ["strong", "DOA10", false]]}
+{"kind": "verdict", "object": "uniprot:P25694", "ok": false, "paper": "PPR9886", "sentence": "The AAA + ATPase protein Cdc48 was also found to interact with Sbh1 in opi3 \u0394 cells (Fig. 4d ).", "subject": "uniprot:P52870", "t": "2026-11-30T23:58:29Z", "trail": [["cheap", "CDC48", false]]}
+{"kind": "verdict", "object": "uniprot:Q02890", "ok": false, "paper": "PPR9886", "sentence": "Another important player of the ERAD pathway, Png1, was found to exclusively interact with Sbh1 under lipid bilayer stress.", "subject": "uniprot:P52870", "t": "2026-11-30T23:58:30Z", "trail": [["cheap", "PNG1", false]]}
+{"kind": "verdict", "object": "uniprot:P18410", "ok": false, "paper": "PPR114249", "sentence": "Since Nem1 and Spo7 form a stable complex (Siniossoglou et al , 1998 ), these results suggest that Ice2, Nem1, and Spo7 can form a ternary complex.", "subject": "uniprot:P38757", "t": "2026-11-30T23:58:34Z", "trail": [["cheap", "SPO7", true], ["cheap", "CALM1", false], ["cheap", "APOA1", false], ["mid", "SPO7", true], ["mid", "CALM1", false], ["strong", "SPO7", false]]}
+{"kind": "verdict", "object": "uniprot:P32567", "ok": false, "paper": "PPR114249", "sentence": "This notion together with the fact that the Nem1\u2010Spo7 complex physically interacts with Pah1 (Karanasios et al , 2013 ) implies that Ice2 is in the vicinity of a pool of Pah1.", "subject": "uniprot:P18410", "t": "2026-11-30T23:58:35Z", "trail": [["cheap", "PAH1", false]]}
+{"kind": "verdict", "object": "uniprot:P38757", "ok": false, "paper": "PPR114249", "sentence": "Together, these findings show that Ice2 interacts with and restrains the Nem1\u2010Spo7 phosphatase complex, thus opposing dephosphorylation and activation of Pah1.", "subject": "uniprot:P40499", "t": "2026-11-30T23:58:36Z", "trail": [["cheap", "NEM1", false]]}
+{"kind": "verdict", "object": "uniprot:P32567", "ok": false, "paper": "PPR114249", "sentence": "Indeed, fusion of Ice2 to the non\u2010specific biotin ligase TurboID (Branon et al , 2018 ) resulted in biotinylation of Pah1.", "subject": "uniprot:P40499", "t": "2026-11-30T23:58:37Z", "trail": [["cheap", "PAH1", false]]}
+{"kind": "verdict", "object": "uniprot:P00445", "ok": true, "paper": "PPR293056", "sentence": "We next found that Sod1 interacts with and regulates GAPDH activity.", "subject": "uniprot:P00359", "t": "2026-11-30T23:58:43Z", "trail": [["cheap", "SOD1", true], ["cheap", "LEP", false], ["cheap", "ACTB", false], ["mid", "SOD1", true], ["mid", "LEP", false], ["strong", "SOD1", true], ["strong", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NP58", "ok": false, "paper": "PPR562409", "sentence": "The data further supports the occurrence of interaction between the ABCB5\u03b2-ABCB6 and ABCB5\u03b2-ABCB9 protein pairs ( Fig. 3 ).", "subject": "uniprot:Q2M3G0", "t": "2026-11-30T23:58:47Z", "trail": [["cheap", "ABCB6", true], ["cheap", "CALM1", false], ["cheap", "GAPDH", false], ["mid", "ABCB6", true], ["mid", "CALM1", false], ["strong", "ABCB6", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NP78", "ok": false, "paper": "PPR562409", "sentence": "The data further supports the occurrence of interaction between the ABCB5\u03b2-ABCB6 and ABCB5\u03b2-ABCB9 protein pairs ( Fig. 3 ).", "subject": "uniprot:Q2M3G0", "t": "2026-11-30T23:58:50Z", "trail": [["cheap", "ABCB9", true], ["cheap", "APOA1", false], ["cheap", "GCG", false], ["mid", "ABCB9", false]]}
+{"kind": "verdict", "object": "chebi:16113", "ok": false, "paper": "PPR77755", "sentence": "We chose cholesterol-bound Lam4S2 for these analyses because we ( Gatta et al., 2015 ) and others ( Gatta et al., 2018 ) have previously showed that Lam4S2 binds cholesterol.", "subject": "uniprot:P38800", "t": "2026-11-30T23:58:55Z", "trail": [["cheap", "cholesterol", true], ["cheap", "dopamine", false], ["cheap", "glucose", false], ["mid", "cholesterol", true], ["mid", "dopamine", false], ["strong", "cholesterol", false]]}
+{"candidates": 13, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.256, "t": "2026-11-30T23:58:59Z"}
