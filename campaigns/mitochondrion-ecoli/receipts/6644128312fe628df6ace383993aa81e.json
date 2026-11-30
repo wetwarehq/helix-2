@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P53207",
+  "root": "f78ae71a094bdff4194abc9e66794e427728dad1ffd7753086a363763d34dd4c",
+  "receipt": {
+    "success": true,
+    "transaction": "f78ae71a094bdff4194abc9e66794e427728dad1ffd7753086a363763d34dd4c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "169d34c18eeeea468f253daea6386967706a00949ddb207bd126846de4c0c27d",
+            "id": "uniprot:P53207",
+            "root": "f78ae71a094bdff4194abc9e66794e427728dad1ffd7753086a363763d34dd4c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:32:49.018Z"
+          },
+          "sig": "HbgskcOj1WurbdJJP5I5Qd7jtU10FIL-iU0pPOF04NkProotzpID8zcWIvYhLnMSTM--MO-RBl_OlKys8W-uBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "U1 small nuclear ribonucleoprotein component SNU71"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P53207.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f9b42bfbca68e4bfbb6632782464993dc03010b3525a879c6177b44a3c4c0947"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53207"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "620"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P53207.json",
+        "field": "/sequence/length",
+        "digest": "sha256:524148f24802f8c68974c2e1ecc8b8f47d0d60b7a0d1948951c050a25b5a8e59"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53207"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P33203"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38688558%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7412676410ef976c54ba5c36069e7bca3f194adb887f8ed1fa16907ce758bbe0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53207",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "dYYuUe3igG3bCgKHddJK636BVTp3c0CSmzqb5mMoMHbwXNFVTofOyl8fnpniuxA-w_sa259vaaeJ8Xg9kA_jCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38688558"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38688558%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7412676410ef976c54ba5c36069e7bca3f194adb887f8ed1fa16907ce758bbe0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53207",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ZmscTyqhltUkH45PKq2PSkcXKIi0rxDRWRDab5abx1NiQu4H1QVm_SJyaIfQMDM9xwUnKn9zzGVOmLLelorhAA"
+        }
+      ]
+    }
+  ]
+}

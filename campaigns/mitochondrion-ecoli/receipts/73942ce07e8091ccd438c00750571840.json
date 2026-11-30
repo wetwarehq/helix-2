@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9HAV7",
+  "root": "ecf5b8722ca26ee8f2beea65a664376bb12b48f1f6af7b71fba21db236cec004",
+  "receipt": {
+    "success": true,
+    "transaction": "ecf5b8722ca26ee8f2beea65a664376bb12b48f1f6af7b71fba21db236cec004",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0c0ec2ed4cb570c790c1d75a0883472cea2bb8c5eb98630bb5eb6a81e73c9fc3",
+            "id": "uniprot:Q9HAV7",
+            "root": "ecf5b8722ca26ee8f2beea65a664376bb12b48f1f6af7b71fba21db236cec004",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:33:11.825Z"
+          },
+          "sig": "LnkKtrbfg2Zsm3d80lGDzAa1iosEG2Y12k9mw9Y3zCkyjsbHPUxBTRqB68NBXYr0x9imel5ZY7oCZHJNiZa3AQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "GrpE protein homolog 1, mitochondrial"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9HAV7.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:6d34ede55992e9c9688e75d27641634d6e288041acb692facf0c38829d17ff88"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HAV7"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "217"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9HAV7.json",
+        "field": "/sequence/length",
+        "digest": "sha256:16badfc6202cb3f8889e0f2779b19218af4cbb736e56acadce8148aba9a7a9f8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HAV7"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P38646"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39445986%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f68307c89f2030d2f0c67f18ba7808086cbdcb44dcfcb4c5c9b60ff67518a551"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HAV7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Pbb8govPzVSzS4_vlp1i9fjEqojpGbyrWQFD3_az6EOnu2zWrXPtDJk2OMblK23Kvzreib54u9Qr7KJbmz6TAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39445986"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39445986%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f68307c89f2030d2f0c67f18ba7808086cbdcb44dcfcb4c5c9b60ff67518a551"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HAV7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "J15BjyfbjbNFU4lqVWjdsWzxL2nua8xYlfDrRypmv9O6Q7yNbSuT46TlwTrdzSFgJAOe91vJe4x9H6Awl7KSAA"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39445986",
+  "root": "881fec98c2bbd9e82cc9d9a156799a76bc12cb205cdd7fd6886e9d046456d63f",
+  "receipt": {
+    "success": true,
+    "transaction": "881fec98c2bbd9e82cc9d9a156799a76bc12cb205cdd7fd6886e9d046456d63f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f1e15a290190cc3cc70ff434f1816b8d5f3c10aab80a62c56310b03d4769b3c9",
+            "id": "pmid:39445986",
+            "root": "881fec98c2bbd9e82cc9d9a156799a76bc12cb205cdd7fd6886e9d046456d63f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:33:22.409Z"
+          },
+          "sig": "7qDJe8lTLH2PNNF96q2oLeCdx5ymSVA8tp4EVVbm684JTaaqdo6u8ZkbtonpVBqPvHlHbJ2-exFAB7k5ucg2BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Preferential binding of ADP-bound mitochondrial HSP70 to the nucleotide exchange factor GRPEL1 over GRPEL2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39445986%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b30ac9195f711196616bc53e9f9be3e93db9bced4278422c066200889c92c2dc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39445986"
+    }
+  ]
+}

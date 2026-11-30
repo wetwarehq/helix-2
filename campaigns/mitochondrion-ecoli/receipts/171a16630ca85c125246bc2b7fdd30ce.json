@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40246839",
+  "root": "9aa0c864de1fb481908b87ebcfe0930c02ac5279160854c5e9a5cef93dc1f99c",
+  "receipt": {
+    "success": true,
+    "transaction": "9aa0c864de1fb481908b87ebcfe0930c02ac5279160854c5e9a5cef93dc1f99c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e2d01c2d3dba5ed4af4b1f2ea18c0cf6375a149fcfe99a30de4b42a6e3ef086b",
+            "id": "pmid:40246839",
+            "root": "9aa0c864de1fb481908b87ebcfe0930c02ac5279160854c5e9a5cef93dc1f99c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:33:38.241Z"
+          },
+          "sig": "hdNbNB3QPeKdif6OJl3K_ImZiPYA-3lALloowYlT4OnDAlh1i7YOpC66XLFO7ihuDugeyZoUTv0vIFIRaG5_DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mitochondrial complexity is regulated at ER-mitochondria contact sites via PDZD8-FKBP8 tethering."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40246839%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cd1ab79f2147a81554e11b6aa9a02793b18a44bb36726bdd6e65124a28d19d1d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40246839"
+    }
+  ]
+}

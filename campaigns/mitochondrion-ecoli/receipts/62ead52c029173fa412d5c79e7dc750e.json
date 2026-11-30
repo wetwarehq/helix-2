@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P33203",
+  "root": "41f3885c862791a3fbf6177e5c542a354044cd22836d3bb946e0fc5c20dc04b5",
+  "receipt": {
+    "success": true,
+    "transaction": "41f3885c862791a3fbf6177e5c542a354044cd22836d3bb946e0fc5c20dc04b5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9412d3e70b469d1c7e49465610a0b2ba2c8737cc88de300f0b591949c97754f7",
+            "id": "uniprot:P33203",
+            "root": "41f3885c862791a3fbf6177e5c542a354044cd22836d3bb946e0fc5c20dc04b5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:32:44.563Z"
+          },
+          "sig": "CBOuvBmWnLPbNhgCroZLGoSaQabwAEV-WzjEHg-K9ufTpMJvFAtIrubYxTb2PMyezSMtyJRlQzemrD1K2aSRAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Pre-mRNA-processing protein PRP40"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P33203.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f54c4df85b0b50449de43b53c26b4f4140c4af723185afaf76d45e637dba269d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P33203"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "583"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P33203.json",
+        "field": "/sequence/length",
+        "digest": "sha256:62bfa285013f08807d394266cdf8261dd060a704959ae9c20e4ad262b65da12a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P33203"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P53207"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38688558%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7412676410ef976c54ba5c36069e7bca3f194adb887f8ed1fa16907ce758bbe0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P33203",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "P2qsdgnk4QLsO1vbbc2WK8hIV2iSstSMrlyutYjmm5iaq8HdOEIGSrmza4qo7_NM7FoDR0Aya3svkeFUHQniCw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q12186"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38688558%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7412676410ef976c54ba5c36069e7bca3f194adb887f8ed1fa16907ce758bbe0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P33203",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1YuCYo7YfqPv1CEfAbYvCxs4Yyi6n0VA2BMZ7AB5zCr-psov8PBUhG1D79ihzLiNMBk0yOXIUxA4lubmZXJIBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38688558"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38688558%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7412676410ef976c54ba5c36069e7bca3f194adb887f8ed1fa16907ce758bbe0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P33203",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ohx1mRFa8nuR7c3moXyrsR7vGJ6IROoM-vUvpddzmH0fsK3FOzAzaMAuznC-eJwITFm5YQarCLUfrszqX5jnDQ"
+        }
+      ]
+    }
+  ]
+}

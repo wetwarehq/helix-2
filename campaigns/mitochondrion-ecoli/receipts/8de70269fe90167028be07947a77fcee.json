@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38688558",
+  "root": "408b8d0ccbdc3c0d67b1ff2ab269cab6389d0cea8261d191c5fc57f4f6cd4bae",
+  "receipt": {
+    "success": true,
+    "transaction": "408b8d0ccbdc3c0d67b1ff2ab269cab6389d0cea8261d191c5fc57f4f6cd4bae",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7f4d54b9570c7dc9cc695d32c143497b78ebad8f2aadf531dc5a940fcd1157f1",
+            "id": "pmid:38688558",
+            "root": "408b8d0ccbdc3c0d67b1ff2ab269cab6389d0cea8261d191c5fc57f4f6cd4bae",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:33:20.575Z"
+          },
+          "sig": "Py9da-W1LQlTJwDfrGc6v4i5V8hLiMSYE8UOxtrIJ12YPGrm-BOz0UMWL1FOc7f-FNEj6Tj-wDUSJHyBEeLsDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Selected humanization of yeast U1 snRNP leads to global suppression of pre-mRNA splicing and mitochondrial dysfunction in the budding yeast."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38688558%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:baf95f93a452451c395f940dffb6a0b8e10b405ed65239763edd9cb8f665c481"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38688558"
+    }
+  ]
+}
