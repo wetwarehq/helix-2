@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30988453",
+  "root": "fa8ad22e9cb12e713bc1d96e2c0dcaac0f656680d46659f7780908a81d473ca7",
+  "receipt": {
+    "success": true,
+    "transaction": "fa8ad22e9cb12e713bc1d96e2c0dcaac0f656680d46659f7780908a81d473ca7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ff2c38cb26c37eb08a3e9f74a548db897f0727aecc1d648b0b1626f63fbcd58c",
+            "id": "pmid:30988453",
+            "root": "fa8ad22e9cb12e713bc1d96e2c0dcaac0f656680d46659f7780908a81d473ca7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:16:10.707Z"
+          },
+          "sig": "PF7NgOE7blpmnazdtLevdoY9ukynqrvwiQCLhBgYWBtSAQ6sOyzoKKBMi6ioUtuN0k_hKehDPZ2WBda6oDB5Dg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "SWITCH 1/DYAD is a WINGS APART-LIKE antagonist that maintains sister chromatid cohesion in meiosis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30988453%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ebebea69caf095b448eb410bcbf9372e47f9c55ed499afb3007111939989b147"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30988453"
+    }
+  ]
+}

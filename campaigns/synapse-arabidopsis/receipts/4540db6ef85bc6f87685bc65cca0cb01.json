@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q5VXU9",
+  "root": "9049b8e7e2e2ccc01ca233276546dd62559261375f733019630e6cd7329b80a3",
+  "receipt": {
+    "success": true,
+    "transaction": "9049b8e7e2e2ccc01ca233276546dd62559261375f733019630e6cd7329b80a3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "65c400bef112b9197d2ee4ba88ccec2f7c18c579c6fd6b1b27a14da1cab902ae",
+            "id": "uniprot:Q5VXU9",
+            "root": "9049b8e7e2e2ccc01ca233276546dd62559261375f733019630e6cd7329b80a3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:15:24.774Z"
+          },
+          "sig": "p7RGOrqGt9cHrE-FsIIRmGdtTQWe7C_TAuwGNtUXset-htrx6JoCOLv9rKe_uLEPvdz-q-kRIOh7YLmubLuhCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein shortage in chiasmata 1 ortholog"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q5VXU9.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:8b05e2eb97dea5be768f2930b91e943c4b7b9e38a32b74f118c9a3b74196f929"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5VXU9"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1444"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q5VXU9.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2315bd64e75a346541681575e5b227059bc726907f5a5b893505b648a3062e77"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5VXU9"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q5VVC0"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30566683%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:396d905571531c3f113b2fa26d50ba3e9d1ca9001307f795865b9b19e8402824"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5VXU9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9gfyDPvpqAZ-ywGQewLn2X1DOIP7Be0yX5tXgdbCZZf8s-NOEESnVSSqVwpzPjYKZbTdJDcr95HCZvQhE7e6DA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:30566683"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30566683%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:396d905571531c3f113b2fa26d50ba3e9d1ca9001307f795865b9b19e8402824"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5VXU9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "UHD1iXssjUNtfrmWIWTGC322GhkJENmq-OgI-jG9h8TvLGezUJ11BYM8CvcEirz6QsQXkUHzg4dqP1s30nAoCw"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9LTH9",
+  "root": "6c771321eca954e7cd7b6209bb63508d7bde2c78616a0b66b4a3ece165364d5e",
+  "receipt": {
+    "success": true,
+    "transaction": "6c771321eca954e7cd7b6209bb63508d7bde2c78616a0b66b4a3ece165364d5e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d9571b160ba6ebd17dc003845464e70d6908c8507b27b0aaf24df94d8f442194",
+            "id": "uniprot:Q9LTH9",
+            "root": "6c771321eca954e7cd7b6209bb63508d7bde2c78616a0b66b4a3ece165364d5e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:15:56.296Z"
+          },
+          "sig": "q9xS2a_C5I8NYzbcbKcm04BdE2eV0rJXjbtn4VrDigvt08Oano-xhH5vGAtun9Pn8u8KCZOrJ9U7RtqS6mpOAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Zinc transporter 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9LTH9.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:9020e7fce3dc14b81a2408da637939354c41b0311dbfd730bd7394a9f969a4c0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9LTH9"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "353"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9LTH9.json",
+        "field": "/sequence/length",
+        "digest": "sha256:459535faa370a3b5f8b87203b089623c7aeb9325abf241ec8a685b9c325047a3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9LTH9"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:4705"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30566683%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:396d905571531c3f113b2fa26d50ba3e9d1ca9001307f795865b9b19e8402824"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9LTH9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rMzq5tO64HMfAcvn1Zi1vZVKy5ghVEtdfxUGhAaUTEr7BotvhuMabztfvflTuop3_IlAfPUcCpAxsi5pvRgNAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:30566683"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30566683%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:396d905571531c3f113b2fa26d50ba3e9d1ca9001307f795865b9b19e8402824"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9LTH9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5Q1u3cXjjwK_UimdpKBaYvaxSZkS2GWp-aiq2ntU_TdNUFZSC5y3fHX5bo30jLQNLPq6rqSuwI6Fs1deS3TtDw"
+        }
+      ]
+    }
+  ]
+}

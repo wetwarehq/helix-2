@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38580643",
+  "root": "08e43d011dbf35515a7a2995684923a0cbfc640cae0f0bb2bd40b4bedf3b6c57",
+  "receipt": {
+    "success": true,
+    "transaction": "08e43d011dbf35515a7a2995684923a0cbfc640cae0f0bb2bd40b4bedf3b6c57",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "935e77efe1261af55e9cf34425aa0ef21b012ab0b889343917c4281359c3c040",
+            "id": "pmid:38580643",
+            "root": "08e43d011dbf35515a7a2995684923a0cbfc640cae0f0bb2bd40b4bedf3b6c57",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:16:26.726Z"
+          },
+          "sig": "__82CT15wIbK1bDXF_sfY_tu2T7KHeACYwKPiOkPzobB2EfiBmmzJlgocntdAMDO5Jk9p9tVl91CShNRjnPLDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Seeding the meiotic DNA break machinery and initiating recombination on chromosome axes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38580643%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:fa8bebf6f121e9eba894133d036d917e1392977bd2fc8552aabebbc13df480a9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38580643"
+    }
+  ]
+}

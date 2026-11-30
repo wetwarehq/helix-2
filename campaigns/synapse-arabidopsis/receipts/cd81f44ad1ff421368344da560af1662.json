@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34847148",
+  "root": "29518e5ec8ca5c6cc82fc3073466119dd866a884e064d8a1316e971d7dc2fbac",
+  "receipt": {
+    "success": true,
+    "transaction": "29518e5ec8ca5c6cc82fc3073466119dd866a884e064d8a1316e971d7dc2fbac",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6aca5096cedcaeb087cc342bfa9247236bbaed5f73a32ab714c25ec555f1f254",
+            "id": "pmid:34847148",
+            "root": "29518e5ec8ca5c6cc82fc3073466119dd866a884e064d8a1316e971d7dc2fbac",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:16:17.774Z"
+          },
+          "sig": "syeEUArhv3siGNahqDioehpyVhCaZDfgAv-iCdccBLYBDYG0LjRFaZYmEpVgAn4p6etMeBwa7bXlWkg8vegtCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular studies into cell biological role of Copine-4 in Retinal Ganglion Cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34847148%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4fdd198f16714978709a7e5c259adf547041f53a2ce4df7db01120d342e24c2d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34847148"
+    }
+  ]
+}

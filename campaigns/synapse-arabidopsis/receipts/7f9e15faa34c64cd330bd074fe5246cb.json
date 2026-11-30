@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8IYA8",
+  "root": "69d1db0ebf0f1368b1a81958ea5bdd17241f198e218fe7f3a2602a1a23878598",
+  "receipt": {
+    "success": true,
+    "transaction": "69d1db0ebf0f1368b1a81958ea5bdd17241f198e218fe7f3a2602a1a23878598",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "46f14e1999fc5fe03cf35ed49d8ff0e106b0934ad2741b6fdb232037679b45b2",
+            "id": "uniprot:Q8IYA8",
+            "root": "69d1db0ebf0f1368b1a81958ea5bdd17241f198e218fe7f3a2602a1a23878598",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:15:31.100Z"
+          },
+          "sig": "7BzxYcX2xgiPL4tH9GLxvNh3VoL3riwcYcdG4-smyjXTR3Z_DfsLhYYU7AJrknYuHzI5wR3PoYJXRZ90-Z6QAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Interactor of HORMAD1 protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8IYA8.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:180db0ca7cdf4dbb68b6ca3ded9e63d21672ea0f016b4048da8b58bc964d6aa1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IYA8"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "594"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8IYA8.json",
+        "field": "/sequence/length",
+        "digest": "sha256:e2fa8f5b4364b8ef4dd1f26ab47105d908d06ec84d835e3d1aac404a63f1464a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IYA8"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q86X24"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38580643%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:8435dff6f62bd791f56fc3d8b293259fb61406c441200763206e2500db17dd49"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IYA8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "YzGf7b_oUOVn4TE4T6oGb4yI7KiLaclgCXFwC3D49sAp9O2xtUqdj5tPWyP8O1lxLYnmOWVhFFyfmSjKrVtaCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38580643"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38580643%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:8435dff6f62bd791f56fc3d8b293259fb61406c441200763206e2500db17dd49"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IYA8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "k27zqQJMRe4q8X4n0R_ulDJOckuRSuM1N3LOADRlIsWye5toEUjJWCQkIdP3NV_iMulqc9K59qPnP_4FvqZKAg"
+        }
+      ]
+    }
+  ]
+}

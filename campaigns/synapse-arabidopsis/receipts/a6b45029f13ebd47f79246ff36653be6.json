@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q15645",
+  "root": "7d6b2066d3d3a68945424c442be1e6a6c9b76f8c4117a7cd9bea6104fd066c7c",
+  "receipt": {
+    "success": true,
+    "transaction": "7d6b2066d3d3a68945424c442be1e6a6c9b76f8c4117a7cd9bea6104fd066c7c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2acc7ef3b0ca3ff4d6a48f1a9ebce89c063458c99ec737c8adbd6ce4f0fc099b",
+            "id": "uniprot:Q15645",
+            "root": "7d6b2066d3d3a68945424c442be1e6a6c9b76f8c4117a7cd9bea6104fd066c7c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:15:09.740Z"
+          },
+          "sig": "Ts6UD_sptrMZge6-3kxL1VXsojw2bWMbqYFg9lSxaVn21oWkKLl8GokjSXhvQOulrp4EaN4Q8xYszOjPMTJOCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Pachytene checkpoint protein 2 homolog"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q15645.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:3cecd79a1094920d0b850516116a01972cc55b17297624f7711f83bd3d8102d1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15645"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "432"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q15645.json",
+        "field": "/sequence/length",
+        "digest": "sha256:98f1f17f9a73ccfe3e25940add8d9ce9bf05513104cacb84f2f1185bf5886a84"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15645"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q15431"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36504011%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a8c7924cf24d89da53f8af13519c5e5feab010ec005a70a64d1523026c2b030b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15645",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "DBAOKb0cFdUURZdwLcPNB729JbRtuIqVvV-G2h9euLUyfEv7dw97_KT916YbX14ijXVHW_KAr5UqXrrsK077Dw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36504011"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36504011%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a8c7924cf24d89da53f8af13519c5e5feab010ec005a70a64d1523026c2b030b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15645",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "XDP_Nx83Tuywe0rmMDPVdOk1PNTL4IeE8mkjdC8KDOwbH9joqprGADgqqHkxdeOK3xwZdCiTPq8CTxZopXG9DA"
+        }
+      ]
+    }
+  ]
+}

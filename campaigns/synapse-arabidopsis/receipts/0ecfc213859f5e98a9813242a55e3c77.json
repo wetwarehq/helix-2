@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36504011",
+  "root": "958a89cc990ca2d72b9843d6574ff953ffacf712fd216c1878d1f30057c3e20d",
+  "receipt": {
+    "success": true,
+    "transaction": "958a89cc990ca2d72b9843d6574ff953ffacf712fd216c1878d1f30057c3e20d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "849bf95437a8ccb01b5cb2cc609119334cb47340ef13dae8cf79929a8bcd39b9",
+            "id": "pmid:36504011",
+            "root": "958a89cc990ca2d72b9843d6574ff953ffacf712fd216c1878d1f30057c3e20d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:16:19.732Z"
+          },
+          "sig": "rSTLgGdjBeuqS2HxoAJvdTrv8zjCxDLunSplk5qhnOEYUFo3O_x8vBrXvROoQ-8mupuag1NKR7Z9Yjj1ttLPCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ZYP1-mediated recruitment of PCH2 to the synaptonemal complex remodels the chromosome axis leading to crossover restriction."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36504011%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0713a5f0552e8cc6bd91033b16e6f529c1a714804df5842206570bde68a9e028"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36504011"
+    }
+  ]
+}

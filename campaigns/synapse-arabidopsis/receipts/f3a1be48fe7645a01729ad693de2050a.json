@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30566683",
+  "root": "3c07d686fc5a0c2157d56ab38aa0d3608584f01804b43b45e18008632194d342",
+  "receipt": {
+    "success": true,
+    "transaction": "3c07d686fc5a0c2157d56ab38aa0d3608584f01804b43b45e18008632194d342",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "96f4d371fd9129079a4f7f8ce93991b73df561389908be5675e472741d2e13d8",
+            "id": "pmid:30566683",
+            "root": "3c07d686fc5a0c2157d56ab38aa0d3608584f01804b43b45e18008632194d342",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:16:02.569Z"
+          },
+          "sig": "k4UF9gBlRz68H5ye7wMWydYgNjg-vWS--TqWBm4uBW05OIwdTfvx-UhJ9G9gU_uJJC6Muati7UD8jOjBlh1VBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The conserved XPF:ERCC1-like Zip2:Spo16 complex controls meiotic crossover formation through structure-specific DNA binding."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30566683%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2035a125386ef2224d3ab56a81af97fb547ee89e15e9e99400e8bd09678a2a57"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30566683"
+    }
+  ]
+}
