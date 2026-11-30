@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40884400",
+  "root": "7a1a0465089cbc5408b0a8002f90d731470adfa7a9165785b02d9f32b7b2c7da",
+  "receipt": {
+    "success": true,
+    "transaction": "7a1a0465089cbc5408b0a8002f90d731470adfa7a9165785b02d9f32b7b2c7da",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5612addea5c9088a9bc6c1a492abde20e10a17b72bbd34294384f306b759ace6",
+            "id": "pmid:40884400",
+            "root": "7a1a0465089cbc5408b0a8002f90d731470adfa7a9165785b02d9f32b7b2c7da",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:13:53.878Z"
+          },
+          "sig": "G7Z0Ccq03Me5BinhEoiPQuCUbCWJb0Ee_kBIzKO04fqK8cUPFNS7toVCAhaJbu_j9CoF9S0kgkBOyFXBgQgvBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-EM structures of the MnmE-MnmG complex reveal large conformational changes and provide new insights into the mechanism of tRNA modification."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40884400%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b29fa25b732344e0a7cfaf8a2b34232c2b3ddfe8213d60ab16a9193a50a32165"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40884400"
+    }
+  ]
+}
