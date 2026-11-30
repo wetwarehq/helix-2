@@ -1,0 +1,36 @@
+{"chars": 3017, "kind": "distil", "n": 2, "paper": "PPR764865", "t": "2026-11-30T20:31:21Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR764865", "t": "2026-11-30T20:31:21Z"}
+{"code": "unresolved", "gene": "ARPC1A", "kind": "refuse", "paper": "PPR764865", "partner": "CK-869", "t": "2026-11-30T20:31:24Z"}
+{"chars": 3349, "kind": "distil", "n": 4, "paper": "PPR897363", "t": "2026-11-30T20:31:27Z"}
+{"code": "unresolved", "gene": "KKT23", "kind": "refuse", "paper": "PPR897363", "partner": "KKT22", "t": "2026-11-30T20:31:30Z"}
+{"code": "unresolved", "gene": "KKT23", "kind": "refuse", "paper": "PPR897363", "partner": "KKT3", "t": "2026-11-30T20:31:30Z"}
+{"code": "unresolved", "gene": "KKT23", "kind": "refuse", "paper": "PPR897363", "partner": "KKT22", "t": "2026-11-30T20:31:30Z"}
+{"code": "unresolved", "gene": "KKT22", "kind": "refuse", "paper": "PPR897363", "partner": "KKT3", "t": "2026-11-30T20:31:30Z"}
+{"kind": "skip", "paper": "PPR1017454", "t": "2026-11-30T20:31:30Z", "why": "no cue window"}
+{"chars": 5338, "kind": "distil", "n": 4, "paper": "PPR748646", "t": "2026-11-30T20:31:33Z"}
+{"kind": "skip", "paper": "PPR828307", "t": "2026-11-30T20:31:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR943193", "t": "2026-11-30T20:31:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR939278", "t": "2026-11-30T20:31:36Z", "why": "no cue window"}
+{"chars": 2361, "kind": "distil", "n": 2, "paper": "PPR672082", "t": "2026-11-30T20:31:38Z"}
+{"code": "unresolved", "gene": "SUN1", "kind": "refuse", "paper": "PPR672082", "partner": "KASH6", "t": "2026-11-30T20:31:39Z"}
+{"code": "unresolved", "gene": "SUN1", "kind": "refuse", "paper": "PPR672082", "partner": "KASH6", "t": "2026-11-30T20:31:39Z"}
+{"chars": 4943, "kind": "distil", "n": 2, "paper": "PPR837175", "t": "2026-11-30T20:31:41Z"}
+{"code": "unresolved", "gene": "TTC5", "kind": "refuse", "paper": "PPR837175", "partner": "TUBA1B", "t": "2026-11-30T20:31:43Z"}
+{"code": "unresolved", "gene": "TTC5", "kind": "refuse", "paper": "PPR837175", "partner": "TUBB", "t": "2026-11-30T20:31:43Z"}
+{"chars": 454, "kind": "distil", "n": 0, "paper": "PPR858066", "t": "2026-11-30T20:31:44Z"}
+{"kind": "skip", "paper": "PPR827486", "t": "2026-11-30T20:31:44Z", "why": "no cue window"}
+{"chars": 1017, "kind": "distil", "n": 1, "paper": "PPR661201", "t": "2026-11-30T20:31:46Z"}
+{"code": "unresolved", "gene": "FPR1", "kind": "refuse", "paper": "PPR661201", "partner": "fMLP", "t": "2026-11-30T20:31:47Z"}
+{"chars": 6799, "kind": "distil", "n": 4, "paper": "PPR486754", "t": "2026-11-30T20:31:50Z"}
+{"code": "unresolved", "gene": "PTPRK", "kind": "refuse", "paper": "PPR486754", "partner": "AFDN", "t": "2026-11-30T20:31:51Z"}
+{"code": "unresolved", "gene": "PTPRK", "kind": "refuse", "paper": "PPR486754", "partner": "AFDN", "t": "2026-11-30T20:31:51Z"}
+{"code": "unresolved", "gene": "PTPRK", "kind": "refuse", "paper": "PPR486754", "partner": "AFDN", "t": "2026-11-30T20:31:51Z"}
+{"code": "unresolved", "gene": "PTPRK", "kind": "refuse", "paper": "PPR486754", "partner": "AFDN", "t": "2026-11-30T20:31:51Z"}
+{"chars": 825, "kind": "distil", "n": 1, "paper": "PPR851257", "t": "2026-11-30T20:31:52Z"}
+{"code": "unresolved", "gene": "FLAM6", "kind": "refuse", "paper": "PPR851257", "partner": "LmxM.31.2530", "t": "2026-11-30T20:31:53Z"}
+{"chars": 2075, "kind": "distil", "n": 1, "paper": "PPR729638", "t": "2026-11-30T20:31:54Z"}
+{"code": "unresolved", "gene": "CDC5", "kind": "refuse", "paper": "PPR729638", "partner": "HRR25", "t": "2026-11-30T20:31:56Z"}
+{"kind": "verdict", "object": "uniprot:Q86VS8", "ok": true, "paper": "PPR748646", "sentence": "We observed extra density corresponding to the KIF1C stalk at the hinge between HOOK3 CC3 and CC4 (Fig. 5c ), although the resolution was low due to flexibility of this part of HOOK3 (Extended Data Fig. 6b and 8a\u2013c ).", "subject": "uniprot:O43896", "t": "2026-11-30T20:32:00Z", "trail": [["cheap", "HOOK3", true], ["cheap", "CALM1", false], ["cheap", "HBB", false], ["strong", "HOOK3", true], ["strong", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:Q9H8T0", "ok": false, "paper": "PPR748646", "sentence": "Site 2 comprises a span of HOOK3 CC4 residues (653\u2013688), packing tightly against the catalytically dead E2 ubiquitin ligase domain in FTS (Fig. 3b and Extended Data Fig. 3h ).", "subject": "uniprot:Q86VS8", "t": "2026-11-30T20:32:04Z", "trail": [["cheap", "FTS", true], ["cheap", "HBB", false], ["cheap", "LEP", false], ["strong", "FTS", false]]}
+{"kind": "verdict", "object": "uniprot:Q8N612", "ok": true, "paper": "PPR748646", "sentence": "In the absence of HOOK3 the complex between FTS and FHIP1B does not form (Extended Data Fig. 2c ), suggesting that HOOK3 is central to FHF assembly (Fig. 3b ).", "subject": "uniprot:Q86VS8", "t": "2026-11-30T20:32:08Z", "trail": [["cheap", "FHIP1B", true], ["cheap", "LEP", false], ["cheap", "CRP", false], ["strong", "FHIP1B", true], ["strong", "GCG", false]]}
+{"candidates": 3, "kind": "turn", "papers": 15, "released": 2, "sealed": 3, "spent": 0.0995, "t": "2026-11-30T20:32:44Z"}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39747486",
+  "root": "d4d42efda586ca3e7549a6aadd309b5813c215bbe9e5b000440d2b9aa6136303",
+  "receipt": {
+    "success": true,
+    "transaction": "d4d42efda586ca3e7549a6aadd309b5813c215bbe9e5b000440d2b9aa6136303",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "71d17b384089f322d985ce9c7f6bef6b8c00f98bf64e4d52d0de683c67e5cc66",
+            "id": "pmid:39747486",
+            "root": "d4d42efda586ca3e7549a6aadd309b5813c215bbe9e5b000440d2b9aa6136303",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T20:32:44.639Z"
+          },
+          "sig": "BsHwbxlqXlKeRsp1j8NSlNQ0fLuIkNv8J89j21xX4tDK-p8r109xVApYVdexs5q1u-6e64gQeQZiXj5BP4NwCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "KIF1C activates and extends dynein movement through the FHF cargo adapter."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39747486%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8c6a6bfaf7b1345322b294258d95c9d56361c0e2673f49201ad19ddae1d91942"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39747486"
+    }
+  ]
+}
