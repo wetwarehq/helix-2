@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42007677",
+  "root": "b5102e8b047b064417160b1c3a9f3490e248b1c2c575b942d56e3286ed72fb21",
+  "receipt": {
+    "success": true,
+    "transaction": "b5102e8b047b064417160b1c3a9f3490e248b1c2c575b942d56e3286ed72fb21",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "66ee0a602b8507afeb945f5937c71893631e42f702703af903b216382822cbf8",
+            "id": "pmid:42007677",
+            "root": "b5102e8b047b064417160b1c3a9f3490e248b1c2c575b942d56e3286ed72fb21",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:16:35.458Z"
+          },
+          "sig": "B4covnCYzf08t_Fm-IIXg5lyENDAVrsQg01wxdZkmF05IKUE8CbeFRjafwJW4oUGf-XU09YM4JwmLx0LZZ3fCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural mechanisms of pump assembly and drug transport in the AcrAB-TolC efflux system."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42007677%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9afea26692636af8cbfeee142c3c346c3272fa760dcf4aa624c8a4f2c589c58f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42007677"
+    }
+  ]
+}
