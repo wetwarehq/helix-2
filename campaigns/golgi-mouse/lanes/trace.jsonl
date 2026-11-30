@@ -1,0 +1,24 @@
+{"chars": 2909, "kind": "distil", "n": 1, "paper": "PPR619199", "t": "2026-11-30T20:31:14Z"}
+{"kind": "skip", "paper": "PPR944069", "t": "2026-11-30T20:31:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR925594", "t": "2026-11-30T20:31:16Z", "why": "no cue window"}
+{"chars": 3877, "kind": "distil", "n": 2, "paper": "PPR501233", "t": "2026-11-30T20:31:18Z"}
+{"code": "unresolved", "gene": "CERT", "kind": "refuse", "paper": "PPR501233", "partner": "pUL21", "t": "2026-11-30T20:31:19Z"}
+{"code": "unresolved", "gene": "UL21", "kind": "refuse", "paper": "PPR501233", "partner": "UL16", "t": "2026-11-30T20:31:21Z"}
+{"kind": "skip", "paper": "PPR619041", "t": "2026-11-30T20:31:21Z", "why": "no cue window"}
+{"chars": 4722, "kind": "distil", "n": 2, "paper": "PPR482813", "t": "2026-11-30T20:31:22Z"}
+{"code": "unresolved", "gene": "LIC1", "kind": "refuse", "paper": "PPR482813", "partner": "RILP", "t": "2026-11-30T20:31:24Z"}
+{"code": "unresolved", "gene": "KASH5", "kind": "refuse", "paper": "PPR482813", "partner": "LIC1", "t": "2026-11-30T20:31:25Z"}
+{"chars": 893, "kind": "distil", "n": 1, "paper": "PPR543550", "t": "2026-11-30T20:31:26Z"}
+{"code": "unresolved", "gene": "CFTR", "kind": "refuse", "paper": "PPR543550", "partner": "VX-809", "t": "2026-11-30T20:31:28Z"}
+{"kind": "skip", "paper": "PPR738154", "t": "2026-11-30T20:31:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR806375", "t": "2026-11-30T20:31:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR875655", "t": "2026-11-30T20:31:28Z", "why": "no cue window"}
+{"chars": 1989, "kind": "distil", "n": 1, "paper": "PPR729053", "t": "2026-11-30T20:31:29Z"}
+{"code": "unresolved", "gene": "H2-Ab1", "kind": "refuse", "paper": "PPR729053", "partner": "Cd4", "t": "2026-11-30T20:31:31Z"}
+{"chars": 465, "kind": "distil", "n": 0, "paper": "PPR521263", "t": "2026-11-30T20:31:32Z"}
+{"chars": 755, "kind": "distil", "n": 1, "paper": "PPR674446", "t": "2026-11-30T20:31:33Z"}
+{"code": "unresolved", "gene": "C4orf19", "kind": "refuse", "paper": "PPR674446", "partner": "PDCD10", "t": "2026-11-30T20:31:35Z"}
+{"chars": 2135, "kind": "distil", "n": 0, "paper": "PPR578998", "t": "2026-11-30T20:31:36Z"}
+{"kind": "skip", "paper": "PPR804585", "t": "2026-11-30T20:31:36Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P35283", "ok": true, "paper": "PPR619199", "sentence": "Rab12 binds LRRK2 Site #3 directly These experiments strongly suggest that Rab29 and Rab12 activate LRRK2 by two different routes: Rab29 via binding to LRRK2 Site #1 and Rab12 via binding to Site #3.", "subject": "uniprot:Q5S006", "t": "2026-11-30T20:31:40Z", "trail": [["cheap", "Rab12", true], ["cheap", "TTR", false], ["cheap", "LEP", false], ["strong", "Rab12", true], ["strong", "GAPDH", false]]}
+{"candidates": 1, "kind": "turn", "papers": 15, "released": 1, "sealed": 2, "spent": 0.0973, "t": "2026-11-30T20:32:09Z"}

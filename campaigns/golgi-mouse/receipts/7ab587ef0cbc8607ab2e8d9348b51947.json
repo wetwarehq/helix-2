@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37874635",
+  "root": "58e3b98d41975fa7edc9b7f9789afa136d429386b3bfac03d98e3a4e45ba752e",
+  "receipt": {
+    "success": true,
+    "transaction": "58e3b98d41975fa7edc9b7f9789afa136d429386b3bfac03d98e3a4e45ba752e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "84e1ef3288da4c40b0d13ff35265d2b106dd6f4155105ed9141de9b70c23f025",
+            "id": "pmid:37874635",
+            "root": "58e3b98d41975fa7edc9b7f9789afa136d429386b3bfac03d98e3a4e45ba752e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T20:32:09.420Z"
+          },
+          "sig": "zi6XgumaYQrOpVqvccBzdz8JY7kVBKwXcUV2A5EQjfuYVUuaHxDtAacjfHBEWzFf6-wb68FT3mBTOrgyHa7mAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Genome-wide screen reveals Rab12 GTPase as a critical activator of Parkinson's disease-linked LRRK2 kinase."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37874635%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c761b551194db186f5e197b91c608cb43519a8c1eef4544db4d38a909f639ea6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37874635"
+    }
+  ]
+}
