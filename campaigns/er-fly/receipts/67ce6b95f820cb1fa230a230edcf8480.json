@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31147388",
+  "root": "2e9e36627017ef848dba3a4ee19ea61429c6db679db0ae1e019f3f268ccc9935",
+  "receipt": {
+    "success": true,
+    "transaction": "2e9e36627017ef848dba3a4ee19ea61429c6db679db0ae1e019f3f268ccc9935",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b05e4063321c3798138e8fe405c219120707a0592aeed376f34473e3436d0195",
+            "id": "pmid:31147388",
+            "root": "2e9e36627017ef848dba3a4ee19ea61429c6db679db0ae1e019f3f268ccc9935",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:08:54.741Z"
+          },
+          "sig": "cZMzTM7zhTvTcpCdjQpWv-PVDjUogriWQOOz9qC_knGGmnfM9w6w__8oxZoPF7VYnM8YRvGCzDV32tjBeHivBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "PETISCO is a novel protein complex required for 21U RNA biogenesis and embryonic viability."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31147388%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:52191c10f3e2b68b4b9beb0fd9890fcf5ff54d7a84203fd4d4e5a12eb04b3a75"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31147388"
+    }
+  ]
+}
