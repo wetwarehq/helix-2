@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37668474",
+  "root": "a838e0ec23fbb2a52f47a781827beace384cb2a3dde244b3d8d823f3269053a8",
+  "receipt": {
+    "success": true,
+    "transaction": "a838e0ec23fbb2a52f47a781827beace384cb2a3dde244b3d8d823f3269053a8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "920f2cddb6460ed1e6f42e569f025eafccc585394959ce836aed9662589ef9a0",
+            "id": "pmid:37668474",
+            "root": "a838e0ec23fbb2a52f47a781827beace384cb2a3dde244b3d8d823f3269053a8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:21:24.933Z"
+          },
+          "sig": "Ocl7pagh6pg7BiPd-gVdFxixIJJZNcDfiIRJdXkk7etkCeWqeTSOHnLrmw0Jw8cMxJzmdFwsgcCPzGJkbaD2DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural characterization of human RPA70N association with DNA damage response proteins."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37668474%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:76b96649a356f532348b738c1e2959d3af57e6e508239d6c20cb9fe6e9eca26d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37668474"
+    }
+  ]
+}

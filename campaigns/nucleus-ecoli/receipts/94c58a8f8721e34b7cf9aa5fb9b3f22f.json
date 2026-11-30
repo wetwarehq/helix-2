@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P80723",
+  "root": "2eba892f2956705acbd21128cdee861e5cbba2220249f3bda0c76e614766068d",
+  "receipt": {
+    "success": true,
+    "transaction": "2eba892f2956705acbd21128cdee861e5cbba2220249f3bda0c76e614766068d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9b0bd0ea739431c29a7a255d51c1841530288535ee9fed50231476df5b0529f3",
+            "id": "uniprot:P80723",
+            "root": "2eba892f2956705acbd21128cdee861e5cbba2220249f3bda0c76e614766068d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:21:10.670Z"
+          },
+          "sig": "NBKNX3-xEbUbCPUaVnHX_K17dcd9EBqcwKVdB38Jjr1gZyoIe9VvL5jZrvvBnKryz_We7N9Qz2y-cOFVkeuWBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Brain acid soluble protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P80723.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0bbea856da93454197d1644e2074e80b00d4fc42a06d3637404ec774a094a422"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P80723"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "227"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P80723.json",
+        "field": "/sequence/length",
+        "digest": "sha256:dfe62e836a0a6f2633422230c81287700a56e2639652c73f264e6562220c207a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P80723"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:16113"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34266955%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:87bed643c48bb7123e532c84e291ec805dad7dd2ea2b3f3e3e111dac8837c1b9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P80723",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "0k6R87V8elBa4oXBFl8idbPRA_jsklVR2Vvy7wKAXOCCEAdB7wnsHPG27Qwt0BK9IUuPxahKNFFYvM2kzNj7BA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34266955"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34266955%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:87bed643c48bb7123e532c84e291ec805dad7dd2ea2b3f3e3e111dac8837c1b9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P80723",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "I1bmOD_QVA3vYn4-dwwnqHOMqHb0UQJN-kygdjb_GthzF19lcwV2ZmvdBkTxGCG_XORRHlQaJ5G3pis9Fx-mDQ"
+        }
+      ]
+    }
+  ]
+}

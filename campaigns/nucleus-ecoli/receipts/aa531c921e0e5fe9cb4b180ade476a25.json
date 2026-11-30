@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34266955",
+  "root": "b26b51628f31c8ac4528e123a660e990a6e9e3989aa22213125b943f9e2c8a13",
+  "receipt": {
+    "success": true,
+    "transaction": "b26b51628f31c8ac4528e123a660e990a6e9e3989aa22213125b943f9e2c8a13",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "32a3ff3c9ad6f04c9d20580fc256e406f8676aedccecbab449a135a28e80749c",
+            "id": "pmid:34266955",
+            "root": "b26b51628f31c8ac4528e123a660e990a6e9e3989aa22213125b943f9e2c8a13",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:21:13.474Z"
+          },
+          "sig": "ouD_FokoPRMvkzken1LX1Fu12aALRqGqcudY8WsyWC6qFMh6V3-fVacKJekODJH4mKOUN0n9cBqMcrm09Ri6AQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cholesterol is required for transcriptional repression by BASP1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34266955%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d85251e1a31971b23c9fe39e8ebf7050ff4d8ab139451fbe148dc96d26676b41"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34266955"
+    }
+  ]
+}

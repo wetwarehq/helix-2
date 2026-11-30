@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P27695",
+  "root": "886c1a5b1d16cc0ba1fb60f3e4d27fc83da27c03c8d58ca1985b8b0b70f4792f",
+  "receipt": {
+    "success": true,
+    "transaction": "886c1a5b1d16cc0ba1fb60f3e4d27fc83da27c03c8d58ca1985b8b0b70f4792f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1b027b34615c5f476bc830372594df0ab5c9bef159d5937445c7b344196972bf",
+            "id": "uniprot:P27695",
+            "root": "886c1a5b1d16cc0ba1fb60f3e4d27fc83da27c03c8d58ca1985b8b0b70f4792f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:21:04.205Z"
+          },
+          "sig": "nqAeskLphWjhJfhCi3mmVuWFiNN835uKJ7inS9XVdlHJrTa1GxiBga_JXc4VTrgFwILB-SA5JvGcYz54_twUDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA repair nuclease/redox regulator APEX1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P27695.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c05402c71593dd88a5ad0e1393ce6cfee1475e19ec1a309be4f9c974b25953ca"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P27695"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "318"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P27695.json",
+        "field": "/sequence/length",
+        "digest": "sha256:aae02129362d611717b6c00ad8d73bf820a0f6d88fca8e515cafe78d3a335965"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P27695"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P27694"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37216274%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cd5033ae5805f1053803182895cc90a600311b5d075178683a161862dab5fa2d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P27695",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "7Ol-RrGBT3cJi96FYq5aUiIHWHSj672YQiWjaFJFsNHzUt66soGw_VTh6fz6UogZ5h1KlUmF2lxn5MQQSPZFAA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P15927"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37216274%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cd5033ae5805f1053803182895cc90a600311b5d075178683a161862dab5fa2d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P27695",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "arNpnYqsM4kM4EBhcB3OfdtbAcGVhZA5oGcsbOPYp6GndHu-iUt8uFl-i2CurlCaMMRilujAVTYOXAxo39NgBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37216274"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37216274%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cd5033ae5805f1053803182895cc90a600311b5d075178683a161862dab5fa2d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P27695",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HAWVYJZtKHuABJUYB4-ByF9Iu7cVgUy7ZbfCR0T1DtgehUyNqMFyiU9pZc4xw78N9iMzATC3Upm1sVtmsqF_Aw"
+        }
+      ]
+    }
+  ]
+}

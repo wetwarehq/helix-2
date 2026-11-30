@@ -1,0 +1,152 @@
+{
+  "page": "uniprot:P27694",
+  "root": "5ad5cf4ee8577a965f045b7fcd2f315764e98789980ba1caae880a4d85ee1ff5",
+  "receipt": {
+    "success": true,
+    "transaction": "5ad5cf4ee8577a965f045b7fcd2f315764e98789980ba1caae880a4d85ee1ff5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "32bd80720f30051f2a810d01c450e9285b63a7be7a63d124b10cfc23406c0721",
+            "id": "uniprot:P27694",
+            "root": "5ad5cf4ee8577a965f045b7fcd2f315764e98789980ba1caae880a4d85ee1ff5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:20:07.354Z"
+          },
+          "sig": "7F1YqK69hhhZf3aXuS3fxNG2sNMQwwNJoIeBveuHsW38OjQTgyAeAUKcZibgyiHL71g6BdvzxG9Kvzp4DYA8Bw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Replication protein A 70 kDa DNA-binding subunit"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P27694.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:bc15fd254cb1eed99b6b5ee46c77fdfd31c475f4ea585d22b463fd9c4ddbbaef"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P27694"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "616"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P27694.json",
+        "field": "/sequence/length",
+        "digest": "sha256:683d098205b11550f2d71016c82c4377a96c9f808e132f83f15ba9bd058c7b20"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P27694"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P54132"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37668474%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0faf01a791659c9037a19d05d4c389bc9c1e22eb67991d97837eb951c160a0f4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P27694",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "99aYd9N5n9W3P5alc3XfEks3n1qd_lIdHMR_oUjhOfo30scfhQkrZ8t4usomQLbhzInkzejc4sjadEbL3dUmBA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9H9A7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37668474%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0faf01a791659c9037a19d05d4c389bc9c1e22eb67991d97837eb951c160a0f4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P27694",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "tf7jeot_tHWckR_wisINXjdTu0UQF-XgRoYt0fFYN4yWud9gZOsHxYQyyu4DOOK856oXM0PHlxrFqBnok-5RBw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q14191"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37668474%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0faf01a791659c9037a19d05d4c389bc9c1e22eb67991d97837eb951c160a0f4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P27694",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "iNFoh14F0WcTnYNfLdqdu3yI4HsKP3uGUD6r_waV48WlYLIFq0l8VeGdGrfJgsqONYu_5GxX8xjvhaoKQxRqBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37668474"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37668474%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0faf01a791659c9037a19d05d4c389bc9c1e22eb67991d97837eb951c160a0f4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P27694",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "kxQnQxWu4EWxtqQl28hZ-UrfY27y9zurfLcZoTgct1XfhYV9NBss-tt627zEd77gXAlwC8M1B-YTlT7k2ikWCQ"
+        }
+      ]
+    }
+  ]
+}

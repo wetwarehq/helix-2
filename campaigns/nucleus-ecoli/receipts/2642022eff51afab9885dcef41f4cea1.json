@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37216274",
+  "root": "8a34c017a76e1087bc9aea60b3e1816e2496a847723456c7640c586d57febb03",
+  "receipt": {
+    "success": true,
+    "transaction": "8a34c017a76e1087bc9aea60b3e1816e2496a847723456c7640c586d57febb03",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "02d25810c34c24170509d1b2a9385e662a7a56674e8b0f7d687cbd0e5b55e039",
+            "id": "pmid:37216274",
+            "root": "8a34c017a76e1087bc9aea60b3e1816e2496a847723456c7640c586d57febb03",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:21:17.960Z"
+          },
+          "sig": "hn6mWWqe76oW9TrpGBXgBZtKpvlV292YxHhI24gObbebgaLByYugG-dOReOZHi8UnAKsFGceDdnboRgNr5L1Bg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "APE1 recruits ATRIP to ssDNA in an RPA-dependent and -independent manner to promote the ATR DNA damage response."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37216274%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:88ef04a3bbcc6a95e509e6ee77e261d8f68feb40dd4a850fe9800b2440ba4b08"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37216274"
+    }
+  ]
+}
