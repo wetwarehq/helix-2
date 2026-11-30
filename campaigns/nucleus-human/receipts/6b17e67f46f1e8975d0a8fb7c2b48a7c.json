@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39460621",
+  "root": "adf5862dffdb0c639fdd7707318d8effef753d6c21b009066e67cf14e2129faf",
+  "receipt": {
+    "success": true,
+    "transaction": "adf5862dffdb0c639fdd7707318d8effef753d6c21b009066e67cf14e2129faf",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a3fa91f50fca1362a0f79f95e8710eb57e0bc987e186a7ca13506137d6a738fc",
+            "id": "pmid:39460621",
+            "root": "adf5862dffdb0c639fdd7707318d8effef753d6c21b009066e67cf14e2129faf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:36:40.542Z"
+          },
+          "sig": "cG81W5OpHT3wwQTlUpRASzUbqRFp-KI4X_omuwYQ3Klo1cRal-eC6ovLjuBElN6za36hiHNxewR9u1oqCw1eAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ZNF512B binds RBBP4 via a variant NuRD interaction motif and aggregates chromatin in a NuRD complex-independent manner."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39460621%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0d34b252d647a146723b962326ff894c89bee53e2770c64724c2d6677aab8870"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39460621"
+    }
+  ]
+}

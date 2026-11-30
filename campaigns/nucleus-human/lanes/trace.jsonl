@@ -204,3 +204,110 @@
 {"kind": "verdict", "object": "uniprot:P18545", "ok": false, "paper": "PPR1217469", "sentence": "Co-immunoprecipitation experiments revealed that, similar to \u03b1- and \u03b2-transducin, G\u03b1 gust (GTP) physically interacts with the \u03b3-subunit of PDE6 5 \u2013 7 .", "subject": "uniprot:P19087", "t": "2026-11-30T22:05:28Z", "trail": [["cheap", "the \u03b3-subunit of PDE6 (PDE6G)", true], ["cheap", "ACTB", false], ["cheap", "TTR", false], ["mid", "the \u03b3-subunit of PDE6 (PDE6G)", false]]}
 {"kind": "verdict", "object": "chebi:20794", "ok": false, "paper": "PPR1008280", "sentence": "While IGF2BP1 primarily binds m 6 A and stabilizes associated mRNAs, IGF2BP3 preferentially recognizes m 7 G and promotes mRNA degradation.", "subject": "uniprot:O00425", "t": "2026-11-30T22:05:32Z", "trail": [["cheap", "7-methylguanosine (m 7 G) (7-methylguanosine)", true], ["cheap", "zinc", false], ["cheap", "glucose", false], ["mid", "7-methylguanosine (m 7 G) (7-methylguanosine)", true], ["mid", "zinc", false], ["strong", "7-methylguanosine (m 7 G) (7-methylguanosine)", false]]}
 {"candidates": 26, "kind": "turn", "papers": 30, "released": 4, "sealed": 7, "spent": 2.0891, "t": "2026-11-30T22:07:07Z"}
+{"chars": 676, "kind": "distil", "n": 1, "paper": "PPR1074713", "t": "2026-11-30T22:17:38Z"}
+{"code": "unresolved", "gene": "CGAS", "kind": "refuse", "paper": "PPR1074713", "partner": "SARS-CoV-2 N protein", "t": "2026-11-30T22:17:39Z"}
+{"chars": 3848, "kind": "distil", "n": 2, "paper": "PPR787881", "t": "2026-11-30T22:17:41Z"}
+{"chars": 2145, "kind": "distil", "n": 2, "paper": "PPR725532", "t": "2026-11-30T22:17:44Z"}
+{"code": "unresolved", "gene": "IGF2BP2", "kind": "refuse", "paper": "PPR725532", "partner": "circHIPK3", "t": "2026-11-30T22:17:47Z"}
+{"code": "unresolved", "gene": "IGF2BP2", "kind": "refuse", "paper": "PPR725532", "partner": "circHIPK3", "t": "2026-11-30T22:17:47Z"}
+{"kind": "skip", "paper": "PPR938253", "t": "2026-11-30T22:17:47Z", "why": "no cue window"}
+{"chars": 774, "kind": "distil", "n": 1, "paper": "PPR220230", "t": "2026-11-30T22:17:48Z"}
+{"kind": "skip", "paper": "PPR567701", "t": "2026-11-30T22:17:49Z", "why": "no cue window"}
+{"chars": 4312, "kind": "distil", "n": 4, "paper": "PPR118277", "t": "2026-11-30T22:17:51Z"}
+{"code": "unresolved", "gene": "UCHL5", "kind": "refuse", "paper": "PPR118277", "partner": "circSMARCA5", "t": "2026-11-30T22:17:59Z"}
+{"code": "unresolved", "gene": "IGF2BP1", "kind": "refuse", "paper": "PPR118277", "partner": "circCDYL", "t": "2026-11-30T22:18:02Z"}
+{"code": "unresolved", "gene": "IGF2BP2", "kind": "refuse", "paper": "PPR118277", "partner": "circZKSCAN1", "t": "2026-11-30T22:18:04Z"}
+{"code": "unresolved", "gene": "GRWD1", "kind": "refuse", "paper": "PPR118277", "partner": "circCDYL", "t": "2026-11-30T22:18:05Z"}
+{"chars": 1545, "kind": "distil", "n": 4, "paper": "PPR236204", "t": "2026-11-30T22:18:07Z"}
+{"code": "unresolved", "gene": "PB1", "kind": "refuse", "paper": "PPR236204", "partner": "PB2", "t": "2026-11-30T22:18:09Z"}
+{"code": "unresolved", "gene": "PB2", "kind": "refuse", "paper": "PPR236204", "partner": "PA", "t": "2026-11-30T22:18:10Z"}
+{"code": "unresolved", "gene": "PB2", "kind": "refuse", "paper": "PPR236204", "partner": "NP", "t": "2026-11-30T22:18:11Z"}
+{"code": "unresolved", "gene": "hnRNP UL1", "kind": "refuse", "paper": "PPR236204", "partner": "PB2", "t": "2026-11-30T22:18:11Z"}
+{"chars": 1204, "kind": "distil", "n": 0, "paper": "PPR868103", "t": "2026-11-30T22:18:12Z"}
+{"chars": 715, "kind": "distil", "n": 0, "paper": "PPR472928", "t": "2026-11-30T22:18:15Z"}
+{"chars": 5074, "kind": "distil", "n": 1, "paper": "PPR214154", "t": "2026-11-30T22:18:16Z"}
+{"chars": 1947, "kind": "distil", "n": 1, "paper": "PPR12160", "t": "2026-11-30T22:18:19Z"}
+{"chars": 452, "kind": "distil", "n": 0, "paper": "PPR95280", "t": "2026-11-30T22:18:21Z"}
+{"chars": 1922, "kind": "distil", "n": 1, "paper": "PPR294795", "t": "2026-11-30T22:18:23Z"}
+{"chars": 824, "kind": "distil", "n": 0, "paper": "PPR354980", "t": "2026-11-30T22:18:25Z"}
+{"kind": "skip", "paper": "PPR93967", "t": "2026-11-30T22:18:25Z", "why": "no cue window"}
+{"chars": 3050, "kind": "distil", "n": 4, "paper": "PPR67026", "t": "2026-11-30T22:18:29Z"}
+{"chars": 3290, "kind": "distil", "n": 1, "paper": "PPR67188", "t": "2026-11-30T22:18:32Z"}
+{"chars": 650, "kind": "distil", "n": 1, "paper": "PPR366976", "t": "2026-11-30T22:18:33Z"}
+{"kind": "skip", "paper": "PPR14173", "t": "2026-11-30T22:18:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR588024", "t": "2026-11-30T22:18:34Z", "why": "no cue window"}
+{"chars": 946, "kind": "distil", "n": 0, "paper": "PPR98616", "t": "2026-11-30T22:18:35Z"}
+{"chars": 582, "kind": "distil", "n": 1, "paper": "PPR419389", "t": "2026-11-30T22:18:36Z"}
+{"chars": 1244, "kind": "distil", "n": 1, "paper": "PPR90831", "t": "2026-11-30T22:18:41Z"}
+{"code": "unresolved", "gene": "MYC", "kind": "refuse", "paper": "PPR90831", "partner": "IMP", "t": "2026-11-30T22:18:42Z"}
+{"chars": 486, "kind": "distil", "n": 1, "paper": "PPR47640", "t": "2026-11-30T22:18:43Z"}
+{"code": "unresolved", "gene": "FUS", "kind": "refuse", "paper": "PPR47640", "partner": "FMRP", "t": "2026-11-30T22:18:43Z"}
+{"kind": "skip", "paper": "PPR89918", "t": "2026-11-30T22:18:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR30665", "t": "2026-11-30T22:18:43Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q9C0B1", "ok": false, "paper": "PPR787881", "sentence": "Consistent with our AP-MS analysis, FTO co-immunoprecipitated with GFP-ZBTB48 (Additional file 1 : Fig. S1C).", "subject": "uniprot:P10074", "t": "2026-11-30T22:18:44Z", "trail": [["cheap", "FTO", false]]}
+{"kind": "verdict", "object": "uniprot:P38571", "ok": false, "paper": "PPR220230", "sentence": "Further supporting key roles in lipid metabolism, the gene signature of lncRAP2/ Igf2bp2 depletion is most significantly associated with that of lysosomal acid lipase deficiency in lysosomal acid lipase gene knockout mice ( Lian et al., 2005 ) ( Figure S3 I).", "subject": "uniprot:Q9Y6M1", "t": "2026-11-30T22:18:44Z", "trail": [["cheap", "lysosomal acid lipase (LIPA)", false]]}
+{"kind": "verdict", "object": "uniprot:A6NNA2", "ok": false, "paper": "PPR214154", "sentence": "Our data reveal a direct interaction between SRRM3 and SRRM4, suggesting a potential for heterodimerization.", "subject": "uniprot:A7MD48", "t": "2026-11-30T22:18:47Z", "trail": [["cheap", "SRRM3", true], ["cheap", "ALB", false], ["cheap", "GAPDH", false], ["mid", "SRRM3", false]]}
+{"kind": "verdict", "object": "uniprot:P51587", "ok": false, "paper": "PPR12160", "sentence": "To validate this mechanism experimentally, we first confirmed that HuR indeed binds to BRCA2 3\u2032UTR.", "subject": "uniprot:Q15717", "t": "2026-11-30T22:18:51Z", "trail": [["cheap", "BRCA2 3\u2032UTR (BRCA2)", true], ["cheap", "HBB", false], ["cheap", "GAPDH", false], ["mid", "BRCA2 3\u2032UTR (BRCA2)", true], ["mid", "HBB", false], ["strong", "BRCA2 3\u2032UTR (BRCA2)", false]]}
+{"kind": "verdict", "object": "uniprot:Q15233", "ok": false, "paper": "PPR294795", "sentence": "Since SFPQ can interact with NONO within the paraspeckles, we also checked NONO subcellular localization and observed a nuclear accumulation in discrete foci whose intensity increased upon infection suggesting a modulation in paraspeckle composition induced by SINV in HCT116 cells ( Supplemental Fig. S4A ).", "subject": "uniprot:P23246", "t": "2026-11-30T22:18:52Z", "trail": [["cheap", "NONO", false]]}
+{"kind": "verdict", "object": "uniprot:Q9UHC7", "ok": false, "paper": "PPR67026", "sentence": "Overall, our results confirm that MKRN1 interacts with PABPC1 and suggest that both proteins associate with translating ribosomes.", "subject": "uniprot:P11940", "t": "2026-11-30T22:18:55Z", "trail": [["cheap", "MKRN1", true], ["cheap", "GCG", false], ["cheap", "ALB", false], ["mid", "MKRN1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9UHC7", "ok": false, "paper": "PPR67026", "sentence": "We confirmed the MS results in reciprocal AP experiments with GFP-tagged PABPC1, ELAVL1, and IGF2BP1 as baits followed by Western blot for endogenous MKRN1 (Additional file 1 : Figure S2C and Additional file 3 : Figure S10).", "subject": "uniprot:Q15717", "t": "2026-11-30T22:18:56Z", "trail": [["cheap", "MKRN1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9UHC7", "ok": false, "paper": "PPR67026", "sentence": "We confirmed the MS results in reciprocal AP experiments with GFP-tagged PABPC1, ELAVL1, and IGF2BP1 as baits followed by Western blot for endogenous MKRN1 (Additional file 1 : Figure S2C and Additional file 3 : Figure S10).", "subject": "uniprot:Q9NZI8", "t": "2026-11-30T22:18:56Z", "trail": [["cheap", "MKRN1", false]]}
+{"kind": "verdict", "object": "uniprot:P04626", "ok": false, "paper": "PPR67188", "sentence": "ELAVL1 binds to the 3\u2032 UTR of the ERBB2 oncogene mRNA.", "subject": "uniprot:Q15717", "t": "2026-11-30T22:19:02Z", "trail": [["cheap", "ERBB2 oncogene mRNA (ERBB2)", true], ["cheap", "ALB", false], ["cheap", "GAPDH", false], ["mid", "ERBB2 oncogene mRNA (ERBB2)", true], ["mid", "ALB", false], ["strong", "ERBB2 oncogene mRNA (ERBB2)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NZI8", "ok": false, "paper": "PPR366976", "sentence": "Considering that the interaction between ALKBH5 and IGF2BPs was found to regulate the expression of genes associated with cell proliferation, cell proliferation assays were conducted using ALKBH5- and IGF2BPs-knockdown cells.", "subject": "uniprot:Q6P6C2", "t": "2026-11-30T22:19:03Z", "trail": [["cheap", "IGF2BPs (IGF2BP1)", false]]}
+{"kind": "verdict", "object": "uniprot:P01133", "ok": false, "paper": "PPR419389", "sentence": "Using RIP-qPCR, we found that the direct interaction between YTHDC1 and EGF transcripts was enhanced in METTL3-OV cells compared with that in control cells ( Figure 6D ), whereas the interaction between YTHDC1 and EGF transcripts was down-regulated in the condition of shMETTL3 ( Figure 6\u2014figure supplement 1D ).", "subject": "uniprot:Q96MU7", "t": "2026-11-30T22:19:06Z", "trail": [["cheap", "EGF transcripts (EGF)", true], ["cheap", "INS", false], ["cheap", "CRP", false], ["mid", "EGF transcripts (EGF)", false]]}
+{"candidates": 11, "kind": "turn", "papers": 27, "released": 0, "sealed": 0, "spent": 2.4228, "t": "2026-11-30T22:19:06Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 3.0287, "t": "2026-11-30T22:36:59Z"}
+{"kind": "skip", "paper": "PPR1231238", "t": "2026-11-30T23:34:58Z", "why": "no cue window"}
+{"chars": 665, "kind": "distil", "n": 1, "paper": "PPR1257379", "t": "2026-11-30T23:35:00Z"}
+{"code": "unresolved", "gene": "SULT4A1", "kind": "refuse", "paper": "PPR1257379", "partner": "Flutafuranol", "t": "2026-11-30T23:35:01Z"}
+{"chars": 779, "kind": "distil", "n": 0, "paper": "PPR1235983", "t": "2026-11-30T23:35:02Z"}
+{"kind": "skip", "paper": "PPR1024703", "t": "2026-11-30T23:35:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1114868", "t": "2026-11-30T23:35:02Z", "why": "no cue window"}
+{"chars": 820, "kind": "distil", "n": 0, "paper": "PPR1034724", "t": "2026-11-30T23:35:03Z"}
+{"chars": 2325, "kind": "distil", "n": 0, "paper": "PPR972319", "t": "2026-11-30T23:35:04Z"}
+{"chars": 1006, "kind": "distil", "n": 0, "paper": "PPR1064491", "t": "2026-11-30T23:35:05Z"}
+{"chars": 1115, "kind": "distil", "n": 1, "paper": "PPR1215038", "t": "2026-11-30T23:35:07Z"}
+{"code": "unresolved", "gene": "CBX5", "kind": "refuse", "paper": "PPR1215038", "partner": "DNA", "t": "2026-11-30T23:35:08Z"}
+{"chars": 923, "kind": "distil", "n": 2, "paper": "PPR479624", "t": "2026-11-30T23:35:09Z"}
+{"kind": "skip", "paper": "PPR1029134", "t": "2026-11-30T23:35:10Z", "why": "no cue window"}
+{"chars": 1001, "kind": "distil", "n": 1, "paper": "PPR1225665", "t": "2026-11-30T23:35:12Z"}
+{"chars": 1396, "kind": "distil", "n": 1, "paper": "PPR900171", "t": "2026-11-30T23:35:14Z"}
+{"code": "unresolved", "gene": "DNAJC9", "kind": "refuse", "paper": "PPR900171", "partner": "H3-H4", "t": "2026-11-30T23:35:15Z"}
+{"chars": 2482, "kind": "distil", "n": 2, "paper": "PPR983099", "t": "2026-11-30T23:35:17Z"}
+{"code": "unresolved", "gene": "BPTF", "kind": "refuse", "paper": "PPR983099", "partner": "H3", "t": "2026-11-30T23:35:18Z"}
+{"code": "unresolved", "gene": "BPTF", "kind": "refuse", "paper": "PPR983099", "partner": "H3", "t": "2026-11-30T23:35:18Z"}
+{"kind": "skip", "paper": "PPR991186", "t": "2026-11-30T23:35:18Z", "why": "no cue window"}
+{"chars": 2338, "kind": "distil", "n": 2, "paper": "PPR1098650", "t": "2026-11-30T23:35:20Z"}
+{"code": "unresolved", "gene": "NS4B", "kind": "refuse", "paper": "PPR1098650", "partner": "MWAC-4163", "t": "2026-11-30T23:35:23Z"}
+{"code": "unresolved", "gene": "NS4B", "kind": "refuse", "paper": "PPR1098650", "partner": "MWAC-4169", "t": "2026-11-30T23:35:25Z"}
+{"chars": 1428, "kind": "distil", "n": 0, "paper": "PPR1117799", "t": "2026-11-30T23:35:26Z"}
+{"chars": 4730, "kind": "distil", "n": 4, "paper": "PPR700444", "t": "2026-11-30T23:35:29Z"}
+{"code": "unresolved", "gene": "ZNF512B", "kind": "refuse", "paper": "PPR700444", "partner": "H2A.Z", "t": "2026-11-30T23:35:30Z"}
+{"kind": "skip", "paper": "PPR1102227", "t": "2026-11-30T23:35:32Z", "why": "no cue window"}
+{"chars": 318, "kind": "distil", "n": 0, "paper": "PPR1231475", "t": "2026-11-30T23:35:33Z"}
+{"kind": "skip", "paper": "PPR1058956", "t": "2026-11-30T23:35:33Z", "why": "no cue window"}
+{"chars": 2020, "kind": "distil", "n": 1, "paper": "PPR1288734", "t": "2026-11-30T23:35:35Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR1288734", "partner": "", "t": "2026-11-30T23:35:35Z"}
+{"kind": "skip", "paper": "PPR1210110", "t": "2026-11-30T23:35:35Z", "why": "no cue window"}
+{"chars": 975, "kind": "distil", "n": 0, "paper": "PPR997259", "t": "2026-11-30T23:35:37Z"}
+{"kind": "skip", "paper": "PPR994055", "t": "2026-11-30T23:35:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR760245", "t": "2026-11-30T23:35:37Z", "why": "no cue window"}
+{"chars": 632, "kind": "distil", "n": 1, "paper": "PPR1219838", "t": "2026-11-30T23:35:39Z"}
+{"code": "unresolved", "gene": "AVPR1A", "kind": "refuse", "paper": "PPR1219838", "partner": "arginine vasopressin", "t": "2026-11-30T23:35:41Z"}
+{"chars": 4465, "kind": "distil", "n": 4, "paper": "PPR944131", "t": "2026-11-30T23:35:43Z"}
+{"code": "unresolved", "gene": "PHRF1", "kind": "refuse", "paper": "PPR944131", "partner": "H3", "t": "2026-11-30T23:35:44Z"}
+{"code": "unresolved", "gene": "PHRF1", "kind": "refuse", "paper": "PPR944131", "partner": "H3", "t": "2026-11-30T23:35:44Z"}
+{"code": "unresolved", "gene": "PHRF1", "kind": "refuse", "paper": "PPR944131", "partner": "H3", "t": "2026-11-30T23:35:44Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR944131", "t": "2026-11-30T23:35:44Z"}
+{"kind": "skip", "paper": "PPR1283107", "t": "2026-11-30T23:35:44Z", "why": "no cue window"}
+{"chars": 3812, "kind": "distil", "n": 3, "paper": "PPR1055435", "t": "2026-11-30T23:35:46Z"}
+{"code": "unresolved", "gene": "SMARCAL1", "kind": "refuse", "paper": "PPR1055435", "partner": "E2", "t": "2026-11-30T23:35:47Z"}
+{"code": "unresolved", "gene": "SMARCAL1", "kind": "refuse", "paper": "PPR1055435", "partner": "RPA", "t": "2026-11-30T23:35:47Z"}
+{"code": "unresolved", "gene": "SMARCAL1", "kind": "refuse", "paper": "PPR1055435", "partner": "E2", "t": "2026-11-30T23:35:47Z"}
+{"kind": "verdict", "object": "uniprot:Q86X83", "ok": false, "paper": "PPR479624", "sentence": "Our results show that only under TIGR4 challenge conditions do p65 and p62 interact with COMMD2 (Fig. 4A, B ).", "subject": "uniprot:Q04206", "t": "2026-11-30T23:35:48Z", "trail": [["cheap", "COMMD2", false]]}
+{"kind": "verdict", "object": "uniprot:Q86X83", "ok": false, "paper": "PPR479624", "sentence": "Our results show that only under TIGR4 challenge conditions do p65 and p62 interact with COMMD2 (Fig. 4A, B ).", "subject": "uniprot:Q13501", "t": "2026-11-30T23:35:49Z", "trail": [["cheap", "COMMD2", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y6Q9", "ok": false, "paper": "PPR1225665", "sentence": "The longest IDP studied in this work is human ACTR (71 residues), which acts as a transcriptional coactivator by binding to the nuclear coactivator binding domain (NCBD) of CREB binding protein (CBP).", "subject": "uniprot:Q92793", "t": "2026-11-30T23:35:49Z", "trail": [["cheap", "human ACTR (NCOA3)", false]]}
+{"kind": "verdict", "object": "uniprot:Q09028", "ok": false, "paper": "PPR700444", "sentence": "The ZNF512B NIM directly interacts with RBBP4 Since the association with the NuRD complex plays an important role for ZNF512B\u2019s function as a transcriptional repressor in gene regulation, we sought to analyse this interaction in more detail.", "subject": "uniprot:Q96KM6", "t": "2026-11-30T23:35:54Z", "trail": [["cheap", "RBBP4", true], ["cheap", "ACTB", false], ["cheap", "CALM1", false], ["mid", "RBBP4", false]]}
+{"kind": "verdict", "object": "uniprot:O00629", "ok": true, "paper": "PPR700444", "sentence": "We biochemically confirmed the interaction of overexpressed GFP-ZNF512B and GFP-ZNF512B_K423A with Karyopherin Subunit Alpha 4 (KPNA4), a chaperone that also binds protein aggregates ( 59 ), and URB1 Ribosome Biogenesis Homolog (URB1), a protein that enables RNA binding activity ( 60 ), demonstrating the validity of our approach ( Supplementary Figure S3H ).", "subject": "uniprot:Q96KM6", "t": "2026-11-30T23:35:59Z", "trail": [["cheap", "Karyopherin Subunit Alpha 4 (KPNA4) (KPNA4)", true], ["cheap", "LEP", false], ["cheap", "APOA1", false], ["mid", "Karyopherin Subunit Alpha 4 (KPNA4) (KPNA4)", true], ["mid", "LEP", false], ["strong", "Karyopherin Subunit Alpha 4 (KPNA4) (KPNA4)", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:O60287", "ok": true, "paper": "PPR700444", "sentence": "We biochemically confirmed the interaction of overexpressed GFP-ZNF512B and GFP-ZNF512B_K423A with Karyopherin Subunit Alpha 4 (KPNA4), a chaperone that also binds protein aggregates ( 59 ), and URB1 Ribosome Biogenesis Homolog (URB1), a protein that enables RNA binding activity ( 60 ), demonstrating the validity of our approach ( Supplementary Figure S3H ).", "subject": "uniprot:Q96KM6", "t": "2026-11-30T23:36:05Z", "trail": [["cheap", "URB1 Ribosome Biogenesis Homolog (URB1) (URB1)", true], ["cheap", "GAPDH", false], ["cheap", "ALB", false], ["mid", "URB1 Ribosome Biogenesis Homolog (URB1) (URB1)", true], ["mid", "GAPDH", false], ["strong", "URB1 Ribosome Biogenesis Homolog (URB1) (URB1)", true], ["strong", "TTR", false]]}
+{"candidates": 6, "kind": "turn", "papers": 30, "released": 2, "sealed": 2, "spent": 4.5883, "t": "2026-11-30T23:36:40Z"}
