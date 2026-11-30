@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37249218",
+  "root": "dfa6490a840250ac147a760372648b0af618e9966f54de9b7fda5daeff555776",
+  "receipt": {
+    "success": true,
+    "transaction": "dfa6490a840250ac147a760372648b0af618e9966f54de9b7fda5daeff555776",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9b80999ddce47816aa924057f05aeaf460e29beaf11b833f9269c3f6f9b87324",
+            "id": "pmid:37249218",
+            "root": "dfa6490a840250ac147a760372648b0af618e9966f54de9b7fda5daeff555776",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:34:12.979Z"
+          },
+          "sig": "7HYkIq3ieePbmpCkgCmYyXuK5LKNREbyIanB5PxKzSMde_5s_C9kS4nvsgz4jWok5Vqzu3RXdREMLoD_bRlsDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The Uso1 globular head interacts with SNAREs to maintain viability even in the absence of the coiled-coil domain."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37249218%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6a541d971d72ce04a9eb942b0581b9daec198698e9d44c56ff48c2459a8355d4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37249218"
+    }
+  ]
+}

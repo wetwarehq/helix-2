@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41123944",
+  "root": "b6e2803f0b8b827a4ed97e06d54e14ae3a1fe28e2ef475177c054fa51b287064",
+  "receipt": {
+    "success": true,
+    "transaction": "b6e2803f0b8b827a4ed97e06d54e14ae3a1fe28e2ef475177c054fa51b287064",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "028e4e56a41801accd60d139f92ac6280dc2bcd59b9e33eee32b587aec84757c",
+            "id": "pmid:41123944",
+            "root": "b6e2803f0b8b827a4ed97e06d54e14ae3a1fe28e2ef475177c054fa51b287064",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:34:14.758Z"
+          },
+          "sig": "DyqbY49J8aokavvrfAi22x2BXKSsCEs9dbl3c69fDv_1-_1bdrVBCU2LJYmmocxoXfQpp8rtZATY_aktWjNmAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "STX1A localizes to the lysosome and controls its exocytosis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41123944%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:28de85e50ca8922a78a1689d90ca9d4d1325a983e5cd1f04c8d46d575a769770"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41123944"
+    }
+  ]
+}
