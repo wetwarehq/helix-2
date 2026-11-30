@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32843686",
+  "root": "e7803d49587393f837ff9e9b926b2820b6f4f3019f6eab43c6151e55ec6ea67f",
+  "receipt": {
+    "success": true,
+    "transaction": "e7803d49587393f837ff9e9b926b2820b6f4f3019f6eab43c6151e55ec6ea67f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "75f631f971116334532f53c1ae93b81725e6dff9230a1b8cfaa7deabc754c525",
+            "id": "pmid:32843686",
+            "root": "e7803d49587393f837ff9e9b926b2820b6f4f3019f6eab43c6151e55ec6ea67f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:52:21.309Z"
+          },
+          "sig": "T_uqgXjHnQ4teFosSXD86gBuZS93xyzJjIpSIih2mTGzmASGqxD1mcKI5PF9350pG5hab6ls3a3zufai6BgWDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular mechanism of mitochondrial phosphatidate transfer by Ups1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32843686%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bbb553606712e2a31d41b538871838081c7f6cee8dd9494359acfdff80a1370c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32843686"
+    }
+  ]
+}
