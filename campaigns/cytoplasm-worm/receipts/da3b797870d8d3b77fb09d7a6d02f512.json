@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q96ST8",
+  "root": "17bcc575ff85ac262a7ebd2ebc7be19ad8ab372eb4bc6a1995e49f95fc5e3295",
+  "receipt": {
+    "success": true,
+    "transaction": "17bcc575ff85ac262a7ebd2ebc7be19ad8ab372eb4bc6a1995e49f95fc5e3295",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1bd4435601ae6d5a09793f37ebc488e5053d9c62f82ad68a6d4a502bfe6b1167",
+            "id": "uniprot:Q96ST8",
+            "root": "17bcc575ff85ac262a7ebd2ebc7be19ad8ab372eb4bc6a1995e49f95fc5e3295",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:04:04.697Z"
+          },
+          "sig": "fZvnc1HeWRa_EUu181hjFINEvVdagT2deIXZujxBk87KBj4-MStaXtQXfn_ngVTVAoe3-LRI9rQF7tr9lvuEDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Centrosomal protein of 89 kDa"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96ST8.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:35f06a4edc7d58202b304ac11c37d330865e10e5ae47ac83220e67880a558c3d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96ST8"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "783"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96ST8.json",
+        "field": "/sequence/length",
+        "digest": "sha256:5620e84be3e5141819e0d9e4ba10b782ba40e232e56352ed636dc0282161b543"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96ST8"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9HBI5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39882855%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:226b35746f4016965ae86d94549e2c47273c390a95f2b8e6b44d01bd45896011"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96ST8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "MxRcUV19gJvET85gRyjYHbb5UgZ9u7v1ZBAo5zpR_Q6yC-z0Dnt-0NdLOtAaTge5m0BM5I1NCDmFv_JUXhekCg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P62166"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39882855%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:226b35746f4016965ae86d94549e2c47273c390a95f2b8e6b44d01bd45896011"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96ST8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zPZeGMjlEmTcHivGzYAbP1dqkjH_-a5khmnFEWHXvnI1ALamrI7MOMIy5l5RCsfO2ruqj5dyAd8fEgcLUQsXBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39882855"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39882855%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:226b35746f4016965ae86d94549e2c47273c390a95f2b8e6b44d01bd45896011"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96ST8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "adnh8lLnVo_Y3-yYDmj52fohcksKtQYyGWjEUQtMf50npMKgzkCqBHKQ5iugI1MzuQ-vZqPYYBkrOkxGlUvyBQ"
+        }
+      ]
+    }
+  ]
+}

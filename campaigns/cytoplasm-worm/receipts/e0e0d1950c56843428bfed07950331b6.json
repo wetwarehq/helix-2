@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34552083",
+  "root": "f9ba40185552b8acda77f33f5a4e7db85f7250add4e6dcc9386b8f5416e163a8",
+  "receipt": {
+    "success": true,
+    "transaction": "f9ba40185552b8acda77f33f5a4e7db85f7250add4e6dcc9386b8f5416e163a8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "199c9baa7abe2532311f287f9174cc7623ed8c1f3b7c839507f0c23a46323657",
+            "id": "pmid:34552083",
+            "root": "f9ba40185552b8acda77f33f5a4e7db85f7250add4e6dcc9386b8f5416e163a8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:04:07.646Z"
+          },
+          "sig": "nzXjaiMYVwDDL59SwnhHgrtqGVOiM0nF_wrPbetPahUqn7uX_gNrxCZD-R8GGckuwWb1ozxU72EmDHK2a93IDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular basis for PICS-mediated piRNA biogenesis and cell division."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34552083%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:efefe8a999e32f4c6c8cf915daa6060280758ff476c7dde78a6012d84ecde2f5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34552083"
+    }
+  ]
+}

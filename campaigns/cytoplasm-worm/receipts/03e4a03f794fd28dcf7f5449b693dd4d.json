@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39882855",
+  "root": "8c235dbae181c05c3e396446d33fafb037032691b449c9b4816cdc0f84a644d7",
+  "receipt": {
+    "success": true,
+    "transaction": "8c235dbae181c05c3e396446d33fafb037032691b449c9b4816cdc0f84a644d7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c0eaa3554dde944d7d483e78a31a944f74524cb296f694bbc1e674cd2940526d",
+            "id": "pmid:39882855",
+            "root": "8c235dbae181c05c3e396446d33fafb037032691b449c9b4816cdc0f84a644d7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:04:16.396Z"
+          },
+          "sig": "wZsEyXMtTaIj0WI3-F50zyMlJbkIoZ3y9Ryyx-SYf7MpqtqEOVUnDIODbMoFBN5wkJ7REGshDdEtURSJx9YvCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Myristoylated Neuronal Calcium Sensor-1 captures the preciliary vesicle at distal appendages."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39882855%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3783647d5579556131ec012b3b2889596779f2f05534971cd605e2734cc902c8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39882855"
+    }
+  ]
+}

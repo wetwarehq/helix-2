@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q09293",
+  "root": "c07c48026d9a700bca24edc1fb4497dd2af822ca633c37163a7f4bf3606248a9",
+  "receipt": {
+    "success": true,
+    "transaction": "c07c48026d9a700bca24edc1fb4497dd2af822ca633c37163a7f4bf3606248a9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f6c46f16fdb979bf49115ef393b355385b89a1c7bed3e0c020b63ac96f1e8a5c",
+            "id": "uniprot:Q09293",
+            "root": "c07c48026d9a700bca24edc1fb4497dd2af822ca633c37163a7f4bf3606248a9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:03:36.363Z"
+          },
+          "sig": "az67Vwbn8yA9N_JiiUJfWPvEJ6A8BtWf8dRuf0dvg4nETE2BkD1SUuS1ytbrq_ybZuhWUSojRUBNl3FKjK1gCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Embryonic developmental protein tofu-6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q09293.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:b5c0ce9fdd608e5088d26fd1a4774ddf560033501038a6ce97c961bda5b90476"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q09293"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "367"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q09293.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0788979fc9366e21cd56311511b897a222cf91711481bcd7dc837eac2172d087"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q09293"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O76616"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34552083%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:8f98cf75a76e01717be55ad0cfba1cedaf445f5275c71522d68edbbc21b17212"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q09293",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2OvJjuEqk9pliZygp-s5g7qQIE2bcNowa36ojAtlfOSqspQ5SBaoehV6r0hPv13jCWB3cZoqzss0U5t8XI_XBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34552083"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34552083%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:8f98cf75a76e01717be55ad0cfba1cedaf445f5275c71522d68edbbc21b17212"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q09293",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "way1GjYaox4PID8iBhkQUd_hJcIwovF5GgPluloZCDOSe-bAcqZ2fy0zLFfdDcsKWo1-9WgYEX6hBgwGVBmAAQ"
+        }
+      ]
+    }
+  ]
+}
