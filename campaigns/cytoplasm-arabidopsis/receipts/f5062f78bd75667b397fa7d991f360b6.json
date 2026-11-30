@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9FMZ0",
+  "root": "d7e5f414077caa3afa60e1ba27d04655759100c5e9669560447a34a789d5f492",
+  "receipt": {
+    "success": true,
+    "transaction": "d7e5f414077caa3afa60e1ba27d04655759100c5e9669560447a34a789d5f492",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5c10402719df38ee199d6a63eee87d59ca714854eaaec7369f15eee98cbb6906",
+            "id": "uniprot:Q9FMZ0",
+            "root": "d7e5f414077caa3afa60e1ba27d04655759100c5e9669560447a34a789d5f492",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:57:52.334Z"
+          },
+          "sig": "jGs8UyamA2Msu3QF2KNpm7FYBxmrrfaDSWYR-w6nHAlv11ylpzj9QSAwcosiBMoGggxmeaAKVCWXtgUbCZVRDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "BRI1 kinase inhibitor 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9FMZ0.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:5956b5e025fe15e1ecd3a1c0087a55a4eed172452ea36b79a9427a9715144113"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9FMZ0"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "337"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9FMZ0.json",
+        "field": "/sequence/length",
+        "digest": "sha256:8ede6b26343305e05c3c0029f4e830d4e8c2016869a9d1cd97b100b2a16dfd1c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9FMZ0"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q42371"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39841143%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ad0f7de2a0947a060fd23f8080dc8ff7fbb162692dad874f50f0ff131931978d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9FMZ0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "bGZY7R4CmfDTeP-A2lDc1VDxP_mW8OWzcQryU3LhLVw76gWk4xhkmx1bDdRur_O-l0eys9iuvEy63ptRHBI8DQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39841143"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39841143%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ad0f7de2a0947a060fd23f8080dc8ff7fbb162692dad874f50f0ff131931978d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9FMZ0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "C-n50GiBaqHuniqO6_eNHCA46k_mMfYvmBJHbNz21PvQcReVi5EpLe9CIpkJqwsLtafUMWgFLu_jzs6zGKm3Bw"
+        }
+      ]
+    }
+  ]
+}

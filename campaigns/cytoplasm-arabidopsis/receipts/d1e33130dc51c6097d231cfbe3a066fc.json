@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39841143",
+  "root": "02c37ebb36927393ca7a5fa22d77dc389eac498ebb74d07aa1835f87451c539e",
+  "receipt": {
+    "success": true,
+    "transaction": "02c37ebb36927393ca7a5fa22d77dc389eac498ebb74d07aa1835f87451c539e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "98d48945cb7df5d628de015821c1dec61d04b88d06245ef47a31bb156db1180f",
+            "id": "pmid:39841143",
+            "root": "02c37ebb36927393ca7a5fa22d77dc389eac498ebb74d07aa1835f87451c539e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:58:00.261Z"
+          },
+          "sig": "XnBGbnwYA4b8BbNREqZU_ht3XaJmATvrPqGXQ2ltDNxKxZXzSf2EcvrkQ1Ez7w2-Sm4I1ZQ-NFKHY30g1U_VDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Preventing inappropriate signals pre- and post-ligand perception by a toggle switch mechanism of ERECTA."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39841143%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f1b70284da92a27a0a00fabe55d0ce2654c3ece6c54f3c8b5dda5150a9b42876"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39841143"
+    }
+  ]
+}
