@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30190480",
+  "root": "d464b54c96831b1790c971138f9374f53286167cf366cb5da60432d8c12f8789",
+  "receipt": {
+    "success": true,
+    "transaction": "d464b54c96831b1790c971138f9374f53286167cf366cb5da60432d8c12f8789",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "24ea8b5b0fe10ff87256aaf74ce01eba8d7a32dca35cf92da9cde41fb512b2ca",
+            "id": "pmid:30190480",
+            "root": "d464b54c96831b1790c971138f9374f53286167cf366cb5da60432d8c12f8789",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:22:29.111Z"
+          },
+          "sig": "Bk7Jr0-J4CcMDGhUUUMaVWpbgstuTVfl5z6R1I5RPNnzndR04UD_NeNExx4E2O8F1dz4WSFe7kRgpZXjd2yvAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DISC1 regulates N-methyl-D-aspartate receptor dynamics: abnormalities induced by a Disc1 mutation modelling a translocation linked to major mental illness."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30190480%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3891cc4df5d799a2dd8539ba50772b45ab0f4526abb3fa28481ae313226e3cf6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30190480"
+    }
+  ]
+}

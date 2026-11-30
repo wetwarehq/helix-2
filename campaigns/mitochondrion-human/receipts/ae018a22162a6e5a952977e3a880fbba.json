@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9NRI5",
+  "root": "3abf41793f99d18d824800699fef56aef185ad5745b73ec71bef1bb4c6d22fa2",
+  "receipt": {
+    "success": true,
+    "transaction": "3abf41793f99d18d824800699fef56aef185ad5745b73ec71bef1bb4c6d22fa2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "23b2d09946ec908655e62ff4a32b9559ee241008f64bb0eae316d97bf6f78c57",
+            "id": "uniprot:Q9NRI5",
+            "root": "3abf41793f99d18d824800699fef56aef185ad5745b73ec71bef1bb4c6d22fa2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:21:52.405Z"
+          },
+          "sig": "90HWDNshZYrWgttD-0CrOoCIfMM77G1p08eG7bqlZdgcpU7H4EPc-MoY7KKmygg2MWkvatlac1eKqc0W7eWDCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Disrupted in schizophrenia 1 protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NRI5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:bc213efa4a72bd4efa9df460f8383255d6d412f23e1c1dacfcd0c9e37c14019b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NRI5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "854"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NRI5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f0cbba2470c7c8706fe77e8d88e947ed8c33100409ffb51ae1af99af7d3077a8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NRI5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q05586"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30190480%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9b727c5775eab37ccd28c59f2b026af92641acdf644c1bcbdc2f6d7faa61d5bd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NRI5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "mPR3NgoiuF5ei-_wAo08g2GU5gzesjC-u74OvfQciSu-qQwIwY9kQqzZrtqixY7wIc9VIpQ5Z3HAhxO6vhguBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:30190480"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30190480%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9b727c5775eab37ccd28c59f2b026af92641acdf644c1bcbdc2f6d7faa61d5bd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NRI5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rj2feQOEVj9LmmFecwEFJ2r8uTCxgUNtLgh4MwQUh4PkEd1vcdWdnIhK-5IAvWuBErQPGSNyNcA4bJEqnmCVAA"
+        }
+      ]
+    }
+  ]
+}

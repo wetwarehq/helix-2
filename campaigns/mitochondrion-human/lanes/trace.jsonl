@@ -120,3 +120,145 @@
 {"kind": "verdict", "object": "uniprot:Q16236", "ok": false, "paper": "PPR961585", "sentence": "Under normal growing conditions, Keap1 binds to Nrf2 and promotes Nrf2 degradation through proteasomal machinery.", "subject": "uniprot:Q14145", "t": "2026-11-30T22:40:01Z", "trail": [["cheap", "Nrf2 (NFE2L2)", true], ["cheap", "TTR", false], ["cheap", "INS", false], ["mid", "Nrf2 (NFE2L2)", true], ["mid", "TTR", false], ["strong", "Nrf2 (NFE2L2)", false]]}
 {"kind": "verdict", "object": "uniprot:Q16236", "ok": false, "paper": "PPR758641", "sentence": "Notably, NRF2 (nuclear factor [erythroid-derived 2[-like 2 [ NFE2L2 ]), by binding to the canonical antioxidant response element (ARE), is implicated in the regulation of key genes affecting glucose uptake, glycogenolysis, PPP, ROS catabolism, mitochondrial function, and biogenesis (Figure 7 D).", "subject": "uniprot:A0A0C5B5G6", "t": "2026-11-30T22:40:05Z", "trail": [["cheap", "NRF2 (nuclear factor [erythroid-derived 2[-like 2 [ NFE2L2 ] (NFE2L2)", true], ["cheap", "APOA1", false], ["cheap", "ALB", false], ["mid", "NRF2 (nuclear factor [erythroid-derived 2[-like 2 [ NFE2L2 ] (NFE2L2)", false]]}
 {"candidates": 9, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.0847, "t": "2026-11-30T22:40:19Z"}
+{"chars": 1862, "kind": "distil", "n": 1, "paper": "PPR642708", "t": "2026-11-30T23:00:12Z"}
+{"code": "unresolved", "gene": "SIGMAR1", "kind": "refuse", "paper": "PPR642708", "partner": "MH", "t": "2026-11-30T23:00:15Z"}
+{"kind": "skip", "paper": "PPR953189", "t": "2026-11-30T23:00:15Z", "why": "no cue window"}
+{"chars": 1278, "kind": "distil", "n": 3, "paper": "PPR669376", "t": "2026-11-30T23:00:17Z"}
+{"code": "unresolved", "gene": "NLRP3", "kind": "refuse", "paper": "PPR669376", "partner": "CL", "t": "2026-11-30T23:00:18Z"}
+{"chars": 714, "kind": "distil", "n": 1, "paper": "PPR1028757", "t": "2026-11-30T23:00:20Z"}
+{"kind": "skip", "paper": "PPR545869", "t": "2026-11-30T23:00:20Z", "why": "no cue window"}
+{"chars": 568, "kind": "distil", "n": 0, "paper": "PPR824913", "t": "2026-11-30T23:00:21Z"}
+{"chars": 5095, "kind": "distil", "n": 4, "paper": "PPR420811", "t": "2026-11-30T23:00:24Z"}
+{"code": "unresolved", "gene": "UCH37", "kind": "refuse", "paper": "PPR420811", "partner": "RPN13", "t": "2026-11-30T23:00:25Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR420811", "t": "2026-11-30T23:00:25Z"}
+{"chars": 686, "kind": "distil", "n": 1, "paper": "PPR837609", "t": "2026-11-30T23:00:27Z"}
+{"kind": "skip", "paper": "PPR598063", "t": "2026-11-30T23:00:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR68325", "t": "2026-11-30T23:00:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR703466", "t": "2026-11-30T23:00:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR151286", "t": "2026-11-30T23:00:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR593403", "t": "2026-11-30T23:00:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR466982", "t": "2026-11-30T23:00:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR861566", "t": "2026-11-30T23:00:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR743987", "t": "2026-11-30T23:00:28Z", "why": "no cue window"}
+{"chars": 4274, "kind": "distil", "n": 0, "paper": "PPR387271", "t": "2026-11-30T23:00:29Z"}
+{"chars": 437, "kind": "distil", "n": 0, "paper": "PPR207400", "t": "2026-11-30T23:00:30Z"}
+{"kind": "skip", "paper": "PPR505139", "t": "2026-11-30T23:00:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR616921", "t": "2026-11-30T23:00:30Z", "why": "no cue window"}
+{"chars": 490, "kind": "distil", "n": 0, "paper": "PPR533229", "t": "2026-11-30T23:00:31Z"}
+{"kind": "skip", "paper": "PPR263912", "t": "2026-11-30T23:00:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR673282", "t": "2026-11-30T23:00:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR153840", "t": "2026-11-30T23:00:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR507173", "t": "2026-11-30T23:00:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR746251", "t": "2026-11-30T23:00:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR416532", "t": "2026-11-30T23:00:31Z", "why": "no cue window"}
+{"chars": 7345, "kind": "distil", "n": 4, "paper": "PPR404293", "t": "2026-11-30T23:00:34Z"}
+{"code": "unresolved", "gene": "CAL4", "kind": "refuse", "paper": "PPR404293", "partner": "NOT1", "t": "2026-11-30T23:00:35Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR404293", "t": "2026-11-30T23:00:35Z"}
+{"kind": "skip", "paper": "PPR701885", "t": "2026-11-30T23:00:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR800682", "t": "2026-11-30T23:00:37Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q8TDX7", "ok": false, "paper": "PPR669376", "sentence": "In the model, both Ser806 and Tyr861 must be unphosphorylated for NLRP3 to bind NEK7, and NLRP3 must bind NEK7 to allow BRCC36 mediated deubiquitylation of the LRR domain.", "subject": "uniprot:Q96P20", "t": "2026-11-30T23:00:43Z", "trail": [["cheap", "NEK7", true], ["cheap", "CALM1", false], ["cheap", "CRP", false], ["mid", "NEK7", true], ["mid", "CALM1", false], ["strong", "NEK7", false]]}
+{"kind": "verdict", "object": "chebi:15422", "ok": false, "paper": "PPR669376", "sentence": "It turned out that the binding of ATP to newly synthesised NLRP3 sufficed to bypass MCC950 inhibition.", "subject": "uniprot:Q96P20", "t": "2026-11-30T23:00:48Z", "trail": [["cheap", "ATP", true], ["cheap", "calcium", false], ["cheap", "cholesterol", false], ["mid", "ATP", true], ["mid", "calcium", false], ["strong", "ATP", false]]}
+{"kind": "verdict", "object": "uniprot:P48729", "ok": false, "paper": "PPR1028757", "sentence": "we performed the co\u2010IP experiment followed by MS using ileal lysates to demonstrate that CK1\u03b1 binds WT, but not \u039487 FAM83H.", "subject": "uniprot:Q6ZRV2", "t": "2026-11-30T23:00:50Z", "trail": [["cheap", "CK1\u03b1 (CSNK1A1)", true], ["cheap", "GCG", false], ["cheap", "ACTB", false], ["mid", "CK1\u03b1 (CSNK1A1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y5K5", "ok": false, "paper": "PPR420811", "sentence": "Surprisingly, we find that mono-Ub still binds Ub ~UCH37\u2022RPN13 DEUBAD , albeit with twofold lower affinity compared to the apo complex, and the binding of K48 di-Ub is not altered at all ( Figure 2\u2014figure supplement 2A\u2013B ).", "subject": "uniprot:P0CG47", "t": "2026-11-30T23:00:54Z", "trail": [["cheap", "UCH37", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["mid", "UCH37", false]]}
+{"kind": "verdict", "object": "chebi:63632", "ok": false, "paper": "PPR837609", "sentence": "When treated with topotecan, which interacts with topoisomerase I and causes the formation of DNA double-strand breaks, there was a significant increase in the number of \u03b3H2A.X-positive foci inside the nuclei in all neurons, indicating that topotecan increased DNA damage.", "subject": "uniprot:P11387", "t": "2026-11-30T23:00:54Z", "trail": [["cheap", "topotecan", false]]}
+{"kind": "verdict", "object": "uniprot:P14126", "ok": false, "paper": "PPR404293", "sentence": "Given that the first seven amino acids of Rpl3 are required for Rrb1 association ( Pausch et al., 2015 ), we focused the mutational analysis on residues within this short segment (H3, R4, K5, and Y6) and additionally included the conserved R10 and H11 residues ( Figure 5B ).", "subject": "uniprot:Q04225", "t": "2026-11-30T23:00:58Z", "trail": [["cheap", "RPL3", true], ["cheap", "HBB", false], ["cheap", "ALB", false], ["mid", "RPL3", false]]}
+{"kind": "verdict", "object": "uniprot:P17076", "ok": false, "paper": "PPR404293", "sentence": "Notably, the W109 residue, which is located near the C-terminal end of the Acl4-binding site, is shielded by Acl4, and, moreover, mutations that abolish the interaction with Acl4 promote a further reduction of RPL4 mRNA levels.", "subject": "uniprot:Q03771", "t": "2026-11-30T23:01:03Z", "trail": [["cheap", "Rpl4 (RPL4A)", true], ["cheap", "LEP", false], ["cheap", "TTR", false], ["mid", "Rpl4 (RPL4A)", true], ["mid", "LEP", false], ["strong", "Rpl4 (RPL4A)", false]]}
+{"candidates": 7, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 3.6495, "t": "2026-11-30T23:01:03Z"}
+{"kind": "skip", "paper": "PPR1104569", "t": "2026-11-30T23:04:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR848131", "t": "2026-11-30T23:04:16Z", "why": "no cue window"}
+{"chars": 2164, "kind": "distil", "n": 3, "paper": "PPR1050835", "t": "2026-11-30T23:04:18Z"}
+{"code": "unresolved", "gene": "SIRT5", "kind": "refuse", "paper": "PPR1050835", "partner": "NARH", "t": "2026-11-30T23:04:21Z"}
+{"code": "unresolved", "gene": "SIRT5", "kind": "refuse", "paper": "PPR1050835", "partner": "NAD+", "t": "2026-11-30T23:04:21Z"}
+{"code": "unresolved", "gene": "SIRT5", "kind": "refuse", "paper": "PPR1050835", "partner": "NARH", "t": "2026-11-30T23:04:21Z"}
+{"chars": 544, "kind": "distil", "n": 1, "paper": "PPR906296", "t": "2026-11-30T23:04:23Z"}
+{"code": "unresolved", "gene": "ZBTB38", "kind": "refuse", "paper": "PPR906296", "partner": "XIAP", "t": "2026-11-30T23:04:24Z"}
+{"chars": 1576, "kind": "distil", "n": 4, "paper": "PPR1013606", "t": "2026-11-30T23:04:27Z"}
+{"code": "unresolved", "gene": "MTRF1L", "kind": "refuse", "paper": "PPR1013606", "partner": "AGA", "t": "2026-11-30T23:04:29Z"}
+{"code": "unresolved", "gene": "MTRF1L", "kind": "refuse", "paper": "PPR1013606", "partner": "AGG", "t": "2026-11-30T23:04:29Z"}
+{"code": "unresolved", "gene": "MTRF1L", "kind": "refuse", "paper": "PPR1013606", "partner": "UAA", "t": "2026-11-30T23:04:35Z"}
+{"code": "unresolved", "gene": "MTRF1L", "kind": "refuse", "paper": "PPR1013606", "partner": "AGA", "t": "2026-11-30T23:04:35Z"}
+{"chars": 605, "kind": "distil", "n": 0, "paper": "PPR1229012", "t": "2026-11-30T23:04:36Z"}
+{"kind": "skip", "paper": "PPR1030765", "t": "2026-11-30T23:04:36Z", "why": "no cue window"}
+{"chars": 704, "kind": "distil", "n": 0, "paper": "PPR1019218", "t": "2026-11-30T23:04:38Z"}
+{"chars": 802, "kind": "distil", "n": 0, "paper": "PPR1228787", "t": "2026-11-30T23:04:38Z"}
+{"kind": "skip", "paper": "PPR1211890", "t": "2026-11-30T23:04:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1102199", "t": "2026-11-30T23:04:38Z", "why": "no cue window"}
+{"chars": 943, "kind": "distil", "n": 1, "paper": "PPR1225084", "t": "2026-11-30T23:04:40Z"}
+{"chars": 5682, "kind": "distil", "n": 4, "paper": "PPR833774", "t": "2026-11-30T23:04:44Z"}
+{"kind": "skip", "paper": "PPR935959", "t": "2026-11-30T23:04:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1059642", "t": "2026-11-30T23:04:44Z", "why": "no cue window"}
+{"chars": 1518, "kind": "distil", "n": 2, "paper": "PPR701169", "t": "2026-11-30T23:04:46Z"}
+{"code": "unresolved", "gene": "MCU", "kind": "refuse", "paper": "PPR701169", "partner": "MCU", "t": "2026-11-30T23:04:47Z"}
+{"kind": "skip", "paper": "PPR1242477", "t": "2026-11-30T23:04:47Z", "why": "no cue window"}
+{"chars": 1188, "kind": "distil", "n": 0, "paper": "PPR1039605", "t": "2026-11-30T23:04:49Z"}
+{"kind": "skip", "paper": "PPR1081094", "t": "2026-11-30T23:04:49Z", "why": "no cue window"}
+{"chars": 2197, "kind": "distil", "n": 4, "paper": "PPR985650", "t": "2026-11-30T23:04:52Z"}
+{"chars": 2771, "kind": "distil", "n": 3, "paper": "PPR1083962", "t": "2026-11-30T23:05:03Z"}
+{"kind": "skip", "paper": "PPR1241295", "t": "2026-11-30T23:05:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1004294", "t": "2026-11-30T23:05:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1225669", "t": "2026-11-30T23:05:06Z", "why": "no cue window"}
+{"chars": 7540, "kind": "distil", "n": 4, "paper": "PPR884791", "t": "2026-11-30T23:05:09Z"}
+{"code": "unresolved", "gene": "USP30", "kind": "refuse", "paper": "PPR884791", "partner": "USP30-I-1", "t": "2026-11-30T23:05:11Z"}
+{"code": "unresolved", "gene": "USP30", "kind": "refuse", "paper": "PPR884791", "partner": "USP30-I-1", "t": "2026-11-30T23:05:11Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR884791", "t": "2026-11-30T23:05:11Z"}
+{"code": "unresolved", "gene": "USP30", "kind": "refuse", "paper": "PPR884791", "partner": "NK036", "t": "2026-11-30T23:05:13Z"}
+{"chars": 1356, "kind": "distil", "n": 4, "paper": "PPR1219343", "t": "2026-11-30T23:05:16Z"}
+{"kind": "skip", "paper": "PPR1217793", "t": "2026-11-30T23:05:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1230774", "t": "2026-11-30T23:05:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1237349", "t": "2026-11-30T23:05:18Z", "why": "no cue window"}
+{"chars": 3293, "kind": "distil", "n": 2, "paper": "PPR913632", "t": "2026-11-30T23:05:20Z"}
+{"code": "unresolved", "gene": "USP30", "kind": "refuse", "paper": "PPR913632", "partner": "NK036", "t": "2026-11-30T23:05:20Z"}
+{"code": "unresolved", "gene": "USP30", "kind": "refuse", "paper": "PPR913632", "partner": "NK036", "t": "2026-11-30T23:05:20Z"}
+{"kind": "verdict", "object": "uniprot:Q5EBM0", "ok": false, "paper": "PPR1225084", "sentence": "STRING database analysis for RSAD2 showed an interaction with CMPK2, but most interactions were with other IFN-stimulated genes, such as IFI44, OAS1 and MX1 ( Fig 7A ).", "subject": "uniprot:Q8WXG1", "t": "2026-11-30T23:05:21Z", "trail": [["cheap", "CMPK2", false]]}
+{"kind": "verdict", "object": "uniprot:Q71U36", "ok": false, "paper": "PPR833774", "sentence": "Moreover, AlphaFold2 predicts the direct interaction between a portion of the C-terminus of OPTN and alpha-tubulin (Fig. 4d ), further confirming the C-terminus dependent OPTN binding to microtubules.", "subject": "uniprot:Q96CV9", "t": "2026-11-30T23:05:22Z", "trail": [["cheap", "alpha-tubulin (TUBA1A)", false]]}
+{"kind": "verdict", "object": "uniprot:P33176", "ok": false, "paper": "PPR833774", "sentence": "These findings suggest that OPTN plays a direct and important role in axonal transport of mitochondria.", "subject": "uniprot:Q96CV9", "t": "2026-11-30T23:05:24Z", "trail": [["cheap", "TRAK1-KIF5B-mitochondria transport complex (KIF5B)", true], ["cheap", "ACTB", false], ["cheap", "GCG", false], ["mid", "TRAK1-KIF5B-mitochondria transport complex (KIF5B)", false]]}
+{"kind": "verdict", "object": "uniprot:Q96CV9", "ok": false, "paper": "PPR833774", "sentence": "However, OPTN\u0394C also co-immunoprecipitated with TRAK1 and mitochondria (Fig. 3f, h, i ), suggesting that the C-terminus truncation of OPTN does not affect the direct binding of OPTN with the TRAK1-KIF5B-mitochondria transport complex and that the neurodegeneration associated with OPTN\u0394C is not due to the loss of this direct interaction.", "subject": "uniprot:Q9UPV9", "t": "2026-11-30T23:05:25Z", "trail": [["cheap", "OPTN", false]]}
+{"kind": "verdict", "object": "uniprot:Q8NE86", "ok": false, "paper": "PPR701169", "sentence": "This observation is consistent with overexpression studies of dominant-negative (DN) pore-forming subunits of MCU-L (MCU-DN) 1 , 2 , 16 or endogenous MCU-inhibitory subunit MCUb 16 , 21 , which binds to MCU-L and forms Ca 2+ -impermeable pores, but likely using a different molecular mechanism (i.e., decreasing the mtCUC number in the mitochondria, see Supplementary Fig. 11C ).", "subject": "uniprot:Q9NWR8", "t": "2026-11-30T23:05:26Z", "trail": [["cheap", "MCU-L (MCU)", false]]}
+{"kind": "verdict", "object": "uniprot:Q99595", "ok": false, "paper": "PPR985650", "sentence": "The genetic interaction of DNAJC15 with TIMM17A, but not TIMM17B, was further confirmed by acute knockdown experiments (Extended Data Fig. 3a\u2013g ).", "subject": "uniprot:Q9Y5T4", "t": "2026-11-30T23:05:26Z", "trail": [["cheap", "TIMM17A", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y3A0", "ok": false, "paper": "PPR985650", "sentence": "Strikingly, we identified COQ4, COQ8A and COQ10B exclusively in AFG3L2 \u2212/\u2212 SPG7 \u2212/\u2212 cells, strongly suggesting that S-DNAJC15 binds CoQ biosynthetic enzymes (Fig. 5g ).", "subject": "uniprot:Q9Y5T4", "t": "2026-11-30T23:05:27Z", "trail": [["cheap", "COQ4", false]]}
+{"kind": "verdict", "object": "uniprot:Q8NI60", "ok": false, "paper": "PPR985650", "sentence": "Strikingly, we identified COQ4, COQ8A and COQ10B exclusively in AFG3L2 \u2212/\u2212 SPG7 \u2212/\u2212 cells, strongly suggesting that S-DNAJC15 binds CoQ biosynthetic enzymes (Fig. 5g ).", "subject": "uniprot:Q9Y5T4", "t": "2026-11-30T23:05:28Z", "trail": [["cheap", "COQ8A", false]]}
+{"kind": "verdict", "object": "uniprot:Q9H8M1", "ok": false, "paper": "PPR985650", "sentence": "Strikingly, we identified COQ4, COQ8A and COQ10B exclusively in AFG3L2 \u2212/\u2212 SPG7 \u2212/\u2212 cells, strongly suggesting that S-DNAJC15 binds CoQ biosynthetic enzymes (Fig. 5g ).", "subject": "uniprot:Q9Y5T4", "t": "2026-11-30T23:05:32Z", "trail": [["cheap", "COQ10B", true], ["cheap", "CALM1", false], ["cheap", "CRP", false], ["mid", "COQ10B", true], ["mid", "CALM1", false], ["strong", "COQ10B", false]]}
+{"kind": "verdict", "object": "uniprot:P22570", "ok": false, "paper": "PPR1083962", "sentence": "The results for FDX1 WT binding to both FDXR and LIAS are shown in Fig. 4D and Fig. 4E , respectively.", "subject": "uniprot:P10109", "t": "2026-11-30T23:05:38Z", "trail": [["cheap", "FDXR", true], ["cheap", "APOA1", false], ["cheap", "LEP", false], ["mid", "FDXR", true], ["mid", "APOA1", false], ["strong", "FDXR", false]]}
+{"kind": "verdict", "object": "uniprot:P09622", "ok": false, "paper": "PPR1083962", "sentence": "WT FDX1 showed substantially stronger binding with DLD than with FDXR.", "subject": "uniprot:P10109", "t": "2026-11-30T23:05:41Z", "trail": [["cheap", "DLD", true], ["cheap", "CALM1", false], ["cheap", "GCG", false], ["mid", "DLD", false]]}
+{"kind": "verdict", "object": "uniprot:O43766", "ok": false, "paper": "PPR1083962", "sentence": "The summarized results (Table 1 ) indicate that substituting the aspartic acids at these positions with either alanine or arginine does not significantly disrupt these interactions in vitro.", "subject": "uniprot:P10109", "t": "2026-11-30T23:05:46Z", "trail": [["cheap", "LIAS", true], ["cheap", "LEP", false], ["cheap", "MB", false], ["mid", "LIAS", true], ["mid", "LEP", false], ["strong", "LIAS", false]]}
+{"kind": "verdict", "object": "uniprot:O14965", "ok": false, "paper": "PPR1219343", "sentence": "Furthermore, we confirmed the proximity between AURKA and TOMM70A, 8 although this subunit of the TOMM import complex was not found to interact with PHB2 in FRET/FLIM analyses ( Figure 1 , Figure 2 , Figure 3 , Figure 4 , Figure 5 , Figure 6 , Figure 7 , Figure 8 and S3 ).", "subject": "uniprot:O94826", "t": "2026-11-30T23:05:49Z", "trail": [["cheap", "AURKA", true], ["cheap", "GCG", false], ["cheap", "ACTB", false], ["mid", "AURKA", false]]}
+{"kind": "verdict", "object": "uniprot:Q99623", "ok": false, "paper": "PPR1219343", "sentence": "The MICOS subunit IMMT/MIC60 showed a significant proximity with PHB2, but not with AURKA ( Figures S2 and S3 ), whereas the mitochondrial cristae protein ATAD3A showed a significant, albeit variable proximity with AURKA and PHB2 ( Figures S2 and S3 ).", "subject": "uniprot:Q16891", "t": "2026-11-30T23:05:49Z", "trail": [["cheap", "PHB2", false]]}
+{"kind": "verdict", "object": "uniprot:O14965", "ok": false, "paper": "PPR1219343", "sentence": "Upon the proximal interaction with the IMM proteins NDUFA9 and ATP5F1A, overexpressed AURKA modulates metabolism-related protein-protein vicinities.", "subject": "uniprot:Q16795", "t": "2026-11-30T23:05:50Z", "trail": [["cheap", "AURKA", false]]}
+{"kind": "verdict", "object": "uniprot:O14965", "ok": false, "paper": "PPR1219343", "sentence": "Upon the proximal interaction with the IMM proteins NDUFA9 and ATP5F1A, overexpressed AURKA modulates metabolism-related protein-protein vicinities.", "subject": "uniprot:P25705", "t": "2026-11-30T23:05:51Z", "trail": [["cheap", "AURKA", false]]}
+{"candidates": 16, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 3.752, "t": "2026-11-30T23:05:51Z"}
+{"kind": "skip", "paper": "PPR198418", "t": "2026-11-30T23:20:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR306574", "t": "2026-11-30T23:20:18Z", "why": "no cue window"}
+{"chars": 1530, "kind": "distil", "n": 1, "paper": "PPR890615", "t": "2026-11-30T23:20:19Z"}
+{"code": "unresolved", "gene": "CASP3", "kind": "refuse", "paper": "PPR890615", "partner": "cholera toxin subunit B", "t": "2026-11-30T23:20:20Z"}
+{"chars": 366, "kind": "distil", "n": 2, "paper": "PPR67343", "t": "2026-11-30T23:20:22Z"}
+{"kind": "skip", "paper": "PPR496781", "t": "2026-11-30T23:20:24Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR551590", "t": "2026-11-30T23:20:24Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR501755", "t": "2026-11-30T23:20:24Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR148748", "t": "2026-11-30T23:20:24Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR203293", "t": "2026-11-30T23:20:24Z", "why": "no cue window"}
+{"chars": 502, "kind": "distil", "n": 0, "paper": "PPR354485", "t": "2026-11-30T23:20:25Z"}
+{"chars": 2437, "kind": "distil", "n": 2, "paper": "PPR206482", "t": "2026-11-30T23:20:27Z"}
+{"code": "unresolved", "gene": "DDX3X", "kind": "refuse", "paper": "PPR206482", "partner": "RK-33", "t": "2026-11-30T23:20:29Z"}
+{"code": "unresolved", "gene": "DDX3X", "kind": "refuse", "paper": "PPR206482", "partner": "FH-1321", "t": "2026-11-30T23:20:31Z"}
+{"kind": "skip", "paper": "PPR154903", "t": "2026-11-30T23:20:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR109768", "t": "2026-11-30T23:20:31Z", "why": "no cue window"}
+{"chars": 2106, "kind": "distil", "n": 3, "paper": "PPR9437", "t": "2026-11-30T23:20:33Z"}
+{"kind": "skip", "paper": "PPR78375", "t": "2026-11-30T23:20:34Z", "why": "no cue window"}
+{"chars": 2534, "kind": "distil", "n": 2, "paper": "PPR31779", "t": "2026-11-30T23:20:35Z"}
+{"chars": 502, "kind": "distil", "n": 0, "paper": "PPR19699", "t": "2026-11-30T23:20:38Z"}
+{"chars": 1355, "kind": "distil", "n": 2, "paper": "PPR20213", "t": "2026-11-30T23:20:39Z"}
+{"kind": "skip", "paper": "PPR273025", "t": "2026-11-30T23:20:41Z", "why": "no cue window"}
+{"chars": 441, "kind": "distil", "n": 1, "paper": "PPR471542", "t": "2026-11-30T23:20:42Z"}
+{"kind": "skip", "paper": "PPR91772", "t": "2026-11-30T23:20:42Z", "why": "no cue window"}
+{"chars": 481, "kind": "distil", "n": 1, "paper": "PPR108342", "t": "2026-11-30T23:20:44Z"}
+{"code": "unresolved", "gene": "ARP2/3", "kind": "refuse", "paper": "PPR108342", "partner": "CK-666", "t": "2026-11-30T23:20:44Z"}
+{"kind": "verdict", "object": "uniprot:P0DP23", "ok": false, "paper": "PPR67343", "sentence": "Therefore, AC1 that has been activated by Ca 2+ /calmodulin complex (AC1 \u22c5 CaM) binds to G s GTP and forms AC1 \u22c5 G s GTP that oscillates with Ca 2+ ( Fig. 2 C ).", "subject": "uniprot:Q08828", "t": "2026-11-30T23:20:49Z", "trail": [["cheap", "Ca 2+ /calmodulin complex (CALM1)", true], ["cheap", "ALB", false], ["cheap", "TTR", false], ["mid", "Ca 2+ /calmodulin complex (CALM1)", true], ["mid", "ALB", false], ["strong", "Ca 2+ /calmodulin complex (CALM1)", false]]}
+{"kind": "verdict", "object": "uniprot:P84996", "ok": false, "paper": "PPR67343", "sentence": "Therefore, AC1 that has been activated by Ca 2+ /calmodulin complex (AC1 \u22c5 CaM) binds to G s GTP and forms AC1 \u22c5 G s GTP that oscillates with Ca 2+ ( Fig. 2 C ).", "subject": "uniprot:Q08828", "t": "2026-11-30T23:20:53Z", "trail": [["cheap", "G s GTP (GNAS)", true], ["cheap", "TTR", false], ["cheap", "MB", false], ["mid", "G s GTP (GNAS)", true], ["mid", "TTR", false], ["strong", "G s GTP (GNAS)", false]]}
+{"kind": "verdict", "object": "uniprot:Q05586", "ok": true, "paper": "PPR9437", "sentence": "FLAG-DISC1 was found to bind directly to GluN1 peptide spots 1\u201316, encompassing amino acids 831\u2013930 and, most strongly, to three regions, within peptides 6\u20138, 13 and 16, corresponding to the C1, C2 and C0 cassettes.", "subject": "uniprot:Q9NRI5", "t": "2026-11-30T23:20:59Z", "trail": [["cheap", "GluN1 peptide spots 1\u201316 / GluN1 cytoplasmic tail (GRIN1)", true], ["cheap", "CRP", false], ["cheap", "CALM1", false], ["mid", "GluN1 peptide spots 1\u201316 / GluN1 cytoplasmic tail (GRIN1)", true], ["mid", "CRP", false], ["strong", "GluN1 peptide spots 1\u201316 / GluN1 cytoplasmic tail (GRIN1)", true], ["strong", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:Q13224", "ok": true, "paper": "PPR9437", "sentence": "The DISC1-associated trafficking factor Trak1 thus associates with the NMDAR GluN2B subunit in vivo.", "subject": "uniprot:Q9UPV9", "t": "2026-11-30T23:21:04Z", "trail": [["cheap", "GluN2B (GRIN2B)", true], ["cheap", "ACTB", false], ["cheap", "CALM1", false], ["mid", "GluN2B (GRIN2B)", true], ["mid", "ACTB", false], ["strong", "GluN2B (GRIN2B)", true], ["strong", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:Q14008", "ok": false, "paper": "PPR31779", "sentence": "These observations are consistent with a model where TACC3\u2013ch-TOG binds the plus-ends of MTs independently of EB1.", "subject": "uniprot:Q9Y6A5", "t": "2026-11-30T23:21:09Z", "trail": [["cheap", "ch-TOG (CKAP5)", true], ["cheap", "LEP", false], ["cheap", "CRP", false], ["mid", "ch-TOG (CKAP5)", true], ["mid", "LEP", false], ["strong", "ch-TOG (CKAP5)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y6A5", "ok": true, "paper": "PPR31779", "sentence": "Having identified mutations that knockout the interaction with TACC3, we next tested the effect of these mutations on ch-TOG-GFP +TIP behavior.", "subject": "uniprot:Q14008", "t": "2026-11-30T23:21:15Z", "trail": [["cheap", "TACC3", true], ["cheap", "CRP", false], ["cheap", "APOA1", false], ["mid", "TACC3", true], ["mid", "CRP", false], ["strong", "TACC3", true], ["strong", "MB", false]]}
+{"kind": "verdict", "object": "uniprot:Q6ZUT1", "ok": false, "paper": "PPR20213", "sentence": "\u2206K mutations did not significantly affect the interaction between p18 and Ube3a ( Figure 1C ).", "subject": "uniprot:Q05086", "t": "2026-11-30T23:21:19Z", "trail": [["cheap", "p18 (C11orf57)", true], ["cheap", "CALM1", false], ["cheap", "APOA1", false], ["mid", "p18 (C11orf57)", true], ["mid", "CALM1", false], ["strong", "p18 (C11orf57)", false]]}
+{"kind": "verdict", "object": "uniprot:Q7L523", "ok": false, "paper": "PPR20213", "sentence": "Immunoprecipitates prepared from hippocampal lysates of WT mice with a RagA antibody, but not a control IgG, consistently contained RagA, RagB, RagC, p18, and p14 ( Figure 2B ).", "subject": "uniprot:Q6IAA8", "t": "2026-11-30T23:21:20Z", "trail": [["cheap", "RagA (RRAGA)", false]]}
+{"kind": "verdict", "object": "uniprot:P28482", "ok": false, "paper": "PPR471542", "sentence": "When TSC2 is phosphorylated by MAPK1 at Ser664, TSC1/TSC2 complex is destabilized, allowing RHEB to activate MTOR.", "subject": "uniprot:P49815", "t": "2026-11-30T23:21:21Z", "trail": [["cheap", "MAPK1", false]]}
+{"candidates": 9, "kind": "turn", "papers": 22, "released": 3, "sealed": 5, "spent": 4.1907, "t": "2026-11-30T23:22:29Z"}

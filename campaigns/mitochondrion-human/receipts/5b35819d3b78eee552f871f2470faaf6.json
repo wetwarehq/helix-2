@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q14008",
+  "root": "ed4adc807e82f1c68cf35ec36fe8afa503e2b82aa9d0e75fae844d8bbae3f0f9",
+  "receipt": {
+    "success": true,
+    "transaction": "ed4adc807e82f1c68cf35ec36fe8afa503e2b82aa9d0e75fae844d8bbae3f0f9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a4989b4305715c935835c00d0e586a23819ceee9a067869489b6ff4d2f9f5675",
+            "id": "uniprot:Q14008",
+            "root": "ed4adc807e82f1c68cf35ec36fe8afa503e2b82aa9d0e75fae844d8bbae3f0f9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:21:39.625Z"
+          },
+          "sig": "5rDXUVM8fi6b8fdExWLNzUKIJ_LzkC8hqhakwRVM68CJYJZorJyGJKoGFPsd-ewdmqvwMzu1NPqu5kGeTGatAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cytoskeleton-associated protein 5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14008.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1771a2dad14b28dec0e2fe1463a7f937004a83f8e38bd344925b20e5d5d02f56"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14008"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "2032"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14008.json",
+        "field": "/sequence/length",
+        "digest": "sha256:4432cb276ffc79e796e2f86c4aabb5a223462ff45d089d30e5c78c38318c55cf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14008"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9Y6A5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25596274%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a2f2e604cb2dcfc41af86e8a6091208553cf5b2f0274d6072d259355c1b8e07a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14008",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "eO6HBem8mK-NlFd8t-xlULUB4cZqidhbKdtg2RBA-P0ovb16JyqukQ7R8-Mh-fW-BU7gpQMPKpcaSXxoC2opBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:25596274"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25596274%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a2f2e604cb2dcfc41af86e8a6091208553cf5b2f0274d6072d259355c1b8e07a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14008",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "nR_VBVntjGErRZCW_0Cukg4WhjGYVJfZNz9K6jGgbUDi6HOURauMkRgUrj1AjBULhamqBbqbbbPegjBwCJRFDw"
+        }
+      ]
+    }
+  ]
+}
