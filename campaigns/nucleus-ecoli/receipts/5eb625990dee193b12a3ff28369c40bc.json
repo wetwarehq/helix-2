@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37945740",
+  "root": "953132885f06e37cb68bdee73304ada025e8cc5c3e611592299d70424dc67223",
+  "receipt": {
+    "success": true,
+    "transaction": "953132885f06e37cb68bdee73304ada025e8cc5c3e611592299d70424dc67223",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b6086fbcb2a73322bf7b8c834c7c7f81df1256e3995df46a03c765f1483e7474",
+            "id": "pmid:37945740",
+            "root": "953132885f06e37cb68bdee73304ada025e8cc5c3e611592299d70424dc67223",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:25.085Z"
+          },
+          "sig": "DZ-a13oz_ZM6mK7cEGMAGi3GtbfoMh1Wp1zvoS53WYZfZGeTlguNvC703GATGEyr9y577c6hv_hLBikvY3QbBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-EM reveals how Hsp90 and FKBP immunophilins co-regulate the glucocorticoid receptor."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37945740%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e7deccdaf0ca8fe0a34691a685e7460ce7d4a4f61b9bf140717d34f18a791ba3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37945740"
+    }
+  ]
+}

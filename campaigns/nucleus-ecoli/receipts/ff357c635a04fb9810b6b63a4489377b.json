@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q02790",
+  "root": "c9d0562048b0b304850d070e14346568fdfe04e695452f121d7f80580b849bb6",
+  "receipt": {
+    "success": true,
+    "transaction": "c9d0562048b0b304850d070e14346568fdfe04e695452f121d7f80580b849bb6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "264c993486f4b0b01343d122b8bdb5e8d55bf076e74133596821286caf22c524",
+            "id": "uniprot:Q02790",
+            "root": "c9d0562048b0b304850d070e14346568fdfe04e695452f121d7f80580b849bb6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:08.516Z"
+          },
+          "sig": "V3x6fjBImC_ZHPNINm_fQYjeApyWVQ3AOmXE-GnrKvE3J1iinV_woktV9nRFBlSsiDkvg8icdMKR1oXaarRxAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Peptidyl-prolyl cis-trans isomerase FKBP4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q02790.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:02efd836e5be6fb03f6d4bf1770fd08523250b12c1303060b9c95735f522bad7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q02790"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "459"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q02790.json",
+        "field": "/sequence/length",
+        "digest": "sha256:42f0bec3310ddd8a55e8d62817337ca49c55a898c14ab073d07c16dee24d73d4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q02790"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P04150"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37945740%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:59c3b34648f6139bb999b55859eacce6aaef810cccebec13c546cd920a0dd0be"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q02790",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "DFQPYIhBWSJFEgZ3eS4LOuD_na4nqnX2Uzshbkqi4lizGVMefXrX6eoil2xGTjoqWhJvjIUzHU8wy2nhMF8bDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37945740"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37945740%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:59c3b34648f6139bb999b55859eacce6aaef810cccebec13c546cd920a0dd0be"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q02790",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "8bdh6eJ_CFQByL9uN5fmHXWSZOeC59ZvEQVt-C0-2zNl1WlbswarVTCGh5AzbSs7HwkAE6GX-dfVG_PTRnHlCw"
+        }
+      ]
+    }
+  ]
+}

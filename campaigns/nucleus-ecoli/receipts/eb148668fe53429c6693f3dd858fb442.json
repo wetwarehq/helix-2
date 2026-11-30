@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39970298",
+  "root": "716587fce8461aa1c47c38c1917e447c4b2f1af60be01175a8d072199c67466f",
+  "receipt": {
+    "success": true,
+    "transaction": "716587fce8461aa1c47c38c1917e447c4b2f1af60be01175a8d072199c67466f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "63bff32c308932c2151a71d134d325d5e781b487bbc42f94f6cbbcebb2d638f7",
+            "id": "pmid:39970298",
+            "root": "716587fce8461aa1c47c38c1917e447c4b2f1af60be01175a8d072199c67466f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:33.345Z"
+          },
+          "sig": "H7ePSSK3_csv1bUHPoQrLrZ-gk9k3mVzTLLKKaMAY3S6apKhY5SMxg37jfOIGP7BtOSF9rBfLH_JXFHYo66rBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "XRCC1 mediates PARP1- and PAR-dependent recruitment of PARP2 to DNA damage sites."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39970298%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:36e6327acab0f64ae785adf9a27e2cf08b429b11a4ba6be0d06ddbb9506ec791"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39970298"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P04150",
+  "root": "8e5592e7775da7a2f5c44f90d4d0bb6edd0abe70f822cd2c027269e876595976",
+  "receipt": {
+    "success": true,
+    "transaction": "8e5592e7775da7a2f5c44f90d4d0bb6edd0abe70f822cd2c027269e876595976",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "08150fed5b9d668dc46f25cdea8da77232b533eea2a288014628f04460f1e80c",
+            "id": "uniprot:P04150",
+            "root": "8e5592e7775da7a2f5c44f90d4d0bb6edd0abe70f822cd2c027269e876595976",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:52:55.209Z"
+          },
+          "sig": "Sp23Hnp5130rBZgwOtGWG43ISDTfND8CCA4Wn3nk4vebrCCyjH5p3JauDCh6JDK5e8xMUPaWqy1Zzq-0Do2dBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Glucocorticoid receptor"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P04150.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:9246e720bde498264c0284e38babaca302a899d4532f30ed370764b9ab01d780"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04150"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "777"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P04150.json",
+        "field": "/sequence/length",
+        "digest": "sha256:eaf89db7108470dc3f6b23ea90618264b3e8f8b6145371667c4055e9c5ce9f52"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04150"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q02790"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37945740%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:59c3b34648f6139bb999b55859eacce6aaef810cccebec13c546cd920a0dd0be"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04150",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "vD7vRk6arSijF6QbWMy-nrkZH9Md2jLLdg3abxLZLRDH-7cW1PWmCFwAkEjCaMXJ7QFAThzZMfbo66lMFxxkCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37945740"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37945740%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:59c3b34648f6139bb999b55859eacce6aaef810cccebec13c546cd920a0dd0be"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04150",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "h4-vQVK-zwvVnHl60NDdF_6_LmVSdFAyU4JJELSZENZwNabeidTiUanLFJVWxbBwC54dA0cxU0jjp1rL_rmfDA"
+        }
+      ]
+    }
+  ]
+}

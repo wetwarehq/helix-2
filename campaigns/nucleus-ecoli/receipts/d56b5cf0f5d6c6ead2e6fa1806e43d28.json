@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40928249",
+  "root": "672e1f924d9d0fc514af1879474269d8a88774e508c5bee7067f7fd27f65e8af",
+  "receipt": {
+    "success": true,
+    "transaction": "672e1f924d9d0fc514af1879474269d8a88774e508c5bee7067f7fd27f65e8af",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5ca514a552017ded0ed3143cdf58565223db162376b0b2d649c312d03fe14baf",
+            "id": "pmid:40928249",
+            "root": "672e1f924d9d0fc514af1879474269d8a88774e508c5bee7067f7fd27f65e8af",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:35.296Z"
+          },
+          "sig": "wNVua5YTy27bh6VSYk4nxAr68MND5UtIomyxwLubnPVAEUUbyNtKqw3k5bmI24sjr-mFolu7bjcqkoGmxWaNBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The leader proteins of Theiler's virus and Boone cardiovirus use a combination of short linear motifs (SLiMs) to target RSK kinases to the nuclear pore complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40928249%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ac8deedd3348fe7074a5b984d0e9862c44bbc9def526033ba699fb3b0467fb77"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40928249"
+    }
+  ]
+}

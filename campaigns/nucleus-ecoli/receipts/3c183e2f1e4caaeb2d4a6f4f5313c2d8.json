@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9NQU5",
+  "root": "51b14d3de66b3f0e263ab3a355872cba18a62ae112d1f9c157badfd903f1abec",
+  "receipt": {
+    "success": true,
+    "transaction": "51b14d3de66b3f0e263ab3a355872cba18a62ae112d1f9c157badfd903f1abec",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ba79e62c2d1ea5d7527d941bfc13a1b643b23426cb9637c6a5ea9c155a4cb0d7",
+            "id": "uniprot:Q9NQU5",
+            "root": "51b14d3de66b3f0e263ab3a355872cba18a62ae112d1f9c157badfd903f1abec",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:15.895Z"
+          },
+          "sig": "iF9mQMiYYtpoKFQsiLmuf0a2wyijBQ2SXKjf8tAulzzv7ZbzRpYvMDz7hAo72a4ps5HfUZxN9SejB2Fbss6kDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Serine/threonine-protein kinase PAK 6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NQU5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:124355eb4b2714d3d8e41b4f3d6913a3246cd747898b0755020a9b2a8f236004"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NQU5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "681"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NQU5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1c8dcc518b9942ef52885666bfb82260c287afbbeebb71e741b1262099424f11"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NQU5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q5S007"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39419978%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d5c7a578bf1a4fe183897adf37e29231d9067da58d532de7515564585ecf1622"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NQU5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "23h0O8M_nWLEDZA8R1uCWY_ZGZDDJKhWIX1PFVd3uziK5WpuKkPNbY178V3K9Vp29ItjGyvuzhVP2it46De-Cw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39419978"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39419978%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d5c7a578bf1a4fe183897adf37e29231d9067da58d532de7515564585ecf1622"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NQU5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rs0yL7HD_ZEUIBvP-Ys4Kw-t1WDkBPZYcB_b14eNnbCu6z_xyOvZnh1kei9DusvICmLg2sVsKNtZO7GvmfGWAw"
+        }
+      ]
+    }
+  ]
+}

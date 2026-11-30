@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39419978",
+  "root": "99a1346f1893c1f187e420816e6f7064e467213a6cf936120bbbb56b2ccd11aa",
+  "receipt": {
+    "success": true,
+    "transaction": "99a1346f1893c1f187e420816e6f7064e467213a6cf936120bbbb56b2ccd11aa",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a7011efe37f34c0547d008987ead11e568ae543d27fc36d690389368e97ad788",
+            "id": "pmid:39419978",
+            "root": "99a1346f1893c1f187e420816e6f7064e467213a6cf936120bbbb56b2ccd11aa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:31.329Z"
+          },
+          "sig": "4xfh0bomwvEnueTeYWZ7ir9RUlKBUtnEMhaRZ57vFTKT9iAkobC7q_irfvHF7-3RlXV0SWHQWhgtueuq7eFGCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "PAK6 rescues pathogenic LRRK2-mediated ciliogenesis and centrosomal cohesion defects in a mutation-specific manner."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39419978%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0864e8b6caf95b4533ad818170fd8467c2c4a7b611fe75fecb860b584def4dae"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39419978"
+    }
+  ]
+}
