@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P48729",
+  "root": "d4c3d76469ca0df0f6bf57cfe1c50ca171929f4d84317796c29da156eb74f547",
+  "receipt": {
+    "success": true,
+    "transaction": "d4c3d76469ca0df0f6bf57cfe1c50ca171929f4d84317796c29da156eb74f547",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "71bb0b11dcd5e92a0ee36aabcc437bbc3d7228082335722f0c5f47f1e7d193ef",
+            "id": "uniprot:P48729",
+            "root": "d4c3d76469ca0df0f6bf57cfe1c50ca171929f4d84317796c29da156eb74f547",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:39:25.498Z"
+          },
+          "sig": "ULLpMOfZwlp2SR0Lb0P7IRR2XVdw3pOIJJGMWH_xF2zp7QeZ_yfMhczRILJdqUJH_IPV19KOXewEiLNgSF9dCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Casein kinase I isoform alpha"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P48729.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:6a99c3fb3f06907ebbbd6818d9e7fa53e43d126091cf8bdb7f2d92ca0cff44bf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P48729"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "337"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P48729.json",
+        "field": "/sequence/length",
+        "digest": "sha256:8ede6b26343305e05c3c0029f4e830d4e8c2016869a9d1cd97b100b2a16dfd1c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P48729"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q86VI3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40830657%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5ac5b207bbb38a797002761a3ac80a856a250580641ff338860e4d8336b76c27"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P48729",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "X9whl4JJId5o87UTy2Be0Q-10jqUVvpWz3gRkNuVfL5ESpJJtjZ7fArQLMYLRUc1X0fGuwdaXlLDnlsZoJYYBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40830657"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40830657%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5ac5b207bbb38a797002761a3ac80a856a250580641ff338860e4d8336b76c27"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P48729",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rJsjuJyc3P8GxqCWvAz3Jez-6JPoAWgkxOH9DjsQuBLC9a-ECPBgGlBDZ6r5Spzv2gCeFDrsUiUib9UQ3BfiDg"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q86VI3",
+  "root": "298757a9a17eea79d44081c1f1052360fb4860f7705f88bedd473151b44c9191",
+  "receipt": {
+    "success": true,
+    "transaction": "298757a9a17eea79d44081c1f1052360fb4860f7705f88bedd473151b44c9191",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cba2a8840430d8a55449057f1b42183615562a45289da7b19d81c892b5596562",
+            "id": "uniprot:Q86VI3",
+            "root": "298757a9a17eea79d44081c1f1052360fb4860f7705f88bedd473151b44c9191",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:39:33.936Z"
+          },
+          "sig": "i0uZWj5BBOi9NfIRtUfzXm-3f92g89pY5U3qnB1b1cuTdk_cwwGwNM5wW-hkyzkD10aU6nLFWDSQFdGcJ8wsCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ras GTPase-activating-like protein IQGAP3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q86VI3.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c91269ca24b8d35dabb74513fa3265c162539f1b65535d3fd2685daff09225b3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q86VI3"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1631"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q86VI3.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0341b5dd628e639abaa6a2a7affb6e8905dc4a0065309f69c67456473483c9dd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q86VI3"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O15169"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40830657%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5ac5b207bbb38a797002761a3ac80a856a250580641ff338860e4d8336b76c27"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q86VI3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "vJ0AVPzx2rZNdahdby7FzG3vnjFgw3DeHFNvDBKkgk8zMgIwcRXlgwEf2BBruoCv6u5-2iPTPORz64rhiRSBCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40830657"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40830657%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5ac5b207bbb38a797002761a3ac80a856a250580641ff338860e4d8336b76c27"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q86VI3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "l7Pg3a92EYIm3PQl_oNyQAL_fzo_H3KG9Ry8rsBFlraYf-M8ZHVVSdAOPSZKdf08CptJqLA3Qtam7zUXPqkZBw"
+        }
+      ]
+    }
+  ]
+}

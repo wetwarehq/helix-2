@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40830657",
+  "root": "1344d77bf62ea3822149cde25b1774dc2f34c725f55050caa6d8f2b7cf5c7af2",
+  "receipt": {
+    "success": true,
+    "transaction": "1344d77bf62ea3822149cde25b1774dc2f34c725f55050caa6d8f2b7cf5c7af2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0fb87405409c35f4d9ce572a5135de8a7ff5b0ae6d9b1c2d3b0ea5c6c3e4c4c0",
+            "id": "pmid:40830657",
+            "root": "1344d77bf62ea3822149cde25b1774dc2f34c725f55050caa6d8f2b7cf5c7af2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:39:41.019Z"
+          },
+          "sig": "yxfArbYSE9TBbruIHd43Cf3qbhaB053VVMn5oMejvjkQwus_PzfuYoWHDRbEfyoffgppnOyFAZcoWbp2TilZBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Wnt target IQGAP3 promotes Wnt signaling via disrupting Axin1-CK1\u03b1 interaction."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40830657%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9e0f62c178725a328688cfbdb4b49920e2954a06b4a160523942880bb844de93"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40830657"
+    }
+  ]
+}
