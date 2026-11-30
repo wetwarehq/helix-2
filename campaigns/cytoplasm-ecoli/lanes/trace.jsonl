@@ -295,3 +295,56 @@
 {"kind": "post_error", "page": "uniprot:O88728", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:79\n  if (res.status !== 200) throw new Error(`${url}: ${res.status}`);\n                                ^\n\nError: https://rest.uniprot.org/uniprotkb/O88728.json: 429\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:79:33)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:28\n\nNode.js v24.22.2\n", "t": "2026-11-30T21:33:42Z"}
 {"kind": "post_error", "page": "uniprot:P0ABU7", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:79\n  if (res.status !== 200) throw new Error(`${url}: ${res.status}`);\n                                ^\n\nError: https://rest.uniprot.org/uniprotkb/P0ABU7.json: 429\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:79:33)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:28\n\nNode.js v24.22.2\n", "t": "2026-11-30T21:34:01Z"}
 {"candidates": 9, "kind": "turn", "papers": 30, "released": 3, "sealed": 6, "spent": 0.9631, "t": "2026-11-30T21:34:54Z"}
+{"kind": "skip", "paper": "PPR999211", "t": "2026-11-30T21:37:38Z", "why": "no cue window"}
+{"chars": 1051, "kind": "distil", "n": 0, "paper": "PPR1037505", "t": "2026-11-30T21:37:38Z"}
+{"chars": 1039, "kind": "distil", "n": 1, "paper": "PPR989794", "t": "2026-11-30T21:37:40Z"}
+{"chars": 399, "kind": "distil", "n": 0, "paper": "PPR1068195", "t": "2026-11-30T21:37:42Z"}
+{"chars": 926, "kind": "distil", "n": 0, "paper": "PPR1036341", "t": "2026-11-30T21:37:43Z"}
+{"kind": "skip", "paper": "PPR976029", "t": "2026-11-30T21:37:43Z", "why": "no cue window"}
+{"chars": 417, "kind": "distil", "n": 0, "paper": "PPR1210647", "t": "2026-11-30T21:37:44Z"}
+{"chars": 2535, "kind": "distil", "n": 1, "paper": "PPR828901", "t": "2026-11-30T21:37:45Z"}
+{"kind": "skip", "paper": "PPR917312", "t": "2026-11-30T21:37:47Z", "why": "no cue window"}
+{"chars": 3016, "kind": "distil", "n": 2, "paper": "PPR954715", "t": "2026-11-30T21:37:49Z"}
+{"chars": 1125, "kind": "distil", "n": 1, "paper": "PPR1068864", "t": "2026-11-30T21:37:53Z"}
+{"code": "unresolved", "gene": "camA", "kind": "refuse", "paper": "PPR1068864", "partner": "S-adenosylmethionine", "t": "2026-11-30T21:37:57Z"}
+{"chars": 3438, "kind": "distil", "n": 2, "paper": "PPR1047883", "t": "2026-11-30T21:37:59Z"}
+{"code": "unresolved", "gene": "tap3", "kind": "refuse", "paper": "PPR1047883", "partner": "tke5", "t": "2026-11-30T21:38:02Z"}
+{"code": "unresolved", "gene": "tap3", "kind": "refuse", "paper": "PPR1047883", "partner": "tke5", "t": "2026-11-30T21:38:02Z"}
+{"chars": 4673, "kind": "distil", "n": 2, "paper": "PPR1046668", "t": "2026-11-30T21:38:04Z"}
+{"code": "unresolved", "gene": "RnsC", "kind": "refuse", "paper": "PPR1046668", "partner": "RnsD", "t": "2026-11-30T21:38:06Z"}
+{"code": "unresolved", "gene": "RnsA", "kind": "refuse", "paper": "PPR1046668", "partner": "RnsB", "t": "2026-11-30T21:38:08Z"}
+{"chars": 3647, "kind": "distil", "n": 1, "paper": "PPR868080", "t": "2026-11-30T21:38:10Z"}
+{"code": "unresolved", "gene": "lacO", "kind": "refuse", "paper": "PPR868080", "partner": "lacO", "t": "2026-11-30T21:38:11Z"}
+{"kind": "skip", "paper": "PPR1209729", "t": "2026-11-30T21:38:11Z", "why": "no cue window"}
+{"chars": 550, "kind": "distil", "n": 0, "paper": "PPR979776", "t": "2026-11-30T21:38:12Z"}
+{"chars": 618, "kind": "distil", "n": 1, "paper": "PPR1227940", "t": "2026-11-30T21:38:13Z"}
+{"code": "unresolved", "gene": "sepIVA", "kind": "refuse", "paper": "PPR1227940", "partner": "ftsQ", "t": "2026-11-30T21:38:20Z"}
+{"kind": "skip", "paper": "PPR1230907", "t": "2026-11-30T21:38:20Z", "why": "no cue window"}
+{"chars": 2281, "kind": "distil", "n": 1, "paper": "PPR1000896", "t": "2026-11-30T21:38:21Z"}
+{"code": "unresolved", "gene": "bqsS", "kind": "refuse", "paper": "PPR1000896", "partner": "Fe 2+", "t": "2026-11-30T21:38:23Z"}
+{"kind": "skip", "paper": "PPR1017485", "t": "2026-11-30T21:38:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR913691", "t": "2026-11-30T21:38:23Z", "why": "no cue window"}
+{"chars": 3458, "kind": "distil", "n": 2, "paper": "PPR933789", "t": "2026-11-30T21:38:25Z"}
+{"code": "unresolved", "gene": "cna", "kind": "refuse", "paper": "PPR933789", "partner": "C1q", "t": "2026-11-30T21:38:27Z"}
+{"code": "unresolved", "gene": "cna", "kind": "refuse", "paper": "PPR933789", "partner": "collagen", "t": "2026-11-30T21:38:28Z"}
+{"chars": 2268, "kind": "distil", "n": 3, "paper": "PPR963803", "t": "2026-11-30T21:38:31Z"}
+{"code": "unresolved", "gene": "fecR", "kind": "refuse", "paper": "PPR963803", "partner": "fecR", "t": "2026-11-30T21:38:41Z"}
+{"code": "unresolved", "gene": "fecR", "kind": "refuse", "paper": "PPR963803", "partner": "fecR", "t": "2026-11-30T21:38:41Z"}
+{"chars": 571, "kind": "distil", "n": 0, "paper": "PPR1227910", "t": "2026-11-30T21:38:43Z"}
+{"kind": "skip", "paper": "PPR1092587", "t": "2026-11-30T21:38:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1078788", "t": "2026-11-30T21:38:43Z", "why": "no cue window"}
+{"chars": 513, "kind": "distil", "n": 0, "paper": "PPR1226992", "t": "2026-11-30T21:38:44Z"}
+{"chars": 2596, "kind": "distil", "n": 3, "paper": "PPR945037", "t": "2026-11-30T21:38:46Z"}
+{"code": "unresolved", "gene": "SHK", "kind": "refuse", "paper": "PPR945037", "partner": "ADP", "t": "2026-11-30T21:38:47Z"}
+{"code": "unresolved", "gene": "Lys416", "kind": "refuse", "paper": "PPR945037", "partner": "adenine ring", "t": "2026-11-30T21:38:49Z"}
+{"code": "unresolved", "gene": "Tyr412", "kind": "refuse", "paper": "PPR945037", "partner": "DHp", "t": "2026-11-30T21:38:53Z"}
+{"kind": "skip", "paper": "PPR1034753", "t": "2026-11-30T21:38:53Z", "why": "no cue window"}
+{"chars": 2493, "kind": "distil", "n": 3, "paper": "PPR1027556", "t": "2026-11-30T21:38:56Z"}
+{"code": "unresolved", "gene": "ycnI", "kind": "refuse", "paper": "PPR1027556", "partner": "Cu(II)", "t": "2026-11-30T21:38:57Z"}
+{"code": "unresolved", "gene": "ycnJ", "kind": "refuse", "paper": "PPR1027556", "partner": "Cu(II)", "t": "2026-11-30T21:38:59Z"}
+{"code": "unresolved", "gene": "ycnI", "kind": "refuse", "paper": "PPR1027556", "partner": "ycnJ", "t": "2026-11-30T21:38:59Z"}
+{"kind": "verdict", "object": "uniprot:P39321", "ok": false, "paper": "PPR989794", "sentence": "In all 100 predicted TAM structures, TamA and TamB interact at the beta barrel region, with additional interactions formed between the hydrophobic groove of TamB and the first polypeptide-transport-associated (POTRA) domain in TamA ( Figure 2 A).", "subject": "uniprot:P0ADE4", "t": "2026-11-30T21:39:03Z", "trail": [["cheap", "tamB", true], ["cheap", "ACTB", false], ["cheap", "GCG", false], ["strong", "tamB", false]]}
+{"kind": "verdict", "object": "uniprot:P0A7L0", "ok": false, "paper": "PPR828901", "sentence": "Thus, Pm treatment causes similar but less pronounced effects on the RNC binding of TF-Halo as the Ksg treatment.", "subject": "uniprot:P0A850", "t": "2026-11-30T21:39:04Z", "trail": [["cheap", "RNC (rplA)", false]]}
+{"kind": "verdict", "object": "uniprot:P0AB38", "ok": true, "paper": "PPR954715", "sentence": "PBP1b and LpoB form a transient complex Given that LpoB-mediated activation is critical for PBP1b catalysis in vivo, we sought to explore how LpoB contributes to each step of the polymerization reaction by measuring LpoB binding to PBP1b in the presence of lipid II substrate and glycan chain intermediates.", "subject": "uniprot:P02919", "t": "2026-11-30T21:39:09Z", "trail": [["cheap", "lpoB", true], ["cheap", "CRP", false], ["cheap", "APOA1", false], ["strong", "lpoB", true], ["strong", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:P23485", "ok": false, "paper": "PPR963803", "sentence": "The AlphaFold3 model also predicts that the FecR CTD fragment interacts with the N-terminal region of FecA through a \u03b2 -augmentation mechanism ( Fig. 5 A , Right Middle and Lower, SI Appendix , Fig. S5 A ).", "subject": "uniprot:P13036", "t": "2026-11-30T21:39:13Z", "trail": [["cheap", "FecR CTD fragment (fecR)", true], ["cheap", "MB", false], ["cheap", "HBB", false], ["strong", "FecR CTD fragment (fecR)", false]]}
+{"candidates": 4, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 1.168, "t": "2026-11-30T21:39:31Z"}

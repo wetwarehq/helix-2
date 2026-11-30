@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40691462",
+  "root": "a02c4857bef3e38b64f2226735456c7da6937258296e9a7d11e98b72bb3aaaff",
+  "receipt": {
+    "success": true,
+    "transaction": "a02c4857bef3e38b64f2226735456c7da6937258296e9a7d11e98b72bb3aaaff",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0a811397cd085db3c4fdfaa2f6a855a237d1fc8b1da750f41d40d0aff3f3105b",
+            "id": "pmid:40691462",
+            "root": "a02c4857bef3e38b64f2226735456c7da6937258296e9a7d11e98b72bb3aaaff",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:39:31.605Z"
+          },
+          "sig": "WDvI9lkV_6vhnRhjufTvJj3sqI3xuGKeWCTFuHwW4WAxIdvA5iFGcoyLI-aSI5SL4Vb8w0GGBgUp8hG9PGfkBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The hit-and-run of cell wall synthesis: LpoB transiently binds and activates PBP1b through a conserved allosteric switch."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40691462%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:dee075292051ec5652e7c5d3ff970f248dde978ed45c4692e037793623c74eab"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40691462"
+    }
+  ]
+}

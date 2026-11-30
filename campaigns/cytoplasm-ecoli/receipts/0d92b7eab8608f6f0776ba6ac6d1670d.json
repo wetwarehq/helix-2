@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P02919",
+  "root": "aec6d9d9c465329a38aada6d927b96364fb94fa9a87b070c6fafc2ed63403a0d",
+  "receipt": {
+    "success": true,
+    "transaction": "aec6d9d9c465329a38aada6d927b96364fb94fa9a87b070c6fafc2ed63403a0d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6fa48bcef870e246867ce87de48582d772a3da34d185faddd9a3110a66103650",
+            "id": "uniprot:P02919",
+            "root": "aec6d9d9c465329a38aada6d927b96364fb94fa9a87b070c6fafc2ed63403a0d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:39:22.993Z"
+          },
+          "sig": "FKiSY0X1zrvQYlG0nDHIjRkulN5_9L2bZczhBIZ7GIvo7Dx3qMZaN8mrzIN9-jP7foHRh897elcUE09ctVuNAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Penicillin-binding protein 1B"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P02919.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:618f2277cb1885ff9f78b8c2a578a34e99f495da0062f4d2185f988b9df9f1df"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P02919"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "844"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P02919.json",
+        "field": "/sequence/length",
+        "digest": "sha256:db9351a297a7362b3c913ac8de77bd9a1ccc0d61bada939db15a315f5e8113fc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P02919"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P0AB38"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40691462%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2cb614671868582041e46368b822b8ae0fa9a15c152c104110b39824b1e4b3f5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P02919",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "nFgbZvrb0ii5OgTpXKUMh5rS5PCB5sslxOSZ6KfCeEmyUctRpg_lV-74WjNNROzWCLz4uFB2M7KTMgMgoKL1CQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40691462"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40691462%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2cb614671868582041e46368b822b8ae0fa9a15c152c104110b39824b1e4b3f5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P02919",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "cZ8mW5q-koUMDQJR_XVLyVzSo81PAasDY9xTqUR_OxTvexZlloVfzTkePZyqUABUtkyhvipP0u_6nEXm4K5xBg"
+        }
+      ]
+    }
+  ]
+}
