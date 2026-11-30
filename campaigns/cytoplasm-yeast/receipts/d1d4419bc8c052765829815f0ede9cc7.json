@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34731043",
+  "root": "bc4ef610fdbf1773bfd7bbfade54c1224535c0f31c821bf3a9d845f08b720668",
+  "receipt": {
+    "success": true,
+    "transaction": "bc4ef610fdbf1773bfd7bbfade54c1224535c0f31c821bf3a9d845f08b720668",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7b9b628c2412d54e4c9462d2bf508e6c8fdbacc5c464354cd578287ffa352ef7",
+            "id": "pmid:34731043",
+            "root": "bc4ef610fdbf1773bfd7bbfade54c1224535c0f31c821bf3a9d845f08b720668",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:53:29.472Z"
+          },
+          "sig": "eO8lAPEnryftFzsepiFBh2PIzihRGWvUVYOv1VPIzv7YM6hbf4bkEcmHYqLcyIcO4arXUrd1pQWnBI6AzrSADg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Single-molecule imaging of IQGAP1 regulating actin filament dynamics."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34731043%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2873cca028d542bcc86a6141c9fc1223bf0317b865433f7567ac16a9c3ff12c1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34731043"
+    }
+  ]
+}

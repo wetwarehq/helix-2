@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37439356",
+  "root": "63113240e12284b0e3e32150c170f145d4e1f9141f3a0e7abd10cc739a7f8e41",
+  "receipt": {
+    "success": true,
+    "transaction": "63113240e12284b0e3e32150c170f145d4e1f9141f3a0e7abd10cc739a7f8e41",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d4b26a536877c0de0e4d024806b9ed10e09c2500b3e823716fd325cb8d311613",
+            "id": "pmid:37439356",
+            "root": "63113240e12284b0e3e32150c170f145d4e1f9141f3a0e7abd10cc739a7f8e41",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:53:35.083Z"
+          },
+          "sig": "uX1H_2a-hRQpPvShjicSuszbPmTUEsYBjAhTrGMuaDWw3EwBgmA160Ah7T75-v8aogRKhpcjoCsVjQsUH0ZgCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TLK1-mediated RAD54 phosphorylation spatio-temporally regulates Homologous Recombination Repair."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37439356%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c1fb6ed0b9ff4548b5f52ab945db519192ae24bb3d22831d7ba7c9dbfe815a75"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37439356"
+    }
+  ]
+}

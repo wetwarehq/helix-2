@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q92698",
+  "root": "9d13dcf5f57444055a4c9aa1bf8293bcd9f05e4f20390e9a7c17c2d362927e59",
+  "receipt": {
+    "success": true,
+    "transaction": "9d13dcf5f57444055a4c9aa1bf8293bcd9f05e4f20390e9a7c17c2d362927e59",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6c7219b4cf23c3ba07c56ea24a0266bdcdfa3874a3e6bea09542ebadaebed227",
+            "id": "uniprot:Q92698",
+            "root": "9d13dcf5f57444055a4c9aa1bf8293bcd9f05e4f20390e9a7c17c2d362927e59",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:53:25.832Z"
+          },
+          "sig": "zap-h_2Hm2VNYOLh5HqIkTQcIT4SAGQLy0hBG-YFMaK1s5g7bmgHOCCShE5CBR3nq1K7xh322rXfsPg4ibZ3CQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA repair and recombination protein RAD54-like"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q92698.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:55ba71e61f7495bb2364743b68aaa1bf551602d7d4a30052090e55de88fc6193"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92698"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "747"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q92698.json",
+        "field": "/sequence/length",
+        "digest": "sha256:6f90a5a0d3234433d03c7a06fc4bd5c3ac1f21f33978292fee61323e22238a92"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92698"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q06609"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37439356%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0261509f3a4a46f4db7f0e189aee090892df5f6533cdd4fc4b520d0d3839d9fd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92698",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "muAmoqf8IyHw9eiLZxFv8L00NtWR8eXfyBIkd7P6R--RsabYzXuk7x0Zb0rHN-uxY8ydF5M5SpXZf2nX1NFhAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37439356"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37439356%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0261509f3a4a46f4db7f0e189aee090892df5f6533cdd4fc4b520d0d3839d9fd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92698",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ip5kOPDv8RKhp6ATy7g_PZyjC51R1R0-XzqcPbB8Kv8IGPWg_PF0KdSpViCOQr6_IUrarNrBY8L7ug2OmFN9BQ"
+        }
+      ]
+    }
+  ]
+}
