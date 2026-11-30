@@ -194,3 +194,49 @@
 {"kind": "verdict", "object": "uniprot:Q15036", "ok": false, "paper": "PPR821453", "sentence": "Our co-immunoprecipitation experiments demonstrated that both SNX17 and SNX31 bound to VPS35L WT but not to the SBP mutants (Fig. 4e ), indicating that the SBP is required for Retriever interactions with both proteins.", "subject": "uniprot:Q7Z3J2", "t": "2026-11-30T21:32:30Z", "trail": [["cheap", "SNX17", true], ["cheap", "GCG", false], ["cheap", "APOA1", false], ["strong", "SNX17", false]]}
 {"kind": "verdict", "object": "uniprot:Q9H2I8", "ok": true, "paper": "PPR821453", "sentence": "Intriguingly, we found that LRMDA (leucine rich melanocyte differentiation associated) preferentially bound to VPS35L WT but not the DM mutant (Fig. 7b ).", "subject": "uniprot:Q7Z3J2", "t": "2026-11-30T21:32:34Z", "trail": [["cheap", "LRMDA", true], ["cheap", "HBB", false], ["cheap", "MB", false], ["strong", "LRMDA", true], ["strong", "APOA1", false]]}
 {"candidates": 5, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 0.7603, "t": "2026-11-30T21:32:47Z"}
+{"kind": "skip", "paper": "PPR680596", "t": "2026-11-30T21:37:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1009604", "t": "2026-11-30T21:37:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1092966", "t": "2026-11-30T21:37:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR730967", "t": "2026-11-30T21:37:37Z", "why": "no cue window"}
+{"chars": 475, "kind": "distil", "n": 0, "paper": "PPR833903", "t": "2026-11-30T21:37:39Z"}
+{"chars": 2295, "kind": "distil", "n": 3, "paper": "PPR790326", "t": "2026-11-30T21:37:41Z"}
+{"chars": 3308, "kind": "distil", "n": 2, "paper": "PPR784353", "t": "2026-11-30T21:37:46Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR784353", "t": "2026-11-30T21:37:46Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR784353", "t": "2026-11-30T21:37:46Z"}
+{"chars": 466, "kind": "distil", "n": 0, "paper": "PPR1013365", "t": "2026-11-30T21:37:48Z"}
+{"kind": "skip", "paper": "PPR960944", "t": "2026-11-30T21:37:48Z", "why": "no cue window"}
+{"chars": 1974, "kind": "distil", "n": 1, "paper": "PPR1059885", "t": "2026-11-30T21:37:50Z"}
+{"code": "unresolved", "gene": "SRCAP", "kind": "refuse", "paper": "PPR1059885", "partner": "H2A.Z", "t": "2026-11-30T21:37:51Z"}
+{"kind": "skip", "paper": "PPR1068313", "t": "2026-11-30T21:37:51Z", "why": "no cue window"}
+{"chars": 3765, "kind": "distil", "n": 2, "paper": "PPR749689", "t": "2026-11-30T21:37:53Z"}
+{"kind": "skip", "paper": "PPR1128087", "t": "2026-11-30T21:37:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR912165", "t": "2026-11-30T21:37:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR891773", "t": "2026-11-30T21:37:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1035291", "t": "2026-11-30T21:37:58Z", "why": "no cue window"}
+{"chars": 463, "kind": "distil", "n": 0, "paper": "PPR961696", "t": "2026-11-30T21:37:59Z"}
+{"chars": 500, "kind": "distil", "n": 0, "paper": "PPR1085950", "t": "2026-11-30T21:38:02Z"}
+{"chars": 1067, "kind": "distil", "n": 2, "paper": "PPR806443", "t": "2026-11-30T21:38:03Z"}
+{"chars": 3803, "kind": "distil", "n": 4, "paper": "PPR917417", "t": "2026-11-30T21:38:11Z"}
+{"code": "unresolved", "gene": "Clr4", "kind": "refuse", "paper": "PPR917417", "partner": "H3", "t": "2026-11-30T21:38:12Z"}
+{"code": "unresolved", "gene": "Clr4", "kind": "refuse", "paper": "PPR917417", "partner": "Ub", "t": "2026-11-30T21:38:13Z"}
+{"code": "unresolved", "gene": "Clr4", "kind": "refuse", "paper": "PPR917417", "partner": "Ub", "t": "2026-11-30T21:38:13Z"}
+{"code": "unresolved", "gene": "Clr4", "kind": "refuse", "paper": "PPR917417", "partner": "S-adenosylmethionine", "t": "2026-11-30T21:38:13Z"}
+{"chars": 567, "kind": "distil", "n": 0, "paper": "PPR982488", "t": "2026-11-30T21:38:14Z"}
+{"kind": "skip", "paper": "PPR1094211", "t": "2026-11-30T21:38:14Z", "why": "no cue window"}
+{"chars": 1783, "kind": "distil", "n": 1, "paper": "PPR923822", "t": "2026-11-30T21:38:16Z"}
+{"code": "unresolved", "gene": "FLS2", "kind": "refuse", "paper": "PPR923822", "partner": "flg22", "t": "2026-11-30T21:38:20Z"}
+{"kind": "skip", "paper": "PPR1003790", "t": "2026-11-30T21:38:20Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1054395", "t": "2026-11-30T21:38:20Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1226964", "t": "2026-11-30T21:38:20Z", "why": "no cue window"}
+{"chars": 810, "kind": "distil", "n": 0, "paper": "PPR927698", "t": "2026-11-30T21:38:21Z"}
+{"kind": "skip", "paper": "PPR836013", "t": "2026-11-30T21:38:21Z", "why": "no cue window"}
+{"chars": 519, "kind": "distil", "n": 0, "paper": "PPR963898", "t": "2026-11-30T21:38:22Z"}
+{"kind": "skip", "paper": "PPR999036", "t": "2026-11-30T21:38:22Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q39017", "ok": true, "paper": "PPR790326", "sentence": "FRET experiments showed interaction of SYT1 with SYT1, DGK1, DGK1\u0394Acc, and DGK1 C1s ( Fig. 1 E ).", "subject": "uniprot:Q9SKR2", "t": "2026-11-30T21:38:26Z", "trail": [["cheap", "DGK1", true], ["cheap", "LEP", false], ["cheap", "ALB", false], ["strong", "DGK1", true], ["strong", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9FFN7", "ok": false, "paper": "PPR790326", "sentence": "To confirm that the interaction of SYT1 occurs through their C2 domain, we performed bimolecular fluorescence complementation (BiFC) assays between SYT1 and SYT1 lacking the C2 domains with DGK2 ( Fig. 1 F ).", "subject": "uniprot:Q9SKR2", "t": "2026-11-30T21:38:29Z", "trail": [["cheap", "DGK2", true], ["cheap", "ACTB", false], ["cheap", "GAPDH", false], ["strong", "DGK2", false]]}
+{"kind": "verdict", "object": "uniprot:Q6DBN4", "ok": false, "paper": "PPR790326", "sentence": "When we coexpressed SYT1-nYFP and RTNLB6-cYFP, the YFP signal was reconstituted in cells expressing MAP-SAC1-mCherry and MAP-mCherry-SAC1dead, indicating that the interaction of these proteins is not dependent of the formation of ER\u2013PM CS ( Fig. 2 F ).", "subject": "uniprot:Q9SKR2", "t": "2026-11-30T21:38:32Z", "trail": [["cheap", "RTNLB6", true], ["cheap", "GAPDH", false], ["cheap", "GCG", false], ["strong", "RTNLB6", false]]}
+{"kind": "verdict", "object": "uniprot:Q9LU08", "ok": true, "paper": "PPR749689", "sentence": "The results of the MST analysis indicated that the FAM-SCOOP10 peptide was able to bind to the ectodomain of MIK2 with a dissociation constant (K D ) of 13.50 \u00b1 1.47 nM ( Figure 3 G), which suggested a direct interaction between SCOOP10 and MIK2 in vitro .", "subject": "uniprot:Q8VZG8", "t": "2026-11-30T21:38:37Z", "trail": [["cheap", "SCOOP10", true], ["cheap", "TTR", false], ["cheap", "INS", false], ["strong", "SCOOP10", true], ["strong", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:B3H7I1", "ok": false, "paper": "PPR749689", "sentence": "Consistent with the previous findings ( Hou et al., 2021b ), the MST results indicated a direct binding between the ectodomains of MIK2 and SCOOP12 with a K D of 21.98 \u00b1 3.02 nM ( Figure 4 I).", "subject": "uniprot:Q8VZG8", "t": "2026-11-30T21:38:41Z", "trail": [["cheap", "SCOOP12", true], ["cheap", "LEP", false], ["cheap", "TTR", false], ["strong", "SCOOP12", false]]}
+{"kind": "verdict", "object": "uniprot:Q941L0", "ok": false, "paper": "PPR806443", "sentence": "Upon deletion of the CSR, the Gm CesA1 and Gm CesA3 isoforms no longer co-purify in vitro, suggesting that the region is indeed required for inter-isoform interaction ( Figure 5E ).", "subject": "uniprot:O48946", "t": "2026-11-30T21:38:46Z", "trail": [["cheap", "Gm CesA3 (CesA3)", true], ["cheap", "GAPDH", false], ["cheap", "HBB", false], ["strong", "Gm CesA3 (CesA3)", false]]}
+{"kind": "verdict", "object": "uniprot:O48946", "ok": false, "paper": "PPR806443", "sentence": "Further, an N-terminally and CSR truncated Gm CesA3 construct shows only minor, most likely non-specific, interaction with full-length Gm CesA1, suggesting that Gm CesA isoforms interact primarily via their CSR domains ( Figure 5F ).", "subject": "uniprot:Q941L0", "t": "2026-11-30T21:38:47Z", "trail": [["cheap", "full-length Gm CesA1 (CesA1)", false]]}
+{"candidates": 7, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 1.1128, "t": "2026-11-30T21:39:16Z"}

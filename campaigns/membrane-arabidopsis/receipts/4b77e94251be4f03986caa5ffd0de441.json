@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40455983",
+  "root": "7c4744c5ec2688f1659bf517940df4dcb223cfb1e236eeca43639bb437dba8e1",
+  "receipt": {
+    "success": true,
+    "transaction": "7c4744c5ec2688f1659bf517940df4dcb223cfb1e236eeca43639bb437dba8e1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "619d6aca5331ead77f2bb080930bddb537b2add69829b01137d3fe4a56c9a53b",
+            "id": "pmid:40455983",
+            "root": "7c4744c5ec2688f1659bf517940df4dcb223cfb1e236eeca43639bb437dba8e1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:39:16.428Z"
+          },
+          "sig": "7U0hoUlPi3XqDQqjqzEQfvmgxvn1r94NsdECgmLyVgKPjAN_eFG0mLYaOQRQdoNV56TfBmeyHpVh0ci2ckFRAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Concerted transport and phosphorylation of diacylglycerol at ER-PM contact sites regulate phospholipid dynamics during stress."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40455983%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:136d7ed5c14bd265302eb81a78062b1b1f956287a2af1947a4b173d2094f3b8b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40455983"
+    }
+  ]
+}

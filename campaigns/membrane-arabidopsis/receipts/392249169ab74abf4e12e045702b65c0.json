@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8VZG8",
+  "root": "75e6b6f267bee526a78e4656be9d95282528237479c3917d18e74351623fdfee",
+  "receipt": {
+    "success": true,
+    "transaction": "75e6b6f267bee526a78e4656be9d95282528237479c3917d18e74351623fdfee",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7a1308ae4baafd684bd10811008a7fdd36335c4836ce0e6d12158f01e7a957cd",
+            "id": "uniprot:Q8VZG8",
+            "root": "75e6b6f267bee526a78e4656be9d95282528237479c3917d18e74351623fdfee",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:38:56.747Z"
+          },
+          "sig": "WJ1Z8uOyQpibUjZ1AwO_49CLBPUF9MTGvS-iB7ruP6u5WpSmpsP35rC6hR_yk3fQyulu8puplJOeUk35E0UMBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "MDIS1-interacting receptor like kinase 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8VZG8.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:46855babe2e4934beade3a0ff35c20290022b34127bd5924a820ae413276b492"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8VZG8"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1045"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8VZG8.json",
+        "field": "/sequence/length",
+        "digest": "sha256:40794500a2845c943a0f4910461d9c39868a2930f689d2dfa9659625aa7a15cc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8VZG8"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9LU08"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39468793%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:09f3db74f21ee7d60637e1d2ec21f924cb4b56864effa696fc968fc203494cef"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8VZG8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "kp8adsNAX3yrhAmiRQH5AT5-aILYWzv0HWHREIfsdXeiV-OdSG13ZnxZ2HNV0QhY5MAR3HRuYU9rMHQJpc9eAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39468793"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39468793%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:09f3db74f21ee7d60637e1d2ec21f924cb4b56864effa696fc968fc203494cef"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8VZG8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "A-745pH6spJf_PgJtC3iweqLq0eQ6qLVEksACUgIykS6FtA-t0XOd9gyFnuIXdet5psnGTbNRyMICjat3HGgBg"
+        }
+      ]
+    }
+  ]
+}
