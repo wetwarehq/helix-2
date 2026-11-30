@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q6ZMU5",
+  "root": "ee736aeb9f70221667d03bf013abe62b820e1346a295ad118f51673804f7ed69",
+  "receipt": {
+    "success": true,
+    "transaction": "ee736aeb9f70221667d03bf013abe62b820e1346a295ad118f51673804f7ed69",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "831ee9d4aecdc3ea75c2347ef13bbf68fedee1077086c1d20cb2cb6a9108b0a9",
+            "id": "uniprot:Q6ZMU5",
+            "root": "ee736aeb9f70221667d03bf013abe62b820e1346a295ad118f51673804f7ed69",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:14:56.827Z"
+          },
+          "sig": "VduA1pBAVA_ufa_oMmeedGw1QIJnNNJfBqvTai8Ldzr-BdPTFvFRIEMNmdq8Jmnl1msrFPzaxuAtxDix-UlkDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tripartite motif-containing protein 72"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6ZMU5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:32956af2b266bffa93860f5253f8729d5ead051a83e678d0cec299a4f1bbca8f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6ZMU5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "477"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6ZMU5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:6e82b8197ce29396936a07b1eb951c88650a2fc0fe1201a51b15b6ca8a73318a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6ZMU5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q96P20"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41929244%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7627445928d5a3597a80fcdfffb27300b3804ea1037bdd32f6a5c7b229a92fb5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6ZMU5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "q5GNgV7e9m0rRFJiXo8Q0RDnwZn-E17H6rcQFXMbAHidKLNqOqwiakssrvBUJU5c2Bkna2FbTRuRZHXmhuTJAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41929244"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41929244%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7627445928d5a3597a80fcdfffb27300b3804ea1037bdd32f6a5c7b229a92fb5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6ZMU5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "q1GhVGNTQp6uUk5tmif3v948feTpGE2vS3g3pwvbgU1fx10fMoEc8tDKmzSyaEqO3xmMee6HgkQ1KKXbEszSDg"
+        }
+      ]
+    }
+  ]
+}

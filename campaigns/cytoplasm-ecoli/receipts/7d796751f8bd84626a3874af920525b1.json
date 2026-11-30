@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41929244",
+  "root": "85b99c885b794be4dcde161886de51ec1ec051cd995a3a72a99b70f7134fabed",
+  "receipt": {
+    "success": true,
+    "transaction": "85b99c885b794be4dcde161886de51ec1ec051cd995a3a72a99b70f7134fabed",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2441898d75c57f4af5fb83d81627d19db5a0bd4d4b89c5d5c84c882e8d3b3e22",
+            "id": "pmid:41929244",
+            "root": "85b99c885b794be4dcde161886de51ec1ec051cd995a3a72a99b70f7134fabed",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:15:14.024Z"
+          },
+          "sig": "y0X7UgtAjMZB6EyzXL2-Ctax65N2OIu3hRhUK63cOIqI6xXvw1ZQ5sTfk5MGVNno6S25orZx742Wqhq8UYGqBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "MG53 protects against intestinal inflammation by inhibiting NLRP3 inflammasome activation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41929244%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5374ccb239c8645d7fd6be5d58e0e79a10054a40e6f4ebe1ab65991927149f9e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41929244"
+    }
+  ]
+}
