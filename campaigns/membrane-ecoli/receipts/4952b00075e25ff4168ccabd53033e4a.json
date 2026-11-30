@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P0A8D0",
+  "root": "382c6e1df483ffa3211dc6303263a32e731d6f92cad8566beca111dc9c02c50f",
+  "receipt": {
+    "success": true,
+    "transaction": "382c6e1df483ffa3211dc6303263a32e731d6f92cad8566beca111dc9c02c50f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "815ea6f8c77b51553ad9651eb9cdacbcf5e013898ce2f1ef0191d5ec7ee6a0ce",
+            "id": "uniprot:P0A8D0",
+            "root": "382c6e1df483ffa3211dc6303263a32e731d6f92cad8566beca111dc9c02c50f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:35:58.858Z"
+          },
+          "sig": "dnqWm855PgkqueScszGWReSQl1TFU78FyLOAdnLc0elbX3QD8G4AnA7kL9_tx5g6lCQqpNF7Ah3BCgp6lbtYBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Transcriptional repressor NrdR"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P0A8D0.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0a1cf49cba2d991c5b7afcacd2e7af090b7760ea557bc76cf368c8ebe1783703"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0A8D0"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "149"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P0A8D0.json",
+        "field": "/sequence/length",
+        "digest": "sha256:05ada863a4cf9660fd8c68e2295f1d35b2264815f5b605003d6625bd9e0492cf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0A8D0"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:15422"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40029022%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5ca0147d02fe7818f968f4d4e82cd55a14bdfd17851d15f3e8a92ebd401429c1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0A8D0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "bNG8cOeFej6BgatdyMZNslV6G0OM4y20rsdNgidnyp5q-3xiw1Rh591dGFRjOxlfn9PFTLYr6K4ua2VycVlRCA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:16761"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40029022%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5ca0147d02fe7818f968f4d4e82cd55a14bdfd17851d15f3e8a92ebd401429c1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0A8D0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "lxaTxoVvzt2SWy0K1rzZLhwdwWNk6VrJKVLLwPBquP4x4bLofnGxpop43dazumGxHunuUb0azIDk1YzhY7MyAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40029022"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40029022%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5ca0147d02fe7818f968f4d4e82cd55a14bdfd17851d15f3e8a92ebd401429c1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0A8D0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "xhNOxHhgBg_boqT17yMH2Z2fPeZ8Xkd_GiQRPrzSmlGzFxY8Z7Zcw_QsoDKLzYfrRccycWbI4LMnrFGqOu0wAw"
+        }
+      ]
+    }
+  ]
+}

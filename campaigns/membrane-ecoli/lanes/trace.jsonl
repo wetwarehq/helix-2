@@ -312,3 +312,63 @@
 {"kind": "verdict", "object": "uniprot:P01133", "ok": false, "paper": "PPR251046", "sentence": "We carried out cryo-EM analysis of full-length EGFR(L834R) bound to EGF, using the same procedures as for wild-type EGFR ( Figure 3\u2014figure supplement 3A ).", "subject": "uniprot:P00533", "t": "2026-11-30T23:22:28Z", "trail": [["cheap", "EGF", true], ["cheap", "TTR", false], ["cheap", "CALM1", false], ["mid", "EGF", false]]}
 {"kind": "verdict", "object": "uniprot:P11362", "ok": false, "paper": "PPR460813", "sentence": "Consequently, the most straightforward interpretation of the reduced exchange in the complex is that it reflects the major sites of interaction between phosphorylated FGFR1 and PLC-\u03b31.", "subject": "uniprot:P19174", "t": "2026-11-30T23:22:30Z", "trail": [["cheap", "phosphorylated FGFR1 (FGFR1)", true], ["cheap", "HBB", false], ["cheap", "GAPDH", false], ["mid", "phosphorylated FGFR1 (FGFR1)", false]]}
 {"candidates": 13, "kind": "turn", "papers": 30, "released": 3, "sealed": 6, "spent": 4.1911, "t": "2026-11-30T23:23:24Z"}
+{"kind": "skip", "paper": "PPR1008096", "t": "2026-11-30T23:34:27Z", "why": "no cue window"}
+{"chars": 1162, "kind": "distil", "n": 3, "paper": "PPR1227902", "t": "2026-11-30T23:34:29Z"}
+{"kind": "skip", "paper": "PPR1034742", "t": "2026-11-30T23:34:32Z", "why": "no cue window"}
+{"chars": 3558, "kind": "distil", "n": 3, "paper": "PPR907485", "t": "2026-11-30T23:34:36Z"}
+{"kind": "skip", "paper": "PPR814041", "t": "2026-11-30T23:34:38Z", "why": "no cue window"}
+{"chars": 2850, "kind": "distil", "n": 4, "paper": "PPR1060143", "t": "2026-11-30T23:34:41Z"}
+{"code": "unresolved", "gene": "cI", "kind": "refuse", "paper": "PPR1060143", "partner": "rpoD", "t": "2026-11-30T23:34:42Z"}
+{"code": "unresolved", "gene": "cI", "kind": "refuse", "paper": "PPR1060143", "partner": "cI", "t": "2026-11-30T23:34:42Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR1060143", "partner": "", "t": "2026-11-30T23:34:42Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR1060143", "partner": "", "t": "2026-11-30T23:34:42Z"}
+{"chars": 886, "kind": "distil", "n": 0, "paper": "PPR1034764", "t": "2026-11-30T23:34:43Z"}
+{"chars": 1497, "kind": "distil", "n": 2, "paper": "PPR762576", "t": "2026-11-30T23:34:47Z"}
+{"code": "unresolved", "gene": "NA", "kind": "refuse", "paper": "PPR762576", "partner": "NA", "t": "2026-11-30T23:34:47Z"}
+{"code": "unresolved", "gene": "NA", "kind": "refuse", "paper": "PPR762576", "partner": "NA", "t": "2026-11-30T23:34:47Z"}
+{"chars": 2718, "kind": "distil", "n": 2, "paper": "PPR970975", "t": "2026-11-30T23:34:49Z"}
+{"code": "unresolved", "gene": "aC79", "kind": "refuse", "paper": "PPR970975", "partner": "Gln-TE", "t": "2026-11-30T23:34:51Z"}
+{"code": "unresolved", "gene": "ADCS", "kind": "refuse", "paper": "PPR970975", "partner": "Cho", "t": "2026-11-30T23:34:52Z"}
+{"chars": 539, "kind": "distil", "n": 1, "paper": "PPR1018283", "t": "2026-11-30T23:34:54Z"}
+{"code": "unresolved", "gene": "ptuA", "kind": "refuse", "paper": "PPR1018283", "partner": "ptuB", "t": "2026-11-30T23:34:55Z"}
+{"chars": 6723, "kind": "distil", "n": 4, "paper": "PPR880874", "t": "2026-11-30T23:34:58Z"}
+{"code": "unresolved", "gene": "IDO1", "kind": "refuse", "paper": "PPR880874", "partner": "haem", "t": "2026-11-30T23:35:00Z"}
+{"code": "unresolved", "gene": "IDO1", "kind": "refuse", "paper": "PPR880874", "partner": "iDeg-1", "t": "2026-11-30T23:35:02Z"}
+{"code": "unresolved", "gene": "IDO1", "kind": "refuse", "paper": "PPR880874", "partner": "linrodostat", "t": "2026-11-30T23:35:03Z"}
+{"kind": "skip", "paper": "PPR90415", "t": "2026-11-30T23:35:03Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1111645", "t": "2026-11-30T23:35:03Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1096242", "t": "2026-11-30T23:35:03Z", "why": "no cue window"}
+{"chars": 1778, "kind": "distil", "n": 1, "paper": "PPR953286", "t": "2026-11-30T23:35:04Z"}
+{"code": "unresolved", "gene": "ECA_RS12390", "kind": "refuse", "paper": "PPR953286", "partner": "phosphorylated C3 compounds", "t": "2026-11-30T23:35:05Z"}
+{"chars": 4321, "kind": "distil", "n": 4, "paper": "PPR831643", "t": "2026-11-30T23:35:09Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR831643", "partner": "", "t": "2026-11-30T23:35:09Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR831643", "partner": "", "t": "2026-11-30T23:35:09Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR831643", "partner": "", "t": "2026-11-30T23:35:09Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR831643", "partner": "", "t": "2026-11-30T23:35:09Z"}
+{"chars": 2961, "kind": "distil", "n": 1, "paper": "PPR937678", "t": "2026-11-30T23:35:10Z"}
+{"code": "unresolved", "gene": "ceoB", "kind": "refuse", "paper": "PPR937678", "partner": "cholesterol", "t": "2026-11-30T23:35:11Z"}
+{"kind": "skip", "paper": "PPR665495", "t": "2026-11-30T23:35:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR997334", "t": "2026-11-30T23:35:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1231158", "t": "2026-11-30T23:35:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1088476", "t": "2026-11-30T23:35:11Z", "why": "no cue window"}
+{"chars": 3181, "kind": "distil", "n": 2, "paper": "PPR965319", "t": "2026-11-30T23:35:13Z"}
+{"code": "unresolved", "gene": "UBB", "kind": "refuse", "paper": "PPR965319", "partner": "RPN10", "t": "2026-11-30T23:35:14Z"}
+{"kind": "skip", "paper": "PPR984510", "t": "2026-11-30T23:35:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1224231", "t": "2026-11-30T23:35:14Z", "why": "no cue window"}
+{"chars": 1069, "kind": "distil", "n": 2, "paper": "PPR768934", "t": "2026-11-30T23:35:16Z"}
+{"code": "unresolved", "gene": "R397", "kind": "refuse", "paper": "PPR768934", "partner": "l-aspartate", "t": "2026-11-30T23:35:17Z"}
+{"code": "unresolved", "gene": "N401", "kind": "refuse", "paper": "PPR768934", "partner": "l-aspartate", "t": "2026-11-30T23:35:18Z"}
+{"kind": "skip", "paper": "PPR974521", "t": "2026-11-30T23:35:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1227525", "t": "2026-11-30T23:35:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1020429", "t": "2026-11-30T23:35:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR996025", "t": "2026-11-30T23:35:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1068843", "t": "2026-11-30T23:35:18Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q6ZU64", "ok": false, "paper": "PPR1227902", "sentence": "Overall, our results demonstrate that the three C2a proteins, CCDC108, MYCBPAP, and CFAP70, colocalize in the central lumen of motile cilia and interact with each other.", "subject": "uniprot:Q8TBZ2", "t": "2026-11-30T23:35:19Z", "trail": [["cheap", "CCDC108", false]]}
+{"kind": "verdict", "object": "uniprot:Q6ZU64", "ok": false, "paper": "PPR1227902", "sentence": "Overall, our results demonstrate that the three C2a proteins, CCDC108, MYCBPAP, and CFAP70, colocalize in the central lumen of motile cilia and interact with each other.", "subject": "uniprot:Q5T0N1", "t": "2026-11-30T23:35:20Z", "trail": [["cheap", "CCDC108", false]]}
+{"kind": "verdict", "object": "uniprot:Q8TBZ2", "ok": false, "paper": "PPR1227902", "sentence": "MS analysis detected peptides from known binding proteins for MYCBPAP, such as CCDC108, and CFAP70, as well as peptides for known CFAP70 binding proteins, including CCDC108 and MYCBPAP ( Figure 6C, D ).", "subject": "uniprot:Q5T0N1", "t": "2026-11-30T23:35:21Z", "trail": [["cheap", "MYCBPAP", false]]}
+{"kind": "verdict", "object": "chebi:15422", "ok": true, "paper": "PPR907485", "sentence": "All three nucleotides bind with similar affinities to their respective sites in NrdR ( K D = 343, 346 and 610 n m for ATP, ADP and dATP, respectively) and the binding curves are consistent with a single set of binding sites for each ligand (Fig. 7 ).", "subject": "uniprot:P0A8D0", "t": "2026-11-30T23:35:27Z", "trail": [["cheap", "ATP", true], ["cheap", "histamine", false], ["cheap", "serotonin", false], ["mid", "ATP", true], ["mid", "histamine", false], ["strong", "ATP", true], ["strong", "calcium", false]]}
+{"kind": "verdict", "object": "chebi:16761", "ok": true, "paper": "PPR907485", "sentence": "These results show that ATP and ADP can bind to the same site whereas dATP binds to another site on NrdR, which is confirmed by the crystal structures.", "subject": "uniprot:P0A8D0", "t": "2026-11-30T23:35:35Z", "trail": [["cheap", "ADP", true], ["cheap", "serotonin", false], ["cheap", "glucose", false], ["mid", "ADP", true], ["mid", "serotonin", false], ["strong", "ADP", true], ["strong", "zinc", false]]}
+{"kind": "verdict", "object": "chebi:16284", "ok": false, "paper": "PPR907485", "sentence": "The K D for dATP was essentially the same whether NrdR was unloaded or filled with ATP or ADP, and the same K D s were observed for ATP and ADP respectively to both dATP\u2010loaded and unloaded NrdR (Table 4 ).", "subject": "uniprot:P0A8D0", "t": "2026-11-30T23:35:38Z", "trail": [["cheap", "dATP", true], ["cheap", "dopamine", false], ["cheap", "heparin", false], ["mid", "dATP", false]]}
+{"kind": "verdict", "object": "uniprot:Q9BQ90", "ok": false, "paper": "PPR880874", "sentence": "In agreement, a peptide IDO1 C-deg corresponding to the C-terminal region (residues 381\u2013403) bound KLHDC3 with a K D of 103 nM (Fig. 4j and Supplementary Fig. 2a ).", "subject": "uniprot:P14902", "t": "2026-11-30T23:35:44Z", "trail": [["cheap", "KLHDC3", true], ["cheap", "LEP", false], ["cheap", "ACTB", false], ["mid", "KLHDC3", true], ["mid", "LEP", false], ["strong", "KLHDC3", false]]}
+{"kind": "verdict", "object": "uniprot:P04844", "ok": false, "paper": "PPR965319", "sentence": "The K11-linked Ub nicely tucked into a multi-subunit groove encompassing RPN2, RPN8, RPN9, RPN10, and RPN11.", "subject": "uniprot:P0CG47", "t": "2026-11-30T23:35:44Z", "trail": [["cheap", "RPN2", false]]}
+{"candidates": 8, "kind": "turn", "papers": 30, "released": 2, "sealed": 2, "spent": 4.5883, "t": "2026-11-30T23:36:08Z"}
