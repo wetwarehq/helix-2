@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P13569",
+  "root": "06562a64d71346d9642913569ba9c50941d5a73a1d0ed95c389b9153d20e5b31",
+  "receipt": {
+    "success": true,
+    "transaction": "06562a64d71346d9642913569ba9c50941d5a73a1d0ed95c389b9153d20e5b31",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0b0fd73dab3129664faed79c98bda015efb891078a6ae007c2624d7126f5468b",
+            "id": "uniprot:P13569",
+            "root": "06562a64d71346d9642913569ba9c50941d5a73a1d0ed95c389b9153d20e5b31",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:07:45.351Z"
+          },
+          "sig": "5izRTGc5mzvHQUIUtHA94HbB6cWg3SYiYp3I46VRPi-a-ELtanP7dNP4zWD1rsmPZhmJhHD67HsxS1oYjebVCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cystic fibrosis transmembrane conductance regulator"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P13569.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:4139fac06cdef1cd9991e59c900f910a6ea84c18769d8cdb295dde16f1ad12d3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P13569"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1480"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P13569.json",
+        "field": "/sequence/length",
+        "digest": "sha256:22b954454cfc20ef4813c70018c81004795496191338841e0ca4b9ed6e04e81a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P13569"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P0DP23"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40063811%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c2894827d6c97bf09a260bd847888e41fd511f729089a01b94488367430ebf7c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P13569",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "aZvvc12D-xPjhpHNsMEu1bmlX8LcdHkDtp6aFuRxQid1up7iVr7udyoX7SWUprTInz_8IYUpg-e_tQvTlyeOCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40063811"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40063811%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c2894827d6c97bf09a260bd847888e41fd511f729089a01b94488367430ebf7c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P13569",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "8khg-o45cJoRpBa8EpNfVz4tNIO9RnlDPIVRi9o1icnWv6obkaXLKZFz_X0Xfcst3OSdXfE1AkNiEisz11LZAg"
+        }
+      ]
+    }
+  ]
+}

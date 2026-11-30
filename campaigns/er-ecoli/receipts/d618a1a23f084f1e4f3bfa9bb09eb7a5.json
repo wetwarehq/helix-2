@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30682149",
+  "root": "6ab5ae887871dfdd71c557d9d9b2759d51171d132df92bf3d14612971f40259c",
+  "receipt": {
+    "success": true,
+    "transaction": "6ab5ae887871dfdd71c557d9d9b2759d51171d132df92bf3d14612971f40259c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c134a9db4ce9a3d9c46f02b3cfb8f6a8dfadc8b8a6f41f91b1a70a32fdc7a68d",
+            "id": "pmid:30682149",
+            "root": "6ab5ae887871dfdd71c557d9d9b2759d51171d132df92bf3d14612971f40259c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:07:53.922Z"
+          },
+          "sig": "cFF1CNsyh8hG_oh_Q17aklXifruN4txoBoev-CjuKgSL79Bw_l4Gl8ClcrBp8m19yg7GyiBEIsURZVL6YwwzCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Effect of Sec61 interaction with Mpd1 on endoplasmic reticulum-associated degradation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30682149%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:63a277722cc0de4131a88363ad25d7984ef24430f6d67eb564d6809f2d1e8235"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30682149"
+    }
+  ]
+}

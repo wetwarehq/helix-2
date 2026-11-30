@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39362471",
+  "root": "349eba620f7ae4eaa848c268ceaa58f4fbd954219363f1b426eae143664134d8",
+  "receipt": {
+    "success": true,
+    "transaction": "349eba620f7ae4eaa848c268ceaa58f4fbd954219363f1b426eae143664134d8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "42631d86ce8cdcc997b6a71c6d695e0fea98db8eaa39d0eea225d9d9d2e57e6e",
+            "id": "pmid:39362471",
+            "root": "349eba620f7ae4eaa848c268ceaa58f4fbd954219363f1b426eae143664134d8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:07:58.625Z"
+          },
+          "sig": "kMQGyR6j_9fw1rIgNOZDr0kzEp_lkYbH3cSScut6yPTc7h00FtILwNfksmgmRGbKnAanZnr16ka65_qO-ifzBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A cell-free system for functional studies of small membrane proteins."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39362471%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0f7e21bb9af6ad2a3323dcd87413ecf26785331823b6df3e4177658dc3e28a43"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39362471"
+    }
+  ]
+}

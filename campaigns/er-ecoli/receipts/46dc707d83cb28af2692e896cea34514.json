@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40063811",
+  "root": "6d642c9fab80fac316218c588115efe9b559adbb9051e9c6938568a90c448a72",
+  "receipt": {
+    "success": true,
+    "transaction": "6d642c9fab80fac316218c588115efe9b559adbb9051e9c6938568a90c448a72",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3b48a63badb35293146e8600450ded572e1b9951de9d7152a012434675ab6cf0",
+            "id": "pmid:40063811",
+            "root": "6d642c9fab80fac316218c588115efe9b559adbb9051e9c6938568a90c448a72",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:08:02.131Z"
+          },
+          "sig": "1oP8zeHhL3ph1eQWfON_UOYqSEj52-ewpyL3n1e6Vsx-lmP3rHksBpXQ_Oziep_a00jWB1XLJh7Ppx1pa9laCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein interactions, calcium, phosphorylation, and cholesterol modulate CFTR cluster formation on membranes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40063811%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3868ab6f4de19a7001591b0f468305e7e9f35d10bf122784f31c6075f190f4cf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40063811"
+    }
+  ]
+}

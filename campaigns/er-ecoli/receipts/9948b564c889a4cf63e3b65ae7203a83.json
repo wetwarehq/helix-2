@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P32915",
+  "root": "c2357a7cb97234a8156ac7bdb8b54304736d0d574fa9b6fffa6df76a6086832b",
+  "receipt": {
+    "success": true,
+    "transaction": "c2357a7cb97234a8156ac7bdb8b54304736d0d574fa9b6fffa6df76a6086832b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8faa75457eaff23fd964c374bf1ace59eec54b606d5d02474cc9b2e4f540acd7",
+            "id": "uniprot:P32915",
+            "root": "c2357a7cb97234a8156ac7bdb8b54304736d0d574fa9b6fffa6df76a6086832b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:07:52.135Z"
+          },
+          "sig": "PP5Hg4W_1E8lLYMmhVqiVzeGuGIaQmExUtsxo-GoRs3z2LVQG8iY8N7S6oc3OKh-aA_j2YxssGIkYAn1YAE8Aw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein transport protein SEC61"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P32915.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:66a36475e17c81fc114904b5d06af13b23e9357bf7d9202890e391781c1d38a8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32915"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "480"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P32915.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ddfe0e8d462af661f81db36589c39882dc0f2330785b5d80cd34f2f520ad618f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32915"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q12404"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30682149%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:81ba30e39d89e7956092230006d8fdf8825025ad4573142cf1cc345156a8ee2e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32915",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2eN2zt4etSX8j9y3wIWB9kAlKISxiFnlOpXRMJSMs7wJGEZ33y_F9F6jFLm9YKS1Umol0NjmK2Hypnf_N95sDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:30682149"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30682149%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:81ba30e39d89e7956092230006d8fdf8825025ad4573142cf1cc345156a8ee2e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32915",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "8yKs3rbOsGvcS48SufhZ7SdZOyOb8_qZjuk4XVSNPugjQzaHVFok4uyAMCW6mqXY47m9BKLh-SgfQ7ubUj2FDg"
+        }
+      ]
+    }
+  ]
+}
