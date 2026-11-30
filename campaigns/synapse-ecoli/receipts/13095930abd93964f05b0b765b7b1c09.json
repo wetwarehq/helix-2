@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34835087",
+  "root": "473be968979256d83c13273988679482f7d514dfcfb9fba1e920ed774b0a4114",
+  "receipt": {
+    "success": true,
+    "transaction": "473be968979256d83c13273988679482f7d514dfcfb9fba1e920ed774b0a4114",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e6f6abd44b0a6f0afee7f40d2a5599907f8f2cf40f0352312cc150d142e07aa9",
+            "id": "pmid:34835087",
+            "root": "473be968979256d83c13273988679482f7d514dfcfb9fba1e920ed774b0a4114",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:17:20.145Z"
+          },
+          "sig": "r2ctFqB7ZsSiFM6nrh9EgcDFnH_z9Vx4S3ki_-QUMI4DpnDdEvCMjkX3tgmfLKKBRhuK96PXEQjm1XjPRuf6Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "PDZ-Containing Proteins Targeted by the ACE2 Receptor."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34835087%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d3667bb6ed125ad8138c0ef6b6d1060a2185e591d0d98c755d8e35b037a1325e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34835087"
+    }
+  ]
+}

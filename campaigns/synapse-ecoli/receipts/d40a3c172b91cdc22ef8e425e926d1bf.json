@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40089463",
+  "root": "a8ece848c4e58da860716c40e0a64698bbae19c464adf3efbc9b3a45013b259b",
+  "receipt": {
+    "success": true,
+    "transaction": "a8ece848c4e58da860716c40e0a64698bbae19c464adf3efbc9b3a45013b259b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "17b3ca3c542e4b0bb65f596f8a35056d5af84ca3210bfda896cb903149923ec9",
+            "id": "pmid:40089463",
+            "root": "a8ece848c4e58da860716c40e0a64698bbae19c464adf3efbc9b3a45013b259b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:17:25.527Z"
+          },
+          "sig": "5F7379ARhEK2rdZMYjFCxefxX0hHRwp9LePyIVPKGFHZfM9dGaApGmtH_PLD7NNWgB0OemSfeV3J-NelKOlODQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Spatiotemporally resolved mapping of extracellular proteomes via in vivo-compatible TyroID."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40089463%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:84ac95605179561b65b615ce5bdd035ee1598d6e5737cd6a68e368caa1a7cc41"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40089463"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9BYB0",
+  "root": "4f223ca50c3c5a1772703d6d4d619944acaa7ec5f54c6e56ce18b8e23f63f490",
+  "receipt": {
+    "success": true,
+    "transaction": "4f223ca50c3c5a1772703d6d4d619944acaa7ec5f54c6e56ce18b8e23f63f490",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "edf7790440d645a488ea4210d3dccf6629e4b9b84e6217c86eb2dd5bc8b502ba",
+            "id": "uniprot:Q9BYB0",
+            "root": "4f223ca50c3c5a1772703d6d4d619944acaa7ec5f54c6e56ce18b8e23f63f490",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:16:48.797Z"
+          },
+          "sig": "KX950kyDntGYeqfv-mcvDSA1J3TaW29KWFuTGSINuHvhbaNr1D9QTZnFS-Kr0T9_RO7zLT2EGVEoIikp5_qeCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "SH3 and multiple ankyrin repeat domains protein 3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BYB0.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c96076d92e7325293e144cb385d13d13c7d3f99309bdaaf70c96104e3595e4f4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BYB0"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1806"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BYB0.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a78000a5ff6306012360b87357e93eb04bd07897b57167459c36c70215ddbc70"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BYB0"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9BYF1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34835087%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:fc46ab4b711770e53726c7e40a8cbb412d267d8b4954fde7a0ec3494a6317371"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BYB0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Se9S_HdfXulvIwvHnHIF82qQx5Q-tmS3HUoZfAMxdkiTxOWAn3vowKXEqF6mzU5hb_bv_w60V6GBiFE1_IGrDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34835087"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34835087%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:fc46ab4b711770e53726c7e40a8cbb412d267d8b4954fde7a0ec3494a6317371"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BYB0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "uc7z1u6C71zfK6xopXJYw8UN7_h4jBJx2vZCMD_YgmSpz9WTMVwL-t0TioLwFeGgnuowmUg8x1diOdHnNaveDw"
+        }
+      ]
+    }
+  ]
+}
