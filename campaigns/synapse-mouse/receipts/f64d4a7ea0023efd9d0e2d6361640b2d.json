@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P33033",
+  "root": "7b48203a6554ebe4f254a11c24e917ce52e275bd8e1bdb3a5df723e67343967b",
+  "receipt": {
+    "success": true,
+    "transaction": "7b48203a6554ebe4f254a11c24e917ce52e275bd8e1bdb3a5df723e67343967b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "451077d86e8971c5a111248b5271c16cdfe8f9a1ab655b7c3c5322976c81ec1a",
+            "id": "uniprot:P33033",
+            "root": "7b48203a6554ebe4f254a11c24e917ce52e275bd8e1bdb3a5df723e67343967b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:38:44.629Z"
+          },
+          "sig": "4qc-RLYoYuWBhdb_C8C8ISTg0pHvG_geq9zTmRJqFWI4C-BGgAYFrwN3c4HorxC5l9h4pAVsOUh0ovd8VsvsBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Melanocortin receptor 3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P33033.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7ef384a9200e16e4dd93c6fbc4f85fdb67d9e71006ab6d6d132bcad0b368f24b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P33033"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "323"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P33033.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3949ac1596ec77106a709a618bf5adcb19b77537ce8bcbdf54ff830169cdd084"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P33033"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P30731"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38951643%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:136ae38d08cf0d2f194723319ecc5fe5d3ce18b80fe4536bf6f9af1d71c22bcf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P33033",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_b5uZpszkVipKsBs-ZCN-y_jpWUKZ-DC5QD1Sla_guapRzeL6VpvxmomdQVdbAPzyx0yYe9PXqPGjHqIEXb5CA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38951643"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38951643%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:136ae38d08cf0d2f194723319ecc5fe5d3ce18b80fe4536bf6f9af1d71c22bcf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P33033",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "hAIsiXjqzDgWSVt5w85MCt0T6aj0Ha32ds11qv1HpR3Iwb7ZbuEzmQ4_fnklc0UaZtrXf7wD9eUI8IoDQexfCw"
+        }
+      ]
+    }
+  ]
+}

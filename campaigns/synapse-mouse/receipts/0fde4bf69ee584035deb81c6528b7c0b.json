@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38951643",
+  "root": "3e9d24b6336fda74f909da9a05d673943e0c210d42000bc8ff73aaa7e65cdffa",
+  "receipt": {
+    "success": true,
+    "transaction": "3e9d24b6336fda74f909da9a05d673943e0c210d42000bc8ff73aaa7e65cdffa",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6ccdc8f49df736d5989e2702f2c8d9c94d172508315dbdf72ba59f943dfff2dd",
+            "id": "pmid:38951643",
+            "root": "3e9d24b6336fda74f909da9a05d673943e0c210d42000bc8ff73aaa7e65cdffa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:38:49.236Z"
+          },
+          "sig": "LFuDxU3kYvtm02kzSj2xz91b-ssvMiWYrNFEkbYqfnmVnXuSqzgmbM9X1okTNSPIXOLPrdPL5i2T4Lo3NOPYDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Understanding the genetic complexity of puberty timing across the allele frequency spectrum."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38951643%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b13b04f24226dd4ea2114e989cb5dd9d377d5b5dae92ff7aeb12a17bc09df12c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38951643"
+    }
+  ]
+}
