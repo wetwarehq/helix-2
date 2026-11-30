@@ -183,3 +183,47 @@
 {"kind": "verdict", "object": "uniprot:Q92600", "ok": true, "paper": "PPR25424", "sentence": "Western blot analysis revealed that endogenous GIGYF2 specifically co-purified with GFP-CNOT9 but not with the GFP control ( Supplementary Figure S4A ).", "subject": "uniprot:Q6Y7W6", "t": "2026-11-30T23:48:28Z", "trail": [["cheap", "GFP-CNOT9 (CNOT9)", true], ["cheap", "INS", false], ["cheap", "HBB", false], ["mid", "GFP-CNOT9 (CNOT9)", true], ["mid", "INS", false], ["strong", "GFP-CNOT9 (CNOT9)", true], ["strong", "ACTB", false]]}
 {"kind": "verdict", "object": "uniprot:A5YKK6", "ok": false, "paper": "PPR25424", "sentence": "HA-GIGYF2 associated with all the tested CNOT subunits, suggesting an RNA-independent protein\u2013protein interaction with the whole complex.", "subject": "uniprot:Q6Y7W6", "t": "2026-11-30T23:48:34Z", "trail": [["cheap", "CNOT subunits (CNOT1)", true], ["cheap", "CRP", false], ["cheap", "ACTB", false], ["mid", "CNOT subunits (CNOT1)", true], ["mid", "CRP", false], ["strong", "CNOT subunits (CNOT1)", false]]}
 {"candidates": 7, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.8954, "t": "2026-11-30T23:48:45Z"}
+{"kind": "skip", "paper": "PPR970625", "t": "2026-11-30T23:58:17Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR774189", "t": "2026-11-30T23:58:17Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1026723", "t": "2026-11-30T23:58:17Z", "why": "no cue window"}
+{"chars": 4229, "kind": "distil", "n": 4, "paper": "PPR563339", "t": "2026-11-30T23:58:20Z"}
+{"code": "unresolved", "gene": "Wnt8", "kind": "refuse", "paper": "PPR563339", "partner": "LRP6", "t": "2026-11-30T23:58:21Z"}
+{"code": "unresolved", "gene": "Wnt8", "kind": "refuse", "paper": "PPR563339", "partner": "LRP6", "t": "2026-11-30T23:58:21Z"}
+{"code": "unresolved", "gene": "Wnt8", "kind": "refuse", "paper": "PPR563339", "partner": "LRP6", "t": "2026-11-30T23:58:22Z"}
+{"chars": 1037, "kind": "distil", "n": 0, "paper": "PPR402731", "t": "2026-11-30T23:58:23Z"}
+{"kind": "skip", "paper": "PPR1088103", "t": "2026-11-30T23:58:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1232306", "t": "2026-11-30T23:58:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR956117", "t": "2026-11-30T23:58:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR851642", "t": "2026-11-30T23:58:23Z", "why": "no cue window"}
+{"chars": 851, "kind": "distil", "n": 0, "paper": "PPR803106", "t": "2026-11-30T23:58:24Z"}
+{"kind": "skip", "paper": "PPR1036417", "t": "2026-11-30T23:58:24Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1008363", "t": "2026-11-30T23:58:24Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR875602", "t": "2026-11-30T23:58:24Z", "why": "no cue window"}
+{"chars": 1795, "kind": "distil", "n": 2, "paper": "PPR598490", "t": "2026-11-30T23:58:25Z"}
+{"kind": "skip", "paper": "PPR868530", "t": "2026-11-30T23:58:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR819356", "t": "2026-11-30T23:58:27Z", "why": "no cue window"}
+{"chars": 1031, "kind": "distil", "n": 1, "paper": "PPR613956", "t": "2026-11-30T23:58:29Z"}
+{"code": "unresolved", "gene": "NONE", "kind": "refuse", "paper": "PPR613956", "partner": "Shh", "t": "2026-11-30T23:58:30Z"}
+{"chars": 1759, "kind": "distil", "n": 1, "paper": "PPR589168", "t": "2026-11-30T23:58:31Z"}
+{"code": "unresolved", "gene": "AstaPo1", "kind": "refuse", "paper": "PPR589168", "partner": "astaxanthin", "t": "2026-11-30T23:58:33Z"}
+{"kind": "skip", "paper": "PPR633557", "t": "2026-11-30T23:58:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR887763", "t": "2026-11-30T23:58:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR878940", "t": "2026-11-30T23:58:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR967695", "t": "2026-11-30T23:58:33Z", "why": "no cue window"}
+{"chars": 2465, "kind": "distil", "n": 2, "paper": "PPR647952", "t": "2026-11-30T23:58:34Z"}
+{"kind": "skip", "paper": "PPR593492", "t": "2026-11-30T23:58:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR504314", "t": "2026-11-30T23:58:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR532602", "t": "2026-11-30T23:58:36Z", "why": "no cue window"}
+{"chars": 2278, "kind": "distil", "n": 2, "paper": "PPR452793", "t": "2026-11-30T23:58:38Z"}
+{"kind": "skip", "paper": "PPR929430", "t": "2026-11-30T23:58:39Z", "why": "no cue window"}
+{"chars": 842, "kind": "distil", "n": 3, "paper": "PPR278083", "t": "2026-11-30T23:58:41Z"}
+{"kind": "skip", "paper": "PPR851687", "t": "2026-11-30T23:58:42Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P56703", "ok": true, "paper": "PPR563339", "sentence": "Furthermore, YW211 and H07 VHH both competed with W3a.cys for binding to LRP6 E3 ( Fig. 5 E ), suggesting that the Wnt3a NC-linker binds to the E3 domain of LRP6.", "subject": "uniprot:O75581", "t": "2026-11-30T23:58:47Z", "trail": [["cheap", "Wnt3a NC-linker (Wnt3)", true], ["cheap", "TTR", false], ["cheap", "GAPDH", false], ["mid", "Wnt3a NC-linker (Wnt3)", true], ["mid", "TTR", false], ["strong", "Wnt3a NC-linker (Wnt3)", true], ["strong", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:Q24114", "ok": false, "paper": "PPR598490", "sentence": "We found that the relative Dpp accumulation upon dally \u0394HS expression is only slightly reduced compared to that upon dally expression ( Figure 4I ), indicating a major contribution of the core protein in the interaction between Dally and Dpp in the wing disc.", "subject": "uniprot:P07713", "t": "2026-11-30T23:58:52Z", "trail": [["cheap", "dally", true], ["cheap", "GAPDH", false], ["cheap", "HBB", false], ["mid", "dally", true], ["mid", "GAPDH", false], ["strong", "dally", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NRP7", "ok": false, "paper": "PPR647952", "sentence": "By domain mapping, we found that the kinase domain of Stk36 (Stk36N: aa1-260) but not its regulatory domain (Stk36C: aa261-1351) interacted with Ulk4 ( Figure 4B and C ).", "subject": "uniprot:Q96C45", "t": "2026-11-30T23:58:55Z", "trail": [["cheap", "Stk36", true], ["cheap", "GAPDH", false], ["cheap", "CALM1", false], ["mid", "Stk36", false]]}
+{"kind": "verdict", "object": "uniprot:P10070", "ok": false, "paper": "PPR647952", "sentence": "Taken together, these results suggest that Ulk4 functions as a molecular scaffold to bring Stk36 and Gli2 into the same complex with its N-terminal region binding to Stk36 and its regulatory domain interacting with Gli2 ( Figure 4F ).", "subject": "uniprot:Q96C45", "t": "2026-11-30T23:58:56Z", "trail": [["cheap", "Gli2", false]]}
+{"kind": "verdict", "object": "uniprot:P84996", "ok": false, "paper": "PPR452793", "sentence": "This V2R region has been previously shown to interact with the N-terminal helix of the G s \u03b1 subunit ( 22 ).", "subject": "uniprot:P30518", "t": "2026-11-30T23:58:57Z", "trail": [["cheap", "G s \u03b1 subunit (Gnas)", false]]}
+{"kind": "verdict", "object": "uniprot:P51531", "ok": false, "paper": "PPR278083", "sentence": "Interestingly, we observed that the ARID1A interaction with SMARCA2 (BRM) was much stronger compared to SMARCA4 (BRG1) ( Fig. 4 D and SI Appendix , Fig. S4 B ).", "subject": "uniprot:O14497", "t": "2026-11-30T23:58:58Z", "trail": [["cheap", "SMARCA2 (BRM) (SMARCA2)", false]]}
+{"kind": "verdict", "object": "uniprot:Q68CP9", "ok": false, "paper": "PPR278083", "sentence": "The SMARCA4 interactome analysis demonstrated that besides cBAF, SMARCA4 interacts with specific components of the PBAF complex (ARID2, PBRM1, PHF10, and BRD7) as well as the ncBAF complex (BRD9 and BICRA) ( Fig. 4 E and SI Appendix , Fig. S4 C and D ).", "subject": "uniprot:P51532", "t": "2026-11-30T23:58:58Z", "trail": [["cheap", "ARID2", false]]}
+{"kind": "verdict", "object": "uniprot:P51532", "ok": false, "paper": "PPR278083", "sentence": "In summary, MSX2 interacts with the cBAF complex and cobinds a large proportion of genomic regions and MSX2-dependent genes.", "subject": "uniprot:P35548", "t": "2026-11-30T23:58:59Z", "trail": [["cheap", "cBAF complex (SMARCA4)", false]]}
+{"candidates": 8, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.2618, "t": "2026-11-30T23:59:04Z"}

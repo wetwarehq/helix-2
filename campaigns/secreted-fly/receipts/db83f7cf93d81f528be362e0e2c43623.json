@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O75581",
+  "root": "3491373047ceccbb490312c4b78e404b138be1342e6e75f61140fc3fd6703523",
+  "receipt": {
+    "success": true,
+    "transaction": "3491373047ceccbb490312c4b78e404b138be1342e6e75f61140fc3fd6703523",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0e78a2d25ed84e06d2bdc6aac17f6a5f4eefc2a024dc720793de7fb4b80659b5",
+            "id": "uniprot:O75581",
+            "root": "3491373047ceccbb490312c4b78e404b138be1342e6e75f61140fc3fd6703523",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:59:02.715Z"
+          },
+          "sig": "yjw9ATiPw0O34Hvc_vMB845W0Ru_W8nZphUsjq59pW8rRY6MbQhMSw3rh7u0WTh4YkYqqFv04hBJ72iCuhcKCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Low-density lipoprotein receptor-related protein 6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O75581.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:39959184ed0b214c7662e5a76caf380c367e52039ab255a277d22415cc1ec6d5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75581"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1613"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O75581.json",
+        "field": "/sequence/length",
+        "digest": "sha256:96382608813353bee4eeaf0635a3b3356276fece94fe8c9cf048871078f8fd14"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75581"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P56703"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36893265%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:05eeecab576c9be53877f9fe07b205243a1bc51a27fc40d5fc5130b706095239"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75581",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "k1lciSowWo_PSL_zu_nfemAfsS6E2BHMOCKbk81VdFNDJv-njWpsO_Y18tqDwTnjVnm-DxvruKLiDlcIAb8RCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36893265"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36893265%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:05eeecab576c9be53877f9fe07b205243a1bc51a27fc40d5fc5130b706095239"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75581",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "lP-m_jSchYmgBSY8_rySRkIJaBVoPkrZc-rIvMSNknsIPqDXFWbZoFwsCuPAAl-LGfQi_8e1ORFEPh7zejCHAQ"
+        }
+      ]
+    }
+  ]
+}

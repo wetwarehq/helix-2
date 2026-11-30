@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36893265",
+  "root": "46cfe87c15f6c7a47b9fc96a462616ee482d6a159629ccfe5072ae99cbe1e1ed",
+  "receipt": {
+    "success": true,
+    "transaction": "46cfe87c15f6c7a47b9fc96a462616ee482d6a159629ccfe5072ae99cbe1e1ed",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1655c4354499941a3cec54544c16f8410b9d4c546eacbacf6fcb48018f1bb09d",
+            "id": "pmid:36893265",
+            "root": "46cfe87c15f6c7a47b9fc96a462616ee482d6a159629ccfe5072ae99cbe1e1ed",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:59:04.386Z"
+          },
+          "sig": "LUb8dZxCgUEgeQF4J2yqN4cOT7AqMgqbbAbO4WRUF5cijJ-2FHt-wFg46FAas5S65aFCm0xTXHUl3fVWS3nuCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structure of the Wnt-Frizzled-LRP6 initiation complex reveals the basis for coreceptor discrimination."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36893265%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d3eeb3951315f0e6b749c338b354473e335b143fece7687077758fb391200498"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36893265"
+    }
+  ]
+}
