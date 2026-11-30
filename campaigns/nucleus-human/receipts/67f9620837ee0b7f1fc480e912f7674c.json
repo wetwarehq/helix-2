@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42614544",
+  "root": "71c661d0f8345776a647bb6c8273b394791c75a9acff1f26308a046e888a3c4f",
+  "receipt": {
+    "success": true,
+    "transaction": "71c661d0f8345776a647bb6c8273b394791c75a9acff1f26308a046e888a3c4f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f8e76c6ad058efb663f4c6c6b6ce26f22f88ec3e664d2e5eee94100c50253af6",
+            "id": "pmid:42614544",
+            "root": "71c661d0f8345776a647bb6c8273b394791c75a9acff1f26308a046e888a3c4f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:06:55.113Z"
+          },
+          "sig": "oRL_lk1IHCopCK8jvEzTGtsAMHQFDL8j3ZKQ37jgcPyin7bdRX7K2Q9iSXjqH2vbpxmmss88C8w1s81cuT9EBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DUSP12 Regulates NAT10-Mediated RNA Acetylation to Modulate DNA Repair and Therapeutic Response in Hepatocellular Carcinoma."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42614544%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d20ea655b5968530fa519a8056e1bb38082902e59190df2c19a5b4480035ef8b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42614544"
+    }
+  ]
+}

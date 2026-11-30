@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40467597",
+  "root": "0bd558ea43745c485ad7fb5a104cbbc72dc35e09f3c371a203b16b511c7b20e4",
+  "receipt": {
+    "success": true,
+    "transaction": "0bd558ea43745c485ad7fb5a104cbbc72dc35e09f3c371a203b16b511c7b20e4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8e0f651181346e2601514aa383756d5c4daf104982e13ac4eb02b8c09a43c6b8",
+            "id": "pmid:40467597",
+            "root": "0bd558ea43745c485ad7fb5a104cbbc72dc35e09f3c371a203b16b511c7b20e4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:06:44.237Z"
+          },
+          "sig": "cQIJPqyfzTAJ99Xt5uuDtXfBSgY6S8x9TD6RTUGbkWBFkuB9N3VfD059TpSGmtAHbVvs53kvnhgRYmB3MozWCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular basis of the urate transporter URAT1 inhibition by gout drugs."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40467597%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:510e9ca1320ff92e13543debfd7fa8831b1b05406bc2e48202d7189e69ee233e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40467597"
+    }
+  ]
+}

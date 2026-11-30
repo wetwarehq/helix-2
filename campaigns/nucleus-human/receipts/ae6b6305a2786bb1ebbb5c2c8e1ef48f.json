@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42680104",
+  "root": "2c21f9a545b028c72e1a209f1fe4058c907d715768dc4c1bd51a7dd3d7ae38ec",
+  "receipt": {
+    "success": true,
+    "transaction": "2c21f9a545b028c72e1a209f1fe4058c907d715768dc4c1bd51a7dd3d7ae38ec",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d6be4944cbafc9094be98b89a0bba3d1ecdd110deca365579186f07733b89d05",
+            "id": "pmid:42680104",
+            "root": "2c21f9a545b028c72e1a209f1fe4058c907d715768dc4c1bd51a7dd3d7ae38ec",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:07:06.933Z"
+          },
+          "sig": "0_16uT0UB9ITGkJdqLKp71jhf4Gvjo6WsaL2a7aAoz5_KFXUYRtozRAq-fc1mWiTTP5COUFHuZO0t3aq0_V7Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Multicomplex Integrative Structural Modeling of a Human Histone Deacetylase Interactome."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42680104%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:283018ef54ee1e9539b2d04c2f8f2be1f867b1409ce02d131ef5b440fcdc9236"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42680104"
+    }
+  ]
+}
