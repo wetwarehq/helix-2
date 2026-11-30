@@ -1,8 +1,44 @@
 {
  "membrane-human": [
-  "nucleus-mouse"
+  "cytoplasm-human",
+  "cytoplasm-yeast",
+  "mitochondrion-mouse",
+  "nucleus-human",
+  "secreted-human"
  ],
- "nucleus-mouse": [
-  "membrane-human"
+ "nucleus-human": [
+  "cytoplasm-human",
+  "cytoplasm-yeast",
+  "membrane-human",
+  "mitochondrion-mouse",
+  "secreted-human"
+ ],
+ "cytoplasm-human": [
+  "cytoplasm-yeast",
+  "membrane-human",
+  "mitochondrion-mouse",
+  "nucleus-human",
+  "secreted-human"
+ ],
+ "cytoplasm-yeast": [
+  "cytoplasm-human",
+  "membrane-human",
+  "mitochondrion-mouse",
+  "nucleus-human",
+  "secreted-human"
+ ],
+ "mitochondrion-mouse": [
+  "cytoplasm-human",
+  "cytoplasm-yeast",
+  "membrane-human",
+  "nucleus-human",
+  "secreted-human"
+ ],
+ "secreted-human": [
+  "cytoplasm-human",
+  "cytoplasm-yeast",
+  "membrane-human",
+  "mitochondrion-mouse",
+  "nucleus-human"
  ]
 }
