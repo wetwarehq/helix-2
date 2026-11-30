@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33284322",
+  "root": "02c5987021ba780fca056a6874c109552bb7701cce0b9c1716dcb6e6047c2468",
+  "receipt": {
+    "success": true,
+    "transaction": "02c5987021ba780fca056a6874c109552bb7701cce0b9c1716dcb6e6047c2468",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5e61ebebfc0a53d2b4c0707b6f9ee76b5002dd4f06ca3209a0b8e2ab6bee2911",
+            "id": "pmid:33284322",
+            "root": "02c5987021ba780fca056a6874c109552bb7701cce0b9c1716dcb6e6047c2468",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:50:30.729Z"
+          },
+          "sig": "5tWrEx2DjdPGL8Mk7NqVcGkrHq-RT9lqTtNJ2KV0OJT5eM7jPeBz6NXENK3BEu2iNN6R4teZ-GK6qeyWu2WhAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Binding and transport of SFPQ-RNA granules by KIF5A/KLC1 motors promotes axon survival."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33284322%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:33668332ceeee9e67dc424d51aba13f8a5228b7b631b0c264af50410f4b53d70"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33284322"
+    }
+  ]
+}
