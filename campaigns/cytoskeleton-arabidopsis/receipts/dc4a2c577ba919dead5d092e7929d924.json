@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8LGI8",
+  "root": "b786771864062334e95877db21ad82ce64978dd7f0c570f0ec689e63f9c65354",
+  "receipt": {
+    "success": true,
+    "transaction": "b786771864062334e95877db21ad82ce64978dd7f0c570f0ec689e63f9c65354",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6090bb73c0728ca9c1a4bbb98881353a7da07e8037fb9ab460a420b28faf0119",
+            "id": "uniprot:Q8LGI8",
+            "root": "b786771864062334e95877db21ad82ce64978dd7f0c570f0ec689e63f9c65354",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:33:26.032Z"
+          },
+          "sig": "G2mrek7j1TsbBK69FGSLyMT1vGAJV_gK2NBiSWeS47InqgISBkcJffZOFGX45vK93y_YLRg_mlbtm9TnBZtWDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "N-terminal acetyltransferase B complex catalytic subunit NAA20"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8LGI8.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7345e71def86aaa3120aa8de97a50b706464d0f8660aa4355b1d983b4d7630da"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8LGI8"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "174"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8LGI8.json",
+        "field": "/sequence/length",
+        "digest": "sha256:41e521adf8ae7a0f419ee06e1d9fb794162369237b46f64bf5b2b9969b0bcd2e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8LGI8"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:15346"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32885784%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:53e32bd7b26988614bd1c5fb003da30ca7229eba4fc329e1ff075d505497bc32"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8LGI8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "fbW-28yT_4roG7SG3tJL7ul9Lo2PCtrR2ncUT9W9hIaBrNJKnJwHXolbSxaP3w6kwjs5CWbZmgRLodYedfSoCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32885784"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32885784%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:53e32bd7b26988614bd1c5fb003da30ca7229eba4fc329e1ff075d505497bc32"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8LGI8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "C14ZLJ8jycij0XwCcHDP_jMt6BQzoRlanI-nB9PQEusIBvJUm-gWX-fWFDR6YnpVo-2g_V6m8FCLU3XJ4iNrCQ"
+        }
+      ]
+    }
+  ]
+}

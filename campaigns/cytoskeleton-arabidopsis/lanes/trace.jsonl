@@ -215,3 +215,108 @@
 {"kind": "verdict", "object": "uniprot:P47069", "ok": false, "paper": "PPR169491", "sentence": "In addition, Mps3-V5 was copurified with TAP-Mps2; V5-Mps2 was copurified with TAP-Mps3 ( Fig 1D ).", "subject": "uniprot:P53159", "t": "2026-11-30T21:39:55Z", "trail": [["cheap", "Mps3-V5 (MPS3)", true], ["cheap", "LEP", false], ["cheap", "TTR", false], ["strong", "Mps3-V5 (MPS3)", false]]}
 {"kind": "verdict", "object": "uniprot:P46937", "ok": false, "paper": "PPR405695", "sentence": "Similar reasoning can be applied with regard to the observation that a small portion of ACOX1 interacts with c-IBD-SBP-YAP1C.", "subject": "uniprot:Q15067", "t": "2026-11-30T21:39:56Z", "trail": [["cheap", "c-IBD-SBP-YAP1C (YAP1)", false]]}
 {"candidates": 9, "kind": "turn", "papers": 30, "released": 3, "sealed": 5, "spent": 1.2706, "t": "2026-11-30T21:40:26Z"}
+{"kind": "skip", "paper": "PPR477388", "t": "2026-11-30T21:49:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR848105", "t": "2026-11-30T21:49:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR318790", "t": "2026-11-30T21:49:50Z", "why": "no cue window"}
+{"chars": 1164, "kind": "distil", "n": 1, "paper": "PPR18525", "t": "2026-11-30T21:49:51Z"}
+{"code": "unresolved", "gene": "IQD5", "kind": "refuse", "paper": "PPR18525", "partner": "CaM", "t": "2026-11-30T21:49:53Z"}
+{"kind": "skip", "paper": "PPR872433", "t": "2026-11-30T21:49:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR627396", "t": "2026-11-30T21:49:53Z", "why": "no cue window"}
+{"chars": 882, "kind": "distil", "n": 1, "paper": "PPR464639", "t": "2026-11-30T21:49:54Z"}
+{"code": "unresolved", "gene": "ZBP1", "kind": "refuse", "paper": "PPR464639", "partner": "m6A", "t": "2026-11-30T21:49:58Z"}
+{"kind": "skip", "paper": "PPR654518", "t": "2026-11-30T21:49:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR456364", "t": "2026-11-30T21:49:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR361110", "t": "2026-11-30T21:49:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR364454", "t": "2026-11-30T21:49:58Z", "why": "no cue window"}
+{"chars": 3566, "kind": "distil", "n": 4, "paper": "PPR410656", "t": "2026-11-30T21:50:02Z"}
+{"code": "unresolved", "gene": "HAP2", "kind": "refuse", "paper": "PPR410656", "partner": "Fab 2/6.14", "t": "2026-11-30T21:50:03Z"}
+{"code": "unresolved", "gene": "HAP2", "kind": "refuse", "paper": "PPR410656", "partner": "Fab 2/6.14", "t": "2026-11-30T21:50:03Z"}
+{"code": "unresolved", "gene": "HAP2", "kind": "refuse", "paper": "PPR410656", "partner": "Fab 2/6.14", "t": "2026-11-30T21:50:03Z"}
+{"code": "unresolved", "gene": "HAP2", "kind": "refuse", "paper": "PPR410656", "partner": "Fab 2/1.12", "t": "2026-11-30T21:50:03Z"}
+{"kind": "skip", "paper": "PPR552785", "t": "2026-11-30T21:50:03Z", "why": "no cue window"}
+{"chars": 905, "kind": "distil", "n": 2, "paper": "PPR257646", "t": "2026-11-30T21:50:05Z"}
+{"code": "unresolved", "gene": "NCH1", "kind": "refuse", "paper": "PPR257646", "partner": "MKAKU41", "t": "2026-11-30T21:50:07Z"}
+{"code": "unresolved", "gene": "NCH2", "kind": "refuse", "paper": "PPR257646", "partner": "MKAKU41", "t": "2026-11-30T21:50:12Z"}
+{"chars": 2735, "kind": "distil", "n": 2, "paper": "PPR86859", "t": "2026-11-30T21:50:14Z"}
+{"code": "unresolved", "gene": "TAN1", "kind": "refuse", "paper": "PPR86859", "partner": "TUBULIN", "t": "2026-11-30T21:50:24Z"}
+{"code": "unresolved", "gene": "TAN1", "kind": "refuse", "paper": "PPR86859", "partner": "TUBULIN", "t": "2026-11-30T21:50:24Z"}
+{"kind": "skip", "paper": "PPR438890", "t": "2026-11-30T21:50:24Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR773117", "t": "2026-11-30T21:50:24Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR704974", "t": "2026-11-30T21:50:24Z", "why": "no cue window"}
+{"chars": 441, "kind": "distil", "n": 0, "paper": "PPR190382", "t": "2026-11-30T21:50:25Z"}
+{"kind": "skip", "paper": "PPR653020", "t": "2026-11-30T21:50:25Z", "why": "no cue window"}
+{"chars": 1838, "kind": "distil", "n": 4, "paper": "PPR173410", "t": "2026-11-30T21:50:29Z"}
+{"code": "unresolved", "gene": "Cnx6", "kind": "refuse", "paper": "PPR173410", "partner": "Cnx7", "t": "2026-11-30T21:50:31Z"}
+{"code": "unresolved", "gene": "HaloTag", "kind": "refuse", "paper": "PPR173410", "partner": "TMR", "t": "2026-11-30T21:50:34Z"}
+{"code": "unresolved", "gene": "HaloTag", "kind": "refuse", "paper": "PPR173410", "partner": "Oregon Green", "t": "2026-11-30T21:50:35Z"}
+{"code": "unresolved", "gene": "HaloTag", "kind": "refuse", "paper": "PPR173410", "partner": "DiAcFAM", "t": "2026-11-30T21:50:37Z"}
+{"chars": 852, "kind": "distil", "n": 3, "paper": "PPR358084", "t": "2026-11-30T21:50:39Z"}
+{"kind": "skip", "paper": "PPR276133", "t": "2026-11-30T21:50:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR260126", "t": "2026-11-30T21:50:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR284285", "t": "2026-11-30T21:50:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR734945", "t": "2026-11-30T21:50:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR477432", "t": "2026-11-30T21:50:55Z", "why": "no cue window"}
+{"chars": 536, "kind": "distil", "n": 0, "paper": "PPR480128", "t": "2026-11-30T21:50:56Z"}
+{"chars": 2729, "kind": "distil", "n": 4, "paper": "PPR67380", "t": "2026-11-30T21:50:58Z"}
+{"code": "unresolved", "gene": "MAP65-1", "kind": "refuse", "paper": "PPR67380", "partner": "TUB", "t": "2026-11-30T21:51:01Z"}
+{"code": "unresolved", "gene": "MAP65-1", "kind": "refuse", "paper": "PPR67380", "partner": "TUB", "t": "2026-11-30T21:51:01Z"}
+{"chars": 754, "kind": "distil", "n": 1, "paper": "PPR412956", "t": "2026-11-30T21:51:06Z"}
+{"kind": "verdict", "object": "uniprot:Q39227", "ok": false, "paper": "PPR358084", "sentence": "Furthermore, LRFR led to enhanced PIF4-HA binding to the promoter of SMT2 and SMT3 (Fig. 4c ) in PIF4p:PIF4-HA ( pif4-101) seedlings 49 .", "subject": "uniprot:Q8W2F3", "t": "2026-11-30T21:51:21Z", "trail": [["cheap", "the SMT2 promoter (SMT2)", true], ["cheap", "LEP", false], ["cheap", "MB", false], ["mid", "the SMT2 promoter (SMT2)", true], ["mid", "LEP", false], ["strong", "the SMT2 promoter (SMT2)", false]]}
+{"kind": "verdict", "object": "uniprot:P55852", "ok": false, "paper": "PPR358084", "sentence": "Furthermore, LRFR led to enhanced PIF4-HA binding to the promoter of SMT2 and SMT3 (Fig. 4c ) in PIF4p:PIF4-HA ( pif4-101) seedlings 49 .", "subject": "uniprot:Q8W2F3", "t": "2026-11-30T21:51:26Z", "trail": [["cheap", "the promoter of SMT2 and SMT3 (SMT3)", true], ["cheap", "LEP", false], ["cheap", "GCG", false], ["mid", "the promoter of SMT2 and SMT3 (SMT3)", true], ["mid", "LEP", false], ["strong", "the promoter of SMT2 and SMT3 (SMT3)", false]]}
+{"kind": "verdict", "object": "uniprot:P55852", "ok": false, "paper": "PPR358084", "sentence": "We also detected a significant PIF7-HA enrichment on the SMT3 but not the SMT2 promoter (Supplementary Fig. 4b ) in PIF7p:PIF7-HA ( pif7-2) 50 .", "subject": "uniprot:Q570R7", "t": "2026-11-30T21:51:29Z", "trail": [["cheap", "the SMT3 but not the SMT2 promoter (SMT3)", true], ["cheap", "MB", false], ["cheap", "TTR", false], ["mid", "the SMT3 but not the SMT2 promoter (SMT3)", false]]}
+{"kind": "verdict", "object": "uniprot:P50607", "ok": false, "paper": "PPR67380", "sentence": "In contrast, the MAP65-1 R1R4 mutant inhibited KTN1 binding by approximately fivefold compared with the control.", "subject": "uniprot:Q86UP2", "t": "2026-11-30T21:51:35Z", "trail": [["cheap", "microtubules (TUB)", true], ["cheap", "CALM1", false], ["cheap", "HBB", false], ["mid", "microtubules (TUB)", false]]}
+{"kind": "verdict", "object": "uniprot:Q969V6", "ok": false, "paper": "PPR412956", "sentence": "We confirmed that MRTF-A translocated to the nucleus in response to serum in control and mutant cell lines, indicating that the regulated localization of MRTF-A is not affected but that SRF aI fails to productively interact with MRTF-A despite its nuclear localization, thereby affecting transcription of MRTF targets ( Figure 4\u2014figure supplement 1A-B ).", "subject": "uniprot:P11831", "t": "2026-11-30T21:51:35Z", "trail": [["cheap", "MRTF-A (Mrtfa)", false]]}
+{"candidates": 5, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 1.5258, "t": "2026-11-30T21:51:35Z"}
+{"chars": 649, "kind": "distil", "n": 0, "paper": "PPR70624", "t": "2026-11-30T22:07:59Z"}
+{"chars": 1030, "kind": "distil", "n": 1, "paper": "PPR207718", "t": "2026-11-30T22:08:01Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR207718", "partner": "\u03b1-methyl L-fucopyranoside", "t": "2026-11-30T22:08:02Z"}
+{"kind": "skip", "paper": "PPR33951", "t": "2026-11-30T22:08:02Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 3, "released": 0, "sealed": 0, "spent": 2.09, "t": "2026-11-30T22:08:02Z"}
+{"chars": 7018, "kind": "distil", "n": 4, "paper": "PPR334906", "t": "2026-11-30T22:32:29Z"}
+{"code": "unresolved", "gene": "NKD1", "kind": "refuse", "paper": "PPR334906", "partner": "TPL", "t": "2026-11-30T22:32:30Z"}
+{"code": "unresolved", "gene": "NKD1", "kind": "refuse", "paper": "PPR334906", "partner": "TPL", "t": "2026-11-30T22:32:31Z"}
+{"code": "unresolved", "gene": "NKD1", "kind": "refuse", "paper": "PPR334906", "partner": "TPL", "t": "2026-11-30T22:32:31Z"}
+{"kind": "skip", "paper": "PPR444254", "t": "2026-11-30T22:32:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR78437", "t": "2026-11-30T22:32:31Z", "why": "no cue window"}
+{"chars": 395, "kind": "distil", "n": 0, "paper": "PPR115859", "t": "2026-11-30T22:32:32Z"}
+{"chars": 1138, "kind": "distil", "n": 2, "paper": "PPR85039", "t": "2026-11-30T22:32:34Z"}
+{"code": "unresolved", "gene": "RAC1", "kind": "refuse", "paper": "PPR85039", "partner": "MAGAP1", "t": "2026-11-30T22:32:34Z"}
+{"code": "unresolved", "gene": "MAGAP1", "kind": "refuse", "paper": "PPR85039", "partner": "RAC1", "t": "2026-11-30T22:32:34Z"}
+{"chars": 1822, "kind": "distil", "n": 1, "paper": "PPR207656", "t": "2026-11-30T22:32:36Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR207656", "partner": "SMIFH2", "t": "2026-11-30T22:32:36Z"}
+{"chars": 2381, "kind": "distil", "n": 4, "paper": "PPR162459", "t": "2026-11-30T22:32:39Z"}
+{"code": "unresolved", "gene": "NAA15", "kind": "refuse", "paper": "PPR162459", "partner": "inositol hexakisphosphate", "t": "2026-11-30T22:32:41Z"}
+{"chars": 1251, "kind": "distil", "n": 0, "paper": "PPR164012", "t": "2026-11-30T22:32:44Z"}
+{"kind": "skip", "paper": "PPR562352", "t": "2026-11-30T22:32:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR235138", "t": "2026-11-30T22:32:44Z", "why": "no cue window"}
+{"chars": 2666, "kind": "distil", "n": 2, "paper": "PPR182230", "t": "2026-11-30T22:32:45Z"}
+{"kind": "skip", "paper": "PPR354511", "t": "2026-11-30T22:32:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR412898", "t": "2026-11-30T22:32:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR502551", "t": "2026-11-30T22:32:46Z", "why": "no cue window"}
+{"chars": 448, "kind": "distil", "n": 0, "paper": "PPR102717", "t": "2026-11-30T22:32:47Z"}
+{"kind": "skip", "paper": "PPR394700", "t": "2026-11-30T22:32:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR316347", "t": "2026-11-30T22:32:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR449672", "t": "2026-11-30T22:32:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR86976", "t": "2026-11-30T22:32:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR363671", "t": "2026-11-30T22:32:47Z", "why": "no cue window"}
+{"chars": 5272, "kind": "distil", "n": 4, "paper": "PPR61603", "t": "2026-11-30T22:32:50Z"}
+{"code": "unresolved", "gene": "ACT1", "kind": "refuse", "paper": "PPR61603", "partner": "potassium", "t": "2026-11-30T22:32:51Z"}
+{"code": "unresolved", "gene": "ACT1", "kind": "refuse", "paper": "PPR61603", "partner": "potassium", "t": "2026-11-30T22:32:51Z"}
+{"code": "unresolved", "gene": "ACT1", "kind": "refuse", "paper": "PPR61603", "partner": "ACT1", "t": "2026-11-30T22:32:51Z"}
+{"code": "unresolved", "gene": "ACT1", "kind": "refuse", "paper": "PPR61603", "partner": "Mg2+", "t": "2026-11-30T22:32:51Z"}
+{"kind": "skip", "paper": "PPR100540", "t": "2026-11-30T22:32:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR93852", "t": "2026-11-30T22:32:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR46458", "t": "2026-11-30T22:32:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR570109", "t": "2026-11-30T22:32:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR177754", "t": "2026-11-30T22:32:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR106497", "t": "2026-11-30T22:32:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR74836", "t": "2026-11-30T22:32:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR254250", "t": "2026-11-30T22:32:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR169591", "t": "2026-11-30T22:32:51Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q99615", "ok": false, "paper": "PPR334906", "sentence": "UmNkd1 interacted with all homologs tested, with the exception of ZmTPL2, and it seemed to show a preference for ZmTPL1/ZmTPL4 and AtTPR2/AtTPL/AtTPL1, as evidenced by differential growth on different selective media ( Figure 3 E).", "subject": "uniprot:Q969G9", "t": "2026-11-30T22:32:57Z", "trail": [["cheap", "AtTPR2 (TPR2)", true], ["cheap", "GCG", false], ["cheap", "APOA1", false], ["mid", "AtTPR2 (TPR2)", true], ["mid", "GCG", false], ["strong", "AtTPR2 (TPR2)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NX55", "ok": false, "paper": "PPR162459", "sentence": "HYPK, which does not interact with hNatB, interacts with both the N- and C-terminal domains of hNatA-NAA15, potentially serving as bridge to enable closer communication between these two domains ( Figure 2\u2014figure supplement 4 ).", "subject": "uniprot:Q9BXJ9", "t": "2026-11-30T22:33:02Z", "trail": [["cheap", "HYPK", true], ["cheap", "ALB", false], ["cheap", "CRP", false], ["mid", "HYPK", true], ["mid", "ALB", false], ["strong", "HYPK", false]]}
+{"kind": "verdict", "object": "chebi:15346", "ok": true, "paper": "PPR162459", "sentence": "Here we observe that the positively charged hNAA20-Arg85 interacts with the negatively charged 3'-phosphorylated ADP portion of CoA to form a salt bridge while Arg84 makes Van der Waals interactions ( Figure 4C and D ).", "subject": "uniprot:Q8LGI8", "t": "2026-11-30T22:33:08Z", "trail": [["cheap", "CoA (Coenzyme A)", true], ["cheap", "histamine", false], ["cheap", "cholesterol", false], ["mid", "CoA (Coenzyme A)", true], ["mid", "histamine", false], ["strong", "CoA (Coenzyme A)", true], ["strong", "heparin", false]]}
+{"kind": "verdict", "object": "uniprot:P37840", "ok": false, "paper": "PPR162459", "sentence": "The only sidechain that forms a hydrogen bond with hNAA20 is \u03b1Syn-Asp2, which hydrogen bonds with a hNAA20-His73 ring nitrogen and the hNAA20-Thr75 sidechain ( Figure 4D ).", "subject": "uniprot:P61599", "t": "2026-11-30T22:33:11Z", "trail": [["cheap", "\u03b1Syn (SNCA)", true], ["cheap", "LEP", false], ["cheap", "CRP", false], ["mid", "\u03b1Syn (SNCA)", false]]}
+{"kind": "verdict", "object": "uniprot:P47069", "ok": false, "paper": "PPR182230", "sentence": "To confirm the meiotic interaction between H2A.Z and Mps3, we carried out co-immunoprecipitation experiments.", "subject": "uniprot:Q12692", "t": "2026-11-30T22:33:12Z", "trail": [["cheap", "MPS3", false]]}
+{"kind": "verdict", "object": "uniprot:Q12366", "ok": true, "paper": "PPR182230", "sentence": "We used the bimolecular fluorescence complementation technique (BiFC) to further explore the physical interaction between H2A.Z and other LINC-associated components, such as Ndj1.", "subject": "uniprot:Q12692", "t": "2026-11-30T22:33:18Z", "trail": [["cheap", "NDJ1", true], ["cheap", "MB", false], ["cheap", "ALB", false], ["mid", "NDJ1", true], ["mid", "MB", false], ["strong", "NDJ1", true], ["strong", "TTR", false]]}
+{"candidates": 6, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 2.8948, "t": "2026-11-30T22:33:45Z"}
