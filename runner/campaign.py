@@ -418,8 +418,19 @@ def turn(fr, papers=20, pairs=4, terms=()):
             if idx < 0:
                 fr.log("refuse", code="prose_leak", paper=p["id"])
                 continue
-            rec = fr.uniprot(q.get("receptor_gene"))
-            part = fr.uniprot(q.get("partner"), located=False) if q.get("partner_kind") == "protein" else fr.chebi(q.get("partner"))
+            a, b, prot = q.get("receptor_gene"), q.get("partner"), q.get("partner_kind") == "protein"
+            rec = fr.uniprot(a)
+            part = fr.uniprot(b, located=False) if prot else fr.chebi(b)
+            if prot and not rec:
+                # the frontier's compartment may hold the partner instead: read the pair the other way round
+                rec2 = fr.uniprot(b)
+                if rec2:
+                    rec, part = rec2, fr.uniprot(a, located=False)
+                    q = {**q, "receptor_gene": b, "partner": a, "receptor_as_written": q.get("partner_as_written"),
+                         "partner_as_written": q.get("receptor_as_written")}
+            if not rec and part:
+                # neither protein is annotated to this compartment: the page is per protein, so keep the organism gate only
+                rec = fr.uniprot(a, located=False)
             if not rec or not part or part["id"] == rec["id"]:
                 fr.log("refuse", code="unresolved", paper=p["id"], gene=q.get("receptor_gene"), partner=q.get("partner"))
                 continue
