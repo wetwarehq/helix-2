@@ -157,3 +157,49 @@
 {"kind": "verdict", "object": "uniprot:P62835", "ok": false, "paper": "PPR110664", "sentence": "SynGAP-\u03b2 exhibited the highest GAP activity levels among all isoforms (50.6 \u00b1 3.7% decrease in Ras-GTP, 53.3 \u00b1 6.7% decrease in Rap1-GTP, 39.2 \u00b1 2.7% decrease in Rac1-GTP) ( Figure 4D,E ).", "subject": "uniprot:F6SEU4", "t": "2026-11-30T23:10:45Z", "trail": [["cheap", "Rap1 (Rap1a)", false]]}
 {"kind": "verdict", "object": "uniprot:Q60994", "ok": false, "paper": "PPR285177", "sentence": "Ad4 interacts with Ad3 by producing the ADIPOQ ligand interacting with the CLEC2D receptor in Ad3.", "subject": "uniprot:Q91V08", "t": "2026-11-30T23:10:46Z", "trail": [["cheap", "ADIPOQ ligand (ADIPOQ)", false]]}
 {"candidates": 13, "kind": "turn", "papers": 30, "released": 3, "sealed": 6, "spent": 3.862, "t": "2026-11-30T23:11:38Z"}
+{"kind": "skip", "paper": "PPR1074720", "t": "2026-11-30T23:34:49Z", "why": "no cue window"}
+{"chars": 1901, "kind": "distil", "n": 2, "paper": "PPR1284269", "t": "2026-11-30T23:34:51Z"}
+{"code": "unresolved", "gene": "Mic10", "kind": "refuse", "paper": "PPR1284269", "partner": "Mic10", "t": "2026-11-30T23:34:51Z"}
+{"code": "unresolved", "gene": "MIIP2", "kind": "refuse", "paper": "PPR1284269", "partner": "MIIP1", "t": "2026-11-30T23:34:53Z"}
+{"kind": "skip", "paper": "PPR1086774", "t": "2026-11-30T23:34:53Z", "why": "no cue window"}
+{"chars": 1515, "kind": "distil", "n": 2, "paper": "PPR860535", "t": "2026-11-30T23:34:55Z"}
+{"code": "unresolved", "gene": "Mtln", "kind": "refuse", "paper": "PPR860535", "partner": "cardiolipin", "t": "2026-11-30T23:34:56Z"}
+{"kind": "skip", "paper": "PPR316060", "t": "2026-11-30T23:34:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1215883", "t": "2026-11-30T23:34:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1095422", "t": "2026-11-30T23:34:56Z", "why": "no cue window"}
+{"chars": 361, "kind": "distil", "n": 1, "paper": "PPR941001", "t": "2026-11-30T23:34:57Z"}
+{"code": "unresolved", "gene": "DDX28", "kind": "refuse", "paper": "PPR941001", "partner": "DDX28", "t": "2026-11-30T23:34:58Z"}
+{"kind": "skip", "paper": "PPR1216049", "t": "2026-11-30T23:34:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1211862", "t": "2026-11-30T23:34:58Z", "why": "no cue window"}
+{"chars": 5830, "kind": "distil", "n": 4, "paper": "PPR897946", "t": "2026-11-30T23:35:00Z"}
+{"kind": "skip", "paper": "PPR1099368", "t": "2026-11-30T23:35:01Z", "why": "no cue window"}
+{"chars": 1136, "kind": "distil", "n": 0, "paper": "PPR1050028", "t": "2026-11-30T23:35:02Z"}
+{"kind": "skip", "paper": "PPR1228059", "t": "2026-11-30T23:35:02Z", "why": "no cue window"}
+{"chars": 2058, "kind": "distil", "n": 2, "paper": "PPR874933", "t": "2026-11-30T23:35:04Z"}
+{"kind": "skip", "paper": "PPR934230", "t": "2026-11-30T23:35:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1013321", "t": "2026-11-30T23:35:04Z", "why": "no cue window"}
+{"chars": 1574, "kind": "distil", "n": 0, "paper": "PPR1064811", "t": "2026-11-30T23:35:05Z"}
+{"kind": "skip", "paper": "PPR958153", "t": "2026-11-30T23:35:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1226840", "t": "2026-11-30T23:35:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR954104", "t": "2026-11-30T23:35:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1226619", "t": "2026-11-30T23:35:05Z", "why": "no cue window"}
+{"chars": 7383, "kind": "distil", "n": 4, "paper": "PPR811278", "t": "2026-11-30T23:35:09Z"}
+{"kind": "skip", "paper": "PPR1228265", "t": "2026-11-30T23:35:10Z", "why": "no cue window"}
+{"chars": 1794, "kind": "distil", "n": 3, "paper": "PPR1065309", "t": "2026-11-30T23:35:12Z"}
+{"code": "unresolved", "gene": "NA", "kind": "refuse", "paper": "PPR1065309", "partner": "doxycycline", "t": "2026-11-30T23:35:14Z"}
+{"code": "unresolved", "gene": "NA", "kind": "refuse", "paper": "PPR1065309", "partner": "chloramphenicol", "t": "2026-11-30T23:35:15Z"}
+{"kind": "skip", "paper": "PPR1122064", "t": "2026-11-30T23:35:15Z", "why": "no cue window"}
+{"chars": 1711, "kind": "distil", "n": 2, "paper": "PPR886330", "t": "2026-11-30T23:35:17Z"}
+{"kind": "skip", "paper": "PPR1298923", "t": "2026-11-30T23:35:18Z", "why": "no cue window"}
+{"chars": 502, "kind": "distil", "n": 1, "paper": "PPR915849", "t": "2026-11-30T23:35:20Z"}
+{"chars": 902, "kind": "distil", "n": 0, "paper": "PPR1094910", "t": "2026-11-30T23:35:21Z"}
+{"kind": "verdict", "object": "chebi:16247", "ok": false, "paper": "PPR860535", "sentence": "Together the Langmuir film analyses show that Mtln interacts with and/or adsorbs into IMM-like monolayers and imparts changes in lipid spacing and elasticity, which are fundamental aspects of IMM folding, cristae formation, and membrane lipid dynamics and would plausibly affect membrane response to freeze/thaw or other stresses.", "subject": "uniprot:Q8BT35", "t": "2026-11-30T23:35:27Z", "trail": [["cheap", "IMM-like monolayers (phospholipid)", true], ["cheap", "glucose", false], ["cheap", "calcium", false], ["mid", "IMM-like monolayers (phospholipid)", true], ["mid", "glucose", false], ["strong", "IMM-like monolayers (phospholipid)", false]]}
+{"kind": "verdict", "object": "chebi:16118", "ok": true, "paper": "PPR897946", "sentence": "Biotin pull\u2010down assays demonstrated that Biotin\u2010BBR could interact with both exogenous and endogenous MCU in cell lysate (Figure 2D ; Figure S5C , Supporting Information).", "subject": "uniprot:Q3UMR5", "t": "2026-11-30T23:35:32Z", "trail": [["cheap", "Biotin-BBR (Berberine)", true], ["cheap", "serotonin", false], ["cheap", "heparin", false], ["mid", "Biotin-BBR (Berberine)", true], ["mid", "serotonin", false], ["strong", "Biotin-BBR (Berberine)", true], ["strong", "dopamine", false]]}
+{"kind": "verdict", "object": "uniprot:Q9DB10", "ok": false, "paper": "PPR897946", "sentence": "These results suggest that Berberine selectively disrupts the EMRE\u2010MCU interaction, which was further confirmed by a reverse IP assay (Figure S6A , Supporting Information).", "subject": "uniprot:Q3UMR5", "t": "2026-11-30T23:35:37Z", "trail": [["cheap", "EMRE", true], ["cheap", "LEP", false], ["cheap", "ALB", false], ["mid", "EMRE", true], ["mid", "LEP", false], ["strong", "EMRE", false]]}
+{"kind": "verdict", "object": "uniprot:P42227", "ok": false, "paper": "PPR874933", "sentence": "No prior evidence has been presented indicating that mitochondrial STAT3 and VDAC1 interact, so we sought to further verify this novel interaction.", "subject": "uniprot:Q60932", "t": "2026-11-30T23:35:40Z", "trail": [["cheap", "Stat3", true], ["cheap", "ACTB", false], ["cheap", "LEP", false], ["mid", "Stat3", false]]}
+{"kind": "verdict", "object": "uniprot:O55003", "ok": false, "paper": "PPR811278", "sentence": "Next, we used affinity purification of FLAG-tagged PPTC7 to demonstrate that PPTC7 can robustly interact with both BNIP3 and NIX (Fig. 2D,E ) and FBXL4 (Fig. 2E ).", "subject": "uniprot:Q6NVE9", "t": "2026-11-30T23:35:43Z", "trail": [["cheap", "BNIP3", true], ["cheap", "ACTB", false], ["cheap", "CRP", false], ["mid", "BNIP3", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Z2F7", "ok": false, "paper": "PPR811278", "sentence": "Next, we used affinity purification of FLAG-tagged PPTC7 to demonstrate that PPTC7 can robustly interact with both BNIP3 and NIX (Fig. 2D,E ) and FBXL4 (Fig. 2E ).", "subject": "uniprot:Q6NVE9", "t": "2026-11-30T23:35:46Z", "trail": [["cheap", "NIX", true], ["cheap", "HBB", false], ["cheap", "GAPDH", false], ["mid", "NIX", false]]}
+{"kind": "verdict", "object": "uniprot:P03930", "ok": false, "paper": "PPR1065309", "sentence": "In addition to MT-ATP6 and MT-ATP8 being the only mtDNA-encoded CV subunits, they are also co-translated and coordinately regulated ( Figures 1 D and S3 ).", "subject": "uniprot:P00848", "t": "2026-11-30T23:35:47Z", "trail": [["cheap", "MT-ATP8", false]]}
+{"kind": "verdict", "object": "uniprot:P61290", "ok": false, "paper": "PPR886330", "sentence": "Subsequently, pull-down and coimmunoprecipitation analysis demonstrated that both endogenous and exogenous PA28\u03b3 and C1QBP could bind to each other ( Figure 1A, B ; Figure 1\u2014figure supplement 1C, D ).", "subject": "uniprot:O35658", "t": "2026-11-30T23:35:50Z", "trail": [["cheap", "PA28\u03b3 (PSME3)", true], ["cheap", "LEP", false], ["cheap", "ACTB", false], ["mid", "PA28\u03b3 (PSME3)", false]]}
+{"kind": "verdict", "object": "uniprot:P11881", "ok": false, "paper": "PPR915849", "sentence": "IP 3 R1 on the SR interacts with VDAC1 on the outer mitochondrial membrane through the molecular chaperone glucose-regulated protein 75 (GRP75) 18 .", "subject": "uniprot:Q60932", "t": "2026-11-30T23:35:51Z", "trail": [["cheap", "IP 3 R1 (Itpr1)", false]]}
+{"candidates": 9, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.5883, "t": "2026-11-30T23:36:14Z"}

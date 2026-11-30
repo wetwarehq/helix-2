@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39921279",
+  "root": "1cab492c311ba19a8fdeb4e6a25261b90d54d5aa6a123c51154b3b780b73cdcb",
+  "receipt": {
+    "success": true,
+    "transaction": "1cab492c311ba19a8fdeb4e6a25261b90d54d5aa6a123c51154b3b780b73cdcb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "810fb7576a766c7034ad13c5818e5bd0aa2a143a6ba2406850e840fffeabe769",
+            "id": "pmid:39921279",
+            "root": "1cab492c311ba19a8fdeb4e6a25261b90d54d5aa6a123c51154b3b780b73cdcb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:36:13.989Z"
+          },
+          "sig": "pbP8SuRcJZENA64Bo5GS_TWF9YFaP7JBj_hutYUMq9wPG4q-g402vbe5Wt8t5pHND6Fn7aZCJQWDPT31o-v6BQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Berberine is a Novel Mitochondrial Calcium Uniporter Inhibitor that Disrupts MCU-EMRE Assembly."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39921279%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2c2681e4c00a7d584aeb0759a32fae9cefa28e4d4a1b1bc91124432a84ad9f3a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39921279"
+    }
+  ]
+}
