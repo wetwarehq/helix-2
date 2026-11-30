@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38413589",
+  "root": "e0ab7cb2ec8cdf9f9b90c780a7db64d961dff362346034449d725ac622519d96",
+  "receipt": {
+    "success": true,
+    "transaction": "e0ab7cb2ec8cdf9f9b90c780a7db64d961dff362346034449d725ac622519d96",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ae80564228e71c4c71b4dd8df7a7b0d3adab13694d152914b52a04230c248143",
+            "id": "pmid:38413589",
+            "root": "e0ab7cb2ec8cdf9f9b90c780a7db64d961dff362346034449d725ac622519d96",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:04:04.948Z"
+          },
+          "sig": "A1ryWRyQ-uDPzG1ve8th2sH3veWOBsqvwae-PP048LAqSAu54zak15VE50edk-PF20BibFx0tdADzgvPQoxqBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TopBP1 utilises a bipartite GINS binding mode to support genome replication."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38413589%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:23bb00266d5d730e98fb0d2ca834a001c57eab9d2133e85c6cf4d828e3c3827c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38413589"
+    }
+  ]
+}
