@@ -493,3 +493,94 @@
 {"kind": "verdict", "object": "uniprot:Q99JB6", "ok": false, "paper": "PPR918332", "sentence": "CXXC1 interacts with FOXP3 and binds H3K4me3-enriched sites in T reg cells We conducted an enrichment analysis of known motifs at the overlapping peaks of FOXP3 ChIP-seq and H3K4me3 CUT&Tag in T reg cells to identify epigenetic factors that directly interact with FOXP3 to mediate chromatin remodeling and transcriptional reprogramming.", "subject": "uniprot:Q9CWW7", "t": "2026-11-30T22:45:29Z", "trail": [["cheap", "Foxp3", true], ["cheap", "APOA1", false], ["cheap", "ACTB", false], ["mid", "Foxp3", true], ["mid", "APOA1", false], ["strong", "Foxp3", false]]}
 {"kind": "verdict", "object": "uniprot:P56772", "ok": false, "paper": "PPR939263", "sentence": "The reciprocal IP of CPN60 revealed that it interacts with the mature ClpP protease (I), as well as with the zymogen form (II) but not with the full length PfClpP fraction (III) ( Fig 5E , left panel).", "subject": "uniprot:P29197", "t": "2026-11-30T22:45:30Z", "trail": [["cheap", "PfClpP (ClpP)", false]]}
 {"candidates": 11, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.1948, "t": "2026-11-30T22:45:37Z"}
+{"chars": 304, "kind": "distil", "n": 1, "paper": "PPR889820", "t": "2026-11-30T23:38:15Z"}
+{"kind": "skip", "paper": "PPR1009610", "t": "2026-11-30T23:38:16Z", "why": "no cue window"}
+{"chars": 494, "kind": "distil", "n": 0, "paper": "PPR963869", "t": "2026-11-30T23:38:17Z"}
+{"chars": 573, "kind": "distil", "n": 0, "paper": "PPR591248", "t": "2026-11-30T23:38:18Z"}
+{"chars": 1643, "kind": "distil", "n": 0, "paper": "PPR1041147", "t": "2026-11-30T23:38:19Z"}
+{"chars": 870, "kind": "distil", "n": 3, "paper": "PPR101003", "t": "2026-11-30T23:38:21Z"}
+{"kind": "skip", "paper": "PPR811433", "t": "2026-11-30T23:38:23Z", "why": "no cue window"}
+{"chars": 2947, "kind": "distil", "n": 1, "paper": "PPR637818", "t": "2026-11-30T23:38:24Z"}
+{"chars": 5744, "kind": "distil", "n": 4, "paper": "PPR727217", "t": "2026-11-30T23:38:28Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR727217", "t": "2026-11-30T23:38:29Z"}
+{"chars": 4512, "kind": "distil", "n": 0, "paper": "PPR220192", "t": "2026-11-30T23:38:30Z"}
+{"kind": "skip", "paper": "PPR504304", "t": "2026-11-30T23:38:30Z", "why": "no cue window"}
+{"chars": 3141, "kind": "distil", "n": 1, "paper": "PPR99897", "t": "2026-11-30T23:38:31Z"}
+{"chars": 2319, "kind": "distil", "n": 2, "paper": "PPR811058", "t": "2026-11-30T23:38:33Z"}
+{"code": "unresolved", "gene": "HSF1", "kind": "refuse", "paper": "PPR811058", "partner": "ICP34.5", "t": "2026-11-30T23:38:33Z"}
+{"code": "unresolved", "gene": "HSF1", "kind": "refuse", "paper": "PPR811058", "partner": "PP1A", "t": "2026-11-30T23:38:33Z"}
+{"kind": "skip", "paper": "PPR427694", "t": "2026-11-30T23:38:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR878365", "t": "2026-11-30T23:38:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR633580", "t": "2026-11-30T23:38:33Z", "why": "no cue window"}
+{"chars": 937, "kind": "distil", "n": 2, "paper": "PPR504271", "t": "2026-11-30T23:38:35Z"}
+{"code": "unresolved", "gene": "VPS9D1-AS1", "kind": "refuse", "paper": "PPR504271", "partner": "TGFBR1", "t": "2026-11-30T23:38:37Z"}
+{"code": "unresolved", "gene": "VPS9D1-AS1", "kind": "refuse", "paper": "PPR504271", "partner": "TGFB1", "t": "2026-11-30T23:38:37Z"}
+{"chars": 5352, "kind": "distil", "n": 4, "paper": "PPR232350", "t": "2026-11-30T23:38:40Z"}
+{"code": "unresolved", "gene": "SH3BP4", "kind": "refuse", "paper": "PPR232350", "partner": "TM_peptide", "t": "2026-11-30T23:38:41Z"}
+{"kind": "skip", "paper": "PPR353115", "t": "2026-11-30T23:38:43Z", "why": "no cue window"}
+{"chars": 663, "kind": "distil", "n": 0, "paper": "PPR258695", "t": "2026-11-30T23:38:44Z"}
+{"chars": 342, "kind": "distil", "n": 0, "paper": "PPR685380", "t": "2026-11-30T23:38:45Z"}
+{"chars": 1887, "kind": "distil", "n": 2, "paper": "PPR63465", "t": "2026-11-30T23:38:47Z"}
+{"code": "unresolved", "gene": "Fuss", "kind": "refuse", "paper": "PPR63465", "partner": "Rpd3", "t": "2026-11-30T23:38:48Z"}
+{"code": "unresolved", "gene": "Fuss", "kind": "refuse", "paper": "PPR63465", "partner": "Medea", "t": "2026-11-30T23:38:48Z"}
+{"chars": 3785, "kind": "distil", "n": 1, "paper": "PPR108720", "t": "2026-11-30T23:38:50Z"}
+{"kind": "skip", "paper": "PPR83680", "t": "2026-11-30T23:38:51Z", "why": "no cue window"}
+{"chars": 3912, "kind": "distil", "n": 0, "paper": "PPR301102", "t": "2026-11-30T23:38:52Z"}
+{"kind": "skip", "paper": "PPR117276", "t": "2026-11-30T23:38:52Z", "why": "no cue window"}
+{"chars": 547, "kind": "distil", "n": 0, "paper": "PPR106159", "t": "2026-11-30T23:38:53Z"}
+{"kind": "skip", "paper": "PPR493610", "t": "2026-11-30T23:38:53Z", "why": "no cue window"}
+{"chars": 3343, "kind": "distil", "n": 1, "paper": "PPR513548", "t": "2026-11-30T23:38:54Z"}
+{"code": "unresolved", "gene": "FBL", "kind": "refuse", "paper": "PPR513548", "partner": "pre-rRNA", "t": "2026-11-30T23:38:57Z"}
+{"chars": 622, "kind": "distil", "n": 0, "paper": "PPR691566", "t": "2026-11-30T23:38:57Z"}
+{"kind": "verdict", "object": "uniprot:P54310", "ok": false, "paper": "PPR889820", "sentence": "These results suggest that IRF2BP2 represses LIPE transcription via binding to the \u22125.9-kb region.", "subject": "uniprot:E9Q1P8", "t": "2026-11-30T23:39:03Z", "trail": [["cheap", "LIPE", true], ["cheap", "APOA1", false], ["cheap", "CRP", false], ["mid", "LIPE", true], ["mid", "APOA1", false], ["strong", "LIPE", false]]}
+{"kind": "verdict", "object": "uniprot:Q62141", "ok": false, "paper": "PPR101003", "sentence": "Like SIN3A, cross-links between HDAC1/HDAC2 and the SIN3B_2 Sin3a_C domain were identified ( Fig. 3 D ).", "subject": "uniprot:O09106", "t": "2026-11-30T23:39:07Z", "trail": [["cheap", "SIN3B_2 Sin3a_C domain (Sin3b)", true], ["cheap", "ACTB", false], ["cheap", "CALM1", false], ["mid", "SIN3B_2 Sin3a_C domain (Sin3b)", false]]}
+{"kind": "verdict", "object": "uniprot:Q60520", "ok": false, "paper": "PPR101003", "sentence": "Our analysis also identified a cross-link between RBBP7 and the SIN3A Sin3a_C domain ( Fig. 3 C ).", "subject": "uniprot:Q60973", "t": "2026-11-30T23:39:12Z", "trail": [["cheap", "SIN3A Sin3a_C domain (Sin3a)", true], ["cheap", "TTR", false], ["cheap", "CRP", false], ["mid", "SIN3A Sin3a_C domain (Sin3a)", true], ["mid", "TTR", false], ["strong", "SIN3A Sin3a_C domain (Sin3a)", false]]}
+{"kind": "verdict", "object": "uniprot:Q62141", "ok": false, "paper": "PPR101003", "sentence": "Much like SUDS3, PHF12 cross-linked to the predicted SIN3B_2 HID ( Fig. 5 B \u2013 5 C ).", "subject": "uniprot:Q5SPL2", "t": "2026-11-30T23:39:18Z", "trail": [["cheap", "predicted SIN3B_2 HID (Sin3b)", true], ["cheap", "ALB", false], ["cheap", "GAPDH", false], ["mid", "predicted SIN3B_2 HID (Sin3b)", true], ["mid", "ALB", false], ["strong", "predicted SIN3B_2 HID (Sin3b)", false]]}
+{"kind": "verdict", "object": "uniprot:P39001", "ok": false, "paper": "PPR637818", "sentence": "Taken altogether, these data support a model where Ime1 's association with Ume6 generates an activator complex to induce EMG s .", "subject": "uniprot:P21190", "t": "2026-11-30T23:39:23Z", "trail": [["cheap", "UME6", true], ["cheap", "INS", false], ["cheap", "CALM1", false], ["mid", "UME6", true], ["mid", "INS", false], ["strong", "UME6", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Z2X8", "ok": false, "paper": "PPR727217", "sentence": "We found the SQSTM1 343-356 peptide to bind with 0.9 \u00b5M to KEAP1 KELCH and that the P348L mutation confers a 25-fold loss of affinity (Fig. 5A,B ; Table 1 ), which is also reflected in a loss of interaction between the full-length proteins (Fig. 5C ).", "subject": "uniprot:Q64337", "t": "2026-11-30T23:39:28Z", "trail": [["cheap", "KEAP1", true], ["cheap", "MB", false], ["cheap", "GCG", false], ["mid", "KEAP1", true], ["mid", "MB", false], ["strong", "KEAP1", false]]}
+{"kind": "verdict", "object": "uniprot:O35343", "ok": false, "paper": "PPR727217", "sentence": "We confirmed by affinity measurements that the R361Q ABRAXAS1 mutation (position p + 4 of the motif) and the R157C CDC45 (position p + 2 of the motif) weakened the binding to both the major and minor pocket of the KPNA4 ARM domain (major pocket: ABRAXAS1: 400-fold; CDC45: 70-fold; Fig. 5E ; Table 1 ).", "subject": "uniprot:Q8BPZ8", "t": "2026-11-30T23:39:32Z", "trail": [["cheap", "KPNA4 ARM domain (KPNA4)", true], ["cheap", "GCG", false], ["cheap", "CALM1", false], ["mid", "KPNA4 ARM domain (KPNA4)", true], ["mid", "GCG", false], ["strong", "KPNA4 ARM domain (KPNA4)", false]]}
+{"kind": "verdict", "object": "uniprot:O35343", "ok": false, "paper": "PPR727217", "sentence": "We confirmed by affinity measurements that the R361Q ABRAXAS1 mutation (position p + 4 of the motif) and the R157C CDC45 (position p + 2 of the motif) weakened the binding to both the major and minor pocket of the KPNA4 ARM domain (major pocket: ABRAXAS1: 400-fold; CDC45: 70-fold; Fig. 5E ; Table 1 ).", "subject": "uniprot:Q9Z1X9", "t": "2026-11-30T23:39:38Z", "trail": [["cheap", "KPNA4 ARM domain (KPNA4)", true], ["cheap", "GAPDH", false], ["cheap", "TTR", false], ["mid", "KPNA4 ARM domain (KPNA4)", true], ["mid", "GAPDH", false], ["strong", "KPNA4 ARM domain (KPNA4)", false]]}
+{"kind": "verdict", "object": "uniprot:P23906", "ok": false, "paper": "PPR99897", "sentence": "They have initially been identified in a yeast two hybrid screen as interaction partners of IRF2 (Childs & Goodbourn, 2003 ).", "subject": "uniprot:Q8R3Y8", "t": "2026-11-30T23:39:38Z", "trail": [["cheap", "Irf2", false]]}
+{"kind": "verdict", "object": "uniprot:Q9DBG3", "ok": false, "paper": "PPR232350", "sentence": "Similarly, the PH ear-domain of NECAP1 displays significant promiscuity in the types of partners it binds (Fig. 2 B, red arrow to white PH domain), including SLiMs, linker regions, the clathrin-box motif of AP2B1, and the AP2M1 subunit.", "subject": "uniprot:Q9CR95", "t": "2026-11-30T23:39:43Z", "trail": [["cheap", "the clathrin-box motif of AP2B1 (AP2B1)", true], ["cheap", "GCG", false], ["cheap", "CRP", false], ["mid", "the clathrin-box motif of AP2B1 (AP2B1)", true], ["mid", "GCG", false], ["strong", "the clathrin-box motif of AP2B1 (AP2B1)", false]]}
+{"kind": "verdict", "object": "uniprot:P84091", "ok": false, "paper": "PPR232350", "sentence": "Similarly, the PH ear-domain of NECAP1 displays significant promiscuity in the types of partners it binds (Fig. 2 B, red arrow to white PH domain), including SLiMs, linker regions, the clathrin-box motif of AP2B1, and the AP2M1 subunit.", "subject": "uniprot:Q9CR95", "t": "2026-11-30T23:39:47Z", "trail": [["cheap", "the AP2M1 subunit (AP2M1)", true], ["cheap", "HBB", false], ["cheap", "CALM1", false], ["mid", "the AP2M1 subunit (AP2M1)", true], ["mid", "HBB", false], ["strong", "the AP2M1 subunit (AP2M1)", false]]}
+{"kind": "verdict", "object": "uniprot:P39053", "ok": false, "paper": "PPR232350", "sentence": "For 43 of 53 total interactions mediated by DNM1 and 65 of 74 interactions by DNM2, respectively, ~ 81% and ~ 88% of their interactions are mediated exclusively by the multiple PRD motifs within dynamin, driving their high-ranking in protein connectivity (Fig. 3 D).", "subject": "uniprot:P39054", "t": "2026-11-30T23:39:48Z", "trail": [["cheap", "multiple PRD motifs within dynamin (DNM1)", false]]}
+{"kind": "verdict", "object": "uniprot:P14922", "ok": false, "paper": "PPR108720", "sentence": "Tup1 forms a complex with Cyc8 19 , 20 .", "subject": "uniprot:P16649", "t": "2026-11-30T23:39:53Z", "trail": [["cheap", "CYC8", true], ["cheap", "ACTB", false], ["cheap", "HBB", false], ["mid", "CYC8", true], ["mid", "ACTB", false], ["strong", "CYC8", false]]}
+{"candidates": 13, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 4.6551, "t": "2026-11-30T23:39:53Z"}
+{"kind": "skip", "paper": "PPR107724", "t": "2026-11-30T23:54:46Z", "why": "no cue window"}
+{"chars": 477, "kind": "distil", "n": 0, "paper": "PPR299557", "t": "2026-11-30T23:54:46Z"}
+{"chars": 1422, "kind": "distil", "n": 0, "paper": "PPR455805", "t": "2026-11-30T23:54:47Z"}
+{"kind": "skip", "paper": "PPR553281", "t": "2026-11-30T23:54:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR425023", "t": "2026-11-30T23:54:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR178313", "t": "2026-11-30T23:54:47Z", "why": "no cue window"}
+{"chars": 738, "kind": "distil", "n": 0, "paper": "PPR243617", "t": "2026-11-30T23:54:48Z"}
+{"kind": "skip", "paper": "PPR61132", "t": "2026-11-30T23:54:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR150321", "t": "2026-11-30T23:54:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR277600", "t": "2026-11-30T23:54:48Z", "why": "no cue window"}
+{"chars": 2055, "kind": "distil", "n": 0, "paper": "PPR16802", "t": "2026-11-30T23:54:49Z"}
+{"chars": 791, "kind": "distil", "n": 0, "paper": "PPR150269", "t": "2026-11-30T23:54:50Z"}
+{"kind": "skip", "paper": "PPR75283", "t": "2026-11-30T23:54:50Z", "why": "no cue window"}
+{"chars": 2464, "kind": "distil", "n": 2, "paper": "PPR12741", "t": "2026-11-30T23:54:53Z"}
+{"chars": 340, "kind": "distil", "n": 1, "paper": "PPR103383", "t": "2026-11-30T23:54:56Z"}
+{"kind": "skip", "paper": "PPR370216", "t": "2026-11-30T23:54:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR12397", "t": "2026-11-30T23:54:57Z", "why": "no cue window"}
+{"chars": 1240, "kind": "distil", "n": 0, "paper": "PPR13345", "t": "2026-11-30T23:54:58Z"}
+{"kind": "skip", "paper": "PPR413561", "t": "2026-11-30T23:54:58Z", "why": "no full text"}
+{"chars": 2565, "kind": "distil", "n": 0, "paper": "PPR59445", "t": "2026-11-30T23:54:59Z"}
+{"kind": "skip", "paper": "PPR616940", "t": "2026-11-30T23:54:59Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR513772", "t": "2026-11-30T23:54:59Z", "why": "no cue window"}
+{"chars": 517, "kind": "distil", "n": 0, "paper": "PPR288702", "t": "2026-11-30T23:55:00Z"}
+{"kind": "skip", "paper": "PPR215476", "t": "2026-11-30T23:55:00Z", "why": "no cue window"}
+{"chars": 4415, "kind": "distil", "n": 4, "paper": "PPR9536", "t": "2026-11-30T23:55:02Z"}
+{"kind": "skip", "paper": "PPR77626", "t": "2026-11-30T23:55:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR24066", "t": "2026-11-30T23:55:02Z", "why": "no cue window"}
+{"chars": 1149, "kind": "distil", "n": 0, "paper": "PPR45543", "t": "2026-11-30T23:55:03Z"}
+{"chars": 1264, "kind": "distil", "n": 1, "paper": "PPR63221", "t": "2026-11-30T23:55:04Z"}
+{"code": "unresolved", "gene": "Reb1", "kind": "refuse", "paper": "PPR63221", "partner": "Reb1", "t": "2026-11-30T23:55:04Z"}
+{"kind": "skip", "paper": "PPR215300", "t": "2026-11-30T23:55:04Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P62701", "ok": false, "paper": "PPR12741", "sentence": "To verify interaction between Non-stop and WRC, BG3 cells were transiently transfected with either Non-stop-FH or SCAR-FLAG-HA (SCAR-FH) and immunoprecipitated using anti-FLAG resin.", "subject": "uniprot:Q16799", "t": "2026-11-30T23:55:10Z", "trail": [["cheap", "Scar", true], ["cheap", "ACTB", false], ["cheap", "GAPDH", false], ["mid", "Scar", true], ["mid", "ACTB", false], ["strong", "Scar", false]]}
+{"kind": "verdict", "object": "uniprot:Q86TJ2", "ok": false, "paper": "PPR12741", "sentence": "To verify both mutants incorporated into SAGA, interaction with Ada2b was confirmed ( Figure 4A and B , lower panels).", "subject": "uniprot:Q16799", "t": "2026-11-30T23:55:15Z", "trail": [["cheap", "Ada2b", true], ["cheap", "APOA1", false], ["cheap", "CRP", false], ["mid", "Ada2b", true], ["mid", "APOA1", false], ["strong", "Ada2b", false]]}
+{"kind": "verdict", "object": "uniprot:P39001", "ok": false, "paper": "PPR103383", "sentence": "As expected, the URS1 mutation abolished the enrichment of Ume6 on the VLD1 promoter ( Fig. 9 E ).", "subject": "uniprot:P40570", "t": "2026-11-30T23:55:21Z", "trail": [["cheap", "UME6", true], ["cheap", "HBB", false], ["cheap", "ALB", false], ["mid", "UME6", false]]}
+{"kind": "verdict", "object": "uniprot:P70398", "ok": false, "paper": "PPR9536", "sentence": "We found that disruption of individual WW domains within WWP1 did not diminish interaction with USP9X or DVL2 ( Figures S1C and S1D ).", "subject": "uniprot:Q8BZZ3", "t": "2026-11-30T23:55:24Z", "trail": [["cheap", "Usp9x", true], ["cheap", "GCG", false], ["cheap", "ACTB", false], ["mid", "Usp9x", false]]}
+{"kind": "verdict", "object": "uniprot:Q60838", "ok": true, "paper": "PPR9536", "sentence": "Although individual WW domains were dispensable for interaction with DVL2 and USP9X, we found that a WWP1 variant with point mutations disrupting each WW domain ( wwp1\u20134ww ) exhibited significantly decreased interaction with USP9X and complete loss of interaction with DVL2 ( Figures 1C and 1D ).", "subject": "uniprot:Q8BZZ3", "t": "2026-11-30T23:55:29Z", "trail": [["cheap", "Dvl2", true], ["cheap", "CRP", false], ["cheap", "TTR", false], ["mid", "Dvl2", true], ["mid", "CRP", false], ["strong", "Dvl2", true], ["strong", "MB", false]]}
+{"kind": "verdict", "object": "uniprot:Q8BZZ3", "ok": true, "paper": "PPR9536", "sentence": "This analysis revealed that PY1 (FPAY 393 ) is dispensable for interaction with WWP1, while PY2 (PPPY 568 ) is required to interact with WWP1 ( Figure 1G ).", "subject": "uniprot:Q60838", "t": "2026-11-30T23:55:35Z", "trail": [["cheap", "Wwp1", true], ["cheap", "LEP", false], ["cheap", "TTR", false], ["mid", "Wwp1", true], ["mid", "LEP", false], ["strong", "Wwp1", true], ["strong", "GAPDH", false]]}
+{"candidates": 6, "kind": "turn", "papers": 30, "released": 2, "sealed": 3, "spent": 5.1398, "t": "2026-11-30T23:56:00Z"}

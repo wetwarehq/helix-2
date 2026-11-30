@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q60838",
+  "root": "0ce5aa3612541549a93ce5df0ee56a775927f1bb0da96baf1dcda58ee54c51bc",
+  "receipt": {
+    "success": true,
+    "transaction": "0ce5aa3612541549a93ce5df0ee56a775927f1bb0da96baf1dcda58ee54c51bc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7b20c97018c04793f1981f830573ac26c1b60ffbfd2f190a25079f01c05e4659",
+            "id": "uniprot:Q60838",
+            "root": "0ce5aa3612541549a93ce5df0ee56a775927f1bb0da96baf1dcda58ee54c51bc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:55:43.348Z"
+          },
+          "sig": "cwJehoM4s-SkxauGibZ_7gwemnPGhNHn07RTDLPRhQs_eiFE9LMojDKawUOZ5E7H6v4fjnuDHbIfIl_7RHvxCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Segment polarity protein dishevelled homolog DVL-2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q60838.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:97b0067bfaee6bf65b68711e92edfd3b1a2ff308631c16752a1cea72a72c4c0b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q60838"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "736"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q60838.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2b9449f314bf93145f8122906d8dc56c4ca1f116e6db7ad2768d6f9ade29b31e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q60838"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8BZZ3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31340145%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:676e029e7f4c5f8d39583a78b7b017a5317e2fdf715e9469c181e629255e5c3e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q60838",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "kDDIX7P-JNsuTY61O5-rRUD9ba2wizVqhQV9CrwzdCnrEyln7hrWL_02GqDC-3CxpDS3U-32QWX6hczsM8GOAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31340145"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31340145%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:676e029e7f4c5f8d39583a78b7b017a5317e2fdf715e9469c181e629255e5c3e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q60838",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "IYZ4xEvcr5DCj99LWO_7WRGSrBUfBrYpf1eA_x5DKY0j5ZKRr0QIlKPsJZNsSZHiKUDhgMbwxqWJ-M4brUdTAA"
+        }
+      ]
+    }
+  ]
+}

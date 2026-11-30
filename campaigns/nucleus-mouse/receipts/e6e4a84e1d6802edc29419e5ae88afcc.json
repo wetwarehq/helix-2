@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31340145",
+  "root": "209a7277a0edaf5b2ae521b07691b905892e584b66c6907cd4db6918f311f09c",
+  "receipt": {
+    "success": true,
+    "transaction": "209a7277a0edaf5b2ae521b07691b905892e584b66c6907cd4db6918f311f09c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "abefc80619bdc6bc327e4fbc7699d025c166e212ea182962c2af01fa941617c7",
+            "id": "pmid:31340145",
+            "root": "209a7277a0edaf5b2ae521b07691b905892e584b66c6907cd4db6918f311f09c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:56:00.168Z"
+          },
+          "sig": "vA-SUa-etKVJHQ8xyUylTXiOq22nB9KVtbr7VM_BBASEu_16k6DZ1eldvplpqrDOmnOf20QG-RjKqs0SIkB8BQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "USP9X Deubiquitylates DVL2 to Regulate WNT Pathway Specification."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31340145%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f374afb8d4034b968374411c31fed90d0a44a3a8f7dca14494db45ecf3a3482c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31340145"
+    }
+  ]
+}

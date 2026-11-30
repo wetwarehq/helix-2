@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8BZZ3",
+  "root": "04bef1e166391f76a4e5943b3c090581fe9b3de0bd6162feb8aa78757bf98a23",
+  "receipt": {
+    "success": true,
+    "transaction": "04bef1e166391f76a4e5943b3c090581fe9b3de0bd6162feb8aa78757bf98a23",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "975f8588685c007aa52de1d14ad92d3abc9acd3e3e2ce6ad9ee548b53ca59577",
+            "id": "uniprot:Q8BZZ3",
+            "root": "04bef1e166391f76a4e5943b3c090581fe9b3de0bd6162feb8aa78757bf98a23",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:55:58.162Z"
+          },
+          "sig": "Tk8dPH5YDigwRMlCCQsgSyCZOjhOOz-PM9srICDk-8QqzyHvM7phnb72n8Gq_zfe50400c4PzPBZ5NC6lZCeCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "NEDD4-like E3 ubiquitin-protein ligase WWP1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8BZZ3.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:3e1d75d958bea3db79e089e39ac62bc7fc40d921b1bbfda4c1037e56176a9917"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8BZZ3"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "918"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8BZZ3.json",
+        "field": "/sequence/length",
+        "digest": "sha256:4779bc407343d916c5a4f6a996174046419bdd87ce6c609054dc8788b3dfc233"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8BZZ3"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q60838"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31340145%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:676e029e7f4c5f8d39583a78b7b017a5317e2fdf715e9469c181e629255e5c3e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8BZZ3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "BvkQLme2784BAvQ6HPYntstVUVDIcQFNXIuCvbqGZToSLgMaSs0WSMwCApMfp-3pa-3ho300DNS3geBZLkGBBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31340145"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31340145%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:676e029e7f4c5f8d39583a78b7b017a5317e2fdf715e9469c181e629255e5c3e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8BZZ3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rJVNZSVlR3cHpH4Ym_jowbmfIS3rCCUCDPk6DPhGRP3h5e7uYzpbHR4ep0FBBqLPP0Nju-ZsNrg66f54QXrUCQ"
+        }
+      ]
+    }
+  ]
+}
