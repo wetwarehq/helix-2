@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P17252",
+  "root": "e477d91156025245908f436003693b2f97c585f8575bdd97e74a54f34080e0ab",
+  "receipt": {
+    "success": true,
+    "transaction": "e477d91156025245908f436003693b2f97c585f8575bdd97e74a54f34080e0ab",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2c591cc1b06d05a7242bb1609374a98bc6cee9f8425501fcd2370dead51eb266",
+            "id": "uniprot:P17252",
+            "root": "e477d91156025245908f436003693b2f97c585f8575bdd97e74a54f34080e0ab",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:52:02.610Z"
+          },
+          "sig": "Kiz_DPkVCrgEn0Dyac1Nr4AHknoYFdmKu8wuAQxTyIA0Q4rIzM5bzdmh-1qZCLAKQbuj7W59DMaWMzRZ9EIAAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein kinase C alpha type"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P17252.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:749dfbd246489eaf3103688cea4c4ecc0fdfc5aa1dea5a8e1e79ac0c42b0c080"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P17252"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "672"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P17252.json",
+        "field": "/sequence/length",
+        "digest": "sha256:12f26af0dcdfae8fe4331d6a4c369edd549220cdeb119b3b1831b2a2cf77f281"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P17252"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P26678"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35297759%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7cda4fba2021b25be07112de9100d51b3fc05ea37733bee6aaa5ead56170b38b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P17252",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "6FFZvCJcLD6wVjulONt89XiEe5EI1LM1F1UkV0bJBQ1293DqlzZWYSVuVlgo33KftBsYfZLnVzmKeZbnWTUoDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35297759"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35297759%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7cda4fba2021b25be07112de9100d51b3fc05ea37733bee6aaa5ead56170b38b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P17252",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "nnknAwFxkn-4AinlF65ZvNQmqULeFUIPYqkpmcGYdKk2ze3SM877gXP5EZFbelgo11dGaa48ZJ8zTvg3aK7qBA"
+        }
+      ]
+    }
+  ]
+}

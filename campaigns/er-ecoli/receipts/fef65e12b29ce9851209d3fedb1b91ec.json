@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35297759",
+  "root": "a1dc633b43fcc42fe5603ce1a959f9072bc54c358f645d769f54d44fbafbb1fb",
+  "receipt": {
+    "success": true,
+    "transaction": "a1dc633b43fcc42fe5603ce1a959f9072bc54c358f645d769f54d44fbafbb1fb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9ca4efe27930c7c1d468f7f03413f17317c1867dff1d8997c493b86ea0bd458b",
+            "id": "pmid:35297759",
+            "root": "a1dc633b43fcc42fe5603ce1a959f9072bc54c358f645d769f54d44fbafbb1fb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:52:06.067Z"
+          },
+          "sig": "vF4Y5GZVgAXYYVIXwOvHVb4H6XfoJsdbK4KjNLJSVaIDwL07QsbJgVEpHcd2qjYsVuBgpyDBdAkZOpVPaZTDDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structures of PKA-phospholamban complexes reveal a mechanism of familial dilated cardiomyopathy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35297759%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4b5558d4cb1775cca0ce2080352e186006fc4cd1b2a5379bcf1dddba01250ae3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35297759"
+    }
+  ]
+}

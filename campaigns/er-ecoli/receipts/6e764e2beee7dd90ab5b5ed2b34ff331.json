@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34620716",
+  "root": "bf22e5f22a2cd8e3f7dd6796cd5f1651f1c17d65a0b6059a4b4b5d4fdae0c538",
+  "receipt": {
+    "success": true,
+    "transaction": "bf22e5f22a2cd8e3f7dd6796cd5f1651f1c17d65a0b6059a4b4b5d4fdae0c538",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "44c28deed6199d884b6dddea216d9106c73f5331d5087982e2b08ed2f80e1607",
+            "id": "pmid:34620716",
+            "root": "bf22e5f22a2cd8e3f7dd6796cd5f1651f1c17d65a0b6059a4b4b5d4fdae0c538",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:52:04.470Z"
+          },
+          "sig": "3-2qKHaGdXNRHy6_jBEG6r7BUS61mZ6qRBn1PwvIUuVbfU7ENiOoZ3QA0JZCy_3-0fo5WUhGdc42vAWoDgHxBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-EM structure determination of small proteins by nanobody-binding scaffolds (Legobodies)."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34620716%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5e4407a703ca328c700cf36683412ababee0b5595d8333bd972eebc44e53963c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34620716"
+    }
+  ]
+}
