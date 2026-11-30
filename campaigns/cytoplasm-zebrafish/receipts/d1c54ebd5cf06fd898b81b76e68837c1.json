@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36142252",
+  "root": "843125efe981343544b90168ebde9eb51064c3a977743321c3dda4493bb9badd",
+  "receipt": {
+    "success": true,
+    "transaction": "843125efe981343544b90168ebde9eb51064c3a977743321c3dda4493bb9badd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f7040eafc304b76757baa310d47e4396db40eaf2fd39fd3899e89179cbc9a37a",
+            "id": "pmid:36142252",
+            "root": "843125efe981343544b90168ebde9eb51064c3a977743321c3dda4493bb9badd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:29:57.061Z"
+          },
+          "sig": "COPSCbMSsGX57q3SPltecLBtx22PN25bBBgE5kELQd7NKu6xemr13zWfo4MPqLJApvDks1Lj3WQbslQE4f53BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Different Inhibition of Nrf2 by Two Keap1 Isoforms \u03b1 and \u03b2 to Shape Malignant Behaviour of Human Hepatocellular Carcinoma."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36142252%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:14f99b2c1d77488cdec8bfd1850c1b1a15fae3bdfd460e9ba25e93c6b495bb20"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36142252"
+    }
+  ]
+}

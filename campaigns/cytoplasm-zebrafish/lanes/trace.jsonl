@@ -98,3 +98,45 @@
 {"kind": "verdict", "object": "uniprot:O00170", "ok": false, "paper": "PPR494361", "sentence": "The interaction between AHR and XAP2 (1165 \u00c5 2 ) is mainly conferred through helix F\u03b1 of PAS-B (I338, I341, K342) and the carboxy-terminal extension (F404, F406, G409-E415, P420-I423) on the AHR side, while the XAP2 regions in contact with AHR include the loop between strand \u03b2C\u2019 and helix \u03b1II (K66-K69) within the PPIase domain, helix \u03b12 and the loop \u03b12-\u03b13 of the TPR domain (Y203, I206, A207, M214-", "subject": "uniprot:P35869", "t": "2026-11-30T22:23:46Z", "trail": [["cheap", "xap2", true], ["cheap", "ALB", false], ["cheap", "TTR", false], ["mid", "xap2", false]]}
 {"kind": "verdict", "object": "chebi:183083", "ok": true, "paper": "PPR494361", "sentence": "In the cryo-EM structure, the indirubin binding site is unambiguously resolved within the PAS-B pocket (Fig. 6d ).", "subject": "uniprot:P35869", "t": "2026-11-30T22:23:52Z", "trail": [["cheap", "indirubin", true], ["cheap", "ATP", false], ["cheap", "calcium", false], ["mid", "indirubin", true], ["mid", "ATP", false], ["strong", "indirubin", true], ["strong", "biotin", false]]}
 {"candidates": 7, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 2.5545, "t": "2026-11-30T22:24:14Z"}
+{"kind": "skip", "paper": "PPR833976", "t": "2026-11-30T22:28:27Z", "why": "no cue window"}
+{"chars": 6352, "kind": "distil", "n": 4, "paper": "PPR349217", "t": "2026-11-30T22:28:30Z"}
+{"chars": 615, "kind": "distil", "n": 0, "paper": "PPR938314", "t": "2026-11-30T22:28:34Z"}
+{"chars": 3262, "kind": "distil", "n": 1, "paper": "PPR490113", "t": "2026-11-30T22:28:35Z"}
+{"chars": 736, "kind": "distil", "n": 1, "paper": "PPR388217", "t": "2026-11-30T22:28:37Z"}
+{"chars": 1510, "kind": "distil", "n": 1, "paper": "PPR574979", "t": "2026-11-30T22:28:40Z"}
+{"code": "unresolved", "gene": "c17orf80", "kind": "refuse", "paper": "PPR574979", "partner": "mitochondrial inner membrane protein", "t": "2026-11-30T22:28:41Z"}
+{"kind": "skip", "paper": "PPR702680", "t": "2026-11-30T22:28:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR234487", "t": "2026-11-30T22:28:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR553864", "t": "2026-11-30T22:28:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR811210", "t": "2026-11-30T22:28:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR176212", "t": "2026-11-30T22:28:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR584892", "t": "2026-11-30T22:28:41Z", "why": "no cue window"}
+{"chars": 595, "kind": "distil", "n": 3, "paper": "PPR519388", "t": "2026-11-30T22:28:42Z"}
+{"code": "unresolved", "gene": "keap1a", "kind": "refuse", "paper": "PPR519388", "partner": "nrf2", "t": "2026-11-30T22:28:45Z"}
+{"code": "unresolved", "gene": "keap1b", "kind": "refuse", "paper": "PPR519388", "partner": "nrf2", "t": "2026-11-30T22:28:45Z"}
+{"kind": "skip", "paper": "PPR433950", "t": "2026-11-30T22:28:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR519650", "t": "2026-11-30T22:28:45Z", "why": "no cue window"}
+{"chars": 1804, "kind": "distil", "n": 1, "paper": "PPR220579", "t": "2026-11-30T22:28:47Z"}
+{"code": "unresolved", "gene": "bace1", "kind": "refuse", "paper": "PPR220579", "partner": "kcnq2/3", "t": "2026-11-30T22:28:47Z"}
+{"chars": 502, "kind": "distil", "n": 0, "paper": "PPR616320", "t": "2026-11-30T22:28:48Z"}
+{"chars": 699, "kind": "distil", "n": 1, "paper": "PPR178525", "t": "2026-11-30T22:28:49Z"}
+{"code": "unresolved", "gene": "TLR4", "kind": "refuse", "paper": "PPR178525", "partner": "TAK-242", "t": "2026-11-30T22:28:51Z"}
+{"kind": "skip", "paper": "PPR415957", "t": "2026-11-30T22:28:51Z", "why": "no cue window"}
+{"chars": 953, "kind": "distil", "n": 0, "paper": "PPR102243", "t": "2026-11-30T22:28:51Z"}
+{"kind": "skip", "paper": "PPR768013", "t": "2026-11-30T22:28:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR560360", "t": "2026-11-30T22:28:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR800686", "t": "2026-11-30T22:28:51Z", "why": "no cue window"}
+{"chars": 425, "kind": "distil", "n": 0, "paper": "PPR165540", "t": "2026-11-30T22:28:52Z"}
+{"chars": 413, "kind": "distil", "n": 0, "paper": "PPR720094", "t": "2026-11-30T22:28:53Z"}
+{"chars": 653, "kind": "distil", "n": 1, "paper": "PPR78405", "t": "2026-11-30T22:28:55Z"}
+{"kind": "skip", "paper": "PPR439601", "t": "2026-11-30T22:28:56Z", "why": "no cue window"}
+{"chars": 678, "kind": "distil", "n": 0, "paper": "PPR116848", "t": "2026-11-30T22:28:56Z"}
+{"kind": "skip", "paper": "PPR389703", "t": "2026-11-30T22:28:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR113245", "t": "2026-11-30T22:28:56Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:A6NGG8", "ok": true, "paper": "PPR349217", "sentence": "The highest affinity hit from our screen was a 36-residue peptide from PCARE (PCARE 813\u2013848 ) that bound to ENAH with a K D of 0.19 \u03bcM ( Hwang et al., 2021 ).", "subject": "uniprot:Q8N8S7", "t": "2026-11-30T22:29:04Z", "trail": [["cheap", "PCARE 813\u2013848 (PCARE)", true], ["cheap", "HBB", false], ["cheap", "GCG", false], ["mid", "PCARE 813\u2013848 (PCARE)", true], ["mid", "HBB", false], ["strong", "PCARE 813\u2013848 (PCARE)", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:A6NGG8", "ok": false, "paper": "PPR349217", "sentence": "Surprisingly, EVL V65P bound to PCARE B fivefold weaker than did wild-type EVL ( K D = 112.1 vs. 22 \u03bcM, Table 1 ).", "subject": "uniprot:Q9UI08", "t": "2026-11-30T22:29:08Z", "trail": [["cheap", "PCARE B (PCARE)", true], ["cheap", "CRP", false], ["cheap", "HBB", false], ["mid", "PCARE B (PCARE)", false]]}
+{"kind": "verdict", "object": "uniprot:P60709", "ok": false, "paper": "PPR490113", "sentence": "The actin-bound four-helix ABD structure had a higher surface contact area than all three models of the docked ABD structures analyzed ( Supplementary file 1 ), in part due to the CTE, which forms numerous interactions with actin in the bound structure (pdb 6UPV) but is otherwise disordered, as well as several residues in the extended H4 present in the actin-bound structure ( Mei et al., 2020 ; Xu", "subject": "uniprot:P35221", "t": "2026-11-30T22:29:11Z", "trail": [["cheap", "F-actin (ACTB)", true], ["cheap", "APOA1", false], ["cheap", "ALB", false], ["mid", "F-actin (ACTB)", false]]}
+{"kind": "verdict", "object": "chebi:229764", "ok": false, "paper": "PPR388217", "sentence": "Selinexor is a selective inhibitor of nuclear export through its interaction with XPO1 (exportin).", "subject": "uniprot:O14980", "t": "2026-11-30T22:29:16Z", "trail": [["cheap", "Selinexor", true], ["cheap", "ATP", false], ["cheap", "zinc", false], ["mid", "Selinexor", true], ["mid", "ATP", false], ["strong", "Selinexor", false]]}
+{"kind": "verdict", "object": "uniprot:Q14145", "ok": true, "paper": "PPR519388", "sentence": "Reciprocal immunoprecipitation assays revealed that Nrf2 enabled for the interaction with Keap1, Keap1\u03b1, and Keap1\u03b2 ( Figure 1 H).", "subject": "uniprot:Q16236", "t": "2026-11-30T22:29:22Z", "trail": [["cheap", "keap1", true], ["cheap", "TTR", false], ["cheap", "ALB", false], ["mid", "keap1", true], ["mid", "TTR", false], ["strong", "keap1", true], ["strong", "MB", false]]}
+{"kind": "verdict", "object": "uniprot:Q9BSQ5", "ok": false, "paper": "PPR78405", "sentence": "Intriguingly, we just reported that the cytoplasmic tail of ITGB4 binds to CCM2 protein (submitted).", "subject": "uniprot:P16144", "t": "2026-11-30T22:29:26Z", "trail": [["cheap", "ITGB4", true], ["cheap", "ACTB", false], ["cheap", "TTR", false], ["mid", "ITGB4", true], ["mid", "ACTB", false], ["strong", "ITGB4", false]]}
+{"candidates": 6, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 2.7579, "t": "2026-11-30T22:29:57Z"}

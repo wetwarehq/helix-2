@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34854809",
+  "root": "c074c1b65405327f973bba6c6cce5b0c43c3c46c62cf13122b62e53ef54175b2",
+  "receipt": {
+    "success": true,
+    "transaction": "c074c1b65405327f973bba6c6cce5b0c43c3c46c62cf13122b62e53ef54175b2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b1d1fd933aa4caec66d49b4184025275b0c97630d1cfd4caf555531e425125bf",
+            "id": "pmid:34854809",
+            "root": "c074c1b65405327f973bba6c6cce5b0c43c3c46c62cf13122b62e53ef54175b2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:29:54.629Z"
+          },
+          "sig": "ZOVFW4UbUprydfkld3SVxxIYf0Ub6bNO9VTJpQQnmBpiLv7OkIVnc1IOComfYUieUi_qY8PMDKbos2bVLAFtDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A distributed residue network permits conformational binding specificity in a conserved family of actin remodelers."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34854809%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a8012affa7ed916fd11312a95f3c25bfb8022617e67897cef945db300112b296"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34854809"
+    }
+  ]
+}
