@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40014401",
+  "root": "02670a4e02a1cdd50c51cc38898ed11efcee51e03d84fde9329267037937c6a2",
+  "receipt": {
+    "success": true,
+    "transaction": "02670a4e02a1cdd50c51cc38898ed11efcee51e03d84fde9329267037937c6a2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "47941a6fc663e6ca776a2700dae7ab28a8d503640e96ac8cf7be38790a38e42a",
+            "id": "pmid:40014401",
+            "root": "02670a4e02a1cdd50c51cc38898ed11efcee51e03d84fde9329267037937c6a2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:28:27.539Z"
+          },
+          "sig": "iPCEVeIAKlDk0DYsq7aZ0widEez6YQZiAFtPogyjs-tzf9R7a9ppeoMz7aZODVfNAN0CWLPs3MfCMjvLE0-NCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Identification of potent biparatopic antibodies targeting FGFR2 fusion-driven cholangiocarcinoma."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40014401%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:570aa4c93a44afb2e5eb2fd9ae6975f0d9114d4abaa4bb95b60e9edb4864629b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40014401"
+    }
+  ]
+}
