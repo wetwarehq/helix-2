@@ -29,11 +29,13 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
-PREPRINTS = ('SRC:PPR AND HAS_FT:Y AND OPEN_ACCESS:Y AND (PUBLISHER:"bioRxiv" OR PUBLISHER:"medRxiv") '
+PREPRINTS = ('SRC:PPR AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:"cc by" AND (PUBLISHER:"bioRxiv" OR PUBLISHER:"medRxiv") '
              'NOT PUB_TYPE:"Preprint-withdrawal" NOT PUB_TYPE:"Preprint-removal"')
 RANK = ["unread", "metadata-only", "abstract-read", "fulltext-claim-checked", "second-read", "human-oracle"]
 LADDER = {"distil": "anthropic/claude-haiku-5.5", "cheap": "anthropic/claude-haiku-5.5", "strong": "anthropic/claude-sonnet-5.5"}
 HERE = Path(__file__).resolve().parent
+ENTITY = re.compile(r"\b(?:[A-Z][A-Za-z]{0,3}[0-9][A-Za-z0-9-]*|[A-Z]{2,}[0-9A-Za-z-]*|[a-z]+-?[0-9]+[a-z]*)\b")
+HEDGE = re.compile(r"\b(hypothesi[sz]ed?|may|might|could|whether|previously|has been (?:shown|reported)|have been (?:shown|reported)|is known)\b", re.I)
 CUES = re.compile(r"\b(binds?|binding to|bound to|interacts? with|interaction (?:with|between)|in complex with|complexed with|associates? with)\b", re.I)
 DECOY_POOL = {
     "protein": ["INS", "GCG", "LEP", "ALB", "HBB", "MB", "CRP", "TTR", "APOA1", "CALM1", "ACTB", "GAPDH"],
@@ -145,6 +147,8 @@ class Frontier:
         body = {"model": model, "max_tokens": max_tokens, "temperature": 0, "usage": {"include": True},
                 "response_format": {"type": "json_object"},
                 "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+        if rung != "strong":
+            body["reasoning"] = {"enabled": False}
         req = urllib.request.Request("https://openrouter.ai/api/v1/chat/completions", data=json.dumps(body).encode(),
                                      headers={"Authorization": "Bearer " + os.environ["OPENROUTER_API_KEY"],
                                               "Content-Type": "application/json"})
@@ -193,7 +197,9 @@ class Frontier:
                     continue
                 pin = r["id"] if self.ppr_live else (self.published(r) if self.published(r) in oa else None)
                 if pin and self.L.claim("papers.jsonl", r["id"], frontier=self.m["id"]):
-                    out.append({"id": r["id"], "pin": pin, "doi": r.get("doi"), "title": r.get("title", "")[:200]})
+                    pmc = oa.get(pin) if not self.ppr_live else None
+                    out.append({"id": r["id"], "pin": pin, "doi": r.get("doi"), "title": r.get("title", "")[:200],
+                                "text": pmc if isinstance(pmc, str) else r["id"]})
             else:
                 rows = None
             if rows is not None:  # stopped mid-page: keep the cursor so the rest is read next turn
@@ -215,36 +221,48 @@ class Frontier:
         return None
 
     def open_pmids(self, pmids):
-        """Which of these PMIDs are open access, in one Europe PMC query (memoised fleet-wide)."""
+        """{pmid: pmcid} for the open-access PMIDs among these, in one Europe PMC query (memoised fleet-wide)."""
         todo = [pm for pm in dict.fromkeys(pmids) if ("oa:" + pm) not in self.L.cache]
         if todo:
             q = "(" + " OR ".join("EXT_ID:" + pm for pm in todo) + ") AND SRC:MED AND OPEN_ACCESS:Y"
             d = get(f"{EPMC}/search?query={urllib.parse.quote(q)}&format=json&resultType=idlist&pageSize=100")
             if d is not None:
-                hit = {x.get("pmid") for x in d.get("resultList", {}).get("result", [])}
+                hit = {x.get("pmid"): x.get("pmcid") or True for x in d.get("resultList", {}).get("result", [])}
                 for pm in todo:
-                    self.L.memo("oa:" + pm, lambda pm=pm: pm in hit)
-        return {pm for pm in pmids if self.L.cache.get("oa:" + pm)}
+                    self.L.memo("oa:" + pm, lambda pm=pm: hit.get(pm, False))
+        return {pm: self.L.cache["oa:" + pm] for pm in pmids if self.L.cache.get("oa:" + pm)}
 
     @staticmethod
-    def fulltext(ppr):
-        xml = get(f"{EPMC}/{ppr}/fullTextXML", accept="application/xml")
+    def fulltext(ref):
+        """Plain text of the Results sections (whole body if none are marked); None if Europe PMC has no XML."""
+        xml = get(f"{EPMC}/{ref}/fullTextXML", accept="application/xml", tries=2)
         if not xml:
             return None
         xml = re.sub(r"<(ref-list|table-wrap|fig|supplementary-material|back)[\s\S]*?</\1>", " ", xml)
-        return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", xml))).strip()
+        body = xml.split("<body", 1)[-1]
+        m = re.search(r'<sec\b[^>]*(sec-type="results"[^>]*>|>\s*<title>\s*(\d+\.?\s*)?Results\b)', body, re.I)
+        pick = body
+        if m:
+            end = re.search(r"<sec\b[^>]*>\s*<title>\s*(\d+\.?\s*)?(Discussion|Conclusions?|(Materials and )?Methods|Materials)\b", body[m.end():], re.I)
+            pick = body[m.start(): m.end() + end.start()] if end else body[m.start():]
+
+        def plain(x):
+            return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x))).strip()
+        return {"all": plain(xml), "results": plain(pick)}
 
     @staticmethod
-    def windows(text, pad=600, cap=8):
-        """Merged +-pad windows around cue sentences; at most `cap` of them (P7)."""
+    def windows(text, pad=1, cap=8):
+        """Sentences that state a binding cue between two named entities, with `pad` neighbours each side (P7)."""
+        sents = re.split(r"(?<=[.!?])\s+(?=[A-Z(])", text)
+        keep = [i for i, x in enumerate(sents) if CUES.search(x) and len(ENTITY.findall(x)) >= 2 and not HEDGE.search(x)]
         spans = []
-        for m in CUES.finditer(text):
-            a, b = max(0, m.start() - pad), min(len(text), m.end() + pad)
+        for i in keep:
+            a, b = max(0, i - pad), min(len(sents), i + pad + 1)
             if spans and a <= spans[-1][1]:
                 spans[-1][1] = b
             else:
                 spans.append([a, b])
-        return [text[a:b] for a, b in spans[:cap]]
+        return [" ".join(sents[a:b]) for a, b in spans[:cap]]
 
     DISTIL = (
         "You read excerpts of one open preprint. List direct physical binding interactions the excerpts state as "
@@ -378,11 +396,12 @@ def turn(fr, papers=20, pairs=4, terms=()):
     rng = random.Random(m["id"] + str(len(fr.L.papers)))
     found = fr.crawl(papers, terms)
     with ThreadPoolExecutor(6) as pool:
-        texts = dict(zip([p["id"] for p in found], pool.map(lambda p: fr.fulltext(p["id"]), found)))
+        texts = dict(zip([p["id"] for p in found], pool.map(lambda p: fr.fulltext(p["text"]), found)))
     cands = []
     for p in found:
-        text = texts[p["id"]]
-        wins = fr.windows(text) if text else []
+        ft = texts[p["id"]]
+        text = ft["all"] if ft else None
+        wins = fr.windows(ft["results"]) if ft else []
         if not wins:
             fr.log("skip", paper=p["id"], why="no cue window" if text else "no full text")
             continue
