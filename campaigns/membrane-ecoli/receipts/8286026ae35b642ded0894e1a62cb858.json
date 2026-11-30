@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P78537",
+  "root": "ad91b2dfa30f5afc039d77812ee01c68e7ce8bb3e7602694942af6a10ad9ecd3",
+  "receipt": {
+    "success": true,
+    "transaction": "ad91b2dfa30f5afc039d77812ee01c68e7ce8bb3e7602694942af6a10ad9ecd3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1fa20531e9e9f1d5ee914ec8887b89ed2d83c74cd87511230317c75b2d7d7b98",
+            "id": "uniprot:P78537",
+            "root": "ad91b2dfa30f5afc039d77812ee01c68e7ce8bb3e7602694942af6a10ad9ecd3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:22:53.499Z"
+          },
+          "sig": "6vE_9gJCOhC5UHIco9G940lCl7wgq9kxrjQ4VsC65jNwrvtLcLB34T4CIj7LUzYd5_D--qmYWHtdLVTJ9qc5BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Biogenesis of lysosome-related organelles complex 1 subunit 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P78537.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e9598132a32808324251b440b38222067f06984ef533b748aafd6be3a0df005c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P78537"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "153"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P78537.json",
+        "field": "/sequence/length",
+        "digest": "sha256:620c9c332101a5bae955c66ae72268fbcd3972766179522c8deede6a249addb7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P78537"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P01130"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33179593%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:26fa1d157940c2e94126ee5ed3d65255531925183223ad067c392c1e4130b959"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P78537",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "IAtgfmZ5jqZjP10t1nnyqlqm3ZgqjvkhsQA1aEPj5ihjHoiAYVJGPCIGVghzTEe_K34lNWbUrquSfWtVZilCAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33179593"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33179593%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:26fa1d157940c2e94126ee5ed3d65255531925183223ad067c392c1e4130b959"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P78537",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "hJrr5coQJaGxQeFGKgIHmsKD3jBT4cLjNOXnpJubs0BvY4uhStkEGdrFJzESfn035KwAnzRySnGzh_5T00pXCQ"
+        }
+      ]
+    }
+  ]
+}

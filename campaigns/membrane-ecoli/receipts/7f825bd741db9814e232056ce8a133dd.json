@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37200868",
+  "root": "40237ff412650a6c2f70c92be9a9aa8528356e14c1c97d5c349ef4808b20c860",
+  "receipt": {
+    "success": true,
+    "transaction": "40237ff412650a6c2f70c92be9a9aa8528356e14c1c97d5c349ef4808b20c860",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "045eaee60173615513b00df6f15f41cc5b93f578327035c1f5b7739842cb4c81",
+            "id": "pmid:37200868",
+            "root": "40237ff412650a6c2f70c92be9a9aa8528356e14c1c97d5c349ef4808b20c860",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:23:11.312Z"
+          },
+          "sig": "goQ2AwYLrHUbj8_SU8rxO39uxqGXXU2XkcXsyatwi081VSfXOIModA_IkpmJamNCvCU_cLGaGRRlPYY6rm5EBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Interactions of the protein tyrosine phosphatase PTPN3 with viral and cellular partners through its PDZ domain: insights into structural determinants and phosphatase activity."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37200868%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4c59931b7d6368c51d83ea545d72ec6b0f800ee5d3cdaa0cff79cb0686153209"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37200868"
+    }
+  ]
+}

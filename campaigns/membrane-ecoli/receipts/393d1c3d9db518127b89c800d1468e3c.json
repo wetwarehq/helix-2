@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P26045",
+  "root": "884e63328d22140a1dc8fcade57b60e9e495dc3cd1d3fd7bac693d8fd4739776",
+  "receipt": {
+    "success": true,
+    "transaction": "884e63328d22140a1dc8fcade57b60e9e495dc3cd1d3fd7bac693d8fd4739776",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2ac929d7c83bd08a4f15b85e1bc44d2439060940d7b72ffd4a69a0833d7fb8c8",
+            "id": "uniprot:P26045",
+            "root": "884e63328d22140a1dc8fcade57b60e9e495dc3cd1d3fd7bac693d8fd4739776",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:22:40.334Z"
+          },
+          "sig": "r187emEZ4s3OQUcxfc0QGPbxcuI7Z_hxTJVNHxYXXTERqAfy-QLpN1Ulewtll-2nYyggDCPVa7AG4IeP2XSLBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tyrosine-protein phosphatase non-receptor type 3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P26045.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:d58b4a912587d895e8afdd0184082f2d8acb089c934eb30b477117aebcd90780"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P26045"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "913"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P26045.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1bee34b6262a7777362f96e3dd5635764e820f97bab9772f492397774a38d74a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P26045"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P78536"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37200868%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:131ccbd45fc381587dc8d39ba637d9e968fc7292bdb44fc792af93b694f6372e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P26045",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "wOU1GZu6Uf2a5xtKy3WoDwM5VFQRbKbuwyPyZ3KhdXjj63XzyHHdzSAXzyaKBhvKEBi9ezfMsaBLi6FQNhu8DA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37200868"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37200868%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:131ccbd45fc381587dc8d39ba637d9e968fc7292bdb44fc792af93b694f6372e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P26045",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "v0hzz_bL5RSEAt1YWbiFXtMld0STjRjMsJrbDbfBs5eMdsrCx6qqMWvKm_bWUXELUV2_G1bWfAw1YIqVvBupCw"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38856179",
+  "root": "fbe06f113e378b70af93e5ddb132e14b9cf9eb6c238249832a3fe6fc9cf516c8",
+  "receipt": {
+    "success": true,
+    "transaction": "fbe06f113e378b70af93e5ddb132e14b9cf9eb6c238249832a3fe6fc9cf516c8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a8a0c5d45c36a240126fb15e509cc8ffadb5ea22f631b95eb0c51736daf76fe4",
+            "id": "pmid:38856179",
+            "root": "fbe06f113e378b70af93e5ddb132e14b9cf9eb6c238249832a3fe6fc9cf516c8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:23:24.502Z"
+          },
+          "sig": "mXw6SnUvVfQWZ1RgW08CtUg7qcyKtQ3bbomBR09_qEdtG3y-CQuri3uVqBJ6QtSJqS1rHww2xKV00vqelLpOCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "7,8-Dihydroxyflavone is a direct inhibitor of human and murine pyridoxal phosphatase."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38856179%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d1ddc57b99a97f9940a561833c2fb41760eba283617431872bba1a5a3635483a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38856179"
+    }
+  ]
+}

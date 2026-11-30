@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33179593",
+  "root": "87e5284acb6ae4c9a51a230241875443afbe096cc71408e43874364ad930f1d8",
+  "receipt": {
+    "success": true,
+    "transaction": "87e5284acb6ae4c9a51a230241875443afbe096cc71408e43874364ad930f1d8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c6d9b7ceffb66492bf0804acb178804625eda66d690e21e68bcb4f2357294a78",
+            "id": "pmid:33179593",
+            "root": "87e5284acb6ae4c9a51a230241875443afbe096cc71408e43874364ad930f1d8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:23:09.693Z"
+          },
+          "sig": "hQZKh4yU_nPWLK6hQxVhmzkBvBjwEJ1x7aTH9LT7I_yan7utkUTYpVnF35_W6M01cOK6hdO-ifEplCcrNRpTCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "BLOS1 mediates kinesin switch during endosomal recycling of LDL receptor."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33179593%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:92f6179badf72ee40031d9b792fe9581420cce0eb26078197b649fac1d2a98eb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33179593"
+    }
+  ]
+}
