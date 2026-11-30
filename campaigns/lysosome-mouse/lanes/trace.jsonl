@@ -172,3 +172,55 @@
 {"kind": "verdict", "object": "uniprot:Q99KD5", "ok": false, "paper": "PPR466655", "sentence": "In addition, the interaction between \u03b11 subunit\u2013containing GABA A receptors and UNC45A, an Hsp90 cochaperone, was demonstrated ( Fig. 4 A ).", "subject": "uniprot:P62812", "t": "2026-11-30T22:30:37Z", "trail": [["cheap", "Unc45a", true], ["cheap", "CALM1", false], ["cheap", "ACTB", false], ["mid", "Unc45a", true], ["mid", "CALM1", false], ["strong", "Unc45a", false]]}
 {"kind": "verdict", "object": "uniprot:Q9WVE8", "ok": true, "paper": "PPR529192", "sentence": "Indeed, endogenous N-cadherin in T24 cells bound to GST-tagged pacsin 2 SH3 domain, but not to GST alone ( Fig. 6 C).", "subject": "uniprot:P15116", "t": "2026-11-30T22:30:42Z", "trail": [["cheap", "pacsin 2 (Pacsin2)", true], ["cheap", "HBB", false], ["cheap", "ALB", false], ["mid", "pacsin 2 (Pacsin2)", true], ["mid", "HBB", false], ["strong", "pacsin 2 (Pacsin2)", true], ["strong", "LEP", false]]}
 {"candidates": 11, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 2.7791, "t": "2026-11-30T22:31:04Z"}
+{"held": true, "kind": "audit", "object": "uniprot:P53067", "paper": "PPR658355", "subject": "uniprot:P25293", "t": "2026-11-30T22:31:07Z"}
+{"chars": 373, "kind": "distil", "n": 1, "paper": "PPR1072778", "t": "2026-11-30T23:04:57Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR1072778", "partner": "cholesterol", "t": "2026-11-30T23:04:57Z"}
+{"chars": 956, "kind": "distil", "n": 2, "paper": "PPR1010715", "t": "2026-11-30T23:04:59Z"}
+{"code": "unresolved", "gene": "Atp6v0a2", "kind": "refuse", "paper": "PPR1010715", "partner": "PI4P", "t": "2026-11-30T23:05:02Z"}
+{"chars": 1139, "kind": "distil", "n": 2, "paper": "PPR750548", "t": "2026-11-30T23:05:04Z"}
+{"chars": 1188, "kind": "distil", "n": 3, "paper": "PPR884534", "t": "2026-11-30T23:05:06Z"}
+{"kind": "skip", "paper": "PPR898235", "t": "2026-11-30T23:05:06Z", "why": "no cue window"}
+{"chars": 1643, "kind": "distil", "n": 1, "paper": "PPR844323", "t": "2026-11-30T23:05:08Z"}
+{"code": "unresolved", "gene": "CFTR", "kind": "refuse", "paper": "PPR844323", "partner": "CFTRinh-172", "t": "2026-11-30T23:05:09Z"}
+{"chars": 997, "kind": "distil", "n": 1, "paper": "PPR1029534", "t": "2026-11-30T23:05:11Z"}
+{"chars": 573, "kind": "distil", "n": 0, "paper": "PPR906906", "t": "2026-11-30T23:05:13Z"}
+{"chars": 994, "kind": "distil", "n": 1, "paper": "PPR957584", "t": "2026-11-30T23:05:15Z"}
+{"code": "unresolved", "gene": "Hsp90", "kind": "refuse", "paper": "PPR957584", "partner": "VWK147", "t": "2026-11-30T23:05:17Z"}
+{"chars": 521, "kind": "distil", "n": 0, "paper": "PPR1217976", "t": "2026-11-30T23:05:18Z"}
+{"chars": 585, "kind": "distil", "n": 2, "paper": "PPR1091083", "t": "2026-11-30T23:05:21Z"}
+{"code": "unresolved", "gene": "Pcbp1", "kind": "refuse", "paper": "PPR1091083", "partner": "Pcbp1", "t": "2026-11-30T23:05:21Z"}
+{"code": "unresolved", "gene": "Pcbp1", "kind": "refuse", "paper": "PPR1091083", "partner": "Pcbp1", "t": "2026-11-30T23:05:21Z"}
+{"chars": 1056, "kind": "distil", "n": 0, "paper": "PPR304002", "t": "2026-11-30T23:05:22Z"}
+{"kind": "skip", "paper": "PPR1032213", "t": "2026-11-30T23:05:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1121145", "t": "2026-11-30T23:05:22Z", "why": "no cue window"}
+{"chars": 3453, "kind": "distil", "n": 4, "paper": "PPR892249", "t": "2026-11-30T23:05:25Z"}
+{"kind": "skip", "paper": "PPR1008575", "t": "2026-11-30T23:05:27Z", "why": "no cue window"}
+{"chars": 3789, "kind": "distil", "n": 4, "paper": "PPR838990", "t": "2026-11-30T23:05:30Z"}
+{"code": "unresolved", "gene": "PIP4K2C", "kind": "refuse", "paper": "PPR838990", "partner": "NSP6", "t": "2026-11-30T23:05:31Z"}
+{"code": "unresolved", "gene": "PIP4K2C", "kind": "refuse", "paper": "PPR838990", "partner": "RMC-113", "t": "2026-11-30T23:05:33Z"}
+{"code": "unresolved", "gene": "PIKFYVE", "kind": "refuse", "paper": "PPR838990", "partner": "RMC-113", "t": "2026-11-30T23:05:34Z"}
+{"code": "unresolved", "gene": "PIP4K2C", "kind": "refuse", "paper": "PPR838990", "partner": "SRN2-002", "t": "2026-11-30T23:05:36Z"}
+{"chars": 365, "kind": "distil", "n": 0, "paper": "PPR850857", "t": "2026-11-30T23:05:37Z"}
+{"chars": 3286, "kind": "distil", "n": 2, "paper": "PPR968051", "t": "2026-11-30T23:05:39Z"}
+{"chars": 612, "kind": "distil", "n": 0, "paper": "PPR869759", "t": "2026-11-30T23:05:41Z"}
+{"kind": "skip", "paper": "PPR906783", "t": "2026-11-30T23:05:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1089752", "t": "2026-11-30T23:05:41Z", "why": "no cue window"}
+{"chars": 231, "kind": "distil", "n": 0, "paper": "PPR1041860", "t": "2026-11-30T23:05:42Z"}
+{"kind": "skip", "paper": "PPR1045530", "t": "2026-11-30T23:05:42Z", "why": "no cue window"}
+{"chars": 832, "kind": "distil", "n": 1, "paper": "PPR1221051", "t": "2026-11-30T23:05:43Z"}
+{"code": "unresolved", "gene": "Fos", "kind": "refuse", "paper": "PPR1221051", "partner": "M2", "t": "2026-11-30T23:05:45Z"}
+{"kind": "skip", "paper": "PPR918335", "t": "2026-11-30T23:05:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1078110", "t": "2026-11-30T23:05:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR938313", "t": "2026-11-30T23:05:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1031768", "t": "2026-11-30T23:05:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR828152", "t": "2026-11-30T23:05:45Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q8BVE3", "ok": false, "paper": "PPR1010715", "sentence": "In particular, its V1H subunit directly interacts with ATG16L1 within the Atg12\u2013Atg5-Atg16 L1 complex, but only when the V-ATPase is fully assembled following organelle neutralization (Fig. S2A ).", "subject": "uniprot:Q8C0J2", "t": "2026-11-30T23:05:49Z", "trail": [["cheap", "V1H subunit (Atp6v1h)", true], ["cheap", "ACTB", false], ["cheap", "HBB", false], ["mid", "V1H subunit (Atp6v1h)", true], ["mid", "ACTB", false], ["strong", "V1H subunit (Atp6v1h)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9DCD6", "ok": false, "paper": "PPR750548", "sentence": "Overall, our results demonstrate that GABARAP is critical for LRRK2 lysosomal recruitment and activation.", "subject": "uniprot:Q5S006", "t": "2026-11-30T23:05:54Z", "trail": [["cheap", "GABARAP", true], ["cheap", "ACTB", false], ["cheap", "HBB", false], ["mid", "GABARAP", true], ["mid", "ACTB", false], ["strong", "GABARAP", false]]}
+{"kind": "verdict", "object": "uniprot:P35283", "ok": false, "paper": "PPR884534", "sentence": "To characterize the interaction between RAB12 and LRRK2 at atomic details, we solved the cryo-electron microscopy (cryo-EM) structures of the human RAB12-LRRK2 complex (Fig. S2 and Supplementary Table 1 ).", "subject": "uniprot:Q5S006", "t": "2026-11-30T23:05:57Z", "trail": [["cheap", "RAB12", true], ["cheap", "GAPDH", false], ["cheap", "CRP", false], ["mid", "RAB12", false]]}
+{"kind": "verdict", "object": "uniprot:P48025", "ok": false, "paper": "PPR1029534", "sentence": "Taken together, these findings demonstrate a direct interaction between PTP1B and SYK at the critical autophosphorylation sites, Y525/Y526.", "subject": "uniprot:P35821", "t": "2026-11-30T23:06:01Z", "trail": [["cheap", "Syk", true], ["cheap", "MB", false], ["cheap", "INS", false], ["mid", "Syk", false]]}
+{"kind": "verdict", "object": "uniprot:P60879", "ok": false, "paper": "PPR892249", "sentence": "Attesting to a critical role played by the R-SNARE-like motif of PRRT2 in mediating this interaction, mutation of the central arginine (R295Q) resulted in decreased co-immunoprecipitation between PRRT2 and SNAP-25 (Fig. 1B ).", "subject": "uniprot:E9PUL5", "t": "2026-11-30T23:06:05Z", "trail": [["cheap", "SNAP-25 (Snap25)", true], ["cheap", "ACTB", false], ["cheap", "GAPDH", false], ["mid", "SNAP-25 (Snap25)", false]]}
+{"kind": "verdict", "object": "uniprot:O70439", "ok": true, "paper": "PPR892249", "sentence": "These results demonstrate that an R-SNARE-like motif in IFITM3 enables it to bind to endosomal SNARE proteins, particularly Q-SNAREs STX7 and STX8.", "subject": "uniprot:Q9CQW9", "t": "2026-11-30T23:06:11Z", "trail": [["cheap", "endosomal Q-SNAREs STX7 (Stx7)", true], ["cheap", "CRP", false], ["cheap", "APOA1", false], ["mid", "endosomal Q-SNAREs STX7 (Stx7)", true], ["mid", "CRP", false], ["strong", "endosomal Q-SNAREs STX7 (Stx7)", true], ["strong", "MB", false]]}
+{"kind": "verdict", "object": "uniprot:O88983", "ok": false, "paper": "PPR892249", "sentence": "These results demonstrate that an R-SNARE-like motif in IFITM3 enables it to bind to endosomal SNARE proteins, particularly Q-SNAREs STX7 and STX8.", "subject": "uniprot:Q9CQW9", "t": "2026-11-30T23:06:16Z", "trail": [["cheap", "Stx8", true], ["cheap", "GCG", false], ["cheap", "HBB", false], ["mid", "Stx8", true], ["mid", "GCG", false], ["strong", "Stx8", false]]}
+{"kind": "verdict", "object": "uniprot:O70404", "ok": false, "paper": "PPR892249", "sentence": "Together, these results suggest that ectopic IFITM3 can interact with endosomal Q-SNAREs as well as the R-SNAREs VAMP8 and VAMP7.", "subject": "uniprot:Q9CQW9", "t": "2026-11-30T23:06:17Z", "trail": [["cheap", "the R-SNAREs VAMP8 and VAMP7 (Vamp8)", false]]}
+{"kind": "verdict", "object": "chebi:145108", "ok": false, "paper": "PPR968051", "sentence": "To corroborate that the observed biological effects of BEA are mediated by direct interaction with CTSB, we performed saturation transfer difference (STD) NMR experiments using human CTSB.", "subject": "uniprot:P10605", "t": "2026-11-30T23:06:23Z", "trail": [["cheap", "BEA (bassianolide)", true], ["cheap", "cholesterol", false], ["cheap", "histamine", false], ["mid", "BEA (bassianolide)", true], ["mid", "cholesterol", false], ["strong", "BEA (bassianolide)", false]]}
+{"candidates": 9, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.7749, "t": "2026-11-30T23:06:37Z"}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39653855",
+  "root": "40f2ddf4adcc3463a8bf56b9bd671f9c855c86661ac4bf7693963e583516ecd4",
+  "receipt": {
+    "success": true,
+    "transaction": "40f2ddf4adcc3463a8bf56b9bd671f9c855c86661ac4bf7693963e583516ecd4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c06d5011f6235f782d0c0736b9d38e324ce6a7ce1ea9c9283fcb791d5c35341c",
+            "id": "pmid:39653855",
+            "root": "40f2ddf4adcc3463a8bf56b9bd671f9c855c86661ac4bf7693963e583516ecd4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:06:36.931Z"
+          },
+          "sig": "12CI50KiBEWDrg7hv5mHC77fXtivx7h6YJUlOQEd7JVTtO7z89DX2xSZpiY49VCjwwbcgWFpdT0cVt4tZUvQCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "SNARE mimicry by the CD225 domain of IFITM3 enables regulation of homotypic late endosome fusion."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39653855%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:492dbf5123623d2e5f02a032a27510667e708a0d96a9d5d568c936ef27ae9dde"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39653855"
+    }
+  ]
+}

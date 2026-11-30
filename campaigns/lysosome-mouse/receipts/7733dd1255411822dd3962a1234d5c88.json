@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9CQW9",
+  "root": "199271fdcaa6db33c898415c3f3ea087d725e7a118b8ae180eaa089521d4760d",
+  "receipt": {
+    "success": true,
+    "transaction": "199271fdcaa6db33c898415c3f3ea087d725e7a118b8ae180eaa089521d4760d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "68b61045c5232e68f8a1ddead9a99b9e91024673aad3f721271bcf607f7efc22",
+            "id": "uniprot:Q9CQW9",
+            "root": "199271fdcaa6db33c898415c3f3ea087d725e7a118b8ae180eaa089521d4760d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:06:27.883Z"
+          },
+          "sig": "noniynJOoCmu1H2_fXSd68WJnpx1_DDPwxvSnlTr9Mz30YIGuHtCYQ2gvQQnVLnNXJ2F5TSj9n_34WA3dw9EBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Interferon-induced transmembrane protein 3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9CQW9.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:622816b9079d2ea13f623b1dc7b517d24cfcbdc42b5849a1db22b02b0d0c82f4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9CQW9"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "137"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9CQW9.json",
+        "field": "/sequence/length",
+        "digest": "sha256:d80eae6e96d148b3b2abbbc6760077b66c4ea071f847dab573d507a32c4d99a5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9CQW9"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O70439"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39653855%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a58877c66f54a4e9c5b9dea20601588508a3eaa8768410a8bf519c52984687c3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9CQW9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "EGRoejiPs-tu_XZYyR2yQBZS8EU-_YWD8yFzW1gLOhoaDRwI4nuXjfhXNhy53bJzfJNNx9iRgXTgrE8heyUhDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39653855"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39653855%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a58877c66f54a4e9c5b9dea20601588508a3eaa8768410a8bf519c52984687c3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9CQW9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "4CH0vb7m94J8KVnuQNiaZRUe3HCPLZgcPk_pBNOnpPhW3h2E7Vu7WHosYmg7fkITCZp2v4y4LSZC1KkvRw0cAw"
+        }
+      ]
+    }
+  ]
+}
