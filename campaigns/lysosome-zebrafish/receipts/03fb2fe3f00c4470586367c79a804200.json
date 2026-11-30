@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33497611",
+  "root": "fff5b135fa18c9268789c113b4d263a95fcf80afe7a99dec95b64ceb32a3c224",
+  "receipt": {
+    "success": true,
+    "transaction": "fff5b135fa18c9268789c113b4d263a95fcf80afe7a99dec95b64ceb32a3c224",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "47e01aad68c7f58748a77b737621bd9cfa73c433921dc13f63d174dfb1053ee4",
+            "id": "pmid:33497611",
+            "root": "fff5b135fa18c9268789c113b4d263a95fcf80afe7a99dec95b64ceb32a3c224",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:56:41.997Z"
+          },
+          "sig": "DG_BN_SerLgMaGBlXKh5NTsjvZSFZ5zouNwW_eXibId6tadZo59qFvdEhHsfOTMwobOL1BhhvQjrX-10bjiOCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "G3BPs tether the TSC complex to lysosomes and suppress mTORC1 signaling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33497611%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ab32a5a6dd718d926610248a573b25cb9edfe7808303cf506b3688e1d36ebfe7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33497611"
+    }
+  ]
+}
