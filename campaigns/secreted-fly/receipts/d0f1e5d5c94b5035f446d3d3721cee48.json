@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41881972",
+  "root": "b55b757ddf290014f8cf46e94f3533195dba3001a10dff50577e7399fb5d1a12",
+  "receipt": {
+    "success": true,
+    "transaction": "b55b757ddf290014f8cf46e94f3533195dba3001a10dff50577e7399fb5d1a12",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9d2d82cef8405b1518cf9dd82a0d94d16cc7ce58043e125747ef3f42fa619fc2",
+            "id": "pmid:41881972",
+            "root": "b55b757ddf290014f8cf46e94f3533195dba3001a10dff50577e7399fb5d1a12",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:44:10.755Z"
+          },
+          "sig": "BPfYnh6fcvaoPzBmMl433lEEqerCVZKvXfjQoBTG3OrXCycJQ8LKWpx3UCVieiHdG2pt6J6K6Ad56qAlejL2Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "SLIT3 fragments orchestrate neurovascular expansion and thermogenesis in brown adipose tissue."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41881972%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e9185cff6fa397321c6954b05d9284b831e435d014f73505c949ffb11508958f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41881972"
+    }
+  ]
+}
