@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P03871",
+  "root": "991b27f2763282d7ee45b5defe879c6385cdcfc78292641c4516695548cec9b6",
+  "receipt": {
+    "success": true,
+    "transaction": "991b27f2763282d7ee45b5defe879c6385cdcfc78292641c4516695548cec9b6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f6db2d53f49068b2d41b10c15e0e4f22cf56a19bb2f4e4d119751f70b37c893b",
+            "id": "uniprot:P03871",
+            "root": "991b27f2763282d7ee45b5defe879c6385cdcfc78292641c4516695548cec9b6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:15:10.586Z"
+          },
+          "sig": "iZXzWCOwf69ChZbpSknZCv7QQ1qWxYDExoq5GKl3PnaO_asvv3QHt1p76NA43N0zT8Y1ya2pBW19GmTvnhzOCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Partitioning protein REP1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P03871.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:32354684ca3488957d3296c62729ec913fa80b708f94639601e19540c160cd9a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P03871"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "373"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P03871.json",
+        "field": "/sequence/length",
+        "digest": "sha256:e52d08747b9d7a6d04551bb86ee3f7ee6c49f7477c8cd66f77448378cc30b92b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P03871"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:28260"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36723430%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:4deb65dc5c376a333f51ca1a1ed5664729bdb34c3eb25766eda3a4ba42b3bd80"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P03871",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rlMRL_-JS3_HAZZi4dLaaBnryHGHpb-Tu-RFyPzfR1rY2SdGZOOKUKoO-0JH8zgXz2_k8AlUdat8PuyJAd4yCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36723430"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36723430%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:4deb65dc5c376a333f51ca1a1ed5664729bdb34c3eb25766eda3a4ba42b3bd80"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P03871",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2uhiCWic6YluG9liLBVnlyfC2kzVRTTNzeb98c7W1XNb0kngNMrkmmkw7C0lGJu2QR1PgLdYQsmEzsH1FWn5AA"
+        }
+      ]
+    }
+  ]
+}
