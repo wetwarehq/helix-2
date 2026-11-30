@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38709923",
+  "root": "b6325720da38537ef3e12dcdeb5a89dd4b988e4add1ca2aa87610592bfdaf25b",
+  "receipt": {
+    "success": true,
+    "transaction": "b6325720da38537ef3e12dcdeb5a89dd4b988e4add1ca2aa87610592bfdaf25b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "99c136b835cdeab2ce571545816fa3fe35053fb3fdbd219d7bf85fce0cdefc7d",
+            "id": "pmid:38709923",
+            "root": "b6325720da38537ef3e12dcdeb5a89dd4b988e4add1ca2aa87610592bfdaf25b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:57:37.524Z"
+          },
+          "sig": "RWg28NrTdyem232Yq4Qy7cwLw1c624R2afLuovzJjIIT95AzuXCp2TTK-aYrYwKGBgJ1zhDJSHA6KiXmx_laBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "MARK2 phosphorylates KIF13A at a 14-3-3 binding site to polarize vesicular transport of transferrin receptor within dendrites."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38709923%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bc02be07dc5f3a1bc86de9472d74b699a86ca96dbc2c463a10f21c78ab60792d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38709923"
+    }
+  ]
+}
