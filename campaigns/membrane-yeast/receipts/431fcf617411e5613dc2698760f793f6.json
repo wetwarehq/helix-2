@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32804079",
+  "root": "a379a354149a8ea0d8fad31551bc995ffecc3088d956e8ac4f2f85795c74e8c2",
+  "receipt": {
+    "success": true,
+    "transaction": "a379a354149a8ea0d8fad31551bc995ffecc3088d956e8ac4f2f85795c74e8c2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "801da24e3b3230d7fcbb1d17797a0bba518cd5ce32f9fca57b9aa452034a6257",
+            "id": "pmid:32804079",
+            "root": "a379a354149a8ea0d8fad31551bc995ffecc3088d956e8ac4f2f85795c74e8c2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:55:04.064Z"
+          },
+          "sig": "iamoXbd_a5G6I-Rp_m4PofwVHal9By_SbphdsPTlHhB4oIBIzVR-OlFeWDhrUU9JpSROnLeCEf7BEVUH29c-Aw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Discovery of a molecular glue promoting CDK12-DDB1 interaction to trigger cyclin K degradation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32804079%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d374fb2df9cf6bec8660665c75aedb3be89b38543f574619e824fb68986eef8d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32804079"
+    }
+  ]
+}

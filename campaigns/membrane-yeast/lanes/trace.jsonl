@@ -298,3 +298,76 @@
 {"kind": "verdict", "object": "uniprot:Q92769", "ok": false, "paper": "PPR608736", "sentence": "The SIN3B interaction with HDAC is extensive and buries about one third of the HDAC surface area (i.e. 3566 \u00c5 2 ) (Supplementary Movie 1 and Fig. 1d, e ).", "subject": "uniprot:O75182", "t": "2026-11-30T23:27:14Z", "trail": [["cheap", "HDAC (HDAC2)", true], ["cheap", "CALM1", false], ["cheap", "ACTB", false], ["mid", "HDAC (HDAC2)", true], ["mid", "CALM1", false], ["strong", "HDAC (HDAC2)", false]]}
 {"kind": "verdict", "object": "uniprot:O75182", "ok": true, "paper": "PPR608736", "sentence": "Firstly, PHF12 NTH binds the stalk region of the HID in a way which is reminiscent of the SIN3A HID :SDS3 SID interaction 43 (Fig. 4a and Supplementary Fig. 8b ).", "subject": "uniprot:Q96QT6", "t": "2026-11-30T23:27:21Z", "trail": [["cheap", "SIN3B HID (SIN3B)", true], ["cheap", "APOA1", false], ["cheap", "TTR", false], ["mid", "SIN3B HID (SIN3B)", true], ["mid", "APOA1", false], ["strong", "SIN3B HID (SIN3B)", true], ["strong", "CALM1", false]]}
 {"candidates": 17, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.3783, "t": "2026-11-30T23:27:28Z"}
+{"chars": 2745, "kind": "distil", "n": 2, "paper": "PPR178188", "t": "2026-11-30T23:47:43Z"}
+{"code": "unresolved", "gene": "SEC13", "kind": "refuse", "paper": "PPR178188", "partner": "NUP145C", "t": "2026-11-30T23:47:44Z"}
+{"chars": 277, "kind": "distil", "n": 1, "paper": "PPR719297", "t": "2026-11-30T23:47:47Z"}
+{"chars": 1223, "kind": "distil", "n": 1, "paper": "PPR535353", "t": "2026-11-30T23:47:49Z"}
+{"code": "unresolved", "gene": "CDC25", "kind": "refuse", "paper": "PPR535353", "partner": "REM domain", "t": "2026-11-30T23:47:49Z"}
+{"chars": 6068, "kind": "distil", "n": 4, "paper": "PPR239992", "t": "2026-11-30T23:47:52Z"}
+{"code": "unresolved", "gene": "Mp PA14", "kind": "refuse", "paper": "PPR239992", "partner": "l-fucose", "t": "2026-11-30T23:47:53Z"}
+{"code": "unresolved", "gene": "Mp PA14", "kind": "refuse", "paper": "PPR239992", "partner": "alpha-L-arabinopyranose", "t": "2026-11-30T23:47:54Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR239992", "t": "2026-11-30T23:47:54Z"}
+{"code": "unresolved", "gene": "Mp PA14", "kind": "refuse", "paper": "PPR239992", "partner": "beta-mannopyranose", "t": "2026-11-30T23:47:58Z"}
+{"chars": 5731, "kind": "distil", "n": 4, "paper": "PPR463303", "t": "2026-11-30T23:48:01Z"}
+{"chars": 1457, "kind": "distil", "n": 1, "paper": "PPR590543", "t": "2026-11-30T23:48:04Z"}
+{"kind": "skip", "paper": "PPR764620", "t": "2026-11-30T23:48:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR767991", "t": "2026-11-30T23:48:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR286634", "t": "2026-11-30T23:48:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR89294", "t": "2026-11-30T23:48:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR379480", "t": "2026-11-30T23:48:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR783400", "t": "2026-11-30T23:48:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR14044", "t": "2026-11-30T23:48:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR521336", "t": "2026-11-30T23:48:05Z", "why": "no cue window"}
+{"chars": 2863, "kind": "distil", "n": 1, "paper": "PPR315463", "t": "2026-11-30T23:48:06Z"}
+{"kind": "skip", "paper": "PPR112657", "t": "2026-11-30T23:48:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR750526", "t": "2026-11-30T23:48:07Z", "why": "no cue window"}
+{"chars": 645, "kind": "distil", "n": 0, "paper": "PPR56950", "t": "2026-11-30T23:48:08Z"}
+{"kind": "skip", "paper": "PPR466580", "t": "2026-11-30T23:48:08Z", "why": "no cue window"}
+{"chars": 1442, "kind": "distil", "n": 0, "paper": "PPR276891", "t": "2026-11-30T23:48:09Z"}
+{"kind": "skip", "paper": "PPR609991", "t": "2026-11-30T23:48:09Z", "why": "no cue window"}
+{"chars": 1446, "kind": "distil", "n": 1, "paper": "PPR364442", "t": "2026-11-30T23:48:10Z"}
+{"code": "unresolved", "gene": "NUP", "kind": "refuse", "paper": "PPR364442", "partner": "DNA circles", "t": "2026-11-30T23:48:11Z"}
+{"chars": 1311, "kind": "distil", "n": 0, "paper": "PPR363916", "t": "2026-11-30T23:48:12Z"}
+{"kind": "skip", "paper": "PPR16290", "t": "2026-11-30T23:48:12Z", "why": "no cue window"}
+{"chars": 489, "kind": "distil", "n": 0, "paper": "PPR62834", "t": "2026-11-30T23:48:13Z"}
+{"chars": 444, "kind": "distil", "n": 0, "paper": "PPR73672", "t": "2026-11-30T23:48:14Z"}
+{"chars": 1999, "kind": "distil", "n": 4, "paper": "PPR20547", "t": "2026-11-30T23:48:16Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR20547", "partner": "PI4P", "t": "2026-11-30T23:48:16Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR20547", "partner": "PI4P", "t": "2026-11-30T23:48:16Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR20547", "partner": "PI4P", "t": "2026-11-30T23:48:16Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR20547", "partner": "PI3P", "t": "2026-11-30T23:48:16Z"}
+{"chars": 1376, "kind": "distil", "n": 1, "paper": "PPR92846", "t": "2026-11-30T23:48:17Z"}
+{"kind": "skip", "paper": "PPR537731", "t": "2026-11-30T23:48:17Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR753260", "t": "2026-11-30T23:48:17Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P53011", "ok": false, "paper": "PPR178188", "sentence": "We solved Nup85 trunk-crown -Seh1 in complex with VHH-SAN2 by molecular replacement (MR) using the structure of scNup85 1-564 -Seh1 as a search model 18 (Fig. 3 ).", "subject": "uniprot:P46673", "t": "2026-11-30T23:48:18Z", "trail": [["cheap", "SEH1", false]]}
+{"kind": "verdict", "object": "uniprot:P38830", "ok": false, "paper": "PPR719297", "sentence": "Mek1 binds and phosphorylates Ndt80 to inactivate it.", "subject": "uniprot:P24719", "t": "2026-11-30T23:48:23Z", "trail": [["cheap", "NDT80", true], ["cheap", "GCG", false], ["cheap", "HBB", false], ["mid", "NDT80", true], ["mid", "GCG", false], ["strong", "NDT80", false]]}
+{"kind": "verdict", "object": "uniprot:Q99567", "ok": false, "paper": "PPR463303", "sentence": "Low scores were obtained for regions Nup88 coiled-coil (611\u2013628) interacting with Nup214 coiled-coil (1091\u20131100) and Nup214 \u03b2-propeller (201\u2013351) (Supplemental Figure S4a).", "subject": "uniprot:P35658", "t": "2026-11-30T23:48:24Z", "trail": [["cheap", "Nup88 coiled-coil (611\u2013628) (NUP88)", false]]}
+{"kind": "verdict", "object": "uniprot:Q99567", "ok": false, "paper": "PPR463303", "sentence": "A high convolution score suggests that Nup62 coiled-coil (370\u2013492) and Nup88 coiled-coil (609\u2013626) have strong interaction between them.", "subject": "uniprot:P37198", "t": "2026-11-30T23:48:27Z", "trail": [["cheap", "Nup88 coiled-coil (609\u2013626) (NUP88)", true], ["cheap", "APOA1", false], ["cheap", "CRP", false], ["mid", "Nup88 coiled-coil (609\u2013626) (NUP88)", false]]}
+{"kind": "verdict", "object": "uniprot:P37198", "ok": false, "paper": "PPR463303", "sentence": "Thus, it became evident ( Figure 2E ) that the coiled-coil domains of Nup88 517-742 , Nup214 693-976 , and Nup62 322-525 are capable of forming stable complexes, as they are not washed away during the two steps of the purification (Supplemental Figure S6 and Figure 2 ).", "subject": "uniprot:Q99567", "t": "2026-11-30T23:48:31Z", "trail": [["cheap", "Nup62 322-525 (NUP62)", true], ["cheap", "APOA1", false], ["cheap", "GCG", false], ["mid", "Nup62 322-525 (NUP62)", false]]}
+{"kind": "verdict", "object": "uniprot:P38144", "ok": false, "paper": "PPR590543", "sentence": "We then performed a co-IP assay and found that Cdc4-HA co-precipitates with Isw1-Flag ( Figure 7d ).", "subject": "uniprot:P07834", "t": "2026-11-30T23:48:35Z", "trail": [["cheap", "ISW1", true], ["cheap", "GAPDH", false], ["cheap", "LEP", false], ["mid", "ISW1", false]]}
+{"kind": "verdict", "object": "uniprot:P48589", "ok": false, "paper": "PPR315463", "sentence": "These candidate poses placed the catalytic cysteine of Rad6 (C88) near the ubiquitinated lysine residues of eS12 (K85 and K90) and an acidic region of Rad6 (60-DEE-62) close to hydrophobic patches on the ribosome surface ( Figures 3A and S4F ).", "subject": "uniprot:P06104", "t": "2026-11-30T23:48:36Z", "trail": [["cheap", "eS12 (RPS12)", false]]}
+{"kind": "verdict", "object": "uniprot:P16474", "ok": false, "paper": "PPR92846", "sentence": "Together, our data suggest that IRE1 LD binds unfolded proteins in the ER lumen to partially inhibit UPR activation.", "subject": "uniprot:P32361", "t": "2026-11-30T23:48:37Z", "trail": [["cheap", "unfolded proteins in the ER lumen (KAR2)", false]]}
+{"candidates": 8, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 4.8954, "t": "2026-11-30T23:48:37Z"}
+{"kind": "skip", "paper": "PPR183516", "t": "2026-11-30T23:54:32Z", "why": "no full text"}
+{"chars": 3779, "kind": "distil", "n": 4, "paper": "PPR174287", "t": "2026-11-30T23:54:35Z"}
+{"code": "unresolved", "gene": "CDK12", "kind": "refuse", "paper": "PPR174287", "partner": "HQ461", "t": "2026-11-30T23:54:41Z"}
+{"code": "unresolved", "gene": "DDB1", "kind": "refuse", "paper": "PPR174287", "partner": "HQ461", "t": "2026-11-30T23:54:41Z"}
+{"kind": "skip", "paper": "PPR256065", "t": "2026-11-30T23:54:41Z", "why": "no cue window"}
+{"chars": 1345, "kind": "distil", "n": 0, "paper": "PPR157410", "t": "2026-11-30T23:54:42Z"}
+{"kind": "skip", "paper": "PPR252698", "t": "2026-11-30T23:54:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR102291", "t": "2026-11-30T23:54:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR112425", "t": "2026-11-30T23:54:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR266890", "t": "2026-11-30T23:54:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR444890", "t": "2026-11-30T23:54:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR70784", "t": "2026-11-30T23:54:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR195182", "t": "2026-11-30T23:54:42Z", "why": "no cue window"}
+{"chars": 1159, "kind": "distil", "n": 1, "paper": "PPR72991", "t": "2026-11-30T23:54:44Z"}
+{"code": "unresolved", "gene": "RDE1", "kind": "refuse", "paper": "PPR72991", "partner": "PRP43", "t": "2026-11-30T23:54:45Z"}
+{"kind": "skip", "paper": "PPR293064", "t": "2026-11-30T23:54:45Z", "why": "no cue window"}
+{"chars": 540, "kind": "distil", "n": 0, "paper": "PPR54732", "t": "2026-11-30T23:54:46Z"}
+{"kind": "skip", "paper": "PPR83888", "t": "2026-11-30T23:54:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR295756", "t": "2026-11-30T23:54:46Z", "why": "no cue window"}
+{"chars": 393, "kind": "distil", "n": 0, "paper": "PPR30020", "t": "2026-11-30T23:54:47Z"}
+{"kind": "verdict", "object": "uniprot:O75909", "ok": false, "paper": "PPR174287", "sentence": "Using western blotting, we found CDK12 stably associated with CCNK, doing so in an HQ461-independent manner.", "subject": "uniprot:Q9NYV4", "t": "2026-11-30T23:54:48Z", "trail": [["cheap", "CCNK", false]]}
+{"kind": "verdict", "object": "uniprot:Q16531", "ok": true, "paper": "PPR174287", "sentence": "Using FLAG antibody-conjugated resin to pulldown FLAG-DDB1, we found that DDB1 formed a near-stoichiometric complex with CDK12KD/CCNK\u0394C in an HQ461-dependent manner ( Figure 5\u2014figure supplement 1A ).", "subject": "uniprot:Q9NYV4", "t": "2026-11-30T23:54:53Z", "trail": [["cheap", "DDB1", true], ["cheap", "HBB", false], ["cheap", "LEP", false], ["mid", "DDB1", true], ["mid", "HBB", false], ["strong", "DDB1", true], ["strong", "ACTB", false]]}
+{"candidates": 2, "kind": "turn", "papers": 17, "released": 1, "sealed": 2, "spent": 5.1115, "t": "2026-11-30T23:55:04Z"}
