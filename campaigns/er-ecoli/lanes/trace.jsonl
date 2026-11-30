@@ -74,3 +74,59 @@
 {"kind": "verdict", "object": "uniprot:O14745", "ok": false, "paper": "PPR848053", "sentence": "NHERF-1 contains two PDZ domains that can each bind the PDZ binding motif found at the Cterm of CFTR.", "subject": "uniprot:P13569", "t": "2026-11-30T23:07:24Z", "trail": [["cheap", "NHERF-1 (NHERF1)", true], ["cheap", "LEP", false], ["cheap", "ACTB", false], ["mid", "NHERF-1 (NHERF1)", false]]}
 {"kind": "verdict", "object": "uniprot:P0DP23", "ok": true, "paper": "PPR848053", "sentence": "We also observed that calcium-loaded calmodulin binds the CFTR R region using BLI ( Fig. 2 B and SI Appendix , Fig. S3 B ).", "subject": "uniprot:P13569", "t": "2026-11-30T23:07:30Z", "trail": [["cheap", "calcium-loaded calmodulin (CALM1)", true], ["cheap", "LEP", false], ["cheap", "TTR", false], ["mid", "calcium-loaded calmodulin (CALM1)", true], ["mid", "LEP", false], ["strong", "calcium-loaded calmodulin (CALM1)", true], ["strong", "ACTB", false]]}
 {"candidates": 8, "kind": "turn", "papers": 30, "released": 3, "sealed": 6, "spent": 3.7876, "t": "2026-11-30T23:08:02Z"}
+{"chars": 2067, "kind": "distil", "n": 1, "paper": "PPR897314", "t": "2026-11-30T23:34:16Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR897314", "t": "2026-11-30T23:34:16Z"}
+{"kind": "skip", "paper": "PPR1068755", "t": "2026-11-30T23:34:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR896834", "t": "2026-11-30T23:34:16Z", "why": "no cue window"}
+{"chars": 4668, "kind": "distil", "n": 2, "paper": "PPR785075", "t": "2026-11-30T23:34:18Z"}
+{"kind": "skip", "paper": "PPR1064336", "t": "2026-11-30T23:34:20Z", "why": "no cue window"}
+{"chars": 293, "kind": "distil", "n": 0, "paper": "PPR882513", "t": "2026-11-30T23:34:21Z"}
+{"chars": 4706, "kind": "distil", "n": 1, "paper": "PPR574307", "t": "2026-11-30T23:34:22Z"}
+{"chars": 1441, "kind": "distil", "n": 2, "paper": "PPR808309", "t": "2026-11-30T23:34:26Z"}
+{"code": "unresolved", "gene": "dsbB", "kind": "refuse", "paper": "PPR808309", "partner": "UQ-8", "t": "2026-11-30T23:34:27Z"}
+{"code": "unresolved", "gene": "dsbB", "kind": "refuse", "paper": "PPR808309", "partner": "W2", "t": "2026-11-30T23:34:29Z"}
+{"chars": 548, "kind": "distil", "n": 1, "paper": "PPR867567", "t": "2026-11-30T23:34:30Z"}
+{"kind": "skip", "paper": "PPR970134", "t": "2026-11-30T23:34:30Z", "why": "no cue window"}
+{"chars": 2317, "kind": "distil", "n": 4, "paper": "PPR409930", "t": "2026-11-30T23:34:33Z"}
+{"code": "unresolved", "gene": "DHDDS", "kind": "refuse", "paper": "PPR409930", "partner": "Mg2+", "t": "2026-11-30T23:34:33Z"}
+{"chars": 2840, "kind": "distil", "n": 1, "paper": "PPR705378", "t": "2026-11-30T23:34:36Z"}
+{"chars": 3885, "kind": "distil", "n": 3, "paper": "PPR479172", "t": "2026-11-30T23:34:38Z"}
+{"code": "unresolved", "gene": "NS1", "kind": "refuse", "paper": "PPR479172", "partner": "Fab56.2", "t": "2026-11-30T23:34:38Z"}
+{"code": "unresolved", "gene": "NS1", "kind": "refuse", "paper": "PPR479172", "partner": "HDL", "t": "2026-11-30T23:34:39Z"}
+{"code": "unresolved", "gene": "NS1", "kind": "refuse", "paper": "PPR479172", "partner": "Fab56.2", "t": "2026-11-30T23:34:39Z"}
+{"chars": 1052, "kind": "distil", "n": 1, "paper": "PPR802198", "t": "2026-11-30T23:34:40Z"}
+{"chars": 6631, "kind": "distil", "n": 3, "paper": "PPR594923", "t": "2026-11-30T23:34:43Z"}
+{"code": "unresolved", "gene": "MINDY1", "kind": "refuse", "paper": "PPR594923", "partner": "K63-linked Ub", "t": "2026-11-30T23:34:46Z"}
+{"code": "unresolved", "gene": "RFC1", "kind": "refuse", "paper": "PPR594923", "partner": "K48\u2013K63-branched Ub4", "t": "2026-11-30T23:34:47Z"}
+{"code": "unresolved", "gene": "ATXN3", "kind": "refuse", "paper": "PPR594923", "partner": "NbSL3.3Q", "t": "2026-11-30T23:34:49Z"}
+{"chars": 1631, "kind": "distil", "n": 1, "paper": "PPR426988", "t": "2026-11-30T23:34:51Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR426988", "t": "2026-11-30T23:34:51Z"}
+{"chars": 2294, "kind": "distil", "n": 0, "paper": "PPR542754", "t": "2026-11-30T23:34:52Z"}
+{"chars": 3003, "kind": "distil", "n": 4, "paper": "PPR221414", "t": "2026-11-30T23:34:54Z"}
+{"kind": "skip", "paper": "PPR632349", "t": "2026-11-30T23:34:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR683762", "t": "2026-11-30T23:34:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR719335", "t": "2026-11-30T23:34:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR419921", "t": "2026-11-30T23:34:56Z", "why": "no cue window"}
+{"chars": 577, "kind": "distil", "n": 2, "paper": "PPR697716", "t": "2026-11-30T23:34:58Z"}
+{"code": "unresolved", "gene": "SSB1", "kind": "refuse", "paper": "PPR697716", "partner": "ssDNA", "t": "2026-11-30T23:34:58Z"}
+{"code": "unresolved", "gene": "SSB1", "kind": "refuse", "paper": "PPR697716", "partner": "ssRNA", "t": "2026-11-30T23:34:58Z"}
+{"kind": "skip", "paper": "PPR775882", "t": "2026-11-30T23:34:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1008711", "t": "2026-11-30T23:34:58Z", "why": "no cue window"}
+{"chars": 713, "kind": "distil", "n": 1, "paper": "PPR1086950", "t": "2026-11-30T23:35:00Z"}
+{"kind": "skip", "paper": "PPR917809", "t": "2026-11-30T23:35:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR293390", "t": "2026-11-30T23:35:00Z", "why": "no cue window"}
+{"chars": 2454, "kind": "distil", "n": 1, "paper": "PPR523072", "t": "2026-11-30T23:35:01Z"}
+{"code": "unresolved", "gene": "Cpl1", "kind": "refuse", "paper": "PPR523072", "partner": "chitobiose", "t": "2026-11-30T23:35:03Z"}
+{"kind": "skip", "paper": "PPR547195", "t": "2026-11-30T23:35:03Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P46777", "ok": false, "paper": "PPR785075", "sentence": "SURF2 interacts directly with RPL5 and RPL11 in vitro Following NS, MDM2 binds to free 5S particles mainly through direct interaction with RPL11, mediated by its zinc-finger domain 36 , 42 .", "subject": "uniprot:Q15527", "t": "2026-11-30T23:35:06Z", "trail": [["cheap", "RPL5", true], ["cheap", "ALB", false], ["cheap", "CALM1", false], ["mid", "RPL5", false]]}
+{"kind": "verdict", "object": "uniprot:P62913", "ok": true, "paper": "PPR785075", "sentence": "SURF2 interacts directly with RPL5 and RPL11 in vitro Following NS, MDM2 binds to free 5S particles mainly through direct interaction with RPL11, mediated by its zinc-finger domain 36 , 42 .", "subject": "uniprot:Q15527", "t": "2026-11-30T23:35:13Z", "trail": [["cheap", "RPL11", true], ["cheap", "CRP", false], ["cheap", "GAPDH", false], ["mid", "RPL11", true], ["mid", "CRP", false], ["strong", "RPL11", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:C1P609", "ok": false, "paper": "PPR574307", "sentence": "In summary, SecYEG and YidC potentially serve as mRNA receptors at the E. coli membrane.", "subject": "uniprot:P0AGA2", "t": "2026-11-30T23:35:14Z", "trail": [["cheap", "mRNA encoding for the single-spanning membrane protein YohP (yohP)", false]]}
+{"kind": "verdict", "object": "uniprot:P10591", "ok": false, "paper": "PPR867567", "sentence": "the main phenotypic defects seen in the KQ mutants are likely a result of the loss of ability to bind Ssa1 and stimulate the Ssa1 ATPase activity.", "subject": "uniprot:P25491", "t": "2026-11-30T23:35:19Z", "trail": [["cheap", "SSA1", true], ["cheap", "GAPDH", false], ["cheap", "CRP", false], ["mid", "SSA1", true], ["mid", "GAPDH", false], ["strong", "SSA1", false]]}
+{"kind": "verdict", "object": "chebi:16189", "ok": false, "paper": "PPR409930", "sentence": "At S 2 , the pyrophosphate group of IPP ( Fig. 2A ), the sulfate ion ( Fig. 2B ), or the pyrophosphate of IsPP ( Fig. 2, C and D ) is stabilized by R205, R211, and S213 from DHDDS and the backbone nitrogen of G292 from NgBR.", "subject": "uniprot:Q86SQ9", "t": "2026-11-30T23:35:20Z", "trail": [["cheap", "sulfate ion (sulfate)", false]]}
+{"kind": "verdict", "object": "uniprot:Q86SQ9", "ok": false, "paper": "PPR409930", "sentence": "In all the structures, the NgBR C-terminal carboxylate (K293) interacts with R37 and R85 of DHDDS, involved in substrate coordination at S 1 ( Fig. 2 ).", "subject": "uniprot:Q96E22", "t": "2026-11-30T23:35:21Z", "trail": [["cheap", "DHDDS", false]]}
+{"kind": "verdict", "object": "uniprot:O00429", "ok": false, "paper": "PPR705378", "sentence": "When Mff is also present, GMP-PCP results in Mff sedimentation at approximately stoichiometric amounts to Drp1 (Supplemental Figure S2).", "subject": "uniprot:Q9GZY8", "t": "2026-11-30T23:35:25Z", "trail": [["cheap", "Drp1", true], ["cheap", "INS", false], ["cheap", "HBB", false], ["mid", "Drp1", false]]}
+{"kind": "verdict", "object": "uniprot:Q14444", "ok": false, "paper": "PPR802198", "sentence": "Overall, these data suggest that V11A might induce a moderate decrease in stability in vitro, but it still promotes dimerization of the NTF2L domain.", "subject": "uniprot:Q13283", "t": "2026-11-30T23:35:29Z", "trail": [["cheap", "Caprin-1 (CAPRIN1)", true], ["cheap", "GCG", false], ["cheap", "MB", false], ["mid", "Caprin-1 (CAPRIN1)", false]]}
+{"kind": "verdict", "object": "uniprot:P0DN84", "ok": false, "paper": "PPR221414", "sentence": "These data support the observation that DWORF directly increases the calcium-dependent ATPase activity of SERCA ( Figure 2 ).", "subject": "uniprot:P16615", "t": "2026-11-30T23:35:33Z", "trail": [["cheap", "DWORF", true], ["cheap", "GCG", false], ["cheap", "CALM1", false], ["mid", "DWORF", true], ["mid", "GCG", false], ["strong", "DWORF", false]]}
+{"kind": "verdict", "object": "uniprot:P26678", "ok": false, "paper": "PPR221414", "sentence": "PLN binds to SERCA in a groove formed by transmembrane segments M2, M6, and M9 ( Akin et al., 2013 ; Toyoshima et al., 2013 ; Winther et al., 2013 ).", "subject": "uniprot:P16615", "t": "2026-11-30T23:35:37Z", "trail": [["cheap", "PLN", true], ["cheap", "APOA1", false], ["cheap", "ALB", false], ["mid", "PLN", false]]}
+{"kind": "verdict", "object": "chebi:52646", "ok": false, "paper": "PPR1086950", "sentence": "LMB blocks CRM1-dependent nuclear export of various NES-containing proteins 38 , 39 by covalently binding to a critical cysteine residue in CRM1, thereby preventing the formation of a stable export complex 40 , 41 .", "subject": "uniprot:O14980", "t": "2026-11-30T23:35:37Z", "trail": [["cheap", "Leptomycin B (LMB) (Leptomycin B)", false]]}
+{"candidates": 11, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.5848, "t": "2026-11-30T23:36:03Z"}

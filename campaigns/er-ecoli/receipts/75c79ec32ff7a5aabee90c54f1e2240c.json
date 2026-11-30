@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39333141",
+  "root": "1ab55435ff0d207182f59a40ed48bb2124ec80aef6bc05c198138976e6e0f8af",
+  "receipt": {
+    "success": true,
+    "transaction": "1ab55435ff0d207182f59a40ed48bb2124ec80aef6bc05c198138976e6e0f8af",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d1af7966383be2d8088c67a311f5e854714ae2ae6043e42b031322f6006aab84",
+            "id": "pmid:39333141",
+            "root": "1ab55435ff0d207182f59a40ed48bb2124ec80aef6bc05c198138976e6e0f8af",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:36:03.525Z"
+          },
+          "sig": "hHCFz8qQMFisAUc-i0-Vjwz2nfobYRORXcIpFj3xIZCcG8o0u5zQyK28AInw3YPf6n0sf4P3aUiAzW6SZ9mDDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "SURF2 is a MDM2 antagonist in triggering the nucleolar stress response."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39333141%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0cddff1265c2be19ab15bec4e823fb53d69f0590b129495e6430d8e54caa903d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39333141"
+    }
+  ]
+}
