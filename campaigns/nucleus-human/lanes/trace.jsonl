@@ -372,3 +372,58 @@
 {"kind": "verdict", "object": "uniprot:Q7Z3K3", "ok": true, "paper": "PPR914711", "sentence": "This approach enabled us to predict a high-confidence interaction between the CHAMP1 N-terminal ZnF domain (1\u201387 aa) and the structured C-terminus of POGZ (1021\u20131410 aa) (Fig. 1a, b ).", "subject": "uniprot:Q96JM3", "t": "2026-11-30T23:52:24Z", "trail": [["cheap", "POGZ", true], ["cheap", "ALB", false], ["cheap", "ACTB", false], ["mid", "POGZ", true], ["mid", "ALB", false], ["strong", "POGZ", true], ["strong", "CALM1", false]]}
 {"kind": "verdict", "object": "uniprot:Q15047", "ok": false, "paper": "PPR914711", "sentence": "A strong interaction between SETDB1 and the Zn-fingers (type 2\u20137) of POGZ was predicted (iPTM = 0.85) (Fig. 5d ).", "subject": "uniprot:Q7Z3K3", "t": "2026-11-30T23:52:24Z", "trail": [["cheap", "SETDB1", false]]}
 {"candidates": 12, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 5.0671, "t": "2026-11-30T23:52:34Z"}
+{"chars": 6219, "kind": "distil", "n": 4, "paper": "PPR1018009", "t": "2026-11-30T23:57:19Z"}
+{"code": "unresolved", "gene": "RNF114", "kind": "refuse", "paper": "PPR1018009", "partner": "ADPr-Ub", "t": "2026-11-30T23:57:29Z"}
+{"code": "unresolved", "gene": "DTX2", "kind": "refuse", "paper": "PPR1018009", "partner": "ADPr-Ub", "t": "2026-11-30T23:57:30Z"}
+{"code": "unresolved", "gene": "RNF114", "kind": "refuse", "paper": "PPR1018009", "partner": "ADPr-Ub", "t": "2026-11-30T23:57:30Z"}
+{"chars": 615, "kind": "distil", "n": 1, "paper": "PPR935886", "t": "2026-11-30T23:57:32Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR935886", "partner": null, "t": "2026-11-30T23:57:32Z"}
+{"chars": 2262, "kind": "distil", "n": 2, "paper": "PPR1051721", "t": "2026-11-30T23:57:34Z"}
+{"code": "unresolved", "gene": "TF", "kind": "refuse", "paper": "PPR1051721", "partner": "GB1", "t": "2026-11-30T23:57:35Z"}
+{"chars": 426, "kind": "distil", "n": 0, "paper": "PPR968743", "t": "2026-11-30T23:57:36Z"}
+{"kind": "skip", "paper": "PPR1085756", "t": "2026-11-30T23:57:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR987422", "t": "2026-11-30T23:57:36Z", "why": "no cue window"}
+{"chars": 991, "kind": "distil", "n": 1, "paper": "PPR1047837", "t": "2026-11-30T23:57:37Z"}
+{"code": "unresolved", "gene": "CA", "kind": "refuse", "paper": "PPR1047837", "partner": "LEN", "t": "2026-11-30T23:57:38Z"}
+{"kind": "skip", "paper": "PPR1052280", "t": "2026-11-30T23:57:38Z", "why": "no cue window"}
+{"chars": 7039, "kind": "distil", "n": 4, "paper": "PPR529677", "t": "2026-11-30T23:57:40Z"}
+{"chars": 2235, "kind": "distil", "n": 2, "paper": "PPR857559", "t": "2026-11-30T23:57:44Z"}
+{"chars": 1407, "kind": "distil", "n": 1, "paper": "PPR1210423", "t": "2026-11-30T23:57:48Z"}
+{"code": "unresolved", "gene": "PCDH10", "kind": "refuse", "paper": "PPR1210423", "partner": "PCDH10", "t": "2026-11-30T23:57:48Z"}
+{"kind": "skip", "paper": "PPR1215277", "t": "2026-11-30T23:57:48Z", "why": "no cue window"}
+{"chars": 722, "kind": "distil", "n": 1, "paper": "PPR1073847", "t": "2026-11-30T23:57:49Z"}
+{"kind": "skip", "paper": "PPR1032218", "t": "2026-11-30T23:57:50Z", "why": "no cue window"}
+{"chars": 1864, "kind": "distil", "n": 0, "paper": "PPR786306", "t": "2026-11-30T23:57:51Z"}
+{"chars": 308, "kind": "distil", "n": 0, "paper": "PPR1002476", "t": "2026-11-30T23:57:52Z"}
+{"chars": 901, "kind": "distil", "n": 1, "paper": "PPR1023362", "t": "2026-11-30T23:57:54Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR1023362", "t": "2026-11-30T23:57:54Z"}
+{"chars": 572, "kind": "distil", "n": 0, "paper": "PPR991165", "t": "2026-11-30T23:57:55Z"}
+{"chars": 1715, "kind": "distil", "n": 0, "paper": "PPR918344", "t": "2026-11-30T23:57:56Z"}
+{"chars": 1366, "kind": "distil", "n": 2, "paper": "PPR735293", "t": "2026-11-30T23:57:57Z"}
+{"chars": 658, "kind": "distil", "n": 0, "paper": "PPR1112390", "t": "2026-11-30T23:57:58Z"}
+{"chars": 3999, "kind": "distil", "n": 4, "paper": "PPR920183", "t": "2026-11-30T23:58:01Z"}
+{"code": "unresolved", "gene": "DDX41", "kind": "refuse", "paper": "PPR920183", "partner": "pp65", "t": "2026-11-30T23:58:03Z"}
+{"code": "unresolved", "gene": "DDX41", "kind": "refuse", "paper": "PPR920183", "partner": "pp71", "t": "2026-11-30T23:58:04Z"}
+{"chars": 441, "kind": "distil", "n": 0, "paper": "PPR958584", "t": "2026-11-30T23:58:07Z"}
+{"kind": "skip", "paper": "PPR1040553", "t": "2026-11-30T23:58:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR767946", "t": "2026-11-30T23:58:07Z", "why": "no cue window"}
+{"chars": 847, "kind": "distil", "n": 0, "paper": "PPR1227603", "t": "2026-11-30T23:58:08Z"}
+{"kind": "skip", "paper": "PPR855006", "t": "2026-11-30T23:58:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1226898", "t": "2026-11-30T23:58:08Z", "why": "no cue window"}
+{"chars": 1438, "kind": "distil", "n": 2, "paper": "PPR938243", "t": "2026-11-30T23:58:11Z"}
+{"code": "unresolved", "gene": "RBDCRD", "kind": "refuse", "paper": "PPR938243", "partner": "RAS", "t": "2026-11-30T23:58:12Z"}
+{"kind": "skip", "paper": "PPR1053181", "t": "2026-11-30T23:58:12Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P62837", "ok": false, "paper": "PPR1018009", "sentence": "We first modelled how RNF114 binds to E2 UbcH5B and Ub.", "subject": "uniprot:Q9Y508", "t": "2026-11-30T23:58:13Z", "trail": [["cheap", "UbcH5B (UBE2D2)", false]]}
+{"kind": "verdict", "object": "uniprot:P02787", "ok": false, "paper": "PPR1051721", "sentence": "Conversely, blue light induces ON state OptoChaperone, which captures HSF1 and prevents HSF1 self-assembly.", "subject": "uniprot:Q00613", "t": "2026-11-30T23:58:14Z", "trail": [["cheap", "TF", false]]}
+{"kind": "verdict", "object": "uniprot:P27694", "ok": false, "paper": "PPR529677", "sentence": "A co-immunoprecipitation experiment was performed, and the results showed that endogenous RPA co-immunoprecipitated with RTEL1, suggesting physical interaction between RPA and RTEL1 (Figure 1C ).", "subject": "uniprot:Q9NZ71", "t": "2026-11-30T23:58:16Z", "trail": [["cheap", "endogenous RPA (RPA1)", true], ["cheap", "HBB", false], ["cheap", "INS", false], ["mid", "endogenous RPA (RPA1)", false]]}
+{"kind": "verdict", "object": "uniprot:P15927", "ok": true, "paper": "PPR529677", "sentence": "Based on these results, we conclude that primarily HHD2 of RTEL1 interacts with the 32C domain of RPA.", "subject": "uniprot:Q9NZ71", "t": "2026-11-30T23:58:22Z", "trail": [["cheap", "32C (RPA2)", true], ["cheap", "GCG", false], ["cheap", "ACTB", false], ["mid", "32C (RPA2)", true], ["mid", "GCG", false], ["strong", "32C (RPA2)", true], ["strong", "ALB", false]]}
+{"kind": "verdict", "object": "chebi:9160", "ok": true, "paper": "PPR529677", "sentence": "Single stranded ssDNA-12 and ssDNA-22 sequences showed interaction with HHD2 (Figure 7B and C ) with K d values of 1.51 \u00b1 0.14 and 0.94 \u00b1 0.13 \u03bcM, respectively derived using ITC titrations (Table 3 ).", "subject": "uniprot:Q9NZ71", "t": "2026-11-30T23:58:27Z", "trail": [["cheap", "ssDNA-12 (single-stranded DNA)", true], ["cheap", "glucose", false], ["cheap", "histamine", false], ["mid", "ssDNA-12 (single-stranded DNA)", true], ["mid", "glucose", false], ["strong", "ssDNA-12 (single-stranded DNA)", true], ["strong", "biotin", false]]}
+{"kind": "verdict", "object": "uniprot:Q99728", "ok": false, "paper": "PPR857559", "sentence": "With the exceptions of T37A, T37K and R71G variants, pathogenic RING mutations resulted in a significant decrease in cross-correlation between GFP-BRCA1 and mCherry-BARD1 ( P < 0.02), whereas benign variants showed no significant impact on binding (Fig. 5 C; Table 1 ).", "subject": "uniprot:P38398", "t": "2026-11-30T23:58:32Z", "trail": [["cheap", "BARD1", true], ["cheap", "TTR", false], ["cheap", "LEP", false], ["mid", "BARD1", true], ["mid", "TTR", false], ["strong", "BARD1", false]]}
+{"kind": "verdict", "object": "uniprot:P17535", "ok": false, "paper": "PPR857559", "sentence": "The interaction between Menin and JUND was assessed in lysates, revealing a cross-correlation of 21% (Fig. 7 B, right panel).", "subject": "uniprot:O00255", "t": "2026-11-30T23:58:32Z", "trail": [["cheap", "JUND", false]]}
+{"kind": "verdict", "object": "uniprot:O14965", "ok": false, "paper": "PPR1073847", "sentence": "Because T. gondii also encodes two INCENP paralogues that interact with TgARK1 20 , we examined INCENP evolution with a focus on alveolates and apicomplexans (Fig. 7b, c ).", "subject": "uniprot:Q9NQS7", "t": "2026-11-30T23:58:33Z", "trail": [["cheap", "TgARK1 (ARK1)", false]]}
+{"kind": "verdict", "object": "uniprot:P12956", "ok": false, "paper": "PPR735293", "sentence": "DNA-PK binds Ku70/80 at DSB ends, phosphorylating H2AX exclusively at the break.", "subject": "uniprot:P78527", "t": "2026-11-30T23:58:38Z", "trail": [["cheap", "Ku70/80 (XRCC6)", true], ["cheap", "ALB", false], ["cheap", "APOA1", false], ["mid", "Ku70/80 (XRCC6)", true], ["mid", "ALB", false], ["strong", "Ku70/80 (XRCC6)", false]]}
+{"kind": "verdict", "object": "uniprot:P20848", "ok": false, "paper": "PPR735293", "sentence": "ATR is recruited to RPA-coated ssDNA via its interaction partner ATRIP and phosphorylates H2AX in proximity.", "subject": "uniprot:Q8WXE1", "t": "2026-11-30T23:58:39Z", "trail": [["cheap", "ATR", false]]}
+{"kind": "verdict", "object": "uniprot:Q86WV6", "ok": false, "paper": "PPR920183", "sentence": "Furthermore, we confirmed the interaction between STING and BTK ( Fig. 3A ; Fig. S2A ), as well as STING and DDX41 ( Fig. 3B ; Fig.", "subject": "uniprot:Q06187", "t": "2026-11-30T23:58:44Z", "trail": [["cheap", "STING (STING1)", true], ["cheap", "HBB", false], ["cheap", "CALM1", false], ["mid", "STING (STING1)", true], ["mid", "HBB", false], ["strong", "STING (STING1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q86WV6", "ok": false, "paper": "PPR920183", "sentence": "Furthermore, we confirmed the interaction between STING and BTK ( Fig. 3A ; Fig. S2A ), as well as STING and DDX41 ( Fig. 3B ; Fig.", "subject": "uniprot:Q9UJV9", "t": "2026-11-30T23:58:49Z", "trail": [["cheap", "STING (STING1)", true], ["cheap", "HBB", false], ["cheap", "MB", false], ["mid", "STING (STING1)", true], ["mid", "HBB", false], ["strong", "STING (STING1)", false]]}
+{"kind": "verdict", "object": "chebi:15996", "ok": false, "paper": "PPR938243", "sentence": "Nonetheless, wild-type RAS also binds GTP, which explains sensor response in HEK293 cells that overexpress wild-type RAS and contain relatively high levels of RAS-GTP ( Figure 1f ).", "subject": "uniprot:Q07152", "t": "2026-11-30T23:58:53Z", "trail": [["cheap", "GTP", true], ["cheap", "glucose", false], ["cheap", "dopamine", false], ["mid", "GTP", true], ["mid", "glucose", false], ["strong", "GTP", false]]}
+{"candidates": 13, "kind": "turn", "papers": 30, "released": 2, "sealed": 2, "spent": 5.256, "t": "2026-11-30T23:58:58Z"}

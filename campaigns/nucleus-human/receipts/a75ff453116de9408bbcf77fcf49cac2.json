@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38153196",
+  "root": "d847992ff20996e301df90a9647dbe03a72aa4cbc792c144750062bfb36dd1aa",
+  "receipt": {
+    "success": true,
+    "transaction": "d847992ff20996e301df90a9647dbe03a72aa4cbc792c144750062bfb36dd1aa",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ec0323c3bff36ddc271ce3fed93a8fd4d96e83a134c0b4ea71fcc8507f31fc99",
+            "id": "pmid:38153196",
+            "root": "d847992ff20996e301df90a9647dbe03a72aa4cbc792c144750062bfb36dd1aa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:58:58.762Z"
+          },
+          "sig": "fI-I_fr6dlEGMK7IgO-YOhm9JlxK_tAARLyotl959E3ex94UnXog4FRvDYtQy1nUqnOwtFBh-FcjbVG9xOIbBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Harmonin homology domain-mediated interaction of RTEL1 helicase with RPA and DNA provides insights into its recruitment to DNA repair sites."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38153196%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a579df4135231264a5437b24937a660d830b2f16d7f99f272d330463f93c0cc5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38153196"
+    }
+  ]
+}
