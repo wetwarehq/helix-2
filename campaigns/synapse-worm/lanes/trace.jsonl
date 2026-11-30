@@ -47,3 +47,57 @@
 {"kind": "verdict", "object": "uniprot:P48181", "ok": false, "paper": "PPR493713", "sentence": "Interestingly, the SH3 domain also mediates the interaction between LIN-2 and UNC-29 ( Fig 7A and 7D ).", "subject": "uniprot:P54936", "t": "2026-11-30T23:04:50Z", "trail": [["cheap", "unc-29", true], ["cheap", "TTR", false], ["cheap", "CALM1", false], ["mid", "unc-29", false]]}
 {"kind": "verdict", "object": "uniprot:Q9N2Z7", "ok": false, "paper": "PPR510487", "sentence": "This indicates that the interaction between SID-3 and WWP-1 was abolished and is necessary for proper DAT-1 regulation ( Fig. 4 G ).", "subject": "uniprot:Q10925", "t": "2026-11-30T23:04:50Z", "trail": [["cheap", "wwp-1", false]]}
 {"candidates": 3, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.7258, "t": "2026-11-30T23:05:22Z"}
+{"kind": "skip", "paper": "PPR292040", "t": "2026-11-30T23:08:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR111169", "t": "2026-11-30T23:08:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR260094", "t": "2026-11-30T23:08:29Z", "why": "no cue window"}
+{"chars": 2827, "kind": "distil", "n": 4, "paper": "PPR116519", "t": "2026-11-30T23:08:32Z"}
+{"code": "unresolved", "gene": "Ythdc1", "kind": "refuse", "paper": "PPR116519", "partner": "N6-methyladenosine", "t": "2026-11-30T23:08:32Z"}
+{"code": "unresolved", "gene": "Ythdf", "kind": "refuse", "paper": "PPR116519", "partner": "N6-methyladenosine", "t": "2026-11-30T23:08:33Z"}
+{"code": "unresolved", "gene": "Ythdc1", "kind": "refuse", "paper": "PPR116519", "partner": "N6-methyladenosine", "t": "2026-11-30T23:08:33Z"}
+{"code": "unresolved", "gene": "Ythdf", "kind": "refuse", "paper": "PPR116519", "partner": "N6-methyladenosine", "t": "2026-11-30T23:08:33Z"}
+{"kind": "skip", "paper": "PPR459890", "t": "2026-11-30T23:08:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR171966", "t": "2026-11-30T23:08:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR18955", "t": "2026-11-30T23:08:33Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 7, "released": 0, "sealed": 0, "spent": 3.7909, "t": "2026-11-30T23:08:33Z"}
+{"kind": "skip", "paper": "PPR778211", "t": "2026-11-30T23:34:11Z", "why": "no cue window"}
+{"chars": 2028, "kind": "distil", "n": 0, "paper": "PPR663884", "t": "2026-11-30T23:34:12Z"}
+{"kind": "skip", "paper": "PPR957841", "t": "2026-11-30T23:34:12Z", "why": "no cue window"}
+{"chars": 588, "kind": "distil", "n": 1, "paper": "PPR553331", "t": "2026-11-30T23:34:14Z"}
+{"kind": "skip", "paper": "PPR940402", "t": "2026-11-30T23:34:15Z", "why": "no cue window"}
+{"chars": 1520, "kind": "distil", "n": 1, "paper": "PPR724041", "t": "2026-11-30T23:34:17Z"}
+{"code": "unresolved", "gene": "FMNL1", "kind": "refuse", "paper": "PPR724041", "partner": "DID", "t": "2026-11-30T23:34:18Z"}
+{"kind": "skip", "paper": "PPR697672", "t": "2026-11-30T23:34:18Z", "why": "no cue window"}
+{"chars": 2344, "kind": "distil", "n": 1, "paper": "PPR377313", "t": "2026-11-30T23:34:20Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR377313", "t": "2026-11-30T23:34:20Z"}
+{"kind": "skip", "paper": "PPR257227", "t": "2026-11-30T23:34:20Z", "why": "no cue window"}
+{"chars": 1327, "kind": "distil", "n": 1, "paper": "PPR415899", "t": "2026-11-30T23:34:21Z"}
+{"code": "unresolved", "gene": "egl-19", "kind": "refuse", "paper": "PPR415899", "partner": "shn-1", "t": "2026-11-30T23:34:22Z"}
+{"chars": 794, "kind": "distil", "n": 0, "paper": "PPR481583", "t": "2026-11-30T23:34:23Z"}
+{"kind": "skip", "paper": "PPR166413", "t": "2026-11-30T23:34:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR575791", "t": "2026-11-30T23:34:23Z", "why": "no cue window"}
+{"chars": 2911, "kind": "distil", "n": 4, "paper": "PPR493710", "t": "2026-11-30T23:34:26Z"}
+{"code": "unresolved", "gene": "CASK", "kind": "refuse", "paper": "PPR493710", "partner": "LIPRIN-\u03b12", "t": "2026-11-30T23:34:27Z"}
+{"kind": "skip", "paper": "PPR553182", "t": "2026-11-30T23:34:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR233397", "t": "2026-11-30T23:34:27Z", "why": "no cue window"}
+{"chars": 755, "kind": "distil", "n": 1, "paper": "PPR92363", "t": "2026-11-30T23:34:29Z"}
+{"kind": "skip", "paper": "PPR495446", "t": "2026-11-30T23:34:29Z", "why": "no cue window"}
+{"chars": 472, "kind": "distil", "n": 1, "paper": "PPR886851", "t": "2026-11-30T23:34:30Z"}
+{"kind": "skip", "paper": "PPR717785", "t": "2026-11-30T23:34:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR337872", "t": "2026-11-30T23:34:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR486532", "t": "2026-11-30T23:34:31Z", "why": "no cue window"}
+{"chars": 1730, "kind": "distil", "n": 1, "paper": "PPR100916", "t": "2026-11-30T23:34:32Z"}
+{"code": "unresolved", "gene": "acj6", "kind": "refuse", "paper": "PPR100916", "partner": "ChAT", "t": "2026-11-30T23:34:43Z"}
+{"kind": "skip", "paper": "PPR538762", "t": "2026-11-30T23:34:43Z", "why": "no cue window"}
+{"chars": 423, "kind": "distil", "n": 0, "paper": "PPR400399", "t": "2026-11-30T23:34:43Z"}
+{"kind": "skip", "paper": "PPR88996", "t": "2026-11-30T23:34:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR891667", "t": "2026-11-30T23:34:43Z", "why": "no cue window"}
+{"chars": 395, "kind": "distil", "n": 0, "paper": "PPR484157", "t": "2026-11-30T23:34:44Z"}
+{"kind": "skip", "paper": "PPR499385", "t": "2026-11-30T23:34:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR807767", "t": "2026-11-30T23:34:44Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q21209", "ok": false, "paper": "PPR553331", "sentence": "However, in vitro there is a reduction in BRC-1 mutant interaction with BRD-1, in contrast to the human proteins.", "subject": "uniprot:B6VQ60", "t": "2026-11-30T23:34:49Z", "trail": [["cheap", "brd-1", true], ["cheap", "GAPDH", false], ["cheap", "MB", false], ["mid", "brd-1", true], ["mid", "GAPDH", false], ["strong", "brd-1", false]]}
+{"kind": "verdict", "object": "uniprot:Q02410", "ok": true, "paper": "PPR493710", "sentence": "The interaction between CASK and Mint1 is mediated by the CaMK domain of CASK ( Wu et al, 2020 ; Zhang et al, 2020 ).", "subject": "uniprot:P07498", "t": "2026-11-30T23:34:55Z", "trail": [["cheap", "MINT1", true], ["cheap", "ACTB", false], ["cheap", "TTR", false], ["mid", "MINT1", true], ["mid", "ACTB", false], ["strong", "MINT1", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:P58400", "ok": false, "paper": "PPR493710", "sentence": "With all CASK variants, Neurexin-1\u03b2 was coimmunoprecipitated efficiently, and no differences with respect to the CASK-Neurexin interaction were detected.", "subject": "uniprot:P07498", "t": "2026-11-30T23:35:00Z", "trail": [["cheap", "Neurexin-1\u03b2 (NRXN1)", true], ["cheap", "CRP", false], ["cheap", "ACTB", false], ["mid", "Neurexin-1\u03b2 (NRXN1)", true], ["mid", "CRP", false], ["strong", "Neurexin-1\u03b2 (NRXN1)", false]]}
+{"kind": "verdict", "object": "chebi:15422", "ok": true, "paper": "PPR493710", "sentence": "TNP-ATP binding was reduced in the presence of Mg 2+ , in keeping with the designation of CASK as an atypical, Mg 2+ -sensitive instead of Mg 2+ -dependent kinase ( Mukherjee et al, 2008 ).", "subject": "uniprot:P07498", "t": "2026-11-30T23:35:06Z", "trail": [["cheap", "TNP-ATP (ATP)", true], ["cheap", "dopamine", false], ["cheap", "serotonin", false], ["mid", "TNP-ATP (ATP)", true], ["mid", "dopamine", false], ["strong", "TNP-ATP (ATP)", true], ["strong", "cholesterol", false]]}
+{"kind": "verdict", "object": "uniprot:P15391", "ok": false, "paper": "PPR92363", "sentence": "The epitope of the 5A6 CD81 antibody is masked when CD81 is in complex with CD19", "subject": "uniprot:P60033", "t": "2026-11-30T23:35:07Z", "trail": [["cheap", "CD19", false]]}
+{"kind": "verdict", "object": "uniprot:P01023", "ok": false, "paper": "PPR886851", "sentence": "Mmp2 interacts with the \u03b1-2-macroglobulin ( A2m ) gene, which was among the strongest downregulated genes by rapamycin and combination treatment in spleen (Extended Data Fig. 8e ).", "subject": "uniprot:P08253", "t": "2026-11-30T23:35:08Z", "trail": [["cheap", "\u03b1-2-macroglobulin (A2m) gene (A2m)", false]]}
+{"candidates": 6, "kind": "turn", "papers": 30, "released": 2, "sealed": 2, "spent": 4.5308, "t": "2026-11-30T23:35:23Z"}

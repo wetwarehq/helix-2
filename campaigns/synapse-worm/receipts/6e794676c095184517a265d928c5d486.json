@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36137748",
+  "root": "5dc834bb7363e3290e92d5490123f0cf292539c4ea1500f98445bf0ee780d789",
+  "receipt": {
+    "success": true,
+    "transaction": "5dc834bb7363e3290e92d5490123f0cf292539c4ea1500f98445bf0ee780d789",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "90f96c76feea059220d5e256435f6815526365d6bb20cbf40221237dd1e6392d",
+            "id": "pmid:36137748",
+            "root": "5dc834bb7363e3290e92d5490123f0cf292539c4ea1500f98445bf0ee780d789",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:35:23.192Z"
+          },
+          "sig": "02MS6RVGK-7XOjGP92It03rKhkDP00e3mMfmAQGThMzVq0nJ3k8MmYg0NSHhliLxKy13sjWnV7eLbgBu6SrhDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Regulation of Liprin-\u03b1 phase separation by CASK is disrupted by a mutation in its CaM kinase domain."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36137748%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3e04a78b896c7daafb5b9603da17cd1f49ccb89fd64ed4abb0b27b4a60da86f6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36137748"
+    }
+  ]
+}
