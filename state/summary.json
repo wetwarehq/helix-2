@@ -1,15 +1,18 @@
 {
-  "commits": 0,
-  "spentUSD": 0.0314,
-  "perCommitUSD": null,
+  "commits": 2,
+  "spentUSD": 0.0609,
+  "perCommitUSD": 0.03043,
   "reads": {
-    "cheap": 2
+    "cheap": 32,
+    "strong": 13
   },
   "calls": {
-    "anthropic/claude-haiku-5.5": 63
+    "anthropic/claude-haiku-5.5": 127,
+    "anthropic/claude-sonnet-5.5": 13
   },
   "tokens": {
-    "anthropic/claude-haiku-5.5": 192675
+    "anthropic/claude-haiku-5.5": 254668,
+    "anthropic/claude-sonnet-5.5": 9548
   },
-  "hours": 0.05
+  "hours": 0.03
 }
