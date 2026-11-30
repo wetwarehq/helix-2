@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41870605",
+  "root": "1196561179f06aef44c9458e787c51f1dbc8975a27b9ed1ac27fd512905c3644",
+  "receipt": {
+    "success": true,
+    "transaction": "1196561179f06aef44c9458e787c51f1dbc8975a27b9ed1ac27fd512905c3644",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3d7ea4082277d562f0c91c89a0e3dd5dd107a4fdc5585ed38cd5b4dee6dad5c5",
+            "id": "pmid:41870605",
+            "root": "1196561179f06aef44c9458e787c51f1dbc8975a27b9ed1ac27fd512905c3644",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:40:19.650Z"
+          },
+          "sig": "BHO0XQ-LCKFDBsDPgva7Wcae7G9rY6lNNVcqdoMGhLCK_fVj7fv84yyY6Fn2UKWlLF8NaqH2pLWXg5jlVJ58Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CILP Inhibits hyaline cartilage fibrosis and chondrocyte ferroptosis via keap1-Nrf2 axis in early osteoarthritis exercise therapy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41870605%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5a8f233156ac0bb87fa4ba70ee6f0721ba498afd3ffada505db2fa8a6a867b47"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41870605"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q14145",
+  "root": "fa8c61fad19eb7138ae670b52c2430a5e74261b9939444d7151d2406ac8ec265",
+  "receipt": {
+    "success": true,
+    "transaction": "fa8c61fad19eb7138ae670b52c2430a5e74261b9939444d7151d2406ac8ec265",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "365722a939b0ef92e9043660c2aa2961f3c3153db3633a690da71d909b9f8eaf",
+            "id": "uniprot:Q14145",
+            "root": "fa8c61fad19eb7138ae670b52c2430a5e74261b9939444d7151d2406ac8ec265",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:40:17.539Z"
+          },
+          "sig": "lfGibBV2RD7oiLMK4dffG-SgJfa-DYEt5VN7SaZrf-170oeo8cRQeWw1jAts7QluJ9KxQgzKRu8ZR27ZpfK1Dg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Kelch-like ECH-associated protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14145.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:127d27b2dbc558756d9f61499f5b3e20b278a0a6fb2f5d10f6bf219a328af86f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14145"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "624"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14145.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1b3c33580f2e2094cbde0bfd58f8008ee6e29c06643ca310222045c82fe0ab0e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14145"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O75339"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41870605%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0f599b402ad5f3b2d7c3dd49ac4f3b48a15af92c8926eb97362438c72a74c81c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14145",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2vHr7jFUzkvGZBlshLrQNmdtRJn3QFxtnsfIIKgstMzHbjdj-VVmootacltTdsw_pRuuA7CC4haPOb0tUSfVCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41870605"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41870605%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0f599b402ad5f3b2d7c3dd49ac4f3b48a15af92c8926eb97362438c72a74c81c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14145",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "pcDD9GruR6xKywUWT9b7SeImmdFqvZDP9EjegUWbk1CZsHZU5dUw99VMUv2CB1MuP9pzJqLObc0V66-KBkCpBQ"
+        }
+      ]
+    }
+  ]
+}

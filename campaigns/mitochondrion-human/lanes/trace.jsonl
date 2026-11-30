@@ -73,3 +73,50 @@
 {"kind": "verdict", "object": "uniprot:O60260", "ok": false, "paper": "PPR1228771", "sentence": "Phosphorylation at S136 and S198 enhances MITOL binding, with S136 having a more dominant effect.", "subject": "uniprot:Q9NX47", "t": "2026-11-30T22:04:19Z", "trail": [["cheap", "parkin (PRKN)", true], ["cheap", "CRP", false], ["cheap", "CALM1", false], ["mid", "parkin (PRKN)", false]]}
 {"kind": "verdict", "object": "uniprot:Q7L0Y3", "ok": true, "paper": "PPR853166", "sentence": "In the mitochondrial RNase Z complex, ELAC2 binds to the mt-tRNA T loop and the TRMT10C N-terminal domain through the exosite (Fig. 3A,B ).", "subject": "uniprot:Q9BQ52", "t": "2026-11-30T22:04:24Z", "trail": [["cheap", "the TRMT10C N-terminal domain (TRMT10C)", true], ["cheap", "ACTB", false], ["cheap", "TTR", false], ["mid", "the TRMT10C N-terminal domain (TRMT10C)", true], ["mid", "ACTB", false], ["strong", "the TRMT10C N-terminal domain (TRMT10C)", true], ["strong", "GAPDH", false]]}
 {"candidates": 20, "kind": "turn", "papers": 30, "released": 8, "sealed": 15, "spent": 2.0891, "t": "2026-11-30T22:07:34Z"}
+{"kind": "skip", "paper": "PPR1223109", "t": "2026-11-30T22:38:46Z", "why": "no cue window"}
+{"chars": 3079, "kind": "distil", "n": 2, "paper": "PPR934763", "t": "2026-11-30T22:38:47Z"}
+{"chars": 654, "kind": "distil", "n": 0, "paper": "PPR880831", "t": "2026-11-30T22:38:50Z"}
+{"chars": 1892, "kind": "distil", "n": 1, "paper": "PPR1029536", "t": "2026-11-30T22:38:51Z"}
+{"chars": 2635, "kind": "distil", "n": 4, "paper": "PPR832418", "t": "2026-11-30T22:38:54Z"}
+{"code": "unresolved", "gene": "GPX4", "kind": "refuse", "paper": "PPR832418", "partner": "VG41", "t": "2026-11-30T22:38:59Z"}
+{"code": "unresolved", "gene": "GPX4", "kind": "refuse", "paper": "PPR832418", "partner": "HA344", "t": "2026-11-30T22:39:02Z"}
+{"code": "unresolved", "gene": "TXNRD1", "kind": "refuse", "paper": "PPR832418", "partner": "HA344", "t": "2026-11-30T22:39:03Z"}
+{"code": "unresolved", "gene": "TXNRD1", "kind": "refuse", "paper": "PPR832418", "partner": "#231", "t": "2026-11-30T22:39:03Z"}
+{"chars": 393, "kind": "distil", "n": 1, "paper": "PPR1028618", "t": "2026-11-30T22:39:05Z"}
+{"code": "unresolved", "gene": "FKBP1A", "kind": "refuse", "paper": "PPR1028618", "partner": "rapamycin", "t": "2026-11-30T22:39:05Z"}
+{"kind": "skip", "paper": "PPR960667", "t": "2026-11-30T22:39:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR793183", "t": "2026-11-30T22:39:05Z", "why": "no cue window"}
+{"chars": 554, "kind": "distil", "n": 0, "paper": "PPR1229828", "t": "2026-11-30T22:39:06Z"}
+{"kind": "skip", "paper": "PPR1209976", "t": "2026-11-30T22:39:06Z", "why": "no cue window"}
+{"chars": 352, "kind": "distil", "n": 1, "paper": "PPR1277557", "t": "2026-11-30T22:39:08Z"}
+{"code": "unresolved", "gene": "PTGS2", "kind": "refuse", "paper": "PPR1277557", "partner": "ALA", "t": "2026-11-30T22:39:10Z"}
+{"chars": 607, "kind": "distil", "n": 1, "paper": "PPR986191", "t": "2026-11-30T22:39:11Z"}
+{"code": "unresolved", "gene": "HSP90AA1", "kind": "refuse", "paper": "PPR986191", "partner": "conglobatin", "t": "2026-11-30T22:39:12Z"}
+{"chars": 384, "kind": "distil", "n": 0, "paper": "PPR974193", "t": "2026-11-30T22:39:14Z"}
+{"chars": 627, "kind": "distil", "n": 0, "paper": "PPR1091090", "t": "2026-11-30T22:39:15Z"}
+{"kind": "skip", "paper": "PPR1232151", "t": "2026-11-30T22:39:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR514305", "t": "2026-11-30T22:39:15Z", "why": "no cue window"}
+{"chars": 1958, "kind": "distil", "n": 0, "paper": "PPR1079348", "t": "2026-11-30T22:39:16Z"}
+{"kind": "skip", "paper": "PPR1100149", "t": "2026-11-30T22:39:16Z", "why": "no cue window"}
+{"chars": 508, "kind": "distil", "n": 3, "paper": "PPR1094309", "t": "2026-11-30T22:39:18Z"}
+{"chars": 607, "kind": "distil", "n": 0, "paper": "PPR1227889", "t": "2026-11-30T22:39:21Z"}
+{"chars": 727, "kind": "distil", "n": 1, "paper": "PPR992417", "t": "2026-11-30T22:39:23Z"}
+{"chars": 444, "kind": "distil", "n": 1, "paper": "PPR961585", "t": "2026-11-30T22:39:25Z"}
+{"chars": 585, "kind": "distil", "n": 0, "paper": "PPR996355", "t": "2026-11-30T22:39:26Z"}
+{"chars": 683, "kind": "distil", "n": 0, "paper": "PPR761623", "t": "2026-11-30T22:39:27Z"}
+{"kind": "skip", "paper": "PPR957830", "t": "2026-11-30T22:39:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1115543", "t": "2026-11-30T22:39:27Z", "why": "no cue window"}
+{"chars": 1208, "kind": "distil", "n": 1, "paper": "PPR758641", "t": "2026-11-30T22:39:28Z"}
+{"kind": "skip", "paper": "PPR903388", "t": "2026-11-30T22:39:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1072928", "t": "2026-11-30T22:39:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1018100", "t": "2026-11-30T22:39:29Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:O75339", "ok": true, "paper": "PPR934763", "sentence": "To directly validate the specific binding of CILP to the Arg483 residue of Keap1, we performed site-directed mutagenesis.", "subject": "uniprot:Q14145", "t": "2026-11-30T22:39:37Z", "trail": [["cheap", "CILP", true], ["cheap", "HBB", false], ["cheap", "CRP", false], ["mid", "CILP", true], ["mid", "HBB", false], ["strong", "CILP", true], ["strong", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:Q16236", "ok": false, "paper": "PPR934763", "sentence": "Co-IP results also showed that the interaction between Keap1 and Nrf2 was decreased in OE-CILP group.", "subject": "uniprot:Q14145", "t": "2026-11-30T22:39:42Z", "trail": [["cheap", "Nrf2 (NFE2L2)", true], ["cheap", "MB", false], ["cheap", "CALM1", false], ["mid", "Nrf2 (NFE2L2)", true], ["mid", "MB", false], ["strong", "Nrf2 (NFE2L2)", false]]}
+{"kind": "verdict", "object": "uniprot:Q16236", "ok": false, "paper": "PPR1029536", "sentence": "Nrf2 is constitutively synthesized in the cell and in the absence of oxidative or xenobiotic stress, undergoes proteasomal degradation through its interaction with the adapter protein Kelch-like ECH-associated protein 1 (Keap1), a redox sensor in the ubiquitin ligase Cul III complex.", "subject": "uniprot:Q14145", "t": "2026-11-30T22:39:47Z", "trail": [["cheap", "nuclear factor erythroid 2-related factor 2 (Nrf2) (NFE2L2)", true], ["cheap", "CALM1", false], ["cheap", "ALB", false], ["mid", "nuclear factor erythroid 2-related factor 2 (Nrf2) (NFE2L2)", true], ["mid", "CALM1", false], ["strong", "nuclear factor erythroid 2-related factor 2 (Nrf2) (NFE2L2)", false]]}
+{"kind": "verdict", "object": "uniprot:O00429", "ok": false, "paper": "PPR1094309", "sentence": "DRP1 binds to receptors mitochondrial fission factor (MFF), MiD49, or MiD51 on the OMM that allow DRP1 to assemble on the mitochondrial surface for its fission activity 1 , 2 , 35 .", "subject": "uniprot:Q9GZY8", "t": "2026-11-30T22:39:48Z", "trail": [["cheap", "DRP1 (DNM1L)", false]]}
+{"kind": "verdict", "object": "uniprot:O00429", "ok": false, "paper": "PPR1094309", "sentence": "DRP1 binds to receptors mitochondrial fission factor (MFF), MiD49, or MiD51 on the OMM that allow DRP1 to assemble on the mitochondrial surface for its fission activity 1 , 2 , 35 .", "subject": "uniprot:Q96C03", "t": "2026-11-30T22:39:49Z", "trail": [["cheap", "DRP1 (DNM1L)", false]]}
+{"kind": "verdict", "object": "uniprot:O00429", "ok": false, "paper": "PPR1094309", "sentence": "DRP1 binds to receptors mitochondrial fission factor (MFF), MiD49, or MiD51 on the OMM that allow DRP1 to assemble on the mitochondrial surface for its fission activity 1 , 2 , 35 .", "subject": "uniprot:L0R8F8", "t": "2026-11-30T22:39:49Z", "trail": [["cheap", "DRP1 (DNM1L)", false]]}
+{"kind": "verdict", "object": "uniprot:Q13485", "ok": false, "paper": "PPR992417", "sentence": "In the canonical pathway, TGF-\u03b2 binds to the TGF-\u03b2 receptors and triggers SMAD2/3 phosphorylation, then SMAD4 (co-SMAD) directly interacts with phospho-SMAD2/3 and forms a SMAD2/3/4 complex and then translocate to the nucleus to induce and regulate profibrotic genes transcription ( Ahuja and Zaheer, 2024 ; Park and Yoo, 2022 ).", "subject": "uniprot:Q15796", "t": "2026-11-30T22:39:55Z", "trail": [["cheap", "SMAD4", true], ["cheap", "GCG", false], ["cheap", "MB", false], ["mid", "SMAD4", true], ["mid", "GCG", false], ["strong", "SMAD4", false]]}
+{"kind": "verdict", "object": "uniprot:Q16236", "ok": false, "paper": "PPR961585", "sentence": "Under normal growing conditions, Keap1 binds to Nrf2 and promotes Nrf2 degradation through proteasomal machinery.", "subject": "uniprot:Q14145", "t": "2026-11-30T22:40:01Z", "trail": [["cheap", "Nrf2 (NFE2L2)", true], ["cheap", "TTR", false], ["cheap", "INS", false], ["mid", "Nrf2 (NFE2L2)", true], ["mid", "TTR", false], ["strong", "Nrf2 (NFE2L2)", false]]}
+{"kind": "verdict", "object": "uniprot:Q16236", "ok": false, "paper": "PPR758641", "sentence": "Notably, NRF2 (nuclear factor [erythroid-derived 2[-like 2 [ NFE2L2 ]), by binding to the canonical antioxidant response element (ARE), is implicated in the regulation of key genes affecting glucose uptake, glycogenolysis, PPP, ROS catabolism, mitochondrial function, and biogenesis (Figure 7 D).", "subject": "uniprot:A0A0C5B5G6", "t": "2026-11-30T22:40:05Z", "trail": [["cheap", "NRF2 (nuclear factor [erythroid-derived 2[-like 2 [ NFE2L2 ] (NFE2L2)", true], ["cheap", "APOA1", false], ["cheap", "ALB", false], ["mid", "NRF2 (nuclear factor [erythroid-derived 2[-like 2 [ NFE2L2 ] (NFE2L2)", false]]}
+{"candidates": 9, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.0847, "t": "2026-11-30T22:40:19Z"}
