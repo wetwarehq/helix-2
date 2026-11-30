@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q92673",
+  "root": "445e55e289f225119ec17fb65e58e6c0a53c4d19825f51ad4c7ee06f866fac9f",
+  "receipt": {
+    "success": true,
+    "transaction": "445e55e289f225119ec17fb65e58e6c0a53c4d19825f51ad4c7ee06f866fac9f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9851b8c05fd85e77987d86b16d26965e3e910951596345210e64f1a48ace9ca5",
+            "id": "uniprot:Q92673",
+            "root": "445e55e289f225119ec17fb65e58e6c0a53c4d19825f51ad4c7ee06f866fac9f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:26:21.507Z"
+          },
+          "sig": "gTo_jt0lZcW63Z_0Mu2I0KQ7Gyzrx8MHEk6gTxPYnQd3sVEcw0WKGMbXfUzfeG4VFpph7RyfzqSHVCA8MpWqCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Sortilin-related receptor"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q92673.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:d8b65c42a9e2daf8ae8724bd4a30153051bf23f478a50322a7e1b0ebe663eb9d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92673"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "2214"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q92673.json",
+        "field": "/sequence/length",
+        "digest": "sha256:4ff57f0bce33b3f1663fb61a77e73fa4a65692726efb43b547ce6ceaa37145f6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92673"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P21860"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33420373%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ef556cbf44abcd6418125d9760cdf09a819c5b8afc3dab0874905f256783728c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92673",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "K12Q1JdTHCchZibHXg19Sc-A4YaCGnDeyYoX2HCkAZa2EzNHyZ5POnjqdtFidHOrvWP1-o4LEazKhHTchV0QAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33420373"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33420373%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ef556cbf44abcd6418125d9760cdf09a819c5b8afc3dab0874905f256783728c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92673",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "LBdKzUambUD_5lEeNdwxUFnX-MWDkteRbKyFbM6HnzSGVU0jT06tpM7WKouqVrUyCJVb3kyEoYjfO1s4YPIDAg"
+        }
+      ]
+    }
+  ]
+}

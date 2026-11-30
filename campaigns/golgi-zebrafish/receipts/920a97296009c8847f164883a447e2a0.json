@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39528654",
+  "root": "d259ae426b408f25e8a53b1b15d71bf0491b630e13baf995d91c430f714d8a3e",
+  "receipt": {
+    "success": true,
+    "transaction": "d259ae426b408f25e8a53b1b15d71bf0491b630e13baf995d91c430f714d8a3e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d9166832324433293f9f6256ec40af5e2d637594d48bcce7f17dbd0dd7a10fcb",
+            "id": "pmid:39528654",
+            "root": "d259ae426b408f25e8a53b1b15d71bf0491b630e13baf995d91c430f714d8a3e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:26:41.405Z"
+          },
+          "sig": "HQRHLQDGilIuX71klomcMZGgi0Slx0qhQd6QeM7BWlosI7O_NkaPW7CyGLlxT4UqOmNgyjNSfcEwnnANc2slCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "METTL3/MYCN cooperation drives neural crest differentiation and provides therapeutic vulnerability in neuroblastoma."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39528654%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8526e7b4d54ae556d44342005e517ff16f57406415eab27bb0aaa0e756c5bd24"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39528654"
+    }
+  ]
+}

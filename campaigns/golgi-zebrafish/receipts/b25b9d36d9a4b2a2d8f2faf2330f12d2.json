@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33420373",
+  "root": "f7025f2f02394fbac68bc3c8507506ca379c041fdb2fd737317b49a83d62feb8",
+  "receipt": {
+    "success": true,
+    "transaction": "f7025f2f02394fbac68bc3c8507506ca379c041fdb2fd737317b49a83d62feb8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d0fb44e2def39ae30a7d45e1bcec5689f86159f77f0ab1aae8afea599a2fc2bd",
+            "id": "pmid:33420373",
+            "root": "f7025f2f02394fbac68bc3c8507506ca379c041fdb2fd737317b49a83d62feb8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:26:39.653Z"
+          },
+          "sig": "Kui5o8BnD3O_gRVeXhcox48egiNvOO7rafd_bgu9Q_y3qdUlGXhREvSj8wn3gSknInocwz8GbuPLeQzAeioUBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A feed-forward loop between SorLA and HER3 determines heregulin response and neratinib resistance."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33420373%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c341a8f315a8dc282309232ab7fac4bd775dbaa62ba7ce6b52864d9851af52e5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33420373"
+    }
+  ]
+}

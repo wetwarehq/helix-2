@@ -44,3 +44,59 @@
 {"kind": "verdict", "object": "uniprot:P05067", "ok": false, "paper": "PPR703030", "sentence": "One such example is Apba2, which interacts with and stabilizes the amyloid precursor protein (APP).", "subject": "uniprot:Q99767", "t": "2026-11-30T22:24:12Z", "trail": [["cheap", "amyloid precursor protein (APP) (APP)", true], ["cheap", "LEP", false], ["cheap", "ACTB", false], ["mid", "amyloid precursor protein (APP) (APP)", true], ["mid", "LEP", false], ["strong", "amyloid precursor protein (APP) (APP)", false]]}
 {"kind": "verdict", "object": "chebi:16113", "ok": false, "paper": "PPR510554", "sentence": "We found the docking site with the best binding free energy (\u20138.1 kJ/mol) for cholesterol was indeed located in the conserved sequence pattern that matched the CSD of caveolin, and the mutated aromatic residues (W112 and Y117) above were involved in the interaction between Minar2 and cholesterol ( Figure 7\u2014figure supplement 1 ).", "subject": "uniprot:F1QEA1", "t": "2026-11-30T22:24:12Z", "trail": [["cheap", "cholesterol", false]]}
 {"candidates": 10, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 2.5837, "t": "2026-11-30T22:24:36Z"}
+{"chars": 661, "kind": "distil", "n": 1, "paper": "PPR777620", "t": "2026-11-30T22:27:45Z"}
+{"kind": "skip", "paper": "PPR506068", "t": "2026-11-30T22:27:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR903338", "t": "2026-11-30T22:27:47Z", "why": "no cue window"}
+{"chars": 1178, "kind": "distil", "n": 0, "paper": "PPR113193", "t": "2026-11-30T22:27:48Z"}
+{"kind": "skip", "paper": "PPR259132", "t": "2026-11-30T22:27:48Z", "why": "no cue window"}
+{"chars": 627, "kind": "distil", "n": 0, "paper": "PPR134108", "t": "2026-11-30T22:27:48Z"}
+{"chars": 318, "kind": "distil", "n": 1, "paper": "PPR167094", "t": "2026-11-30T22:27:50Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR167094", "partner": "SBP", "t": "2026-11-30T22:27:50Z"}
+{"kind": "skip", "paper": "PPR309037", "t": "2026-11-30T22:27:50Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P41217", "ok": false, "paper": "PPR777620", "sentence": "In addition, Cd200 is expressed by astrocytes and oligodendrocytes, and binds to its receptor, Cd200R , on microglial cells.", "subject": "uniprot:Q8TD46", "t": "2026-11-30T22:27:51Z", "trail": [["cheap", "Cd200", false]]}
+{"candidates": 1, "kind": "turn", "papers": 8, "released": 0, "sealed": 0, "spent": 2.6546, "t": "2026-11-30T22:27:51Z"}
+{"kind": "skip", "paper": "PPR704727", "t": "2026-11-30T22:58:46Z", "why": "no cue window"}
+{"chars": 2699, "kind": "distil", "n": 1, "paper": "PPR92343", "t": "2026-11-30T22:58:47Z"}
+{"code": "unresolved", "gene": "VE-cad", "kind": "refuse", "paper": "PPR92343", "partner": "p120", "t": "2026-11-30T22:58:48Z"}
+{"kind": "skip", "paper": "PPR29389", "t": "2026-11-30T22:58:48Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 3, "released": 0, "sealed": 0, "spent": 3.6073, "t": "2026-11-30T22:58:48Z"}
+{"chars": 1175, "kind": "distil", "n": 1, "paper": "PPR741163", "t": "2026-11-30T23:25:25Z"}
+{"kind": "skip", "paper": "PPR827516", "t": "2026-11-30T23:25:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR543560", "t": "2026-11-30T23:25:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR816695", "t": "2026-11-30T23:25:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR641543", "t": "2026-11-30T23:25:25Z", "why": "no cue window"}
+{"chars": 589, "kind": "distil", "n": 0, "paper": "PPR970700", "t": "2026-11-30T23:25:25Z"}
+{"kind": "skip", "paper": "PPR747560", "t": "2026-11-30T23:25:25Z", "why": "no cue window"}
+{"chars": 1266, "kind": "distil", "n": 2, "paper": "PPR238391", "t": "2026-11-30T23:25:27Z"}
+{"kind": "skip", "paper": "PPR774998", "t": "2026-11-30T23:25:28Z", "why": "no cue window"}
+{"chars": 1096, "kind": "distil", "n": 1, "paper": "PPR770728", "t": "2026-11-30T23:25:29Z"}
+{"kind": "skip", "paper": "PPR246556", "t": "2026-11-30T23:25:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR391494", "t": "2026-11-30T23:25:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR303837", "t": "2026-11-30T23:25:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR624925", "t": "2026-11-30T23:25:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR979142", "t": "2026-11-30T23:25:30Z", "why": "no cue window"}
+{"chars": 590, "kind": "distil", "n": 1, "paper": "PPR174399", "t": "2026-11-30T23:25:31Z"}
+{"kind": "skip", "paper": "PPR877750", "t": "2026-11-30T23:25:31Z", "why": "no cue window"}
+{"chars": 665, "kind": "distil", "n": 1, "paper": "PPR530741", "t": "2026-11-30T23:25:32Z"}
+{"code": "unresolved", "gene": "rab11", "kind": "refuse", "paper": "PPR530741", "partner": "cgs", "t": "2026-11-30T23:25:42Z"}
+{"chars": 4969, "kind": "distil", "n": 0, "paper": "PPR307589", "t": "2026-11-30T23:25:43Z"}
+{"chars": 2764, "kind": "distil", "n": 1, "paper": "PPR446673", "t": "2026-11-30T23:25:44Z"}
+{"code": "unresolved", "gene": "YBX1", "kind": "refuse", "paper": "PPR446673", "partner": "E", "t": "2026-11-30T23:25:47Z"}
+{"kind": "skip", "paper": "PPR461890", "t": "2026-11-30T23:25:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR400215", "t": "2026-11-30T23:25:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR179255", "t": "2026-11-30T23:25:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR357649", "t": "2026-11-30T23:25:47Z", "why": "no cue window"}
+{"chars": 495, "kind": "distil", "n": 0, "paper": "PPR337308", "t": "2026-11-30T23:25:48Z"}
+{"kind": "skip", "paper": "PPR753375", "t": "2026-11-30T23:25:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR614137", "t": "2026-11-30T23:25:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR293614", "t": "2026-11-30T23:25:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR377821", "t": "2026-11-30T23:25:48Z", "why": "no cue window"}
+{"chars": 879, "kind": "distil", "n": 2, "paper": "PPR85346", "t": "2026-11-30T23:25:50Z"}
+{"kind": "verdict", "object": "uniprot:F1R777", "ok": true, "paper": "PPR741163", "sentence": "We further performed PLA and observed an interaction between MYCN and METTL3 in tNCC (Fig. 4A ).", "subject": "uniprot:Q9PSJ0", "t": "2026-11-30T23:25:57Z", "trail": [["cheap", "METTL3", true], ["cheap", "TTR", false], ["cheap", "GAPDH", false], ["mid", "METTL3", true], ["mid", "TTR", false], ["strong", "METTL3", true], ["strong", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:P62491", "ok": false, "paper": "PPR238391", "sentence": "We first confirmed the interaction between GJA1 and Rab8a or Rab11a by performing co-immunoprecipitation, followed by a western blot assay.", "subject": "uniprot:P17302", "t": "2026-11-30T23:25:58Z", "trail": [["cheap", "RAB11A", false]]}
+{"kind": "verdict", "object": "uniprot:P61006", "ok": false, "paper": "PPR238391", "sentence": "Consistent with the IP-MS data, GJA1 was successfully immunoprecipitated with Rab8a ( Figure 7\u2014figure supplement 3A ) or Rab11a ( Figure 7A ), whereas the rabbit IgG negative control did not show any signals.", "subject": "uniprot:P17302", "t": "2026-11-30T23:25:59Z", "trail": [["cheap", "RAB8A", false]]}
+{"kind": "verdict", "object": "uniprot:P42229", "ok": false, "paper": "PPR770728", "sentence": "Taken together, our data present a role for nuclear VANGL2 in preventing lactogenic differentiation by binding to and repressing the Stat5a promoter.", "subject": "uniprot:Q9ULK5", "t": "2026-11-30T23:26:03Z", "trail": [["cheap", "the Stat5a promoter (Stat5a)", true], ["cheap", "CALM1", false], ["cheap", "GAPDH", false], ["mid", "the Stat5a promoter (Stat5a)", true], ["mid", "CALM1", false], ["strong", "the Stat5a promoter (Stat5a)", false]]}
+{"kind": "verdict", "object": "uniprot:P21860", "ok": true, "paper": "PPR174399", "sentence": "Addition of the HER3 ectodomain at increasing concentrations triggered a rapid and reversible surge in binding (response units), indicating a specific interaction between SorLA and HER3 ectodomains (Fig. 4D ).", "subject": "uniprot:Q92673", "t": "2026-11-30T23:26:09Z", "trail": [["cheap", "HER3 ectodomain (ERBB3)", true], ["cheap", "HBB", false], ["cheap", "ALB", false], ["mid", "HER3 ectodomain (ERBB3)", true], ["mid", "HBB", false], ["strong", "HER3 ectodomain (ERBB3)", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:P55157", "ok": false, "paper": "PPR85346", "sentence": "In contrast, the c655 mutant protein did associate with PDI but to a lesser extent than wild-type Mtp ( Fig 5D ).", "subject": "uniprot:P07237", "t": "2026-11-30T23:26:13Z", "trail": [["cheap", "PDI (pdia1)", true], ["cheap", "APOA1", false], ["cheap", "CRP", false], ["mid", "PDI (pdia1)", true], ["mid", "APOA1", false], ["strong", "PDI (pdia1)", false]]}
+{"kind": "verdict", "object": "uniprot:P07237", "ok": false, "paper": "PPR85346", "sentence": "However, a reduced interaction between PDI and the G865V mutant form of the M subunit was observed ( Fig 6B ).", "subject": "uniprot:P55157", "t": "2026-11-30T23:26:14Z", "trail": [["cheap", "PDI (PDIA1)", false]]}
+{"candidates": 7, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 4.3272, "t": "2026-11-30T23:26:41Z"}
