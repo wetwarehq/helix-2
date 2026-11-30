@@ -413,3 +413,37 @@
 {"kind": "verdict", "object": "uniprot:P61366", "ok": false, "paper": "PPR509637", "sentence": "We therefore analyzed binding of OSTN to a panel of R2A, R2B, and R3 RPTP members and found that OSTN exclusively bound to PTPRU, with a K D of ~12 nM ( Figure 3I, J ) and none of the other R2A or R2B subfamily members ( Figure 3\u2014figure supplement 1C ).", "subject": "uniprot:Q92729", "t": "2026-11-30T22:45:29Z", "trail": [["cheap", "Osteocrin (OSTN) (OSTN)", true], ["cheap", "ALB", false], ["cheap", "GAPDH", false], ["mid", "Osteocrin (OSTN) (OSTN)", false]]}
 {"kind": "verdict", "object": "uniprot:P54826", "ok": false, "paper": "PPR509637", "sentence": "We also showed that tetramerized GAS1 (GAS1:SA647) exhibits increased binding to K562 cells that overexpress PTPRA, demonstrating that GAS1 is a soluble ligand for cell surface PTPRA ( Figure 4E , Figure 4\u2014figure supplement 1C ).", "subject": "uniprot:P18433", "t": "2026-11-30T22:45:32Z", "trail": [["cheap", "growth arrest specific 1 (GAS1) (GAS1)", true], ["cheap", "ALB", false], ["cheap", "APOA1", false], ["mid", "growth arrest specific 1 (GAS1) (GAS1)", false]]}
 {"candidates": 7, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.2056, "t": "2026-11-30T22:45:44Z"}
+{"kind": "skip", "paper": "PPR178517", "t": "2026-11-30T22:50:54Z", "why": "no cue window"}
+{"chars": 649, "kind": "distil", "n": 1, "paper": "PPR505578", "t": "2026-11-30T22:50:55Z"}
+{"code": "unresolved", "gene": "Rac1", "kind": "refuse", "paper": "PPR505578", "partner": "PAK3RBD", "t": "2026-11-30T22:50:55Z"}
+{"kind": "skip", "paper": "PPR368849", "t": "2026-11-30T22:50:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR168149", "t": "2026-11-30T22:50:55Z", "why": "no cue window"}
+{"chars": 964, "kind": "distil", "n": 0, "paper": "PPR232879", "t": "2026-11-30T22:50:56Z"}
+{"kind": "skip", "paper": "PPR16718", "t": "2026-11-30T22:50:56Z", "why": "no cue window"}
+{"chars": 479, "kind": "distil", "n": 0, "paper": "PPR90147", "t": "2026-11-30T22:50:57Z"}
+{"kind": "skip", "paper": "PPR445815", "t": "2026-11-30T22:50:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR56086", "t": "2026-11-30T22:50:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR226009", "t": "2026-11-30T22:50:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR482380", "t": "2026-11-30T22:50:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR7413", "t": "2026-11-30T22:50:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR90209", "t": "2026-11-30T22:50:57Z", "why": "no cue window"}
+{"chars": 1192, "kind": "distil", "n": 2, "paper": "PPR19307", "t": "2026-11-30T22:50:59Z"}
+{"chars": 3267, "kind": "distil", "n": 0, "paper": "PPR431873", "t": "2026-11-30T22:51:03Z"}
+{"chars": 4909, "kind": "distil", "n": 3, "paper": "PPR19320", "t": "2026-11-30T22:51:05Z"}
+{"kind": "skip", "paper": "PPR78016", "t": "2026-11-30T22:51:06Z", "why": "no cue window"}
+{"chars": 551, "kind": "distil", "n": 0, "paper": "PPR103988", "t": "2026-11-30T22:51:07Z"}
+{"kind": "skip", "paper": "PPR115502", "t": "2026-11-30T22:51:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR100517", "t": "2026-11-30T22:51:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR61943", "t": "2026-11-30T22:51:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR114197", "t": "2026-11-30T22:51:07Z", "why": "no cue window"}
+{"chars": 668, "kind": "distil", "n": 0, "paper": "PPR375975", "t": "2026-11-30T22:51:10Z"}
+{"kind": "skip", "paper": "PPR425193", "t": "2026-11-30T22:51:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR22921", "t": "2026-11-30T22:51:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR99279", "t": "2026-11-30T22:51:10Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P78536", "ok": true, "paper": "PPR19307", "sentence": "As expected, only immunoprecipitates (IPs) from cells expressing full-length HA-tagged iRhom1 or iRhom2 captured endogenous TACE, confirming the validity of the approach ( Figure 1B ).", "subject": "uniprot:Q96CC6", "t": "2026-11-30T22:51:15Z", "trail": [["cheap", "endogenous TACE (TACE)", true], ["cheap", "ALB", false], ["cheap", "ACTB", false], ["mid", "endogenous TACE (TACE)", true], ["mid", "ALB", false], ["strong", "endogenous TACE (TACE)", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:P78536", "ok": true, "paper": "PPR19307", "sentence": "As expected, only immunoprecipitates (IPs) from cells expressing full-length HA-tagged iRhom1 or iRhom2 captured endogenous TACE, confirming the validity of the approach ( Figure 1B ).", "subject": "uniprot:Q6PJF5", "t": "2026-11-30T22:51:20Z", "trail": [["cheap", "endogenous TACE (TACE)", true], ["cheap", "TTR", false], ["cheap", "GAPDH", false], ["mid", "endogenous TACE (TACE)", true], ["mid", "TTR", false], ["strong", "endogenous TACE (TACE)", true], ["strong", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:Q9BZ67", "ok": true, "paper": "PPR19320", "sentence": "FRMD8 binds to the cytoplasmic iRhom2 N-terminus and regulates mature ADAM17 levels As described above, iRhoms regulate ADAM17 function at multiple stages: from ER-to-Golgi trafficking, to the activation of the sheddase at the cell surface.", "subject": "uniprot:Q6PJF5", "t": "2026-11-30T22:51:25Z", "trail": [["cheap", "FRMD8", true], ["cheap", "HBB", false], ["cheap", "ALB", false], ["mid", "FRMD8", true], ["mid", "HBB", false], ["strong", "FRMD8", true], ["strong", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:P78536", "ok": false, "paper": "PPR19320", "sentence": "FRMD8 is not essential for the iRhom/ADAM17 sheddase complex to form.", "subject": "uniprot:Q6PJF5", "t": "2026-11-30T22:51:29Z", "trail": [["cheap", "ADAM17", true], ["cheap", "ACTB", false], ["cheap", "CALM1", false], ["mid", "ADAM17", true], ["mid", "ACTB", false], ["strong", "ADAM17", false]]}
+{"kind": "verdict", "object": "uniprot:Q6PJF5", "ok": true, "paper": "PPR19320", "sentence": "We found that exogenous FRMD8 and iRhom2 co-immunoprecipitated with each other in ADAM17 knockout cells ( Figure 4B ).", "subject": "uniprot:Q9BZ67", "t": "2026-11-30T22:51:35Z", "trail": [["cheap", "IRHOM2", true], ["cheap", "LEP", false], ["cheap", "GCG", false], ["mid", "IRHOM2", true], ["mid", "LEP", false], ["strong", "IRHOM2", true], ["strong", "TTR", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:29897333\"}", "kind": "refused", "page": "pmid:29897333", "status": 503, "t": "2026-11-30T22:52:45Z"}
+{"candidates": 5, "kind": "turn", "papers": 26, "released": 4, "sealed": 5, "spent": 3.4097, "t": "2026-11-30T22:52:58Z"}

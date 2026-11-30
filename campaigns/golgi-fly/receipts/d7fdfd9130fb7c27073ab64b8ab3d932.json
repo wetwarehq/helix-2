@@ -1,0 +1,44 @@
+{
+  "page": "pmid:29897333",
+  "root": "971427fc04a30c4b4a35d1b44ea694fcbec42cf7824bbe5bbc92d0fc97eb385c",
+  "receipt": {
+    "success": true,
+    "transaction": "971427fc04a30c4b4a35d1b44ea694fcbec42cf7824bbe5bbc92d0fc97eb385c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "080c2833dd2ec19dfa43bd53a1efd5cc0bf5e89156572f31dfadd2ee6b122832",
+            "id": "pmid:29897333",
+            "root": "971427fc04a30c4b4a35d1b44ea694fcbec42cf7824bbe5bbc92d0fc97eb385c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:52:46.979Z"
+          },
+          "sig": "0nSW-X__7ZTb4TwoSLSxNPNwFy88ox4Vgb9fJw62EvQgqSg5q6bZ0OOvw3qwnggGIdD9-_3OnpnUEMEuxn9rBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "iTAP, a novel iRhom interactor, controls TNF secretion by policing the stability of iRhom/TACE."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29897333%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:516f38d11b63e05587328814a65c2c6eaf8bf9c2f4dabf376d13fffabbcf02ce"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:29897333"
+    }
+  ]
+}

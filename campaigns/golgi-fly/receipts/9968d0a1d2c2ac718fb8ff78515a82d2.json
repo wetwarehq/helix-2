@@ -1,0 +1,44 @@
+{
+  "page": "pmid:29897336",
+  "root": "aa1ea5678cc4cfa934f680ef41fc5b702afa834322f728439d62add5f8d72d92",
+  "receipt": {
+    "success": true,
+    "transaction": "aa1ea5678cc4cfa934f680ef41fc5b702afa834322f728439d62add5f8d72d92",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "007b3f16c9d458d3030e99b825d1d6d2a5e7969c4237bdff81348d805176b5d5",
+            "id": "pmid:29897336",
+            "root": "aa1ea5678cc4cfa934f680ef41fc5b702afa834322f728439d62add5f8d72d92",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:52:58.466Z"
+          },
+          "sig": "LOyCPF3Nfl8UKV2gRiYFf-0FVWbYqXp02sVETBn-dh1mGMqTzaYiXzOFkUCL1qlBoycC1R2m0xvzbnh9Y6zvDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "FRMD8 promotes inflammatory and growth factor signalling by stabilising the iRhom/ADAM17 sheddase complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29897336%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2ceb027c3eb056743c4505e17f0465d27801bb7470cd00e9404c4dd1ea352811"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:29897336"
+    }
+  ]
+}
