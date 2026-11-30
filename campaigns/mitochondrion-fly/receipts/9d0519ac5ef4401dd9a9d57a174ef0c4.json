@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38963021",
+  "root": "98207be3270fd461f34d2c3bc088d0cbfb9d0d2f6379fc98ead3b23f60703dbf",
+  "receipt": {
+    "success": true,
+    "transaction": "98207be3270fd461f34d2c3bc088d0cbfb9d0d2f6379fc98ead3b23f60703dbf",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "057d9d5b902e922d32577b83acf9de57af6a04e9382f820c35ef257d17fa4493",
+            "id": "pmid:38963021",
+            "root": "98207be3270fd461f34d2c3bc088d0cbfb9d0d2f6379fc98ead3b23f60703dbf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:57:52.278Z"
+          },
+          "sig": "-digItzfIsvrwPjqrE68fGIygD5H6cD7ndXqr7RVQ8jVHg8qtZhRYHMcIc1N2ynqTCGyJ8U4z8U7f2ZktgH_BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "FOXO-regulated DEAF1 controls muscle regeneration through autophagy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38963021%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e3697741936049d997f7af1a75813993b8e6170562a254279c4774fd382cc7b9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38963021"
+    }
+  ]
+}
