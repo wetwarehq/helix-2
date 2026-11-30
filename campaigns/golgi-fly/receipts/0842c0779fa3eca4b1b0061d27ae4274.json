@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9UL33",
+  "root": "c1eac4d2743ccd877e0e72ee414e8c71db6ca3e2921c49e8e094b7c39d6b5082",
+  "receipt": {
+    "success": true,
+    "transaction": "c1eac4d2743ccd877e0e72ee414e8c71db6ca3e2921c49e8e094b7c39d6b5082",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "01c46bc7f25f81c0e9165965a84d2f09a05ed9bf2e997c3c3c1bfc94fe1db73e",
+            "id": "uniprot:Q9UL33",
+            "root": "c1eac4d2743ccd877e0e72ee414e8c71db6ca3e2921c49e8e094b7c39d6b5082",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:52:18.867Z"
+          },
+          "sig": "U9U-auBJ9efV_U2glgN3VNsFW-tgCRsv7FV_fbL_CAV6bClkBwTqAjw_TDU7fOI5hPzXJwiwCGVf4fZydTi1Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Trafficking protein particle complex subunit 2-like protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UL33.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2c4943dd8e11300df29ba1041690499c507f81b34020ac447c203cd2c4141112"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UL33"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "140"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UL33.json",
+        "field": "/sequence/length",
+        "digest": "sha256:dbae772db29058a88f9bd830e957c695347c41b6162a7eb9a9ea13def34be56b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UL33"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q7Z392"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34018214%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:750027504ffd08bdca4ea43b24fa631886fdba24644a026404a6ae7b205a4aba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UL33",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "XkNKCX4XwtiwdvtURrTRZ8yFXkxwCC7PWba2sllz-KejWLruYNNJU7BZq9o2iPIab9WmwMwjYlFJwuuMx7oyCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34018214"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34018214%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:750027504ffd08bdca4ea43b24fa631886fdba24644a026404a6ae7b205a4aba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UL33",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "vyy5u2chBJP1A8GbUvq5TmpMIEoq2_x53_e6r5YKMOh7bxQc4ghASmqF0dSYHmAlkV6-jlP6m9ouOLoNDLG2CA"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34018214",
+  "root": "711f6925372a9e5a83d11c55f7ab3c089b0ece50a6bfc472efd46a6ff39653df",
+  "receipt": {
+    "success": true,
+    "transaction": "711f6925372a9e5a83d11c55f7ab3c089b0ece50a6bfc472efd46a6ff39653df",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "37c28a3703b080d0ea012f6c4d1cbbd7eb4e74b893691e77bf1b811d5528a65a",
+            "id": "pmid:34018214",
+            "root": "711f6925372a9e5a83d11c55f7ab3c089b0ece50a6bfc472efd46a6ff39653df",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:52:21.755Z"
+          },
+          "sig": "-xvSnobNk2mwz7RWetIDXbBSl4TizkGMrpWgriwZ8p3hpBmCGSJtif4Kff7U0X_Qt8duheOG7HvP9FArDHF4AQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-EM structure of metazoan TRAPPIII, the multi-subunit complex that activates the GTPase Rab1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34018214%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8914869d4f2c3aa803114dfe902d757f24caa6d7876a513c2a4570652549af45"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34018214"
+    }
+  ]
+}

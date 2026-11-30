@@ -263,3 +263,55 @@
 {"kind": "verdict", "object": "uniprot:Q7Z3C6", "ok": true, "paper": "PPR517502", "sentence": "The loop region of G43-Y45 in ATG101 joins a \u03b2 sheet network between \u03b22 and HDIR residues H837-V839 ( Fig. 3B ).", "subject": "uniprot:Q9BSB4", "t": "2026-11-30T21:39:59Z", "trail": [["cheap", "ATG9A HDIR (ATG9A)", true], ["cheap", "GAPDH", false], ["cheap", "MB", false], ["strong", "ATG9A HDIR (ATG9A)", true], ["strong", "TTR", false]]}
 {"kind": "verdict", "object": "uniprot:P32939", "ok": false, "paper": "PPR488738", "sentence": "In the predicted complex of Vps41 (residues 1\u2013919) with Ypt7 (residues 1\u2013185), the GTPase binds directly to the Vps41 \u03b2-propeller, as anticipated.", "subject": "uniprot:P38959", "t": "2026-11-30T21:40:03Z", "trail": [["cheap", "YPT7", true], ["cheap", "INS", false], ["cheap", "CALM1", false], ["strong", "YPT7", false]]}
 {"candidates": 12, "kind": "turn", "papers": 30, "released": 11, "sealed": 15, "spent": 1.2706, "t": "2026-11-30T21:41:37Z"}
+{"kind": "skip", "paper": "PPR966845", "t": "2026-11-30T21:49:49Z", "why": "no cue window"}
+{"chars": 1039, "kind": "distil", "n": 0, "paper": "PPR1056173", "t": "2026-11-30T21:49:50Z"}
+{"chars": 420, "kind": "distil", "n": 1, "paper": "PPR748640", "t": "2026-11-30T21:49:51Z"}
+{"kind": "skip", "paper": "PPR844321", "t": "2026-11-30T21:49:55Z", "why": "no cue window"}
+{"chars": 1214, "kind": "distil", "n": 0, "paper": "PPR909671", "t": "2026-11-30T21:49:56Z"}
+{"chars": 627, "kind": "distil", "n": 0, "paper": "PPR469971", "t": "2026-11-30T21:49:57Z"}
+{"chars": 891, "kind": "distil", "n": 2, "paper": "PPR896917", "t": "2026-11-30T21:49:59Z"}
+{"code": "unresolved", "gene": "Col1\u03b12", "kind": "refuse", "paper": "PPR896917", "partner": "P4HA", "t": "2026-11-30T21:50:00Z"}
+{"code": "unresolved", "gene": "Col1\u03b12", "kind": "refuse", "paper": "PPR896917", "partner": "P4HB", "t": "2026-11-30T21:50:01Z"}
+{"kind": "skip", "paper": "PPR496483", "t": "2026-11-30T21:50:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1001098", "t": "2026-11-30T21:50:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR688521", "t": "2026-11-30T21:50:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1028739", "t": "2026-11-30T21:50:01Z", "why": "no cue window"}
+{"chars": 2185, "kind": "distil", "n": 2, "paper": "PPR384541", "t": "2026-11-30T21:50:03Z"}
+{"code": "unresolved", "gene": "daux", "kind": "refuse", "paper": "PPR384541", "partner": "atg1", "t": "2026-11-30T21:50:05Z"}
+{"kind": "skip", "paper": "PPR813561", "t": "2026-11-30T21:50:16Z", "why": "no cue window"}
+{"chars": 1243, "kind": "distil", "n": 1, "paper": "PPR609199", "t": "2026-11-30T21:50:18Z"}
+{"kind": "skip", "paper": "PPR739708", "t": "2026-11-30T21:50:19Z", "why": "no cue window"}
+{"chars": 836, "kind": "distil", "n": 0, "paper": "PPR628016", "t": "2026-11-30T21:50:20Z"}
+{"chars": 249, "kind": "distil", "n": 0, "paper": "PPR534274", "t": "2026-11-30T21:50:22Z"}
+{"kind": "skip", "paper": "PPR419816", "t": "2026-11-30T21:50:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR690032", "t": "2026-11-30T21:50:22Z", "why": "no cue window"}
+{"chars": 470, "kind": "distil", "n": 0, "paper": "PPR939795", "t": "2026-11-30T21:50:23Z"}
+{"kind": "skip", "paper": "PPR985672", "t": "2026-11-30T21:50:23Z", "why": "no cue window"}
+{"chars": 4839, "kind": "distil", "n": 4, "paper": "PPR255737", "t": "2026-11-30T21:50:26Z"}
+{"chars": 668, "kind": "distil", "n": 0, "paper": "PPR416492", "t": "2026-11-30T21:50:51Z"}
+{"chars": 2135, "kind": "distil", "n": 1, "paper": "PPR206516", "t": "2026-11-30T21:50:52Z"}
+{"code": "unresolved", "gene": "MGNC", "kind": "refuse", "paper": "PPR206516", "partner": "phosphatidylserine", "t": "2026-11-30T21:50:53Z"}
+{"chars": 796, "kind": "distil", "n": 1, "paper": "PPR303382", "t": "2026-11-30T21:50:55Z"}
+{"code": "unresolved", "gene": "UGGT", "kind": "refuse", "paper": "PPR303382", "partner": "UDP-glucose", "t": "2026-11-30T21:50:59Z"}
+{"chars": 1558, "kind": "distil", "n": 1, "paper": "PPR717752", "t": "2026-11-30T21:51:01Z"}
+{"chars": 4921, "kind": "distil", "n": 4, "paper": "PPR567696", "t": "2026-11-30T21:51:05Z"}
+{"code": "unresolved", "gene": "SNX32", "kind": "refuse", "paper": "PPR567696", "partner": "CIMPR", "t": "2026-11-30T21:51:20Z"}
+{"chars": 2266, "kind": "distil", "n": 3, "paper": "PPR428767", "t": "2026-11-30T21:51:27Z"}
+{"code": "unresolved", "gene": "Hip14", "kind": "refuse", "paper": "PPR428767", "partner": "dCSP", "t": "2026-11-30T21:51:31Z"}
+{"code": "unresolved", "gene": "Hip14", "kind": "refuse", "paper": "PPR428767", "partner": "Snap24", "t": "2026-11-30T21:51:32Z"}
+{"code": "unresolved", "gene": "Dnz1", "kind": "refuse", "paper": "PPR428767", "partner": "Snap24", "t": "2026-11-30T21:51:33Z"}
+{"chars": 2312, "kind": "distil", "n": 1, "paper": "PPR659241", "t": "2026-11-30T21:51:34Z"}
+{"code": "unresolved", "gene": "MOB1A", "kind": "refuse", "paper": "PPR659241", "partner": "LATS", "t": "2026-11-30T21:51:36Z"}
+{"kind": "skip", "paper": "PPR990137", "t": "2026-11-30T21:51:36Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q9BXS5", "ok": false, "paper": "PPR748640", "sentence": "Clathrin binding to AP-1 is well established 36 .", "subject": "uniprot:Q00610", "t": "2026-11-30T21:51:39Z", "trail": [["cheap", "AP-1 (AP1M1)", true], ["cheap", "GCG", false], ["cheap", "GAPDH", false], ["mid", "AP-1 (AP1M1)", false]]}
+{"kind": "verdict", "object": "uniprot:O75385", "ok": false, "paper": "PPR384541", "sentence": "On the other hand, GAK interacted with ULK1 in HEK293FT cells, but failed to interact with ULK1 lacking the C-terminal domain (ULK1 \u0394CTD ), suggesting that CTD is required for GAK-ULK1 interaction ( Fig. 3 I and J ).", "subject": "uniprot:O14976", "t": "2026-11-30T21:51:41Z", "trail": [["cheap", "ULK1", true], ["cheap", "CRP", false], ["cheap", "ALB", false], ["mid", "ULK1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9UPV9", "ok": false, "paper": "PPR609199", "sentence": "The pull-down data showed that TRAK1(1\u2013395) binds to both CC3 and CC4 in KIF5B ( Figure 6D ).", "subject": "uniprot:P33176", "t": "2026-11-30T21:51:45Z", "trail": [["cheap", "TRAK1(1\u2013395) (TRAK1)", true], ["cheap", "ACTB", false], ["cheap", "INS", false], ["mid", "TRAK1(1\u2013395) (TRAK1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y2L5", "ok": false, "paper": "PPR255737", "sentence": "The interaction between TRAPPC2 and TRAPPC8 encloses a total surface area of ~550 \u00c5 with the TRAPPC2\u2010binding region of TRAPPC8 formed by \u03b1\u2010helices 9 and 11 (Fig 3A ).", "subject": "uniprot:P0DI81", "t": "2026-11-30T21:51:48Z", "trail": [["cheap", "TRAPPC8", true], ["cheap", "HBB", false], ["cheap", "CRP", false], ["mid", "TRAPPC8", false]]}
+{"kind": "verdict", "object": "uniprot:Q7Z392", "ok": true, "paper": "PPR255737", "sentence": "The surface of interaction between TRAPPC2L and TRAPPC11 has a total area of 558 \u00c5 (Fig 4A and B ).", "subject": "uniprot:Q9UL33", "t": "2026-11-30T21:51:53Z", "trail": [["cheap", "TRAPPC11", true], ["cheap", "APOA1", false], ["cheap", "GCG", false], ["mid", "TRAPPC11", true], ["mid", "APOA1", false], ["strong", "TRAPPC11", true], ["strong", "INS", false]]}
+{"kind": "verdict", "object": "uniprot:P0DI81", "ok": false, "paper": "PPR255737", "sentence": "The primary interactions between the core and the arms are via binding of TRAPPC2 and TRAPPC2L to TRAPPC8 and TRAPPC11, respectively.", "subject": "uniprot:Q9Y2L5", "t": "2026-11-30T21:51:56Z", "trail": [["cheap", "TRAPPC2", true], ["cheap", "APOA1", false], ["cheap", "GAPDH", false], ["mid", "TRAPPC2", false]]}
+{"kind": "verdict", "object": "uniprot:Q9UL33", "ok": false, "paper": "PPR255737", "sentence": "The primary interactions between the core and the arms are via binding of TRAPPC2 and TRAPPC2L to TRAPPC8 and TRAPPC11, respectively.", "subject": "uniprot:Q7Z392", "t": "2026-11-30T21:51:57Z", "trail": [["cheap", "TRAPPC2L", false]]}
+{"kind": "verdict", "object": "uniprot:Q13153", "ok": false, "paper": "PPR717752", "sentence": "The PBD domain of the Rac/Cdc42 effector protein p21-activated kinase (PAK) binds GTP-bound Rac or Cdc42, enabling the detection of active Rac1 by western blot.", "subject": "uniprot:P63000", "t": "2026-11-30T21:51:58Z", "trail": [["cheap", "PAK1", false]]}
+{"kind": "verdict", "object": "uniprot:Q13596", "ok": false, "paper": "PPR567696", "sentence": "Overall, the heterodimeric interface of SNX1-SNX32 and SNX4-SNX32 displays extensive hydrophobic interactions along with several polar interactions.", "subject": "uniprot:Q86XE0", "t": "2026-11-30T21:52:02Z", "trail": [["cheap", "SNX1", true], ["cheap", "APOA1", false], ["cheap", "ACTB", false], ["mid", "SNX1", true], ["mid", "APOA1", false], ["strong", "SNX1", false]]}
+{"kind": "verdict", "object": "uniprot:O95219", "ok": false, "paper": "PPR567696", "sentence": "Of note, F370 is involved in mediating a pi\u2013pi interaction with F264 of SNX32 and W265 of SNX4 ( Figure 1G and F ).", "subject": "uniprot:Q86XE0", "t": "2026-11-30T21:52:08Z", "trail": [["cheap", "SNX4", true], ["cheap", "APOA1", false], ["cheap", "CRP", false], ["mid", "SNX4", true], ["mid", "APOA1", false], ["strong", "SNX4", false]]}
+{"kind": "verdict", "object": "uniprot:P35613", "ok": false, "paper": "PPR567696", "sentence": "Together, these data establish BSG as a selective interacting partner for canonical binding to the PX domain of the ESCPE-1 component SNX32.", "subject": "uniprot:Q86XE0", "t": "2026-11-30T21:52:11Z", "trail": [["cheap", "BSG protein (BSG)", true], ["cheap", "LEP", false], ["cheap", "CALM1", false], ["mid", "BSG protein (BSG)", false]]}
+{"candidates": 11, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 1.6274, "t": "2026-11-30T21:52:21Z"}
