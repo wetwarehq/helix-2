@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41315276",
+  "root": "986801796a2ec9b536a0bcd3cfa63c96202697064aea512bb26791517ea04a91",
+  "receipt": {
+    "success": true,
+    "transaction": "986801796a2ec9b536a0bcd3cfa63c96202697064aea512bb26791517ea04a91",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3d3296d4e24ad4ad02edc1f3485edad866ac77dfbc79463677680a970dcff4c6",
+            "id": "pmid:41315276",
+            "root": "986801796a2ec9b536a0bcd3cfa63c96202697064aea512bb26791517ea04a91",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:23.668Z"
+          },
+          "sig": "g0tq0e3zeCwbU7zYHl4cg9eAER2rCnHF2l5uirsuRG3Phyq-Sga-08iSGJ-b3AW0R-e_RCYVWpGBlgNej2ZGBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Elevated synaptic PKA activity and abnormal striatal dopamine signaling in Akap11 mutant mice, a genetic model of schizophrenia and bipolar disorder."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41315276%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:27e219969257481618b9044b690fe73f0a68001999ca20c040c5b6cfc3061983"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41315276"
+    }
+  ]
+}

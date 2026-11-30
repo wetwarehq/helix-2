@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P55258",
+  "root": "91fdf0477720b3bc31c10f1cfb9abdbfdd720261f9ffeb20f669859934ca098a",
+  "receipt": {
+    "success": true,
+    "transaction": "91fdf0477720b3bc31c10f1cfb9abdbfdd720261f9ffeb20f669859934ca098a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6bff9e4f0a0c0abe4f893079d763ee62966472fd2e0a028652e4ebff9cefc38a",
+            "id": "uniprot:P55258",
+            "root": "91fdf0477720b3bc31c10f1cfb9abdbfdd720261f9ffeb20f669859934ca098a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:17:02.041Z"
+          },
+          "sig": "Z2XhuAdwcu0PA0dCv5QEnlygP0oxY2o5DlgGCGmQjM-yuiZAwYfVrqaim24ApPGt6-iVLkFHq7xu686bHk4iCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ras-related protein Rab-8A"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P55258.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a9cdc07555ccf654bd84d6388c31cc675b47f48e511981eb60e44503b206110a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P55258"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "207"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P55258.json",
+        "field": "/sequence/length",
+        "digest": "sha256:968076be2e38cf897d4d6cea3faca9c037e1a4e3b4b7744fb2533e07751bd30a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P55258"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q3UYC0"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40912655%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:634e1c39278a6e0a1b5fe69fc633b1cf667a4b18d091d616e819999fa1c8a902"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P55258",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "lOF9pHixZQG72PYYsnHJkwdyx0txsYHxS_k2d4Q7gLIM4fkXxNcppI32hWJ80ZXocgs--zXm_7797AAdnv9oBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40912655"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40912655%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:634e1c39278a6e0a1b5fe69fc633b1cf667a4b18d091d616e819999fa1c8a902"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P55258",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "KdaaCxzH3kXND-pYnVtsRURWdYRiKH-uSATxUsKIvMV-WeQVTSqKpQnmcscKzwQgOxSIweMp9ukXDCq-D_pfAw"
+        }
+      ]
+    }
+  ]
+}

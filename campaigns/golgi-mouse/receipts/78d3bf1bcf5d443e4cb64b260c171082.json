@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:O55003",
+  "root": "ec10f09c9079aac0f2f89a8c5a323a348d4bfd629600de39d901406db84f17df",
+  "receipt": {
+    "success": true,
+    "transaction": "ec10f09c9079aac0f2f89a8c5a323a348d4bfd629600de39d901406db84f17df",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eb620150c004434bcbca57ae63938f9c3be2c0ba7cdbf639d9ee20eb118511df",
+            "id": "uniprot:O55003",
+            "root": "ec10f09c9079aac0f2f89a8c5a323a348d4bfd629600de39d901406db84f17df",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:35:46.006Z"
+          },
+          "sig": "7FcHF4HigL0dd2DLycjX3xHA5xNZs6cijWoHSSjsJvhxnoMNI0sReG3vIXchl6jAsSQgQvVjVNmmq3AKxnAlAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "BCL2/adenovirus E1B 19 kDa protein-interacting protein 3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O55003.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2f4eae271d4def96e2b23f16e120321b51f186de7ac85122b5f79dd8363cf3c9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O55003"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "187"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O55003.json",
+        "field": "/sequence/length",
+        "digest": "sha256:38b2d03f3256502b1e9db02b2d12aa27a46033ffe6d8c0ef0f2cf6b1530be9d8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O55003"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q80W47"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40715440%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b02d08c9835833d8489076dfd4d4b9140f65e92e20203741602f5b6fd3d1ebff"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O55003",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "anFYOP-mBiO7r6bTDxp7cYZYzmBwNbAHVRP4d1wIwyXwGGKFseglwuwjCReJh83JnXbgxdJ7psNmpVNhGtjzBA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9CR39"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40715440%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b02d08c9835833d8489076dfd4d4b9140f65e92e20203741602f5b6fd3d1ebff"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O55003",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "w3Khw2Zu1ykJlYRyFt-pfz4Jc0EARPYaXMoFml4erru-eR02-Ww9QZ6iJzsVtdWJlDdGgufqFRiqV3GZUoGKBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40715440"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40715440%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b02d08c9835833d8489076dfd4d4b9140f65e92e20203741602f5b6fd3d1ebff"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O55003",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "z-LuFdWkflpWd-adbdsepcEK_HdlY--qv6IbbGgyGI3v8WHLj8OLvi1eQWmE3cayVHPxBMTc5UnooVxhSx_aDw"
+        }
+      ]
+    }
+  ]
+}

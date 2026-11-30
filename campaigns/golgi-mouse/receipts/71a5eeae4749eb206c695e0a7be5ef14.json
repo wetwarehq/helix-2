@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q5NCH9",
+  "root": "7ede29380ce8c23881f5b85ca1b75a3847791542b940ae7e90d1950df173c900",
+  "receipt": {
+    "success": true,
+    "transaction": "7ede29380ce8c23881f5b85ca1b75a3847791542b940ae7e90d1950df173c900",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "720f0182a3b0f19f681ed20d0d12a8fed3fffb0b72947b996e0a0d24d3ce1c48",
+            "id": "uniprot:Q5NCH9",
+            "root": "7ede29380ce8c23881f5b85ca1b75a3847791542b940ae7e90d1950df173c900",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:35:57.302Z"
+          },
+          "sig": "g3AGUT7iZC7dQxecXdh8Z8B8jep8nWkOml7P18jLp-x20WvFYpj3HCBp5DE7KQyW0ZV9ZfLN-3zdDYPMDdJeCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Metabotropic glutamate receptor 6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q5NCH9.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ab60bfd8ceea0b51609028587d630cac592d048418e9dfee71aa40a689a5a7bf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5NCH9"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "871"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q5NCH9.json",
+        "field": "/sequence/length",
+        "digest": "sha256:062f50753b9095ee2eff40f888d93e61f2ffeb661bb126d15229f03e0463bdb4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5NCH9"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8C8T7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39681475%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6a104a95a095096f05f07942e00874cafc4312b1dd30bd665b53b8b9f141d010"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5NCH9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5uBGWE025PIDsTgm8Y_DR0CYNTVOAvW1X8vqh1FFABcKjhLLRFGQ9Vb2DxaoLKe8dYPY4zcw_QleXbKc6obXAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39681475"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39681475%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6a104a95a095096f05f07942e00874cafc4312b1dd30bd665b53b8b9f141d010"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5NCH9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "UzFPGZXUh8zeUtOABPfTP6iXIn9r4xnZ6p7NWjcq3T3JXnQkS8yg0tOg_r3L0beWIAUFrS7GfqNrCpil9LtuDw"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9UKA4",
+  "root": "115ba1f72e01da44a47cb72edca942a32019936da11f29ea8febefcfce818664",
+  "receipt": {
+    "success": true,
+    "transaction": "115ba1f72e01da44a47cb72edca942a32019936da11f29ea8febefcfce818664",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d90bc1070da9191827f7a084653258a8b08ba824f4dbcc9dd1f9c00d7b53ae53",
+            "id": "uniprot:Q9UKA4",
+            "root": "115ba1f72e01da44a47cb72edca942a32019936da11f29ea8febefcfce818664",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:14.869Z"
+          },
+          "sig": "I_TEBtkuGvGHg42P8AUxqkSngoUUr2BotJt_OaBYeI_bkydHV5uNdKS1jN3EPlQuxwCOyNDTUjSqc2iXO-16CA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A-kinase anchor protein 11"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UKA4.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:050956af2e031f14a7855a3b2202dff0448634aaf3b8b4248cef85ff75ef5ccb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UKA4"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1901"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UKA4.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a56b54e1c5933a83f79b301d0c08410a5617b868120da82b7e088c42a5a8025c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UKA4"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q13627"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41315276%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:8fa98401d0c95114ad0cc0cc78c6736111d16a5650265780bf5e00f3aacf0959"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UKA4",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9llb_gzegAmklaPpOUO5eUlSHMiRxA6GSZeTz_xOgrIsuPRifgljHDG6r7N4ca_cqMCK5bQ4C0FdjFKv-LO3Ag"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41315276"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41315276%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:8fa98401d0c95114ad0cc0cc78c6736111d16a5650265780bf5e00f3aacf0959"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UKA4",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "pbn0rqfUH9a8jt8R1XKSF749HC6jfqtyH4jspdISL6pRHd2EXE2XNeMri0hCVBudcl43USLvabeuldTnO_CqBA"
+        }
+      ]
+    }
+  ]
+}

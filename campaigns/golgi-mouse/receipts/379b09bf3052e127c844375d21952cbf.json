@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38805284",
+  "root": "2decee7b72b6181d80daa2da0c3d5b4dc3630279df9860d924dd50d09ccf0850",
+  "receipt": {
+    "success": true,
+    "transaction": "2decee7b72b6181d80daa2da0c3d5b4dc3630279df9860d924dd50d09ccf0850",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0e738a17bf947c392f51a0511e33c6ba8aed56a7353c9b26cded1a4f6b28ca3d",
+            "id": "pmid:38805284",
+            "root": "2decee7b72b6181d80daa2da0c3d5b4dc3630279df9860d924dd50d09ccf0850",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:19.754Z"
+          },
+          "sig": "8HSiTFHyTHtERylVMSZbOy5rac6kTrv3dArMaGjlcFZP-Ps36TG06skMuC1I-KbD-dhIY_rX4J5edeJOqdYpDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis for EROS binding to human phagocyte NADPH oxidase NOX2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38805284%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f0fc8e3071c8d67408de680d09d0205d04d5299a25a5393e0e084810431d2542"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38805284"
+    }
+  ]
+}

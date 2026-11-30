@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40788059",
+  "root": "ceca3e2f3a6a2e28b72240967dff215a4e4c01a19f5f16d025cdf3c0e3df6f45",
+  "receipt": {
+    "success": true,
+    "transaction": "ceca3e2f3a6a2e28b72240967dff215a4e4c01a19f5f16d025cdf3c0e3df6f45",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "637b70d62e2f684fe23227a76760bfc88ea127fd0e38431928501e4b0cab91d9",
+            "id": "pmid:40788059",
+            "root": "ceca3e2f3a6a2e28b72240967dff215a4e4c01a19f5f16d025cdf3c0e3df6f45",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:21.552Z"
+          },
+          "sig": "ofYmV1KyVxxFJYxC7RMTDalYKfHijYUgA__nF05vboPfvgA2C48Ots0pq_GoFpR3A7CepC3IxDJ_lfo3qgNKAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "D-glucuronyl C5-Epimerase Binds to EGFR to Suppress Kidney Fibrosis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40788059%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:73985395fb810dd9f3e1697406ff191505adb4a6c49255c8eb8845429a62c3b1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40788059"
+    }
+  ]
+}
