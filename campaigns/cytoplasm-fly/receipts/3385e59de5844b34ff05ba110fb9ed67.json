@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36631525",
+  "root": "028f8671cd11635be7b7db4aad85d504045a58504ed1ff94f6d74bc64112740e",
+  "receipt": {
+    "success": true,
+    "transaction": "028f8671cd11635be7b7db4aad85d504045a58504ed1ff94f6d74bc64112740e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "81807af13607614f1176b0a6036b20358ac4176972a88de85af9e3d43c0fcfe6",
+            "id": "pmid:36631525",
+            "root": "028f8671cd11635be7b7db4aad85d504045a58504ed1ff94f6d74bc64112740e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:11:46.847Z"
+          },
+          "sig": "72Hjy9wwgEzJE_oN8K1yTWOYXZ7nWRbc34VVqzAya5VaEKwVFPh9GBrXyrwLqUtf3_HBnIitAa9oeOXOQOl4AA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The SPOC domain is a phosphoserine binding module that bridges transcription machinery with co- and post-transcriptional regulators."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36631525%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4663317a0714b3d830259308cf78022e71c8e7c406c465d67c803402361aa3e3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36631525"
+    }
+  ]
+}
