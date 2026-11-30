@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33835027",
+  "root": "75351ba716dee35ecbbb1c6eda3676ac7430f87a55c03a273b959286071184d6",
+  "receipt": {
+    "success": true,
+    "transaction": "75351ba716dee35ecbbb1c6eda3676ac7430f87a55c03a273b959286071184d6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "15d68639b0f6c7d828c4711e3b772166e4f9bf12e645e89645799711c1ab9402",
+            "id": "pmid:33835027",
+            "root": "75351ba716dee35ecbbb1c6eda3676ac7430f87a55c03a273b959286071184d6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:58:44.399Z"
+          },
+          "sig": "U6wbYXXEcS5ToCTKQCTrAa-eEnTpWpbPtcEKuZTzDl9RFt166fc1IeUI_8E49kE_1rnWsHhRNis4cz_mT-DLCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Augmenter of liver regeneration regulates cellular iron homeostasis by modulating mitochondrial transport of ATP-binding cassette B8."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33835027%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:910d9b433eac6a19f83fa6247670b18692cd2457cd16ad0bdad791b691b3dab2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33835027"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q6DEI8",
+  "root": "e9a997cdf390d2adaa241fadecdf6f0a5b5107113992f4051667b06bb2c3b639",
+  "receipt": {
+    "success": true,
+    "transaction": "e9a997cdf390d2adaa241fadecdf6f0a5b5107113992f4051667b06bb2c3b639",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f0920151ac44538ca330494028abaeec245e2d5874c62722e1ac18822a29b06f",
+            "id": "uniprot:Q6DEI8",
+            "root": "e9a997cdf390d2adaa241fadecdf6f0a5b5107113992f4051667b06bb2c3b639",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:58:41.896Z"
+          },
+          "sig": "Ksc4GY34RHLes0KULMBGeAbsKYLoCpiKLLWMKasChCjNZ_8I4Osl7w9e1Gr8xsF1Pgd7mklUXv8jlfd8HJDvCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mitochondrial intermembrane space import and assembly protein 40"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6DEI8.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2594c1842f1d905cd8271ca1705aa04b91dd66c5ab336ddfab5a0669fde818a1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6DEI8"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "146"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6DEI8.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0a5b046d07f6f971b7776de682f57c5b9cdc8fa060db7ef59de82e721c8098f4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6DEI8"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q56A55"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33835027%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1d605f5ef5b2051f980fd46067f0efc3fcb679ef1662163e372372fba50e421d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6DEI8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "iMFAWF91g6qO_QVge3Z4SriANhfq1PQcQBRl-hgYRYnjuojyz4E-5mTwL0bYXGZg0Rh7FcORMYDnqNJVoeicAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33835027"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33835027%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1d605f5ef5b2051f980fd46067f0efc3fcb679ef1662163e372372fba50e421d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6DEI8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "e9xJsSPTflRT4Q_VuHkrtN08oV2tRRpciosP43XO7VvNUd_YfFIqY_MSTPqQAuD54zoE-jOq4hfopoXPQLbUBw"
+        }
+      ]
+    }
+  ]
+}
