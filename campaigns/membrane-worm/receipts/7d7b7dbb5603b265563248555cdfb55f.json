@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37137667",
+  "root": "eeb1e80e07ad74a06ae28eb03282bea35495cd3e92805ecdd705d8ec587da063",
+  "receipt": {
+    "success": true,
+    "transaction": "eeb1e80e07ad74a06ae28eb03282bea35495cd3e92805ecdd705d8ec587da063",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "22de60f61074f6d161b5dacc69e6201d2224cb6de0312454762ce993d098a17a",
+            "id": "pmid:37137667",
+            "root": "eeb1e80e07ad74a06ae28eb03282bea35495cd3e92805ecdd705d8ec587da063",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:45:02.012Z"
+          },
+          "sig": "1MXMxcupwwSs5Hog7Bc7B9NApNl3VKySB25OCQr81AQLxS_V95ELw4Gnfabo1x6d-XzOckV5TED2S5Khy_yiAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mouse nuclear RNAi-defective 2 promotes splicing of weak 5' splice sites."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37137667%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:241beca4a2cb9b74765aaf3c2462e9cf57acbb33e9d72e91f738e6d5e32374e5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37137667"
+    }
+  ]
+}

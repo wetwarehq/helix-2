@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P42285",
+  "root": "28813599e16162b46d9e813ac66e66161de3aaa967906ee54e67ccf3587fcf5d",
+  "receipt": {
+    "success": true,
+    "transaction": "28813599e16162b46d9e813ac66e66161de3aaa967906ee54e67ccf3587fcf5d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5183db05b6ea1f8fa924f2517b15f9542cd578aaf4fcc8800638f97f49434c90",
+            "id": "uniprot:P42285",
+            "root": "28813599e16162b46d9e813ac66e66161de3aaa967906ee54e67ccf3587fcf5d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:44:31.043Z"
+          },
+          "sig": "UM0CAJQhiVoow8xcts2XN0l7zPXid8XSWrmPMv-GsXQxwbSWIJi4cGILKYz6s7d2yC5iZ36SrT7oHhJindvvAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Exosome RNA helicase MTR4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P42285.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:8e5f519d5d7a588a5f161ae194c7ac704b52cc122772bbd722a14f894dbacb34"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42285"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1042"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P42285.json",
+        "field": "/sequence/length",
+        "digest": "sha256:216da54b5931a6d37cca8e29953361fe02c680bbd8b482343f508e32e8e9cc3b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42285"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9H7Z3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37137667%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:360a6ef31280f6fb97a557b3c3ecd40dcd2ff5497d7aa0f782a617dbfbe98990"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42285",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "46mdD--W6Yb7IjKaLXo9VHVbipYOb1TBwMljnoMi_g9R1BvTatuwGZVp2xbULCnEXSuvbpk7r8CeUUfWp4i9AQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37137667"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37137667%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:360a6ef31280f6fb97a557b3c3ecd40dcd2ff5497d7aa0f782a617dbfbe98990"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42285",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "xMSAHlQdCfvEVvBBqrcP_rOKiSQ4XG8TvMyfNIRjGOLsGQNkBDurnhI18VMfYcD0jWrDnlowkhHzdzHnPOFWAg"
+        }
+      ]
+    }
+  ]
+}

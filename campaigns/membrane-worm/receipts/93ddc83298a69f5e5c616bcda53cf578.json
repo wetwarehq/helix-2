@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9UJX0",
+  "root": "db325ffa6e5c4d9c9a4e60c6ec71a0a42dff725302db887ef637147e4f718e5e",
+  "receipt": {
+    "success": true,
+    "transaction": "db325ffa6e5c4d9c9a4e60c6ec71a0a42dff725302db887ef637147e4f718e5e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f706451a182d8bbaa4b94f947832eaef4e3cfe5a9006d95f90765d4dd65a3e11",
+            "id": "uniprot:Q9UJX0",
+            "root": "db325ffa6e5c4d9c9a4e60c6ec71a0a42dff725302db887ef637147e4f718e5e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:44:52.167Z"
+          },
+          "sig": "7m2SKzW8AV8ZAltWO2g2PKImdvdGqehGzJ6J8DxBCTZpfRGq4OqPiIH46DuwnAOBS689_1J87vNXOm_4UEraDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Oxidative stress-induced growth inhibitor 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UJX0.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:79495903e2770ab0ce5c3130f48cdf5ab06cce9cddd6b7a5227573c704e93097"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UJX0"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "477"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UJX0.json",
+        "field": "/sequence/length",
+        "digest": "sha256:6e82b8197ce29396936a07b1eb951c88650a2fc0fe1201a51b15b6ca8a73318a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UJX0"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:16238"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38442170%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9adc0520ad94e20a21a90fae4f9bb992ab53cf96905718a35dabac3f07f00f4f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UJX0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "oQxUMBKGf9PMdiZSpv3vZKjDwmzoLJZP15Q2SM5suBlKvl4P0EORrhGQyq0PhsGS1t5JXDvD5dkixGP6QpraAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38442170"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38442170%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9adc0520ad94e20a21a90fae4f9bb992ab53cf96905718a35dabac3f07f00f4f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UJX0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Ou3lhFsKRq6s4cchd1hUWNISA5Tf5ut5zZ_mDkkK5NY5Pb1f5r51ZbxAdx7f8BtBK3dv3r4427YcAovwsGVdDw"
+        }
+      ]
+    }
+  ]
+}

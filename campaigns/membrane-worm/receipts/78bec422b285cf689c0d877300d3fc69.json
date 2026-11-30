@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38442170",
+  "root": "8bd9bb26972e4514e9f9712bf6807b0021df4d4c957ca4b448694664e588cfce",
+  "receipt": {
+    "success": true,
+    "transaction": "8bd9bb26972e4514e9f9712bf6807b0021df4d4c957ca4b448694664e588cfce",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9fd17ca713257042cf8d7f0bf70d83163333d19623ba848708b9116f799fd6d7",
+            "id": "pmid:38442170",
+            "root": "8bd9bb26972e4514e9f9712bf6807b0021df4d4c957ca4b448694664e588cfce",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:45:04.846Z"
+          },
+          "sig": "PUGLbEqvI-qlk862ofd9yfXy8ANH3JhQ0m2fQyxPO7bA8dQvnQ8QiawyMHaVdLYZ698Lk3CtfF7pHrubhXDiDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "OSGN-1 is a conserved flavin-containing monooxygenase required to stabilize the intercellular bridge in late cytokinesis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38442170%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:babaf77385a6acd90e4479eb6fa5bee84bd64483b6efdb3b4a08f33be5c2473d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38442170"
+    }
+  ]
+}

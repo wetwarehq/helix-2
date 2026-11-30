@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q96RL7",
+  "root": "1d634275ad195e36fb25ff86ce2d173042d8890959fe8b247a1e9feadff2f370",
+  "receipt": {
+    "success": true,
+    "transaction": "1d634275ad195e36fb25ff86ce2d173042d8890959fe8b247a1e9feadff2f370",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f9c1bbfbe8f09dbf552d09377d3c30e807cff521d358df33cb849fdd6d7ac8d0",
+            "id": "uniprot:Q96RL7",
+            "root": "1d634275ad195e36fb25ff86ce2d173042d8890959fe8b247a1e9feadff2f370",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:44:45.255Z"
+          },
+          "sig": "nlXRu-t4dLpnjYVJhhtQU_a3-RMV69tfPvrqeNv-c8MpG5ZPEWCZ8WzVy-hX3rSP3-UnNwnhbjuUs7saF4hqCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Intermembrane lipid transfer protein VPS13A"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96RL7.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:b7e12a50b02221f5b9a25a569bd780c5258c30d4104febeb2ad801858ade248a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96RL7"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "3174"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96RL7.json",
+        "field": "/sequence/length",
+        "digest": "sha256:144dc53d5dff011b70e273ff282f86c2976c8268811315f548ae013705941ba8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96RL7"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P51811"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35994651%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b916534020473cb55074802bb8e29486a2d1aad1b66d37cd8e7de4d16aea5972"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96RL7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "vkSwUqwPbns8cglfzRukcjWbrpN_r2v27qDET5PhkjcdBEHiPqE7J106_f5KSKYtpL0oQPyG9rfAN7yOHihdDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35994651"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35994651%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b916534020473cb55074802bb8e29486a2d1aad1b66d37cd8e7de4d16aea5972"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96RL7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "3Rtdyb5dBzN29V2EtgMzdttbvO1v-W3OgcYPYAMoyolKtQueCHutdgQbobD_jJD9-3jEbMx5qlhyUUabeaZUCw"
+        }
+      ]
+    }
+  ]
+}
