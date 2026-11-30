@@ -1,0 +1,44 @@
+{
+  "page": "pmid:43073248",
+  "root": "a550b79bda45e15c2c8135608aae7de0412ea3bd9897399633bcb9bcfbd66dfe",
+  "receipt": {
+    "success": true,
+    "transaction": "a550b79bda45e15c2c8135608aae7de0412ea3bd9897399633bcb9bcfbd66dfe",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cff5babc09a87e24f211f27c646820941b64a2483789b868e3204c2633b474a3",
+            "id": "pmid:43073248",
+            "root": "a550b79bda45e15c2c8135608aae7de0412ea3bd9897399633bcb9bcfbd66dfe",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:36:35.323Z"
+          },
+          "sig": "3oJk4EW11fAUGAuJADNrnDY5MQQnq3N2jpxL1b4p5Cc6Upa5dpvH7HSK8QnTXyaEHYkuJq63MYx_UoD3oD3MCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural dynamics between Argonaute-2 and CK1\u03b1 promote target RNA release in microRNA-mediated silencing."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43073248%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:805b05cbd829c8e2b373ce14b83f48bf24b2d3f7f12d51ce3ca2443493d9acba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:43073248"
+    }
+  ]
+}

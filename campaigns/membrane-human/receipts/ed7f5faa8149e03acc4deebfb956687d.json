@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42867135",
+  "root": "8755f614faf20702cc3168a0a427714e8cbdf4a850677bd376a1a33e649a9475",
+  "receipt": {
+    "success": true,
+    "transaction": "8755f614faf20702cc3168a0a427714e8cbdf4a850677bd376a1a33e649a9475",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "50fea7fbe26788827983a9d992d3ff7740372637bc7e722945bdbf503633d100",
+            "id": "pmid:42867135",
+            "root": "8755f614faf20702cc3168a0a427714e8cbdf4a850677bd376a1a33e649a9475",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:36:29.886Z"
+          },
+          "sig": "INkBRGP7JNnCDitOGSDA_95iGmO8fNCRH8KQO3JyazxNdHK5oiaN_vxyqkfeBxKGAls0zZt4tSA39_HOZU4NBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Allosteric disulfide control of ligand binding and endocytosis of KIR2DL4, the natural killer cell receptor for HLA-G."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42867135%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:83d850c93cf3e6abcd7c17b979715c2890310f2132c22a7b016ce1a42c4a2d57"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42867135"
+    }
+  ]
+}

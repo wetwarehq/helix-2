@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q99706",
+  "root": "3e8004b3320f733c9d562836b6c8df5e35943469387509c49629a73d690db10f",
+  "receipt": {
+    "success": true,
+    "transaction": "3e8004b3320f733c9d562836b6c8df5e35943469387509c49629a73d690db10f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "62a7578021c55fd71b72603f65a9832cd4bec78331f81091d5082cbc8230c690",
+            "id": "uniprot:Q99706",
+            "root": "3e8004b3320f733c9d562836b6c8df5e35943469387509c49629a73d690db10f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:36:25.017Z"
+          },
+          "sig": "MpNNwWIZkoC4GRGfayED1zEQej2cIeT-rrTgybDuO0s8kOwfXWZeSYTGIW5c9H_3jUEmURLd8lQXn-Un1KKQBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Killer cell immunoglobulin-like receptor 2DL4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99706.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a3f498745be42b14640c7efb82036f5c61fda8a739d81d3f2e64386dad03fcbf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99706"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "377"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99706.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2c4cf657337835125bc4258d0e2e546af4185bdb70f64e1b0aa46d1d78017404"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99706"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P17693"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42867135%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:944f155008a970398319a27f47caa49ce1be341e259a0e8bf8cfa553c3809f5a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99706",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "eDGud1oJ1QiOUogO06jRFcDbhIaNZhf0k1f_Ra5KdtFidddICPHqpP7xBlRwwPDbj5By4AmKOJSqbuPl5VWMBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42867135"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42867135%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:944f155008a970398319a27f47caa49ce1be341e259a0e8bf8cfa553c3809f5a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99706",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "EKRbD5yOfeFlMPCl4WvsWuB0SwOAm_f7TSFpfAZwzC24DqcFzXmkSW37Yid7QNrghwfgztAiCItu0NmNE1RsBw"
+        }
+      ]
+    }
+  ]
+}
