@@ -25,6 +25,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
@@ -44,7 +45,7 @@ def get(url, accept="application/json", tries=3):
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"Accept": accept, "User-Agent": "helix-2/1"})
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=30) as r:
                 body = r.read().decode("utf-8", "replace")
                 return json.loads(body) if accept == "application/json" else body
         except urllib.error.HTTPError as e:
@@ -238,9 +239,9 @@ class Frontier:
         return [text[a:b] for a, b in spans[:cap]]
 
     DISTIL = (
-        "You read excerpts of one open preprint for the frontier: compartment={compartment}, organism={organism}. "
-        "List direct physical binding interactions the excerpts state as the paper's own findings (not hypotheses, "
-        "not cited background), where one partner is a {organism} protein found in the {compartment}. Return JSON "
+        "You read excerpts of one open preprint. List direct physical binding interactions the excerpts state as "
+        "the paper's own findings (not hypotheses, not cited background) between a protein and another protein or a "
+        "small molecule. Prefer {organism} proteins and the {compartment}, but list every stated pair. Return JSON "
         "{{\"pairs\": [{{\"receptor_gene\": gene symbol, \"receptor_as_written\": the name used in the sentence, "
         "\"partner_kind\": \"protein\"|\"chemical\", \"partner\": gene symbol or exact chemical name, \"partner_as_written\": "
         "the name used in the sentence, \"sentence\": one sentence copied verbatim}}]}}. At most {n} pairs. "
@@ -368,9 +369,11 @@ def turn(fr, papers=20, pairs=4, terms=()):
     m, gate = fr.m, fr.m["gate"]["read"]
     rng = random.Random(m["id"] + str(len(fr.L.papers)))
     found = fr.crawl(papers, terms)
+    with ThreadPoolExecutor(6) as pool:
+        texts = dict(zip([p["id"] for p in found], pool.map(lambda p: fr.fulltext(p["id"]), found)))
     cands = []
     for p in found:
-        text = fr.fulltext(p["id"])
+        text = texts[p["id"]]
         wins = fr.windows(text) if text else []
         if not wins:
             fr.log("skip", paper=p["id"], why="no cue window")
