@@ -46,3 +46,61 @@
 {"kind": "verdict", "object": "uniprot:P51149", "ok": false, "paper": "PPR364344", "sentence": "In the co-immunoprecipitation assays, the interaction between GSDMB and Rab7 was detected only in HCC1954 GB cells but not in GB 92\u2212416 or control cells (Fig. 5 C and Supplementary Fig. S 8 D).", "subject": "uniprot:Q8TAX9", "t": "2026-11-30T22:56:35Z", "trail": [["cheap", "Rab7 (RAB7A)", true], ["cheap", "CRP", false], ["cheap", "CALM1", false], ["mid", "Rab7 (RAB7A)", true], ["mid", "CRP", false], ["strong", "Rab7 (RAB7A)", false]]}
 {"kind": "verdict", "object": "uniprot:Q9GZQ8", "ok": false, "paper": "PPR364344", "sentence": "Together, these data indicate that the GSDMB N-terminal region comprising the amino acids 1\u201391 is necessary for the interaction with Rab7 and LC3B and for the subsequent autophagy induction mediated by GSDMB over-expression during lapatinib treatment.", "subject": "uniprot:Q8TAX9", "t": "2026-11-30T22:56:36Z", "trail": [["cheap", "LC3B (MAP1LC3B)", false]]}
 {"candidates": 7, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.5252, "t": "2026-11-30T22:56:42Z"}
+{"chars": 485, "kind": "distil", "n": 0, "paper": "PPR224958", "t": "2026-11-30T23:08:18Z"}
+{"kind": "skip", "paper": "PPR13909", "t": "2026-11-30T23:08:18Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 2, "released": 0, "sealed": 0, "spent": 3.7904, "t": "2026-11-30T23:08:18Z"}
+{"kind": "skip", "paper": "PPR529184", "t": "2026-11-30T23:29:00Z", "why": "no cue window"}
+{"chars": 3442, "kind": "distil", "n": 4, "paper": "PPR264359", "t": "2026-11-30T23:29:03Z"}
+{"code": "unresolved", "gene": "BSA", "kind": "refuse", "paper": "PPR264359", "partner": "protoporphyrin IX", "t": "2026-11-30T23:29:05Z"}
+{"code": "unresolved", "gene": "BSA", "kind": "refuse", "paper": "PPR264359", "partner": "protoporphyrin IX dimer", "t": "2026-11-30T23:29:05Z"}
+{"code": "unresolved", "gene": "BSA", "kind": "refuse", "paper": "PPR264359", "partner": "protoporphyrin IX dimer", "t": "2026-11-30T23:29:05Z"}
+{"code": "unresolved", "gene": "BSA", "kind": "refuse", "paper": "PPR264359", "partner": "protoporphyrin IX dimer", "t": "2026-11-30T23:29:05Z"}
+{"kind": "skip", "paper": "PPR86843", "t": "2026-11-30T23:29:05Z", "why": "no cue window"}
+{"chars": 622, "kind": "distil", "n": 0, "paper": "PPR65253", "t": "2026-11-30T23:29:06Z"}
+{"chars": 765, "kind": "distil", "n": 1, "paper": "PPR208219", "t": "2026-11-30T23:29:08Z"}
+{"kind": "skip", "paper": "PPR58769", "t": "2026-11-30T23:29:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR30842", "t": "2026-11-30T23:29:09Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q01484", "ok": false, "paper": "PPR208219", "sentence": "Finally, we evaluated if \u03b2II-spectrin variants affected interaction with ankyrins by co-expressing 220 kDa HA-ankyrin-B with WT or mutant GFP-\u03b2IISp in HEK 293T/17 cells and measuring HA signal in GFP eluates.", "subject": "uniprot:Q01082", "t": "2026-11-30T23:29:13Z", "trail": [["cheap", "HA-ankyrin-B (ANK2)", true], ["cheap", "CRP", false], ["cheap", "MB", false], ["mid", "HA-ankyrin-B (ANK2)", false]]}
+{"candidates": 1, "kind": "turn", "papers": 7, "released": 0, "sealed": 0, "spent": 4.4, "t": "2026-11-30T23:29:13Z"}
+{"kind": "skip", "paper": "PPR541985", "t": "2026-11-30T23:34:22Z", "why": "no cue window"}
+{"chars": 442, "kind": "distil", "n": 0, "paper": "PPR494452", "t": "2026-11-30T23:34:23Z"}
+{"kind": "skip", "paper": "PPR452082", "t": "2026-11-30T23:34:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR574201", "t": "2026-11-30T23:34:23Z", "why": "no cue window"}
+{"chars": 489, "kind": "distil", "n": 1, "paper": "PPR176068", "t": "2026-11-30T23:34:24Z"}
+{"code": "unresolved", "gene": "fip5b", "kind": "refuse", "paper": "PPR176068", "partner": "rab11a", "t": "2026-11-30T23:34:25Z"}
+{"kind": "skip", "paper": "PPR966397", "t": "2026-11-30T23:34:25Z", "why": "no cue window"}
+{"chars": 5413, "kind": "distil", "n": 2, "paper": "PPR419365", "t": "2026-11-30T23:34:27Z"}
+{"chars": 903, "kind": "distil", "n": 0, "paper": "PPR520248", "t": "2026-11-30T23:34:31Z"}
+{"chars": 3543, "kind": "distil", "n": 2, "paper": "PPR179269", "t": "2026-11-30T23:34:33Z"}
+{"kind": "skip", "paper": "PPR263719", "t": "2026-11-30T23:34:34Z", "why": "no cue window"}
+{"chars": 2513, "kind": "distil", "n": 0, "paper": "PPR444945", "t": "2026-11-30T23:34:35Z"}
+{"chars": 5406, "kind": "distil", "n": 3, "paper": "PPR406679", "t": "2026-11-30T23:34:37Z"}
+{"code": "unresolved", "gene": "NRP1", "kind": "refuse", "paper": "PPR406679", "partner": "SARS-CoV-2-S", "t": "2026-11-30T23:34:38Z"}
+{"chars": 1331, "kind": "distil", "n": 2, "paper": "PPR72993", "t": "2026-11-30T23:34:41Z"}
+{"code": "unresolved", "gene": "Psmd4b", "kind": "refuse", "paper": "PPR72993", "partner": "Foxj1", "t": "2026-11-30T23:34:44Z"}
+{"kind": "skip", "paper": "PPR428509", "t": "2026-11-30T23:34:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR55583", "t": "2026-11-30T23:34:44Z", "why": "no cue window"}
+{"chars": 683, "kind": "distil", "n": 0, "paper": "PPR250494", "t": "2026-11-30T23:34:45Z"}
+{"chars": 435, "kind": "distil", "n": 0, "paper": "PPR153457", "t": "2026-11-30T23:34:46Z"}
+{"kind": "skip", "paper": "PPR88268", "t": "2026-11-30T23:34:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR73526", "t": "2026-11-30T23:34:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR32292", "t": "2026-11-30T23:34:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR69121", "t": "2026-11-30T23:34:46Z", "why": "no cue window"}
+{"chars": 492, "kind": "distil", "n": 0, "paper": "PPR113058", "t": "2026-11-30T23:34:47Z"}
+{"kind": "skip", "paper": "PPR236725", "t": "2026-11-30T23:34:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR513542", "t": "2026-11-30T23:34:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR529170", "t": "2026-11-30T23:34:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR89724", "t": "2026-11-30T23:34:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR210243", "t": "2026-11-30T23:34:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR286457", "t": "2026-11-30T23:34:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR16331", "t": "2026-11-30T23:34:47Z", "why": "no cue window"}
+{"chars": 1146, "kind": "distil", "n": 1, "paper": "PPR223122", "t": "2026-11-30T23:34:48Z"}
+{"code": "unresolved", "gene": "sestrin2", "kind": "refuse", "paper": "PPR223122", "partner": "leucine", "t": "2026-11-30T23:34:50Z"}
+{"kind": "verdict", "object": "uniprot:O95292", "ok": false, "paper": "PPR419365", "sentence": "In contrast, \u03bbPP-treated FLAG-ACBD5 failed to bind GST-VAPB ( Fig. 1 B ).", "subject": "uniprot:Q5T8D3", "t": "2026-11-30T23:34:55Z", "trail": [["cheap", "VAPB", true], ["cheap", "TTR", false], ["cheap", "ACTB", false], ["mid", "VAPB", false]]}
+{"kind": "verdict", "object": "uniprot:O95292", "ok": false, "paper": "PPR419365", "sentence": "Interaction of GST-VAPB with FLAG-ACBD4 was similar in phosphatase inhibitor\u2013 and phosphatase-treated immunoprecipitated samples, indicating that the ACBD4-VAPB binding is insensitive to phosphatase treatment ( Fig. 1 B ).", "subject": "uniprot:Q8NC06", "t": "2026-11-30T23:34:58Z", "trail": [["cheap", "VAPB", true], ["cheap", "HBB", false], ["cheap", "CRP", false], ["mid", "VAPB", false]]}
+{"kind": "verdict", "object": "uniprot:Q13547", "ok": true, "paper": "PPR179269", "sentence": "Confocal images of the macrophages infected with M. tuberculosis showed that ZBTB25 and HDAC1 colocalize within the nucleus at 24 hpi ( Fig. 1D ), which was not observed in uninfected cells.", "subject": "uniprot:P24278", "t": "2026-11-30T23:35:04Z", "trail": [["cheap", "HDAC1", true], ["cheap", "GAPDH", false], ["cheap", "MB", false], ["mid", "HDAC1", true], ["mid", "GAPDH", false], ["strong", "HDAC1", true], ["strong", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:P24278", "ok": false, "paper": "PPR179269", "sentence": "Phosphorylated HDAC1 interacts with ZBTB25, and both are recruited to the IL-12B promoter.", "subject": "uniprot:Q13547", "t": "2026-11-30T23:35:05Z", "trail": [["cheap", "ZBTB25", false]]}
+{"kind": "verdict", "object": "uniprot:P08640", "ok": false, "paper": "PPR406679", "sentence": "SARS-CoV-2 S1 protein residues 493-685 have been reported to bind with NRP1.", "subject": "uniprot:P32770", "t": "2026-11-30T23:35:11Z", "trail": [["cheap", "SARS-CoV-2 S1 protein residues 493-685 (S1)", true], ["cheap", "ACTB", false], ["cheap", "CALM1", false], ["mid", "SARS-CoV-2 S1 protein residues 493-685 (S1)", true], ["mid", "ACTB", false], ["strong", "SARS-CoV-2 S1 protein residues 493-685 (S1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9UIW2", "ok": false, "paper": "PPR406679", "sentence": "NRP1 interaction with co-receptor Plexin-A1 is cysteine dependent As mentioned earlier, NRP1 acts as a ligand for the secreted semaphorins.", "subject": "uniprot:O14786", "t": "2026-11-30T23:35:15Z", "trail": [["cheap", "Plexin-A1 (PLXNA1)", true], ["cheap", "HBB", false], ["cheap", "APOA1", false], ["mid", "Plexin-A1 (PLXNA1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q92949", "ok": false, "paper": "PPR72993", "sentence": "Myc-CDK4 protein purified from bacterial cells was able to bind to glutathione S-transferase (GST)-zFoxj1a but not GST proteins.", "subject": "uniprot:P11802", "t": "2026-11-30T23:35:19Z", "trail": [["cheap", "GST-zFoxj1a (Foxj1)", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["mid", "GST-zFoxj1a (Foxj1)", false]]}
+{"candidates": 7, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.5657, "t": "2026-11-30T23:35:43Z"}

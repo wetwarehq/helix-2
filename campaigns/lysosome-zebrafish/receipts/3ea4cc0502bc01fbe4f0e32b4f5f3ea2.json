@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33627504",
+  "root": "f583f54123df1ceb78834e2a6605520b4e48af4b371ded7c70d42c480d34e937",
+  "receipt": {
+    "success": true,
+    "transaction": "f583f54123df1ceb78834e2a6605520b4e48af4b371ded7c70d42c480d34e937",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cc2c4803e45afc2e2ff4e3d85cf0bb5ea7e98fc0d782a4bacd91e5ea053d7a85",
+            "id": "pmid:33627504",
+            "root": "f583f54123df1ceb78834e2a6605520b4e48af4b371ded7c70d42c480d34e937",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:35:42.955Z"
+          },
+          "sig": "iDQPPIhLbLnh_R1tx2n6oEGACY7DWmaP059zCvDKn2UgRXxls47z74loScAfLXp40VAKfPEiG1X2kOpDM5qqDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Transcription Repressor Protein ZBTB25 Associates with HDAC1-Sin3a Complex in Mycobacterium tuberculosis-Infected Macrophages, and Its Inhibition Clears Pathogen by Autophagy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33627504%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e4b46064dd87d221f99abc9ba0f470cc55126776f6ae46cc24b916e865e5bca4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33627504"
+    }
+  ]
+}
