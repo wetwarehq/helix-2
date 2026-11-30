@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41935238",
+  "root": "7335d43075c2afe7382367c2a024e39ddcd2745755359bcee2ee2690c13b7bd6",
+  "receipt": {
+    "success": true,
+    "transaction": "7335d43075c2afe7382367c2a024e39ddcd2745755359bcee2ee2690c13b7bd6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "24561a4bd0fef831cd28600588c6bc67bd803d81792135419dd1badcec9896e6",
+            "id": "pmid:41935238",
+            "root": "7335d43075c2afe7382367c2a024e39ddcd2745755359bcee2ee2690c13b7bd6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:51:55.992Z"
+          },
+          "sig": "_i849OiMWnwM7SYqmd0jDyPnyigd49c1G3gqj6VOqdQIxPMX1xpaiyZ4z3ENmL7PLGpkyyOvWhJFKF3EU5lyAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Proteolytic cleavage of G3BP1 by calpain 1 couples NMDAR activation to mTOR-dependent local translation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41935238%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:541cfd4e8ea583fdc0ac6a7d8a547f79076d83e255999f53eec82b3a6f42d026"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41935238"
+    }
+  ]
+}
