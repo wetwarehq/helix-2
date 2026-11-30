@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:E9Q414",
+  "root": "68628b499759bb20e72f030706c647c5e2b4f1421dd4647237fc734f3e316115",
+  "receipt": {
+    "success": true,
+    "transaction": "68628b499759bb20e72f030706c647c5e2b4f1421dd4647237fc734f3e316115",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "473b67a1fc5dee224c8e6f34f207da5d709a25bea6faf4f843a2f7a2ea5f597c",
+            "id": "uniprot:E9Q414",
+            "root": "68628b499759bb20e72f030706c647c5e2b4f1421dd4647237fc734f3e316115",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:48:07.232Z"
+          },
+          "sig": "2jDloE2wXt2TdTiTlgWp_YLj5DFiAl1EQY8WY-EKJ7FDjGUq7UDujEk1tBhkImX8X9Tr5ovoIKpnB7uk2GQuDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Apolipoprotein B-100"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/E9Q414.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:d9be1ec5d0046b930ff24891b8cbfa0204af44fefec8925f3e278ecfbb00b149"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:E9Q414"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "4505"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/E9Q414.json",
+        "field": "/sequence/length",
+        "digest": "sha256:4817ddb54d7a527a5cb1e069434fdfb5350bfdc910cc6a3aa35b54a4036b9809"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:E9Q414"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P43142"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41874575%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2ac06aa87bdeca6045e3568874c987ac7fa0352050a6bd360d18a367474ee424"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:E9Q414",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ycKhChVJekYmmbpTn5cOzVmrLS0FABuR_amA1D8Cj7remZqzfNFBC0r0cKkQyo374MgygKPO75i207Xmg_hRCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41874575"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41874575%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2ac06aa87bdeca6045e3568874c987ac7fa0352050a6bd360d18a367474ee424"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:E9Q414",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "N8DAjt7XOxxlo0BOiTnl5a2S9qmLoNlOy2Yy_9eIAcn9aOBaKqs3b1Q-ADOT03oeL51QdzbXIIE35rvLNCG-Dg"
+        }
+      ]
+    }
+  ]
+}

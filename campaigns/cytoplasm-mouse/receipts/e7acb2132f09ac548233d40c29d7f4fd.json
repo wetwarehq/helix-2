@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41663403",
+  "root": "ceae683e579f8862b2eed275160d9f440b2a77eb1dadcc8a0cf39d44be49627f",
+  "receipt": {
+    "success": true,
+    "transaction": "ceae683e579f8862b2eed275160d9f440b2a77eb1dadcc8a0cf39d44be49627f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f1128aa5d119be487b8717b68e7192cab5ca3e221816cab05e9eaf6c988fa043",
+            "id": "pmid:41663403",
+            "root": "ceae683e579f8862b2eed275160d9f440b2a77eb1dadcc8a0cf39d44be49627f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:59:15.367Z"
+          },
+          "sig": "TC7F09cPZc9GNlBgsF0Tz1s8O0DvE96ofmewnWs--GEHiqg_a5ICpPQa_4PEDwMLAw87jsVndb11GzNxPRJnBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis of TACO1-mediated efficient mitochondrial translation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41663403%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:14f5f72206c35fb0159876ebe006a13a5b99cf3f28fc2eb177838cc99b7deda4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41663403"
+    }
+  ]
+}
