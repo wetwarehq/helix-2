@@ -1,0 +1,201 @@
+"""helix-2 fleet: frontiers on a sparse random expander, one shared ledger, one commit per sealed RNA.
+
+    python3 runner/fleet.py --commits 1000 --budget 10 --hours 12 [--only slug,slug] [--ppr-live]
+
+Topology (research/scaling-theory P2/P3/P8): the frontiers sit on a random d-regular graph (d=6).
+A frontier's neighbours hand it only the gene symbols they sealed (P7); it alternates between its
+own query (explore) and its neighbours' genes (exploit). Each cycle one random edge is audited:
+a sealed claim of one end is re-read by the strong rung with a fresh decoy (O(1) seam audit).
+Stops at --commits, --budget or --hours, whichever comes first.
+"""
+
+import argparse
+import json
+import os
+import random
+import subprocess
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from campaign import DECOY_POOL, Budget, Frontier, Ledger, turn  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+COMPARTMENTS = [  # (slug, UniProt subcellular location term, text term)
+    ("membrane", "cell membrane", "membrane"), ("nucleus", "nucleus", "nucleus"),
+    ("cytoplasm", "cytoplasm", "cytoplasm"), ("mitochondrion", "mitochondri", "mitochondria"),
+    ("er", "endoplasmic reticulum", "endoplasmic reticulum"), ("golgi", "golgi", "Golgi"),
+    ("secreted", "secreted", "secreted"), ("lysosome", "lysosome", "lysosome"),
+    ("cytoskeleton", "cytoskeleton", "cytoskeleton"), ("synapse", "synapse", "synapse"),
+]
+ORGANISMS = [  # (slug, NCBI taxon, name, text term)
+    ("human", 9606, "human", "human"), ("mouse", 10090, "mouse", "mouse"),
+    ("yeast", 559292, "Saccharomyces cerevisiae", "Saccharomyces cerevisiae"),
+    ("ecoli", 83333, "Escherichia coli", "Escherichia coli"), ("arabidopsis", 3702, "Arabidopsis thaliana", "Arabidopsis"),
+    ("zebrafish", 7955, "zebrafish", "zebrafish"), ("fly", 7227, "Drosophila melanogaster", "Drosophila"),
+    ("worm", 6239, "Caenorhabditis elegans", "elegans"),
+]
+CUE_Q = '("binds to" OR "interacts with" OR "in complex with" OR "bound to")'
+
+
+def manifests():
+    out = []
+    for cs, loc, ct in COMPARTMENTS:
+        for os_, tax, name, ot in ORGANISMS:
+            out.append({
+                "campaign": 2, "id": f"{cs}-{os_}", "steward": "mc", "endpoint": "https://getwetware.xyz",
+                "frontier": {"compartment": cs, "locationTerm": loc, "organism": tax, "organismName": name,
+                             "query": f'"{ct}" AND "{ot}" AND {CUE_Q}'},
+                "gate": {"read": "fulltext-claim-checked", "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"},
+            })
+    return out
+
+
+def expander(n, d, seed):
+    """Random d-regular simple graph by the pairing model with restarts."""
+    rng = random.Random(seed)
+    while True:
+        stubs = [v for v in range(n) for _ in range(d)]
+        rng.shuffle(stubs)
+        edges = set()
+        ok = True
+        for a, b in zip(stubs[::2], stubs[1::2]):
+            e = (min(a, b), max(a, b))
+            if a == b or e in edges:
+                ok = False
+                break
+            edges.add(e)
+        if ok:
+            adj = {v: set() for v in range(n)}
+            for a, b in edges:
+                adj[a].add(b)
+                adj[b].add(a)
+            return adj
+
+
+def git(*args, check=True):
+    return subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, text=True, check=check)
+
+
+def commit(fr, sealed):
+    n = 0
+    for s in sealed:
+        paths = [str(p.relative_to(ROOT)) for p in (fr.dir / "receipts").glob("*.json")] + \
+                [str((fr.dir / f).relative_to(ROOT)) for f in ("campaign.json", "lanes/trace.jsonl") if (fr.dir / f).exists()] + \
+                [str((ROOT / "state" / f).relative_to(ROOT)) for f in ("ledger.json", "claims.jsonl", "papers.jsonl") if (ROOT / "state" / f).exists()]
+        git("add", "--", *paths)
+        if git("diff", "--cached", "--quiet", check=False).returncode == 0:
+            continue
+        git("commit", "-q", "-m", f"seal {s['page']} +{s['n']} ({fr.m['id']})\n\nroot {s['root']}")
+        n += 1
+    return n
+
+
+def push():
+    url = os.environ.get("HELIX_PUSH_URL")
+    branch = os.environ.get("HELIX_BRANCH") or git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
+    r = git("push", "-q", url or "origin", f"HEAD:refs/heads/{branch}", check=False)
+    if r.returncode:
+        print("push failed:", r.stderr[-300:], flush=True)
+
+
+def audit(fr, released, rng):
+    """O(1) seam audit: the strong rung re-reads one released claim of a neighbour with a fresh decoy."""
+    if not released:
+        return None
+    c = rng.choice(released)
+    kind = c.get("partner_kind") if c.get("partner_kind") in DECOY_POOL else "protein"
+    pool = [d for d in DECOY_POOL[kind] if d.lower() not in c["passage"].lower() and d.lower() != c["partner"].lower()]
+    if not pool:
+        return None
+    receptor = fr.named(c["receptor_gene"], c.get("receptor_as_written"))
+    yes = fr.read("strong", c["passage"], receptor, fr.named(c["partner"], c.get("partner_as_written")))
+    no = fr.read("strong", c["passage"], receptor, rng.choice(pool))
+    fr.log("audit", subject=c["subject"], object=c["object"], paper=c["paper"]["id"], held=yes and not no)
+    return yes and not no
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--commits", type=int, default=1000)
+    ap.add_argument("--budget", type=float, default=10.0)
+    ap.add_argument("--hours", type=float, default=12.0)
+    ap.add_argument("--papers", type=int, default=12, help="papers per frontier turn")
+    ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--degree", type=int, default=6)
+    ap.add_argument("--only", help="comma-separated frontier slugs (calibration)")
+    ap.add_argument("--cycles", type=int, default=10_000)
+    ap.add_argument("--ppr-live", action="store_true", help="pin preprints as ppr: (needs helix#23 deployed)")
+    a = ap.parse_args()
+
+    ledger = Ledger(ROOT / "state", a.budget)
+    ms = manifests()
+    if a.only:
+        keep = set(a.only.split(","))
+        ms = [m for m in ms if m["id"] in keep]
+    frs = []
+    for m in ms:
+        p = ROOT / "campaigns" / m["id"] / "campaign.json"
+        if not p.exists():
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text(json.dumps(m, indent=2) + "\n")
+        frs.append(Frontier(p, ledger, a.ppr_live))
+    n = len(frs)
+    adj = expander(n, min(a.degree, n - 1 - (n * min(a.degree, n - 1)) % 2), "helix-2") if n > 2 else {i: {j for j in range(n) if j != i} for i in range(n)}
+    (ROOT / "state").mkdir(exist_ok=True)
+    (ROOT / "state" / "graph.json").write_text(json.dumps({frs[v].m["id"]: sorted(frs[u].m["id"] for u in adj[v]) for v in adj}, indent=1))
+    genes = {i: [] for i in range(n)}
+    released_by = {i: [] for i in range(n)}
+    rng = random.Random(7)
+    t0, commits, dry = time.time(), 0, {i: 0 for i in range(n)}
+    for cyc in range(a.cycles):
+        live = [i for i in range(n) if dry[i] < 3]
+        if not live:
+            break
+        batch = rng.sample(live, min(a.workers, len(live)))
+        stop = False
+        with ThreadPoolExecutor(a.workers) as pool:
+            def job(i):
+                terms = sorted({g for j in adj[i] for g in genes[j]})[:12] if cyc % 2 and any(genes[j] for j in adj[i]) else ()
+                return i, turn(frs[i], a.papers, 4, terms)
+            futs = [pool.submit(job, i) for i in batch]
+            for f in as_completed(futs):
+                try:
+                    i, (sealed, rel) = f.result()
+                except Budget:
+                    stop = True
+                    continue
+                except Exception as e:
+                    print("turn error:", type(e).__name__, e, flush=True)
+                    continue
+                dry[i] = 0 if rel else dry[i] + 1
+                genes[i] = sorted({c["receptor_gene"] for c in rel} | set(genes[i]))[-24:]
+                released_by[i] += rel
+                commits += commit(frs[i], sealed)
+        try:
+            u = rng.choice(batch)
+            v = rng.choice(sorted(adj[u])) if adj[u] else u
+            audit(frs[u], released_by[v][-20:], rng)
+        except Budget:
+            stop = True
+        st = ledger.stats
+        print(f"cycle {cyc}: commits {commits}, spent ${st['spent']:.3f}, reads {st['reads']}", flush=True)
+        if cyc % 3 == 2:
+            push()
+        if stop or commits >= a.commits or st["spent"] >= a.budget or time.time() - t0 > a.hours * 3600:
+            break
+    ledger_summary = {"commits": commits, "spentUSD": round(ledger.stats["spent"], 4),
+                      "perCommitUSD": round(ledger.stats["spent"] / commits, 5) if commits else None,
+                      "reads": ledger.stats["reads"], "calls": ledger.stats["calls"], "tokens": ledger.stats["tokens"],
+                      "hours": round((time.time() - t0) / 3600, 2)}
+    (ROOT / "state" / "summary.json").write_text(json.dumps(ledger_summary, indent=2) + "\n")
+    git("add", "state")
+    git("commit", "-q", "-m", "fleet summary", check=False)
+    push()
+    print(json.dumps(ledger_summary), flush=True)
+
+
+if __name__ == "__main__":
+    main()
