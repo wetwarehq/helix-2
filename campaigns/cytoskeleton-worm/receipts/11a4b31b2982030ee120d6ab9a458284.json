@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33734450",
+  "root": "d54b360e085eac4080f8589f1749b88f1d2e36a7c7c03b0db55b5f762816f948",
+  "receipt": {
+    "success": true,
+    "transaction": "d54b360e085eac4080f8589f1749b88f1d2e36a7c7c03b0db55b5f762816f948",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2cd6fd3292324412e3ffb7702137942dd4b2195ed628c661a2010eff2d02c0cf",
+            "id": "pmid:33734450",
+            "root": "d54b360e085eac4080f8589f1749b88f1d2e36a7c7c03b0db55b5f762816f948",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:51:25.317Z"
+          },
+          "sig": "Q08M2CQ7U_64ssq8YbE_R_JrUPXUnuUoPvURLnCS3CWsqGSQ5J-KT4qMvsFYN-SnhkOCw5thY3PUK9NgZ2stBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-EM reveals the complex architecture of dynactin's shoulder region and pointed end."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33734450%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c2a282e10cae0dcb8d413fab4ae80e4038a309e8b9234da6506e0f0b8e108120"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33734450"
+    }
+  ]
+}

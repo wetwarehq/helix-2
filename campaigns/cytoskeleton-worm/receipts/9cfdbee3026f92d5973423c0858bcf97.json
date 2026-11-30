@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9FKA4",
+  "root": "7be18932d3d6a2742bc7be5ab7b6dfe892f1c1f07f2f4282712fc3020ec05afc",
+  "receipt": {
+    "success": true,
+    "transaction": "7be18932d3d6a2742bc7be5ab7b6dfe892f1c1f07f2f4282712fc3020ec05afc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "47d5dcbc0658d557b575a80456e1128465387fe9fa8a39cdfe899da7d0ad0909",
+            "id": "uniprot:Q9FKA4",
+            "root": "7be18932d3d6a2742bc7be5ab7b6dfe892f1c1f07f2f4282712fc3020ec05afc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:51:23.552Z"
+          },
+          "sig": "5616G782wb88Hm76STQ1T3dPcCT7XTI1nUL7v8JG18HplE6Gwl9JP4fnk38i-KW2MlzZl7QCZvk_E7r_LBRmDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Peroxidase 62"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9FKA4.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1683bce821be298a0f25641046bbda38e8c31fdff5da46c5027c53098d6f941c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9FKA4"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "319"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9FKA4.json",
+        "field": "/sequence/length",
+        "digest": "sha256:156091ee0884f36de9836d58b6f05f357ec6ef0620c571577ac61f7beac35f8e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9FKA4"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O80822"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33734450%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d718c0ff156ef7f8c3370b275eb647a6bc86c858c2966844ca8f5cb44c613d6f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9FKA4",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "vAT5iBbkcLJ5zHVVF6bKqmuKiq4nTN39ayh25MSMLGIflSKJC5NbXjGAP397MZIc019ZiHqZLzL3K_PH6eKTCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33734450"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33734450%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d718c0ff156ef7f8c3370b275eb647a6bc86c858c2966844ca8f5cb44c613d6f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9FKA4",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "cE4L0UPhZxgUE9H882LaJCjau2rY3N_yl68yUO1bUjy6ELe9FcUgQVruHs-0EeSnODbzmWtedYAU0132_ofxDw"
+        }
+      ]
+    }
+  ]
+}
