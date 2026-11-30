@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34548399",
+  "root": "c68fc2c248cd4b05c08e33dcaf4b709a6bfa63e65c65db7c0dda877b59d048d4",
+  "receipt": {
+    "success": true,
+    "transaction": "c68fc2c248cd4b05c08e33dcaf4b709a6bfa63e65c65db7c0dda877b59d048d4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "054ecdfc66480deb4c43cb9302df1b7ec4e92c517acf8a57256fc60d91fea314",
+            "id": "pmid:34548399",
+            "root": "c68fc2c248cd4b05c08e33dcaf4b709a6bfa63e65c65db7c0dda877b59d048d4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:58:57.563Z"
+          },
+          "sig": "wVfbaAU1KR7KShA4pq8JiED1pRcotpHgYHhex7lOFiVo5ECHH-2Ny8iP2A0JMGOafjdml4pyRd2gGRUXNd1UAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular characterization of a complex of apoptosis-inducing factor 1 with cytochrome c oxidase of the mitochondrial respiratory chain."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34548399%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f01cc0d2897cd5124ad31904749003c77c77765fb8e6638e440a3be6c7f7a010"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34548399"
+    }
+  ]
+}
