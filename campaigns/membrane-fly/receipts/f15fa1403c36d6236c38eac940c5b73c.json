@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40913772",
+  "root": "7e2498e9d4eacc5928484a24f0fd5ae3a734826f03f3a69708b5ff90a59211f7",
+  "receipt": {
+    "success": true,
+    "transaction": "7e2498e9d4eacc5928484a24f0fd5ae3a734826f03f3a69708b5ff90a59211f7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6fc1d5a54bf38a9ef31d0dbfa3eceb69893ebe53b3eb75bc7ea617b3df27833d",
+            "id": "pmid:40913772",
+            "root": "7e2498e9d4eacc5928484a24f0fd5ae3a734826f03f3a69708b5ff90a59211f7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:39:26.023Z"
+          },
+          "sig": "_dzjfhp5k6sPuZjMK0PnQTrk7j1IshfpTkpiyqf7_4NpjTDgfj4ZBnK7WmcacW_nMy0RuF7PQGYNjclWGomjAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Paraspeckle protein NONO regulates active chromatin by allosterically stimulating NSD1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40913772%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:33b4eceefca0e40322be6f5a944aacd89447226c97aac925b35d748ec3b1a5ad"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40913772"
+    }
+  ]
+}

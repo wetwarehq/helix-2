@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:A2A6Q5",
+  "root": "3f62a75f80117d257ecf4d9db96d12b4366cdc2f03cfae74549ee70df29f9c6c",
+  "receipt": {
+    "success": true,
+    "transaction": "3f62a75f80117d257ecf4d9db96d12b4366cdc2f03cfae74549ee70df29f9c6c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "838aa5eb100b2afd9d5fcabbb8ec66dd2da31d8332ba5b817626320370296901",
+            "id": "uniprot:A2A6Q5",
+            "root": "3f62a75f80117d257ecf4d9db96d12b4366cdc2f03cfae74549ee70df29f9c6c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:35:22.744Z"
+          },
+          "sig": "z0NWaGEgYHV7yeJFs4N49wcqrRMwIljscTq-q1XolcHZzbGT4_SuAeUXIQJLEVfH42zf403RAnZpQldJkMV4Bg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cell division cycle protein 27 homolog"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/A2A6Q5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:cc7d59814fe3ec6e922141544e1d60f615fb048275b666fe42d93361e3a77c6c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:A2A6Q5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "825"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/A2A6Q5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:10e4e7caf8b078429bb1c80b1a10118ac6f963eff098fd25a66c78862ae5ebce"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:A2A6Q5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P51943"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41879050%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:4bfae5c59f5a385c780b6c38174e9b5c70f6c5281ef4f2bbd2836582abd35855"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:A2A6Q5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "JWNVRz3Qr144AoMzRnQOV3SR9i1uRNwOqRToqOYjdaTGF8_7vgC02tpMfBNMHFdcmR75cRYkg41thOPaYM3bAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41879050"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41879050%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:4bfae5c59f5a385c780b6c38174e9b5c70f6c5281ef4f2bbd2836582abd35855"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:A2A6Q5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2hODcJZhIV4-JBpDS6ucrJ1_o9auEi27XmqQlSzVM_Xq8AchSlkRCJ2vyQLIkx3LJ5YKyXkSqZA0yqmx1hwEDg"
+        }
+      ]
+    }
+  ]
+}

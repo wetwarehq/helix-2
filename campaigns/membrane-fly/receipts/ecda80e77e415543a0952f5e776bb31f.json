@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q96L73",
+  "root": "a2a195479f1949023816129a834df2de71c561cb143decda565254ed2ba49e4c",
+  "receipt": {
+    "success": true,
+    "transaction": "a2a195479f1949023816129a834df2de71c561cb143decda565254ed2ba49e4c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c70ed974d1a3de9b0d9da4a5dc240865e7e95b8096fabea2574f9e65dc553109",
+            "id": "uniprot:Q96L73",
+            "root": "a2a195479f1949023816129a834df2de71c561cb143decda565254ed2ba49e4c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:39:19.128Z"
+          },
+          "sig": "B5KSxCkRsyUzXd5O3Gz59BQ2Ckpm6Pu8iXbzySyxGa70FLsxZ7gWxLqWdDpew7VsExKzIXutmqDlx8eVkMx0Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Histone-lysine N-methyltransferase, H3 lysine-36 specific"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96L73.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0736050ca05e7a162b651b8d248def5aefabcc90c441cb42bc06539bd7f5fc9f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96L73"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "2696"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96L73.json",
+        "field": "/sequence/length",
+        "digest": "sha256:6bacb4f243d3b09e9baac7b6f7823282fc16f339e11cf939998d048d1eff4c08"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96L73"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q15233"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40913772%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:fefc4d8c3ffceee1b2f5a3b607032bca72e5c57ec877c89f178f9db2787a90f6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96L73",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rI0bzKB_q5B_jRDnnw-64ZhfWH8XDhq2fr5tv2F1n4FcY2q5vvXQe94BpBrWFlSL-ITg1p5HjCvr-nWigaSqCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40913772"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40913772%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:fefc4d8c3ffceee1b2f5a3b607032bca72e5c57ec877c89f178f9db2787a90f6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96L73",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "XS4elErdruz0QRx8l-O1QE1pJWVJrOca3HKzAR7gbSnzTzKSfrxN6VEyna0Vk7HVj-TDa1TtFbmFf5hidqwZAA"
+        }
+      ]
+    }
+  ]
+}
