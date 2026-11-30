@@ -1,12 +1,15 @@
 {
   "calls": {
-    "anthropic/claude-haiku-5.5": 63
+    "anthropic/claude-haiku-5.5": 127,
+    "anthropic/claude-sonnet-5.5": 13
   },
   "reads": {
-    "cheap": 2
+    "cheap": 32,
+    "strong": 13
   },
-  "spent": 0.03137510000000001,
+  "spent": 0.06085920000000002,
   "tokens": {
-    "anthropic/claude-haiku-5.5": 192675
+    "anthropic/claude-haiku-5.5": 254668,
+    "anthropic/claude-sonnet-5.5": 9548
   }
 }

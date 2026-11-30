@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39856351",
+  "root": "f7099ec26c9792b40286ea8fe216d13774c35545a53a592623175e6eaf863c0a",
+  "receipt": {
+    "success": true,
+    "transaction": "f7099ec26c9792b40286ea8fe216d13774c35545a53a592623175e6eaf863c0a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "28216f1ee00498e2a90b18ac8eb444474b901360a67281d40fcbb018bd9fe063",
+            "id": "pmid:39856351",
+            "root": "f7099ec26c9792b40286ea8fe216d13774c35545a53a592623175e6eaf863c0a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T20:26:22.709Z"
+          },
+          "sig": "Q7q66XELSyT3l4w7z1ZvB9P_qbGLZHwlIAJrQelhwH3qzZS0oY0S7SLXq6Ic2mZMsXfteCpqCNWPdELe5ZJHCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A network of interacting ciliary tip proteins with opposing activities imparts slow and processive microtubule growth."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39856351%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d3e5e0b957124ab69bc15a707108e8770492a3b7671d3a96dcf2644052f197cc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39856351"
+    }
+  ]
+}
