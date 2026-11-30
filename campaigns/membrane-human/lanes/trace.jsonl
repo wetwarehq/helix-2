@@ -302,3 +302,93 @@
 {"kind": "verdict", "object": "uniprot:Q9H7D7", "ok": false, "paper": "PPR915919", "sentence": "The currently only known endogenous function of YPEL5 is to bind WDR26 and prevent it from recruiting its native substrate 44 (Extended Data Fig. 3f,g ).", "subject": "uniprot:P62699", "t": "2026-11-30T22:36:17Z", "trail": [["cheap", "WDR26", true], ["cheap", "INS", false], ["cheap", "HBB", false], ["mid", "WDR26", true], ["mid", "INS", false], ["strong", "WDR26", false]]}
 {"kind": "verdict", "object": "uniprot:O60885", "ok": false, "paper": "PPR915919", "sentence": "The exposed chemical moiety inserts into the central \u03b2-sheet groove of YPEL5, inducing YPEL5\u2013BRD4 BD1 protein interactions.", "subject": "uniprot:P62699", "t": "2026-11-30T22:36:18Z", "trail": [["cheap", "BRD4 BD1 (BRD4)", false]]}
 {"candidates": 14, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 3.0224, "t": "2026-11-30T22:36:35Z"}
+{"chars": 4709, "kind": "distil", "n": 4, "paper": "PPR1015562", "t": "2026-11-30T22:45:39Z"}
+{"code": "unresolved", "gene": "SV2A", "kind": "refuse", "paper": "PPR1015562", "partner": "UCB1244283", "t": "2026-11-30T22:45:42Z"}
+{"code": "unresolved", "gene": "SV2A", "kind": "refuse", "paper": "PPR1015562", "partner": "UCB1244283", "t": "2026-11-30T22:45:42Z"}
+{"code": "unresolved", "gene": "SV2A", "kind": "refuse", "paper": "PPR1015562", "partner": "UCB1244283", "t": "2026-11-30T22:45:42Z"}
+{"code": "unresolved", "gene": "SV2A", "kind": "refuse", "paper": "PPR1015562", "partner": "UCB-J", "t": "2026-11-30T22:45:43Z"}
+{"chars": 589, "kind": "distil", "n": 0, "paper": "PPR1218245", "t": "2026-11-30T22:45:44Z"}
+{"chars": 4549, "kind": "distil", "n": 1, "paper": "PPR1230934", "t": "2026-11-30T22:45:45Z"}
+{"code": "unresolved", "gene": "BTK", "kind": "refuse", "paper": "PPR1230934", "partner": "inositol-1,3,4,5-tetrakisphosphate", "t": "2026-11-30T22:45:47Z"}
+{"chars": 6194, "kind": "distil", "n": 4, "paper": "PPR972709", "t": "2026-11-30T22:45:49Z"}
+{"code": "unresolved", "gene": "ArnC", "kind": "refuse", "paper": "PPR972709", "partner": "UndP", "t": "2026-11-30T22:45:55Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR972709", "t": "2026-11-30T22:45:55Z"}
+{"chars": 5677, "kind": "distil", "n": 2, "paper": "PPR1026736", "t": "2026-11-30T22:45:57Z"}
+{"code": "unresolved", "gene": "KCNN2", "kind": "refuse", "paper": "PPR1026736", "partner": "apamin", "t": "2026-11-30T22:46:03Z"}
+{"chars": 2654, "kind": "distil", "n": 1, "paper": "PPR1224709", "t": "2026-11-30T22:46:04Z"}
+{"code": "unresolved", "gene": "PSB", "kind": "refuse", "paper": "PPR1224709", "partner": "OUL-PSBi-001", "t": "2026-11-30T22:46:07Z"}
+{"kind": "skip", "paper": "PPR1108244", "t": "2026-11-30T22:46:07Z", "why": "no cue window"}
+{"chars": 5607, "kind": "distil", "n": 4, "paper": "PPR1232078", "t": "2026-11-30T22:46:10Z"}
+{"code": "unresolved", "gene": "LPAR1", "kind": "refuse", "paper": "PPR1232078", "partner": "1-oleoyl-2-hydroxy-sn-glycero-3-phosphate", "t": "2026-11-30T22:46:13Z"}
+{"code": "unresolved", "gene": "LPAR1", "kind": "refuse", "paper": "PPR1232078", "partner": "1-stearoyl-2-hydroxy-sn-glycero-3-phosphate", "t": "2026-11-30T22:46:15Z"}
+{"kind": "skip", "paper": "PPR1083309", "t": "2026-11-30T22:46:15Z", "why": "no cue window"}
+{"chars": 1464, "kind": "distil", "n": 2, "paper": "PPR1021665", "t": "2026-11-30T22:46:17Z"}
+{"code": "unresolved", "gene": "UL52", "kind": "refuse", "paper": "PPR1021665", "partner": "UL5", "t": "2026-11-30T22:46:18Z"}
+{"code": "unresolved", "gene": "UL52", "kind": "refuse", "paper": "PPR1021665", "partner": "UL8", "t": "2026-11-30T22:46:18Z"}
+{"chars": 2566, "kind": "distil", "n": 3, "paper": "PPR932211", "t": "2026-11-30T22:46:20Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR932211", "t": "2026-11-30T22:46:22Z"}
+{"chars": 1491, "kind": "distil", "n": 1, "paper": "PPR1077535", "t": "2026-11-30T22:46:24Z"}
+{"code": "unresolved", "gene": "ACE2", "kind": "refuse", "paper": "PPR1077535", "partner": "SARS-CoV-2 spike protein", "t": "2026-11-30T22:46:24Z"}
+{"chars": 4887, "kind": "distil", "n": 2, "paper": "PPR987924", "t": "2026-11-30T22:46:26Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR987924", "t": "2026-11-30T22:46:27Z"}
+{"chars": 4189, "kind": "distil", "n": 4, "paper": "PPR1105507", "t": "2026-11-30T22:46:30Z"}
+{"code": "unresolved", "gene": "ABAD", "kind": "refuse", "paper": "PPR1105507", "partner": "ZH-1-049-2", "t": "2026-11-30T22:46:33Z"}
+{"code": "unresolved", "gene": "PARP2", "kind": "refuse", "paper": "PPR1105507", "partner": "ZH-1-049-2", "t": "2026-11-30T22:46:33Z"}
+{"code": "unresolved", "gene": "ACAT2", "kind": "refuse", "paper": "PPR1105507", "partner": "ZH-2-077", "t": "2026-11-30T22:46:36Z"}
+{"code": "unresolved", "gene": "ABHD10", "kind": "refuse", "paper": "PPR1105507", "partner": "ZH-2-097", "t": "2026-11-30T22:46:39Z"}
+{"chars": 5164, "kind": "distil", "n": 4, "paper": "PPR1074709", "t": "2026-11-30T22:46:42Z"}
+{"chars": 1550, "kind": "distil", "n": 1, "paper": "PPR1231212", "t": "2026-11-30T22:46:46Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR1231212", "partner": "Gadolinium(3+)", "t": "2026-11-30T22:46:46Z"}
+{"chars": 1408, "kind": "distil", "n": 0, "paper": "PPR1086952", "t": "2026-11-30T22:46:47Z"}
+{"chars": 990, "kind": "distil", "n": 1, "paper": "PPR1218986", "t": "2026-11-30T22:46:49Z"}
+{"code": "unresolved", "gene": "HCN1", "kind": "refuse", "paper": "PPR1218986", "partner": "cAMP", "t": "2026-11-30T22:46:49Z"}
+{"chars": 1798, "kind": "distil", "n": 4, "paper": "PPR1068263", "t": "2026-11-30T22:46:52Z"}
+{"code": "unresolved", "gene": "KRAS", "kind": "refuse", "paper": "PPR1068263", "partner": "GppNHp", "t": "2026-11-30T22:46:52Z"}
+{"code": "unresolved", "gene": "BRAF", "kind": "refuse", "paper": "PPR1068263", "partner": "avutometinib", "t": "2026-11-30T22:46:54Z"}
+{"chars": 2635, "kind": "distil", "n": 4, "paper": "PPR1212501", "t": "2026-11-30T22:46:57Z"}
+{"code": "unresolved", "gene": "HK6a", "kind": "refuse", "paper": "PPR1212501", "partner": "AR3A", "t": "2026-11-30T22:46:58Z"}
+{"code": "unresolved", "gene": "HK6a", "kind": "refuse", "paper": "PPR1212501", "partner": "AR3C", "t": "2026-11-30T22:46:59Z"}
+{"code": "unresolved", "gene": "HK6a", "kind": "refuse", "paper": "PPR1212501", "partner": "U1", "t": "2026-11-30T22:47:00Z"}
+{"code": "unresolved", "gene": "HK6a", "kind": "refuse", "paper": "PPR1212501", "partner": "U1", "t": "2026-11-30T22:47:00Z"}
+{"kind": "skip", "paper": "PPR1213345", "t": "2026-11-30T22:47:00Z", "why": "no cue window"}
+{"chars": 3870, "kind": "distil", "n": 4, "paper": "PPR816730", "t": "2026-11-30T22:47:02Z"}
+{"chars": 1859, "kind": "distil", "n": 2, "paper": "PPR1225166", "t": "2026-11-30T22:47:07Z"}
+{"chars": 6416, "kind": "distil", "n": 4, "paper": "PPR1224209", "t": "2026-11-30T22:47:10Z"}
+{"code": "unresolved", "gene": "NONE", "kind": "refuse", "paper": "PPR1224209", "partner": "\u03b2-mannan", "t": "2026-11-30T22:47:11Z"}
+{"code": "unresolved", "gene": "NONE", "kind": "refuse", "paper": "PPR1224209", "partner": "KGM", "t": "2026-11-30T22:47:17Z"}
+{"code": "unresolved", "gene": "NONE", "kind": "refuse", "paper": "PPR1224209", "partner": "CGM", "t": "2026-11-30T22:47:17Z"}
+{"code": "unresolved", "gene": "NONE", "kind": "refuse", "paper": "PPR1224209", "partner": "mannohexaose", "t": "2026-11-30T22:47:18Z"}
+{"chars": 1121, "kind": "distil", "n": 3, "paper": "PPR1228403", "t": "2026-11-30T22:47:21Z"}
+{"code": "unresolved", "gene": "HCAR2", "kind": "refuse", "paper": "PPR1228403", "partner": "(D)-\u03b2-hydroxybutyrate", "t": "2026-11-30T22:47:24Z"}
+{"chars": 2695, "kind": "distil", "n": 2, "paper": "PPR1010174", "t": "2026-11-30T22:47:27Z"}
+{"code": "unresolved", "gene": "PFS4845", "kind": "refuse", "paper": "PPR1010174", "partner": "TB31F", "t": "2026-11-30T22:47:28Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR1010174", "t": "2026-11-30T22:47:28Z"}
+{"chars": 2100, "kind": "distil", "n": 1, "paper": "PPR1087615", "t": "2026-11-30T22:47:30Z"}
+{"code": "unresolved", "gene": "BB0749", "kind": "refuse", "paper": "PPR1087615", "partner": "BB0749", "t": "2026-11-30T22:47:30Z"}
+{"chars": 1703, "kind": "distil", "n": 3, "paper": "PPR998101", "t": "2026-11-30T22:47:32Z"}
+{"code": "unresolved", "gene": "KCNMA1", "kind": "refuse", "paper": "PPR998101", "partner": "NS1619", "t": "2026-11-30T22:47:34Z"}
+{"code": "unresolved", "gene": "KCNMA1", "kind": "refuse", "paper": "PPR998101", "partner": "NS1619", "t": "2026-11-30T22:47:34Z"}
+{"code": "unresolved", "gene": "KCNMA1", "kind": "refuse", "paper": "PPR998101", "partner": "NS1619", "t": "2026-11-30T22:47:34Z"}
+{"chars": 2569, "kind": "distil", "n": 2, "paper": "PPR1029171", "t": "2026-11-30T22:47:36Z"}
+{"chars": 1334, "kind": "distil", "n": 1, "paper": "PPR1124304", "t": "2026-11-30T22:47:39Z"}
+{"code": "unresolved", "gene": "FOXO1", "kind": "refuse", "paper": "PPR1124304", "partner": "Dox", "t": "2026-11-30T22:47:45Z"}
+{"kind": "verdict", "object": "chebi:17659", "ok": false, "paper": "PPR972709", "sentence": "Our first goal was to confirm metal binding and identify the optimal metal ion for structural studies of ArnC in a nucleotide-bound state.", "subject": "uniprot:P77757", "t": "2026-11-30T22:47:50Z", "trail": [["cheap", "UDP", true], ["cheap", "glucose", false], ["cheap", "dopamine", false], ["mid", "UDP", true], ["mid", "glucose", false], ["strong", "UDP", false]]}
+{"kind": "verdict", "object": "uniprot:P0DP23", "ok": false, "paper": "PPR1026736", "sentence": "SK2\u20134/CaM forms a non-domain swapped tetramer with four CaM molecules bound, similar to the previously reported SK4/CaM structure ( Lee and MacKinnon, 2018 ; Figure 2A ).", "subject": "uniprot:Q9H2S1", "t": "2026-11-30T22:47:54Z", "trail": [["cheap", "CaM (CALM1)", true], ["cheap", "ACTB", false], ["cheap", "LEP", false], ["mid", "CaM (CALM1)", false]]}
+{"kind": "verdict", "object": "uniprot:P63096", "ok": false, "paper": "PPR1232078", "sentence": "In the 18:1-LPA bound LPA1-Gi protein system, a single optimal path connected R124 3.28 in TM3 with R146 3.50 and R152 3.56 , which directly interact with the G\u03b1 helix of the Gi protein ( Fig 7A ).", "subject": "uniprot:Q92633", "t": "2026-11-30T22:47:55Z", "trail": [["cheap", "Gi protein (GNAI1)", false]]}
+{"kind": "verdict", "object": "chebi:2700", "ok": false, "paper": "PPR932211", "sentence": "Anandamide diffuse from the bulk membrane to the metastable minima at the membrane exposed interface of TM1 and TM7 before anandamide binds inside the pocket ( Fig. 2 A ).", "subject": "uniprot:P21554", "t": "2026-11-30T22:47:58Z", "trail": [["cheap", "anandamide", true], ["cheap", "cholesterol", false], ["cheap", "dopamine", false], ["mid", "anandamide", false]]}
+{"kind": "verdict", "object": "chebi:2700", "ok": true, "paper": "PPR932211", "sentence": "VAMPnets analysis captures one intermediate macrostate I TM17 (CB 2 ) near the protein surface between TM1 and TM7 before anandamide binds to agonist-like poses in the orthosteric pocket.", "subject": "uniprot:P34972", "t": "2026-11-30T22:48:04Z", "trail": [["cheap", "anandamide", true], ["cheap", "ATP", false], ["cheap", "calcium", false], ["mid", "anandamide", true], ["mid", "ATP", false], ["strong", "anandamide", true], ["strong", "dopamine", false]]}
+{"kind": "verdict", "object": "chebi:75295", "ok": false, "paper": "PPR987924", "sentence": "Interestingly, AF-M predicts Sim8619 (rank 1), Sim9877 (rank 5), and Sim4784 (rank 7) bind in the same orthosteric pocket site as Compound 48/80 (Supplementary Fig. 6A\u2013D ).", "subject": "uniprot:Q96LB1", "t": "2026-11-30T22:48:09Z", "trail": [["cheap", "Compound 48/80", true], ["cheap", "histamine", false], ["cheap", "biotin", false], ["mid", "Compound 48/80", true], ["mid", "histamine", false], ["strong", "Compound 48/80", false]]}
+{"kind": "verdict", "object": "uniprot:P60002", "ok": false, "paper": "PPR1074709", "sentence": "Surprisingly, we observed multiple IWS1 SLiMs along the IWS1 C-terminus (residues 693\u2013819) that interact with (i) the SPT5 NGN domain, (ii) the RPB2 lobe, (iii) ELOF1, and (iv) the RPB1 jaw.", "subject": "uniprot:Q96ST2", "t": "2026-11-30T22:48:12Z", "trail": [["cheap", "ELOF1", true], ["cheap", "CALM1", false], ["cheap", "CRP", false], ["mid", "ELOF1", false]]}
+{"kind": "verdict", "object": "uniprot:P18616", "ok": false, "paper": "PPR1074709", "sentence": "Surprisingly, we observed multiple IWS1 SLiMs along the IWS1 C-terminus (residues 693\u2013819) that interact with (i) the SPT5 NGN domain, (ii) the RPB2 lobe, (iii) ELOF1, and (iv) the RPB1 jaw.", "subject": "uniprot:F4ICK8", "t": "2026-11-30T22:48:16Z", "trail": [["cheap", "RPB1 jaw (RPB1)", true], ["cheap", "APOA1", false], ["cheap", "HBB", false], ["mid", "RPB1 jaw (RPB1)", false]]}
+{"kind": "verdict", "object": "uniprot:P18616", "ok": true, "paper": "PPR1074709", "sentence": "We prepared a cryo-EM sample of a Pol II complex with RECQL5 ( Supplementary Fig. S13 A\u2013F) and visualized the interaction between the RECQL5 \u237aN brake helix and the RPB1 jaw, along with the RECQL5 KIX domain and the RPB1 jaw (Fig. 6C ).", "subject": "uniprot:Q0WVW7", "t": "2026-11-30T22:48:21Z", "trail": [["cheap", "RPB1 jaw (RPB1)", true], ["cheap", "GAPDH", false], ["cheap", "CALM1", false], ["mid", "RPB1 jaw (RPB1)", true], ["mid", "GAPDH", false], ["strong", "RPB1 jaw (RPB1)", true], ["strong", "MB", false]]}
+{"kind": "verdict", "object": "uniprot:Q96ST2", "ok": false, "paper": "PPR1074709", "sentence": "In addition to disrupting IWS1 SLiM interactions by mutating the SLiMs on IWS1, we identified specific residues on ELOF1 that interact with IWS1 and mutated these residues to alanine (ELOF1 beltmut ) (Fig. 5A and B ).", "subject": "uniprot:P60002", "t": "2026-11-30T22:48:26Z", "trail": [["cheap", "IWS1", true], ["cheap", "GCG", false], ["cheap", "LEP", false], ["mid", "IWS1", true], ["mid", "GCG", false], ["strong", "IWS1", false]]}
+{"kind": "verdict", "object": "uniprot:P15056", "ok": false, "paper": "PPR1068263", "sentence": "In contrast, GppNHp-KRAS-FMe containing the D154Q mutation\u2014proposed to impair RAS dimerization ( 26 )\u2014was fully competent to activate BRAF ( Fig. 1 D ), consistent with a model in which RAS proteins function through membrane clustering rather than discrete dimerization.", "subject": "uniprot:P01116", "t": "2026-11-30T22:48:26Z", "trail": [["cheap", "BRAF", false]]}
+{"kind": "verdict", "object": "uniprot:P01116", "ok": false, "paper": "PPR1068263", "sentence": "These findings suggest that binding to active-state KRAS-FMe promotes disassembly of the autoinhibited BRAF state and facilitates the formation of active BRAF dimers.", "subject": "uniprot:P15056", "t": "2026-11-30T22:48:31Z", "trail": [["cheap", "active-state KRAS-FMe (KRAS)", true], ["cheap", "CRP", false], ["cheap", "TTR", false], ["mid", "active-state KRAS-FMe (KRAS)", true], ["mid", "CRP", false], ["strong", "active-state KRAS-FMe (KRAS)", false]]}
+{"kind": "verdict", "object": "uniprot:O75821", "ok": false, "paper": "PPR816730", "sentence": "A recent finding showed that PDCD4 interacts directly with eIF3G and eIF3I (subunits of eIF3 complex) when PDCD4 occupies the mRNA channel on the 40S ribosome [ 16 ].", "subject": "uniprot:Q53EL6", "t": "2026-11-30T22:48:32Z", "trail": [["cheap", "EIF3G", false]]}
+{"kind": "verdict", "object": "uniprot:Q13347", "ok": false, "paper": "PPR816730", "sentence": "A recent finding showed that PDCD4 interacts directly with eIF3G and eIF3I (subunits of eIF3 complex) when PDCD4 occupies the mRNA channel on the 40S ribosome [ 16 ].", "subject": "uniprot:Q53EL6", "t": "2026-11-30T22:48:37Z", "trail": [["cheap", "EIF3I", true], ["cheap", "CRP", false], ["cheap", "GCG", false], ["mid", "EIF3I", true], ["mid", "CRP", false], ["strong", "EIF3I", false]]}
+{"kind": "verdict", "object": "uniprot:O00303", "ok": false, "paper": "PPR816730", "sentence": "His-PDCD4 was detected in the presence of GST-eIF3F but not with GST or glutathione Sepharose matrix only, suggesting a direct protein\u2013protein interaction between eIF3F and PDCD4 ( Figure 1 E).", "subject": "uniprot:Q53EL6", "t": "2026-11-30T22:48:42Z", "trail": [["cheap", "GST-eIF3F (EIF3F)", true], ["cheap", "ACTB", false], ["cheap", "LEP", false], ["mid", "GST-eIF3F (EIF3F)", false]]}
+{"kind": "verdict", "object": "uniprot:P00533", "ok": false, "paper": "PPR1225166", "sentence": "Oxy229 exhibited a dose-dependent reduction in the AlphaScreen signal produced by coincubation of NTCP-His and EGFR-bio ( Fig. 1 B , Lower ), whereas this compound did not significantly affect the signal produced by bio-His protein ( Fig. 1 C , Lower ).", "subject": "uniprot:Q14973", "t": "2026-11-30T22:48:47Z", "trail": [["cheap", "EGFR-bio (EGFR)", true], ["cheap", "INS", false], ["cheap", "ACTB", false], ["mid", "EGFR-bio (EGFR)", true], ["mid", "INS", false], ["strong", "EGFR-bio (EGFR)", false]]}
+{"kind": "verdict", "object": "chebi:133511", "ok": false, "paper": "PPR1228403", "sentence": "In contrast, in all HCAR2/3 models, the spatial disposition of 3-hydroxyoctanoate showed an orientation opposite to that found in human HCAR3 and adopted a different axial alignment ( Fig.", "subject": "uniprot:P49019", "t": "2026-11-30T22:48:48Z", "trail": [["cheap", "3-hydroxyoctanoate", false]]}
+{"kind": "verdict", "object": "chebi:133511", "ok": false, "paper": "PPR1228403", "sentence": "These spatial dispositions are consistent with AlphaFold3 models of 3-hydroxyoctanoate bound to human HCAR2 ( Fig. S8a and b ) and of (D)-\u03b2-hydroxybutyrate bound to HCAR3 ( Fig. S8c and d ), strongly suggesting that non-ape primate HCAR2/3 receptors may be functionally similar to ape HCAR2.", "subject": "uniprot:Q8TDS4", "t": "2026-11-30T22:48:49Z", "trail": [["cheap", "3-hydroxyoctanoate", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y4X3", "ok": false, "paper": "PPR1029171", "sentence": "These data indicate that Phe1 and Leu2, and to a lesser extent Leu3, are required for activation of CCR10 and that [3-88]-CCL27 retains the ability to bind CCR10 and can antagonize the response to WT CCL27.", "subject": "uniprot:P46092", "t": "2026-11-30T22:48:54Z", "trail": [["cheap", "CCL27", true], ["cheap", "LEP", false], ["cheap", "HBB", false], ["mid", "CCL27", true], ["mid", "LEP", false], ["strong", "CCL27", false]]}
+{"candidates": 19, "kind": "turn", "papers": 30, "released": 2, "sealed": 2, "spent": 3.3304, "t": "2026-11-30T22:49:16Z"}

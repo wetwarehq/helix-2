@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q0WVW7",
+  "root": "b6091457bcf0427f0b4308f7f23765be10136cc4bc5ba72beafe8ab1c9c07656",
+  "receipt": {
+    "success": true,
+    "transaction": "b6091457bcf0427f0b4308f7f23765be10136cc4bc5ba72beafe8ab1c9c07656",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8b9fc1b8d08c2702a0ce34f59223ccea80e57a2aafa8b22441654b635ea24cd7",
+            "id": "uniprot:Q0WVW7",
+            "root": "b6091457bcf0427f0b4308f7f23765be10136cc4bc5ba72beafe8ab1c9c07656",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:49:05.698Z"
+          },
+          "sig": "hDoByIWGG0PCfHc0W8SOqdNw56fbbWyvbLyT_1Meq8kAjKLi28FCL28nN0ierfnp6fO0r08K-A_DOTUCR1OVCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ATP-dependent DNA helicase Q-like 5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q0WVW7.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:3f4096280f0022099df8bdd0c0d798244dc8ec359d67ca05d911568c04921851"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q0WVW7"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "911"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q0WVW7.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a5ccb1c538e34663a658b1be28b16455ee5285efb10e6f1d4caba1f69ec9782b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q0WVW7"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P18616"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42134803%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0c0632285419d9eab930e711a002eb46bc185bb8f1e5b1ce15217123cab679e0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q0WVW7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "leZZ-1vZdl8ePZmysTPgIk6AY1ql5b4zD18UoM-XjUYxYqRoklL5oXQjcVoSoO6_qsl3PhwM6EqqJu6jNdn5CQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42134803"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42134803%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0c0632285419d9eab930e711a002eb46bc185bb8f1e5b1ce15217123cab679e0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q0WVW7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "D3M1O-wBesnIt0X0q4wAI_uUxmHmWVMHi8Qqi89EEakuSOSj3Ibrf2LOHZ6X3L2WJwEvBfXHjl2NwfWj_UG2DA"
+        }
+      ]
+    }
+  ]
+}

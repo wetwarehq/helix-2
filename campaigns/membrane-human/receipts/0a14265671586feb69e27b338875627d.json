@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42134803",
+  "root": "5dc4f0cf0b2068cf180d193af799863bf40479dafd59bac0da62501b502576eb",
+  "receipt": {
+    "success": true,
+    "transaction": "5dc4f0cf0b2068cf180d193af799863bf40479dafd59bac0da62501b502576eb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c2e4d1da241e312acb6ecf0e2f1f28defffa46549741b356918693d6583c096a",
+            "id": "pmid:42134803",
+            "root": "5dc4f0cf0b2068cf180d193af799863bf40479dafd59bac0da62501b502576eb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:49:16.705Z"
+          },
+          "sig": "C8-bNQkNShDXnYVQcldFdbqrpDu-iZpKB6ECNUimIMaM7kcK5c9cH7xk6pQ5xSNJdse63c-ev1bhaWvLst21Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structure and function of IWS1 in transcription elongation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42134803%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:edbd9354f56a792930a80c423d13cc67a624382e9f0631661a6c75ee9fb6a325"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42134803"
+    }
+  ]
+}
