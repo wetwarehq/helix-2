@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33277495",
+  "root": "303db0c47653dc9ebe297a1b4c73decfc049ca28509efac5ce1b8ac2c70565e3",
+  "receipt": {
+    "success": true,
+    "transaction": "303db0c47653dc9ebe297a1b4c73decfc049ca28509efac5ce1b8ac2c70565e3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "712d5b4883d84aa4d9c19759ddc87e9a4a87f7a40621adf3390045dd36e6e79c",
+            "id": "pmid:33277495",
+            "root": "303db0c47653dc9ebe297a1b4c73decfc049ca28509efac5ce1b8ac2c70565e3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:34:11.475Z"
+          },
+          "sig": "jRNwQsxHLK1vqJ0ZgHDp9Hhy1Bd2rsZ0yVb7Kjn4Nn6sES9QsUTnh6BqciyATCnq7t7v3mBv-fnXfLmIp9OTAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Coupling of H3K27me3 recognition with transcriptional repression through the BAH-PHD-CPL2 complex in Arabidopsis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33277495%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a71b3bb1d84fa76c4061cdd3988c2d836ff9df9413dd280b9616cffc9bda718d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33277495"
+    }
+  ]
+}
