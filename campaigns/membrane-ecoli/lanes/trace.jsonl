@@ -64,3 +64,54 @@
 {"kind": "verdict", "object": "uniprot:O60841", "ok": false, "paper": "PPR1213398", "sentence": "Thermophoretic shifts occurred only with IF2, reflecting its role in recruiting tRNA fMet by adopting an extended conformation and enhancing tRNA association [ 59 , 77 , 78 , 79 ].", "subject": "uniprot:P08865", "t": "2026-11-30T22:46:52Z", "trail": [["cheap", "IF2", false]]}
 {"kind": "verdict", "object": "chebi:26986", "ok": false, "paper": "PPR986777", "sentence": "The amino group of threonine is adjacent to the aldehyde carbon atom of PLP and is hydrogen bonded to the carbonyl oxygen atom of Gly241 in loop L10.", "subject": "uniprot:P04968", "t": "2026-11-30T22:46:53Z", "trail": [["cheap", "Threonine", false]]}
 {"candidates": 4, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.3044, "t": "2026-11-30T22:47:02Z"}
+{"kind": "skip", "paper": "PPR1210028", "t": "2026-11-30T22:55:38Z", "why": "no cue window"}
+{"chars": 379, "kind": "distil", "n": 0, "paper": "PPR824010", "t": "2026-11-30T22:55:39Z"}
+{"chars": 2209, "kind": "distil", "n": 4, "paper": "PPR590480", "t": "2026-11-30T22:55:42Z"}
+{"code": "unresolved", "gene": "dnaB", "kind": "refuse", "paper": "PPR590480", "partner": "lambda P", "t": "2026-11-30T22:55:44Z"}
+{"code": "unresolved", "gene": "dnaB", "kind": "refuse", "paper": "PPR590480", "partner": "lambda P", "t": "2026-11-30T22:55:44Z"}
+{"code": "unresolved", "gene": "dnaB", "kind": "refuse", "paper": "PPR590480", "partner": "lambda P", "t": "2026-11-30T22:55:44Z"}
+{"kind": "skip", "paper": "PPR1025261", "t": "2026-11-30T22:55:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1042670", "t": "2026-11-30T22:55:44Z", "why": "no cue window"}
+{"chars": 1140, "kind": "distil", "n": 1, "paper": "PPR882883", "t": "2026-11-30T22:55:45Z"}
+{"chars": 533, "kind": "distil", "n": 1, "paper": "PPR1286505", "t": "2026-11-30T22:55:48Z"}
+{"code": "unresolved", "gene": "rbcL", "kind": "refuse", "paper": "PPR1286505", "partner": "2-carboxyarabinitol-1,5-bisphosphate", "t": "2026-11-30T22:55:51Z"}
+{"chars": 365, "kind": "distil", "n": 0, "paper": "PPR1237109", "t": "2026-11-30T22:55:51Z"}
+{"kind": "skip", "paper": "PPR1032207", "t": "2026-11-30T22:55:51Z", "why": "no cue window"}
+{"chars": 1142, "kind": "distil", "n": 2, "paper": "PPR1053086", "t": "2026-11-30T22:55:53Z"}
+{"chars": 1024, "kind": "distil", "n": 1, "paper": "PPR1052147", "t": "2026-11-30T22:55:56Z"}
+{"code": "unresolved", "gene": "C", "kind": "refuse", "paper": "PPR1052147", "partner": "ssDNA", "t": "2026-11-30T22:55:57Z"}
+{"kind": "skip", "paper": "PPR1218020", "t": "2026-11-30T22:55:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1219221", "t": "2026-11-30T22:55:57Z", "why": "no cue window"}
+{"chars": 810, "kind": "distil", "n": 1, "paper": "PPR966890", "t": "2026-11-30T22:55:59Z"}
+{"code": "unresolved", "gene": "rns", "kind": "refuse", "paper": "PPR966890", "partner": "decanoic acid", "t": "2026-11-30T22:56:00Z"}
+{"chars": 391, "kind": "distil", "n": 0, "paper": "PPR1047311", "t": "2026-11-30T22:56:01Z"}
+{"kind": "skip", "paper": "PPR1105627", "t": "2026-11-30T22:56:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1102256", "t": "2026-11-30T22:56:01Z", "why": "no cue window"}
+{"chars": 1513, "kind": "distil", "n": 0, "paper": "PPR1025668", "t": "2026-11-30T22:56:02Z"}
+{"kind": "skip", "paper": "PPR1012678", "t": "2026-11-30T22:56:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1116011", "t": "2026-11-30T22:56:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1106503", "t": "2026-11-30T22:56:02Z", "why": "no cue window"}
+{"chars": 3398, "kind": "distil", "n": 4, "paper": "PPR705643", "t": "2026-11-30T22:56:04Z"}
+{"code": "unresolved", "gene": "rho", "kind": "refuse", "paper": "PPR705643", "partner": "ppGpp", "t": "2026-11-30T22:56:10Z"}
+{"code": "unresolved", "gene": "rho", "kind": "refuse", "paper": "PPR705643", "partner": "pppGpp", "t": "2026-11-30T22:56:12Z"}
+{"code": "unresolved", "gene": "rpoB", "kind": "refuse", "paper": "PPR705643", "partner": "ppGpp", "t": "2026-11-30T22:56:13Z"}
+{"chars": 2244, "kind": "distil", "n": 1, "paper": "PPR1062990", "t": "2026-11-30T22:56:14Z"}
+{"code": "unresolved", "gene": "TDG", "kind": "refuse", "paper": "PPR1062990", "partner": "DNA", "t": "2026-11-30T22:56:15Z"}
+{"chars": 1181, "kind": "distil", "n": 2, "paper": "PPR1222708", "t": "2026-11-30T22:56:17Z"}
+{"code": "unresolved", "gene": "KRAS", "kind": "refuse", "paper": "PPR1222708", "partner": "Mg 2+", "t": "2026-11-30T22:56:18Z"}
+{"kind": "skip", "paper": "PPR1230867", "t": "2026-11-30T22:56:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1032362", "t": "2026-11-30T22:56:18Z", "why": "no cue window"}
+{"chars": 538, "kind": "distil", "n": 1, "paper": "PPR990858", "t": "2026-11-30T22:56:19Z"}
+{"chars": 682, "kind": "distil", "n": 1, "paper": "PPR1215459", "t": "2026-11-30T22:56:22Z"}
+{"kind": "skip", "paper": "PPR1231106", "t": "2026-11-30T22:56:24Z", "why": "no cue window"}
+{"chars": 3998, "kind": "distil", "n": 2, "paper": "PPR992996", "t": "2026-11-30T22:56:25Z"}
+{"code": "unresolved", "gene": "UBQLN2", "kind": "refuse", "paper": "PPR992996", "partner": "SO286", "t": "2026-11-30T22:56:30Z"}
+{"kind": "verdict", "object": "uniprot:P0AEF0", "ok": false, "paper": "PPR590480", "sentence": "Our prior work showed that the DH\u2013LH interfaces in both the B 6 C 6 [ 34 ] and the B 6 P 5 complexes [ 15 ] are disrupted by the DnaC and \u03bbP loaders.", "subject": "uniprot:P0ACB0", "t": "2026-11-30T22:56:31Z", "trail": [["cheap", "dnaC", false]]}
+{"kind": "verdict", "object": "uniprot:P0ADS2", "ok": true, "paper": "PPR882883", "sentence": "Sedimentation assays confirmed its inability to interact with ZapA (Supplementary Fig. 7a ), and HS-AFM observations also revealed that F2A lost its ability to bind ZapA (Supplementary Fig. 7b, c and Supplementary Movies 1 , 2 ).", "subject": "uniprot:P0A9A6", "t": "2026-11-30T22:56:37Z", "trail": [["cheap", "zapA", true], ["cheap", "LEP", false], ["cheap", "ALB", false], ["mid", "zapA", true], ["mid", "LEP", false], ["strong", "zapA", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "chebi:37684", "ok": false, "paper": "PPR1053086", "sentence": "Notably, its mannose concentration dependence closely resembles that of WT-FimH, implying that mannose affinity is preserved.", "subject": "uniprot:P08191", "t": "2026-11-30T22:56:40Z", "trail": [["cheap", "mannose", true], ["cheap", "biotin", false], ["cheap", "glucose", false], ["mid", "mannose", false]]}
+{"kind": "verdict", "object": "chebi:16761", "ok": false, "paper": "PPR705643", "sentence": "ADP stabilizes an open \u03c1 ring The \u03c1 ring dynamics is thought to be controlled by a molecular switch involving residues at the protomer interface 22 .", "subject": "uniprot:P0AG30", "t": "2026-11-30T22:56:41Z", "trail": [["cheap", "ADP", false]]}
+{"kind": "verdict", "object": "chebi:17552", "ok": false, "paper": "PPR1222708", "sentence": "These native\u2010MS data showed that the KRAS in the samples destined for HDX was still bound to GDP, as well as the presence of SOS cat .", "subject": "uniprot:P01116", "t": "2026-11-30T22:56:41Z", "trail": [["cheap", "GDP", false]]}
+{"kind": "verdict", "object": "uniprot:P00393", "ok": false, "paper": "PPR990858", "sentence": "Pyruvate dehydrogenase regulator (PdhR) represses the expression of type II NADH dehydrogenase by binding to the PdhR box upstream of the gene ndh .", "subject": "uniprot:P0ACL9", "t": "2026-11-30T22:56:44Z", "trail": [["cheap", "type II NADH dehydrogenase (ndh)", true], ["cheap", "CALM1", false], ["cheap", "APOA1", false], ["mid", "type II NADH dehydrogenase (ndh)", false]]}
+{"kind": "verdict", "object": "uniprot:P14859", "ok": false, "paper": "PPR1215459", "sentence": "One recurrent higher-confidence feature was a predicted interaction between a charged cluster at the N-terminus of the TCF12 bHLH domain and a basic patch in POU2F1 encompassing residues 377\u2013382, located adjacent to the POU2F1 DNA motif (Fig. 6C and D ; Supplementary Fig. S6 A and B).", "subject": "uniprot:Q99081", "t": "2026-11-30T22:56:47Z", "trail": [["cheap", "POU2F1", true], ["cheap", "MB", false], ["cheap", "TTR", false], ["mid", "POU2F1", false]]}
+{"kind": "verdict", "object": "uniprot:P37840", "ok": true, "paper": "PPR992996", "sentence": "Consistent with a previous finding indicating that UBQLN2 interacts with \u03b1-syn in vivo, we confirmed that \u03b1-syn directly binds to UBQLN2 in vitro (Fig.", "subject": "uniprot:Q9UHD9", "t": "2026-11-30T22:56:53Z", "trail": [["cheap", "\u03b1-syn (SNCA)", true], ["cheap", "APOA1", false], ["cheap", "TTR", false], ["mid", "\u03b1-syn (SNCA)", true], ["mid", "APOA1", false], ["strong", "\u03b1-syn (SNCA)", true], ["strong", "GAPDH", false]]}
+{"candidates": 8, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 3.5678, "t": "2026-11-30T22:57:12Z"}

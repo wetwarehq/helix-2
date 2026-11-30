@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41087580",
+  "root": "166ee7bd2d0f817c01ff737b3f4e8e3b71dbe9bd39e2ec280f09bb44c1dba536",
+  "receipt": {
+    "success": true,
+    "transaction": "166ee7bd2d0f817c01ff737b3f4e8e3b71dbe9bd39e2ec280f09bb44c1dba536",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "16cd447b19afaa21bf581fdc90cd97d31f248af9b74638cbde591ede45ec4b69",
+            "id": "pmid:41087580",
+            "root": "166ee7bd2d0f817c01ff737b3f4e8e3b71dbe9bd39e2ec280f09bb44c1dba536",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:57:12.422Z"
+          },
+          "sig": "bKnlAOpAqilqU8windVP1PTYi84dW8tXoB8mbzc-JRTLXRPlpGAtFDkWWEvKhcGIMWvxsv2hJ4M4ORcRTlm7Cw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ubiquilin-2 liquid droplets catalyze \u03b1-synuclein fibril formation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41087580%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:03d0e0a05f3e4e8c7293217d763581e3e5ca9c436a525be2f9536d4e4608b3dc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41087580"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40593603",
+  "root": "f238dc7192a146a4559a2c92aea97900e8c1d8d9c179aca934fdb0f51cc4c028",
+  "receipt": {
+    "success": true,
+    "transaction": "f238dc7192a146a4559a2c92aea97900e8c1d8d9c179aca934fdb0f51cc4c028",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0140c7f8fd6268d365cea5fcb297c19840a1cd83803501ace44d020745ac9e0d",
+            "id": "pmid:40593603",
+            "root": "f238dc7192a146a4559a2c92aea97900e8c1d8d9c179aca934fdb0f51cc4c028",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:57:10.434Z"
+          },
+          "sig": "WgCda1qHoNM7gWg-AzCu_l44S9XLPVZ3Hr_9MesYkFN3Fb6NGp0UUdQjdDN0J8RF2Nol7ZZlIfkIrlftOIZzBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis for the interaction between the bacterial cell division proteins FtsZ and ZapA."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40593603%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a550b5cbe8478dd43ec6053cb0f2869f210af1c87e66175a54e201c837a0b82b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40593603"
+    }
+  ]
+}
