@@ -368,3 +368,48 @@
 {"kind": "verdict", "object": "uniprot:Q8IYI6", "ok": false, "paper": "PPR407198", "sentence": "Subsequently, because we observed no interaction of Exoc8 in the trimeric interaction experiment ( Figure 1C ), we isolated a trimer of Exoc5:6:7 and confirmed its binding to Exoc8 ( Figure 1D ).", "subject": "uniprot:O00471", "t": "2026-11-30T22:10:24Z", "trail": [["cheap", "Exoc8", true], ["cheap", "TTR", false], ["cheap", "GCG", false], ["mid", "Exoc8", true], ["mid", "TTR", false], ["strong", "Exoc8", false]]}
 {"kind": "verdict", "object": "uniprot:Q96A65", "ok": false, "paper": "PPR407198", "sentence": "The connection between subcomplex-1 and -2 is dependent on a strong interaction between Exoc4 and Exoc5, resulting in the holocomplex assembly.", "subject": "uniprot:O00471", "t": "2026-11-30T22:10:28Z", "trail": [["cheap", "Exoc4", true], ["cheap", "GCG", false], ["cheap", "TTR", false], ["mid", "Exoc4", false]]}
 {"candidates": 14, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 2.1539, "t": "2026-11-30T22:10:33Z"}
+{"chars": 773, "kind": "distil", "n": 0, "paper": "PPR507693", "t": "2026-11-30T22:44:37Z"}
+{"chars": 382, "kind": "distil", "n": 0, "paper": "PPR377822", "t": "2026-11-30T22:44:38Z"}
+{"kind": "skip", "paper": "PPR526938", "t": "2026-11-30T22:44:38Z", "why": "no cue window"}
+{"chars": 1978, "kind": "distil", "n": 3, "paper": "PPR610792", "t": "2026-11-30T22:44:40Z"}
+{"chars": 554, "kind": "distil", "n": 1, "paper": "PPR589084", "t": "2026-11-30T22:44:42Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR589084", "partner": "MG", "t": "2026-11-30T22:44:43Z"}
+{"kind": "skip", "paper": "PPR627907", "t": "2026-11-30T22:44:43Z", "why": "no cue window"}
+{"chars": 676, "kind": "distil", "n": 1, "paper": "PPR409925", "t": "2026-11-30T22:44:44Z"}
+{"code": "unresolved", "gene": "BLOC-1", "kind": "refuse", "paper": "PPR409925", "partner": "phosphatidylinositol 4-phosphate", "t": "2026-11-30T22:44:46Z"}
+{"chars": 779, "kind": "distil", "n": 0, "paper": "PPR297187", "t": "2026-11-30T22:44:47Z"}
+{"kind": "skip", "paper": "PPR751961", "t": "2026-11-30T22:44:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR697712", "t": "2026-11-30T22:44:47Z", "why": "no cue window"}
+{"chars": 4591, "kind": "distil", "n": 2, "paper": "PPR208416", "t": "2026-11-30T22:44:49Z"}
+{"code": "unresolved", "gene": "SPIR1", "kind": "refuse", "paper": "PPR208416", "partner": "K7", "t": "2026-11-30T22:44:50Z"}
+{"code": "unresolved", "gene": "DDX3X", "kind": "refuse", "paper": "PPR208416", "partner": "K7", "t": "2026-11-30T22:44:52Z"}
+{"chars": 305, "kind": "distil", "n": 1, "paper": "PPR495370", "t": "2026-11-30T22:44:53Z"}
+{"kind": "skip", "paper": "PPR516494", "t": "2026-11-30T22:44:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR923083", "t": "2026-11-30T22:44:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR408449", "t": "2026-11-30T22:44:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR546998", "t": "2026-11-30T22:44:55Z", "why": "no cue window"}
+{"chars": 5456, "kind": "distil", "n": 3, "paper": "PPR336982", "t": "2026-11-30T22:44:57Z"}
+{"chars": 524, "kind": "distil", "n": 0, "paper": "PPR428711", "t": "2026-11-30T22:44:59Z"}
+{"chars": 650, "kind": "distil", "n": 2, "paper": "PPR694012", "t": "2026-11-30T22:45:01Z"}
+{"code": "unresolved", "gene": "Trabid", "kind": "refuse", "paper": "PPR694012", "partner": "Ubiquitin", "t": "2026-11-30T22:45:02Z"}
+{"code": "unresolved", "gene": "Trabid", "kind": "refuse", "paper": "PPR694012", "partner": "Ubiquitin", "t": "2026-11-30T22:45:02Z"}
+{"kind": "skip", "paper": "PPR840973", "t": "2026-11-30T22:45:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR838075", "t": "2026-11-30T22:45:02Z", "why": "no cue window"}
+{"chars": 424, "kind": "distil", "n": 1, "paper": "PPR691509", "t": "2026-11-30T22:45:03Z"}
+{"code": "unresolved", "gene": "dpy", "kind": "refuse", "paper": "PPR691509", "partner": "Pio", "t": "2026-11-30T22:45:05Z"}
+{"kind": "skip", "paper": "PPR767929", "t": "2026-11-30T22:45:05Z", "why": "no cue window"}
+{"chars": 5274, "kind": "distil", "n": 2, "paper": "PPR509637", "t": "2026-11-30T22:45:07Z"}
+{"kind": "skip", "paper": "PPR701966", "t": "2026-11-30T22:45:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1023913", "t": "2026-11-30T22:45:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR474088", "t": "2026-11-30T22:45:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR644046", "t": "2026-11-30T22:45:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR553836", "t": "2026-11-30T22:45:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR945912", "t": "2026-11-30T22:45:10Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P08069", "ok": false, "paper": "PPR610792", "sentence": "By contrast, IGF\u20101R kinase activity was unnecessary for efficient interaction with LTK (Fig EV4H ).", "subject": "uniprot:P29376", "t": "2026-11-30T22:45:13Z", "trail": [["cheap", "IGF-1R (IGF1R)", true], ["cheap", "TTR", false], ["cheap", "ACTB", false], ["mid", "IGF-1R (IGF1R)", false]]}
+{"kind": "verdict", "object": "uniprot:P08069", "ok": false, "paper": "PPR610792", "sentence": "Immunoprecipitation of ALK revealed an association with IGF\u20101R that was dependent on treatment with ALKAL2 (ACM)\u2010conditioned media, confirming the importance of ligand\u2010induced activation of ALK for the interaction with IGF\u20101R (Fig 7E ).", "subject": "uniprot:Q9UM73", "t": "2026-11-30T22:45:16Z", "trail": [["cheap", "IGF-1R (IGF1R)", true], ["cheap", "CRP", false], ["cheap", "APOA1", false], ["mid", "IGF-1R (IGF1R)", false]]}
+{"kind": "verdict", "object": "uniprot:P57735", "ok": false, "paper": "PPR495370", "sentence": "Interestingly, multiple sequence alignment using Clustal indicates that the biotinylated residues identified here have sequence similarity with the SH3BP5 C-terminus but are situated on the opposite side of the fold, suggesting that Rab25 binding to SH3BP5L occurs at a different site ( Fig. S4B ).", "subject": "uniprot:Q7L8J4", "t": "2026-11-30T22:45:17Z", "trail": [["cheap", "RAB25", false]]}
+{"kind": "verdict", "object": "uniprot:P49792", "ok": false, "paper": "PPR336982", "sentence": "The one-site-binding model and the 2:2 stoichiometry are in line with Nup358-min binding as a dimer to a single binding site on a BicD2 coiled-coil dimer, although we cannot exclude the possibility that two Nup358 monomers bind to two binding sites on BicD2, where both sites have the same dissociation constant K D .", "subject": "uniprot:Q8TD16", "t": "2026-11-30T22:45:20Z", "trail": [["cheap", "NUP358", true], ["cheap", "ACTB", false], ["cheap", "INS", false], ["mid", "NUP358", false]]}
+{"kind": "verdict", "object": "uniprot:Q8TD16", "ok": true, "paper": "PPR336982", "sentence": "Furthermore, removal of residues 2163\u20132166 (AAKL) of Nup358-min (\u0394AAKL), which had double dips in CEST curves, virtually abolishes the interaction with the BicD2-CTD ( Figure 7\u2014figure supplement 1b ).", "subject": "uniprot:P49792", "t": "2026-11-30T22:45:26Z", "trail": [["cheap", "BICD2", true], ["cheap", "CRP", false], ["cheap", "APOA1", false], ["mid", "BICD2", true], ["mid", "CRP", false], ["strong", "BICD2", true], ["strong", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:P61366", "ok": false, "paper": "PPR509637", "sentence": "We therefore analyzed binding of OSTN to a panel of R2A, R2B, and R3 RPTP members and found that OSTN exclusively bound to PTPRU, with a K D of ~12 nM ( Figure 3I, J ) and none of the other R2A or R2B subfamily members ( Figure 3\u2014figure supplement 1C ).", "subject": "uniprot:Q92729", "t": "2026-11-30T22:45:29Z", "trail": [["cheap", "Osteocrin (OSTN) (OSTN)", true], ["cheap", "ALB", false], ["cheap", "GAPDH", false], ["mid", "Osteocrin (OSTN) (OSTN)", false]]}
+{"kind": "verdict", "object": "uniprot:P54826", "ok": false, "paper": "PPR509637", "sentence": "We also showed that tetramerized GAS1 (GAS1:SA647) exhibits increased binding to K562 cells that overexpress PTPRA, demonstrating that GAS1 is a soluble ligand for cell surface PTPRA ( Figure 4E , Figure 4\u2014figure supplement 1C ).", "subject": "uniprot:P18433", "t": "2026-11-30T22:45:32Z", "trail": [["cheap", "growth arrest specific 1 (GAS1) (GAS1)", true], ["cheap", "ALB", false], ["cheap", "APOA1", false], ["mid", "growth arrest specific 1 (GAS1) (GAS1)", false]]}
+{"candidates": 7, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.2056, "t": "2026-11-30T22:45:44Z"}

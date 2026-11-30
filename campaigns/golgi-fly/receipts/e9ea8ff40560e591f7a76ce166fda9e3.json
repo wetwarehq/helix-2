@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35229716",
+  "root": "367ce225cab3ac9571dd5486487080c9c8e0ef73687475df8aee801dd9604906",
+  "receipt": {
+    "success": true,
+    "transaction": "367ce225cab3ac9571dd5486487080c9c8e0ef73687475df8aee801dd9604906",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4c02eef80fe9b1b8404138f59d118d43ca28216aaea83486064c100f8431464e",
+            "id": "pmid:35229716",
+            "root": "367ce225cab3ac9571dd5486487080c9c8e0ef73687475df8aee801dd9604906",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:45:44.563Z"
+          },
+          "sig": "Sfi8gxDwS1hSf6Bkuvcc5UGSmZKruTIW9vgVgPVWJ8CZgdBMZ9_ra3_d5Xy-MUVXu7jv6vUq3bTFh4ni3jEOBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Coil-to-\u03b1-helix transition at the Nup358-BicD2 interface activates BicD2 for dynein recruitment."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35229716%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cd01b1e40003f6275bb619b6293e057aac1118125f8b908e3d9975c39acf0c48"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35229716"
+    }
+  ]
+}

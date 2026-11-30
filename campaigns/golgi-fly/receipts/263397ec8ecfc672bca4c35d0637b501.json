@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P49792",
+  "root": "9664bf76e1b45c414dc3633910b5803ab4b37356af9bddf8c6549e49b3244bce",
+  "receipt": {
+    "success": true,
+    "transaction": "9664bf76e1b45c414dc3633910b5803ab4b37356af9bddf8c6549e49b3244bce",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ab76f12db84c089089c83bcfb6a25d4a2db535c4cf1ca261f412b160663921d3",
+            "id": "uniprot:P49792",
+            "root": "9664bf76e1b45c414dc3633910b5803ab4b37356af9bddf8c6549e49b3244bce",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:45:39.477Z"
+          },
+          "sig": "DFKs4sEncwnvYMZZrcVlU_ghJBwOddGTIDnLgEuptUyu2mC1IECJb3rxX9Tbway2BxiaEHlApJpi2DduXFW9Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "E3 SUMO-protein ligase RanBP2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P49792.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ce1ed0d865166afee2b40101945114ec97e50aacf53099b381386c19d12c3d5c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P49792"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "3224"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P49792.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3e3176f322eb4627d86c602d96fe3877d035d2ea66c22feb7f7aeea339cf5530"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P49792"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8TD16"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35229716%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:567de64a3bb4e69d135269eea7fb806471fee50c580547390fdb503e9d984e01"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P49792",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "T78CVCl86SY9KiPQMIcJ-BNMvHFQU_rpbKk_Dnb1O-kZlpG3amX8YqPBgPHNvElyGwQEy8jzP3gVIW4H6pjODQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35229716"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35229716%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:567de64a3bb4e69d135269eea7fb806471fee50c580547390fdb503e9d984e01"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P49792",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HcE8mrgW5f2YWTNANju7sNv8nz3C1bNtOVFQExhyVbl6tD4pznkjoKO2IF1W8hSSPE85jr0MSzMpSGus5YG0Ag"
+        }
+      ]
+    }
+  ]
+}
