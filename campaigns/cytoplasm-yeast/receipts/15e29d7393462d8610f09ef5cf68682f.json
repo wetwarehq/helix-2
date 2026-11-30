@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P25583",
+  "root": "f08a901fcd79b789a5e7ac63921985ae6b6575a63fbb575eb12d424b1949405f",
+  "receipt": {
+    "success": true,
+    "transaction": "f08a901fcd79b789a5e7ac63921985ae6b6575a63fbb575eb12d424b1949405f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8e6f4e1c348dcda2967e2c10d687d887acd966e42fb204534ed4300eeed7ab7a",
+            "id": "uniprot:P25583",
+            "root": "f08a901fcd79b789a5e7ac63921985ae6b6575a63fbb575eb12d424b1949405f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:57:27.305Z"
+          },
+          "sig": "Aj49-RJYIaqcZnox3QHIdg_lC-6Te1XlMXEVJUFBfsVET41bsTzsufU0wWsBmoOvnIIyt5cvk65hiNGi7yyDDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Karyogamy protein KAR4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P25583.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:091384e0c755a6aa78a8504aa7bbf8bb85ba4481667518ba7825eb2cd9ef750d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25583"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "335"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P25583.json",
+        "field": "/sequence/length",
+        "digest": "sha256:7acc684a848a9b954959fdd22493f48cf44eed028275b6b9999c7cade8956fc7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25583"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P38236"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37603553%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e24d6504e5d4bba32c66d42925074bfeeec97f01d7abf3f266ae537ee8856ed9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25583",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "-RHW4OuFLtzZs3zakYCjcgGDQtJ_yC4ZBlhjPt96VAxRMpK2WC2-VjlaQ8pHi-0MmRzVmzU3x659nkdBmBLYCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37603553"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37603553%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e24d6504e5d4bba32c66d42925074bfeeec97f01d7abf3f266ae537ee8856ed9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25583",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Oj4OSn2SYsIBfT5OGVe8fC-Os2nBRpQuFTnvf30P9OVrwRLHW4P-7CWxYzSOVHekkXOgyy4ai3jIA2iG17p_AA"
+        }
+      ]
+    }
+  ]
+}

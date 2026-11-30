@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37603553",
+  "root": "182d44dfb24697a3d7823b73a6fd95664f3f854c629b3eeab3a3411447505ff7",
+  "receipt": {
+    "success": true,
+    "transaction": "182d44dfb24697a3d7823b73a6fd95664f3f854c629b3eeab3a3411447505ff7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "649b08c7fcf94fec9c8798eab0f4bbdc43fa003cd9a04245d2ed574c12170c5c",
+            "id": "pmid:37603553",
+            "root": "182d44dfb24697a3d7823b73a6fd95664f3f854c629b3eeab3a3411447505ff7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:57:34.453Z"
+          },
+          "sig": "828CQQAfl8YC3lC6rX1hCgRae_aDD8A-HLs2MXayKKGH7w4tLR5R_Bd96a05UqxvoWOGIfp-FqFN_vjdz6ZyBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Kar4, the yeast homolog of METTL14, is required for mRNA m6A methylation and meiosis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37603553%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bfb15334c83250e0ee9ec41ddd13b436d6fac4fc08b27c10095bd39f5e2f77e9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37603553"
+    }
+  ]
+}
