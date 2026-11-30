@@ -50,3 +50,56 @@
 {"kind": "verdict", "object": "uniprot:Q14204", "ok": false, "paper": "PPR609439", "sentence": "JIP3 and JIP4 interact with dynein on autolysosomes Next, we looked for evidence of complex formation between JIP3 or JIP4 and dynein in neurons using proximity ligation assays (PLA).", "subject": "uniprot:Q9UPT6", "t": "2026-11-30T22:12:59Z", "trail": [["cheap", "dynein (DYNC1H1)", false]]}
 {"kind": "verdict", "object": "uniprot:Q9JHU4", "ok": false, "paper": "PPR609439", "sentence": "JIP3 and JIP4 interact with dynein on autolysosomes Next, we looked for evidence of complex formation between JIP3 or JIP4 and dynein in neurons using proximity ligation assays (PLA).", "subject": "uniprot:Q58A65", "t": "2026-11-30T22:13:00Z", "trail": [["cheap", "dynein (DYNC1H1)", false]]}
 {"candidates": 5, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 2.2287, "t": "2026-11-30T22:13:07Z"}
+{"kind": "skip", "paper": "PPR763809", "t": "2026-11-30T22:33:15Z", "why": "no cue window"}
+{"chars": 4360, "kind": "distil", "n": 4, "paper": "PPR469140", "t": "2026-11-30T22:33:18Z"}
+{"code": "unresolved", "gene": "Par6", "kind": "refuse", "paper": "PPR469140", "partner": "Par3", "t": "2026-11-30T22:33:21Z"}
+{"code": "unresolved", "gene": "Par6", "kind": "refuse", "paper": "PPR469140", "partner": "Par6", "t": "2026-11-30T22:33:21Z"}
+{"code": "unresolved", "gene": "aPKC", "kind": "refuse", "paper": "PPR469140", "partner": "Par3", "t": "2026-11-30T22:33:22Z"}
+{"code": "unresolved", "gene": "Par3", "kind": "refuse", "paper": "PPR469140", "partner": "Par3", "t": "2026-11-30T22:33:22Z"}
+{"kind": "skip", "paper": "PPR611384", "t": "2026-11-30T22:33:22Z", "why": "no cue window"}
+{"chars": 1402, "kind": "distil", "n": 2, "paper": "PPR460752", "t": "2026-11-30T22:33:23Z"}
+{"chars": 3337, "kind": "distil", "n": 1, "paper": "PPR267922", "t": "2026-11-30T22:33:25Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR267922", "t": "2026-11-30T22:33:25Z"}
+{"kind": "skip", "paper": "PPR641580", "t": "2026-11-30T22:33:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR940861", "t": "2026-11-30T22:33:25Z", "why": "no cue window"}
+{"chars": 492, "kind": "distil", "n": 1, "paper": "PPR465940", "t": "2026-11-30T22:33:26Z"}
+{"kind": "skip", "paper": "PPR556347", "t": "2026-11-30T22:33:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR679941", "t": "2026-11-30T22:33:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR523252", "t": "2026-11-30T22:33:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR654547", "t": "2026-11-30T22:33:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR885392", "t": "2026-11-30T22:33:27Z", "why": "no cue window"}
+{"chars": 6215, "kind": "distil", "n": 2, "paper": "PPR697591", "t": "2026-11-30T22:33:29Z"}
+{"code": "unresolved", "gene": "p97", "kind": "refuse", "paper": "PPR697591", "partner": "VCF1", "t": "2026-11-30T22:33:30Z"}
+{"chars": 3328, "kind": "distil", "n": 4, "paper": "PPR108028", "t": "2026-11-30T22:33:33Z"}
+{"code": "unresolved", "gene": "GAPDH", "kind": "refuse", "paper": "PPR108028", "partner": "GAPDH", "t": "2026-11-30T22:33:34Z"}
+{"code": "unresolved", "gene": "GAPDH", "kind": "refuse", "paper": "PPR108028", "partner": "Phosphatidylserine", "t": "2026-11-30T22:33:34Z"}
+{"chars": 1597, "kind": "distil", "n": 1, "paper": "PPR70626", "t": "2026-11-30T22:33:36Z"}
+{"code": "unresolved", "gene": "p38Kb", "kind": "refuse", "paper": "PPR70626", "partner": "stv", "t": "2026-11-30T22:33:37Z"}
+{"kind": "skip", "paper": "PPR565240", "t": "2026-11-30T22:33:37Z", "why": "no cue window"}
+{"chars": 748, "kind": "distil", "n": 0, "paper": "PPR236737", "t": "2026-11-30T22:33:38Z"}
+{"kind": "skip", "paper": "PPR537233", "t": "2026-11-30T22:33:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR569762", "t": "2026-11-30T22:33:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR360506", "t": "2026-11-30T22:33:38Z", "why": "no cue window"}
+{"chars": 5594, "kind": "distil", "n": 4, "paper": "PPR319133", "t": "2026-11-30T22:33:41Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR319133", "t": "2026-11-30T22:33:41Z"}
+{"chars": 6015, "kind": "distil", "n": 4, "paper": "PPR375477", "t": "2026-11-30T22:33:45Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR375477", "t": "2026-11-30T22:33:46Z"}
+{"kind": "skip", "paper": "PPR738050", "t": "2026-11-30T22:33:46Z", "why": "no cue window"}
+{"chars": 1779, "kind": "distil", "n": 1, "paper": "PPR234556", "t": "2026-11-30T22:33:47Z"}
+{"chars": 438, "kind": "distil", "n": 1, "paper": "PPR585434", "t": "2026-11-30T22:33:49Z"}
+{"kind": "skip", "paper": "PPR816747", "t": "2026-11-30T22:33:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR404740", "t": "2026-11-30T22:33:50Z", "why": "no cue window"}
+{"chars": 2724, "kind": "distil", "n": 0, "paper": "PPR90200", "t": "2026-11-30T22:33:51Z"}
+{"kind": "skip", "paper": "PPR972641", "t": "2026-11-30T22:33:51Z", "why": "no cue window"}
+{"kind": "verdict", "object": "chebi:15422", "ok": true, "paper": "PPR460752", "sentence": "In contrast, DFCP1 efficiently and specifically bound to ATP and to ADP (Fig. 1c ), suggesting that it could act as a molecular switch, depending on the loaded nucleotide.", "subject": "uniprot:Q9HBF4", "t": "2026-11-30T22:33:56Z", "trail": [["cheap", "ATP", true], ["cheap", "zinc", false], ["cheap", "calcium", false], ["mid", "ATP", true], ["mid", "zinc", false], ["strong", "ATP", true], ["strong", "dopamine", false]]}
+{"kind": "verdict", "object": "chebi:16761", "ok": false, "paper": "PPR460752", "sentence": "In contrast, DFCP1 efficiently and specifically bound to ATP and to ADP (Fig. 1c ), suggesting that it could act as a molecular switch, depending on the loaded nucleotide.", "subject": "uniprot:Q9HBF4", "t": "2026-11-30T22:34:01Z", "trail": [["cheap", "ADP", true], ["cheap", "serotonin", false], ["cheap", "heparin", false], ["mid", "ADP", false]]}
+{"kind": "verdict", "object": "uniprot:Q9VYR9", "ok": false, "paper": "PPR465940", "sentence": "One of them is PDZD8, which has an N-terminal transmembrane region anchored in the ER, binds Rab7 on endo/lysosomes, and transports lipids via an SMP domain.", "subject": "uniprot:O76742", "t": "2026-11-30T22:34:03Z", "trail": [["cheap", "PDZD8", true], ["cheap", "APOA1", false], ["cheap", "HBB", false], ["mid", "PDZD8", false]]}
+{"kind": "verdict", "object": "uniprot:Q9UNN5", "ok": false, "paper": "PPR697591", "sentence": "These results suggest that the N-terminal extension shared by VCF1 isoforms 1 and 2 mediates a direct interaction with FAF1.", "subject": "uniprot:Q969W3", "t": "2026-11-30T22:34:07Z", "trail": [["cheap", "FAF1", true], ["cheap", "MB", false], ["cheap", "CRP", false], ["mid", "FAF1", false]]}
+{"kind": "verdict", "object": "uniprot:P02788", "ok": false, "paper": "PPR108028", "sentence": "Surprisingly, cleaved lactoferrin N (which lacks signal peptide and membrane-associated domain) remained associated with the EV surface (Fig. 1a, b ).", "subject": "uniprot:P04406", "t": "2026-11-30T22:34:10Z", "trail": [["cheap", "cleaved lactoferrin N (LTF)", true], ["cheap", "ALB", false], ["cheap", "APOA1", false], ["mid", "cleaved lactoferrin N (LTF)", false]]}
+{"kind": "verdict", "object": "uniprot:P42345", "ok": true, "paper": "PPR319133", "sentence": "The PDZ domain binds to helices in the mTOR FAT domain ( Figure 3D ).", "subject": "uniprot:Q8TB45", "t": "2026-11-30T22:34:16Z", "trail": [["cheap", "MTOR", true], ["cheap", "GAPDH", false], ["cheap", "ACTB", false], ["mid", "MTOR", true], ["mid", "GAPDH", false], ["strong", "MTOR", true], ["strong", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:Q8TB45", "ok": false, "paper": "PPR319133", "sentence": "The chemical shift perturbation in the 1 H- 15 N BEST-TROSY NMR experiments comparing the bound FRB vs. free FRB confirmed that the long-linker interacts with the FRB domain ( Figure 5A , Figure 5\u2014figure supplement 1A\u2013C ).", "subject": "uniprot:P42345", "t": "2026-11-30T22:34:19Z", "trail": [["cheap", "DEPTOR long-linker (DEPTOR)", true], ["cheap", "GCG", false], ["cheap", "MB", false], ["mid", "DEPTOR long-linker (DEPTOR)", false]]}
+{"kind": "verdict", "object": "uniprot:P0CG47", "ok": false, "paper": "PPR375477", "sentence": "To gain further insight into how ANTH domains bound Ub, we obtained a crystal structure of the human CALM ANTH domain in a complex with Ub resolved to 2.4 \u00c5 ( Figure 2 , Table 1 , PDB:7JXV).", "subject": "uniprot:Q13492", "t": "2026-11-30T22:34:22Z", "trail": [["cheap", "Ub (UBB)", true], ["cheap", "MB", false], ["cheap", "GAPDH", false], ["mid", "Ub (UBB)", false]]}
+{"kind": "verdict", "object": "uniprot:P0CG47", "ok": false, "paper": "PPR375477", "sentence": "Accordingly, mutation of residues F238 and D239 in LAP, which correspond to F223 and D224 in rat CALM, ablated detectable binding to 15 N-Ub as monitored with HSQC experiments ( Figure 4 ).", "subject": "uniprot:Q9HC77", "t": "2026-11-30T22:34:25Z", "trail": [["cheap", "15 N-Ub (UBB)", true], ["cheap", "HBB", false], ["cheap", "CRP", false], ["mid", "15 N-Ub (UBB)", false]]}
+{"kind": "verdict", "object": "uniprot:P11142", "ok": false, "paper": "PPR234556", "sentence": "First, we complemented DNAJC5 \u2212/\u2212 cells with DNAJC5 H43Q , as this mutation was previously shown to disrupt DNAJC5-Hsc70/Hsp70 interaction 47 .", "subject": "uniprot:Q9H3Z4", "t": "2026-11-30T22:34:30Z", "trail": [["cheap", "Hsc70 (HSPA8)", true], ["cheap", "GAPDH", false], ["cheap", "ACTB", false], ["mid", "Hsc70 (HSPA8)", true], ["mid", "GAPDH", false], ["strong", "Hsc70 (HSPA8)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NWF9", "ok": false, "paper": "PPR585434", "sentence": "While RNF216 efficiently co-immunoprecipitated with Arc, interaction with WT or P301L-tau was not different compared to background binding control.", "subject": "uniprot:O60936", "t": "2026-11-30T22:34:35Z", "trail": [["cheap", "RNF216", true], ["cheap", "GCG", false], ["cheap", "INS", false], ["mid", "RNF216", true], ["mid", "GCG", false], ["strong", "RNF216", false]]}
+{"candidates": 11, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 2.9709, "t": "2026-11-30T22:35:10Z"}
