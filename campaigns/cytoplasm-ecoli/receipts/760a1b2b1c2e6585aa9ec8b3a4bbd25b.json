@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37889963",
+  "root": "e9fc9340e5d8f0980ac6576d982b000bd4aeeb74aad74e556d797e5970b036cf",
+  "receipt": {
+    "success": true,
+    "transaction": "e9fc9340e5d8f0980ac6576d982b000bd4aeeb74aad74e556d797e5970b036cf",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "536666a1b91dbaa8fe8c821803bf5e289df700cd5696646612c79500fff2e951",
+            "id": "pmid:37889963",
+            "root": "e9fc9340e5d8f0980ac6576d982b000bd4aeeb74aad74e556d797e5970b036cf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:26:46.481Z"
+          },
+          "sig": "ANvm04825vgyvbyhduvfdKy_Wf5WIH-cWdDjrF0vcqfrfmS37Y3p1cKUDsb31MZhOTjbkvfqp2yep4AmtnWOAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "BRCA2-HSF2BP oligomeric ring disassembly by BRME1 promotes homologous recombination."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37889963%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ae2d4e54405a0e743a7e9c43dd3f8bab08a783fdf398d3dee99cf5e07f2cfc4d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37889963"
+    }
+  ]
+}

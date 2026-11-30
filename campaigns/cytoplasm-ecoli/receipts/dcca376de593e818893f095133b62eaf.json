@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36813778",
+  "root": "491a014e4fc0c42492c86dd4d4832f343861ce9bded3997f81c4955f5e85dd91",
+  "receipt": {
+    "success": true,
+    "transaction": "491a014e4fc0c42492c86dd4d4832f343861ce9bded3997f81c4955f5e85dd91",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9bd5e1b8e7bc789c10fb3b77ded87bfdd111cc29599bd50625f38f38b138a4a1",
+            "id": "pmid:36813778",
+            "root": "491a014e4fc0c42492c86dd4d4832f343861ce9bded3997f81c4955f5e85dd91",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:26:40.300Z"
+          },
+          "sig": "8VmCC9kXi-tZ07ZpdFux5E9lmS8HSrjzM0Nto5_-NHJIIZD6iHE1Dw_eEmggmT5Y7VP2GAbl7HZOyP66FRP_DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural remodelling of the carbon-phosphorus lyase machinery by a dual ABC ATPase."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36813778%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a73bd120fd99d9f11dfe2fb23735c895813a2afe17aaec989e13edbe8dc1a823"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36813778"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P16678",
+  "root": "4ce3fdae5b81a7d48e730b2a3839de1e1ead6b28b74d0bb207678a36abdb5a71",
+  "receipt": {
+    "success": true,
+    "transaction": "4ce3fdae5b81a7d48e730b2a3839de1e1ead6b28b74d0bb207678a36abdb5a71",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d94b4ed37667a5fd52eaf5074da08373b9a8267fd27cd0d79b4a1cf4048573b1",
+            "id": "uniprot:P16678",
+            "root": "4ce3fdae5b81a7d48e730b2a3839de1e1ead6b28b74d0bb207678a36abdb5a71",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:26:38.449Z"
+          },
+          "sig": "oJpX8VFNP_oxcyR-wL9k7V63H21Ji1h5pgiJzyjay6nxeeQH_pG0AVVAjHDpiHBu0INgZPNZ2OQZQ_YF48hJBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Putative phosphonates utilization ATP-binding protein PhnK"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P16678.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a2984c491e1863032865e4a857c9996b4a60766ed5647cf7cdb341b2f980e722"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P16678"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "252"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P16678.json",
+        "field": "/sequence/length",
+        "digest": "sha256:d6e5a20b30f87216b2c758f5e7a23c437dbc3dfa1ccb177c474de152bb0ef731"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P16678"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P16688"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36813778%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:463ef443f3cc77360d3ead85c6cea0894a5e84dfac888375db04c45e1413fad6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P16678",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "yTukAc66I-s6TEhlA9nKpIMqwrGI9pNxhApS0llmR_W_TnlGW1a_78GmkYDbEqsLt_riWusmpffFY2-y-tONDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36813778"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36813778%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:463ef443f3cc77360d3ead85c6cea0894a5e84dfac888375db04c45e1413fad6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P16678",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "I_NzMkZwhWrEARW3XPzqht5TAZngq6N_XZBvBFNf9PGnVkiRVNo3Zs1ZCvVpPrJ8jiZKFQ-pPFt-oQJ3YAnvAg"
+        }
+      ]
+    }
+  ]
+}

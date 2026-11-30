@@ -642,3 +642,50 @@
 {"kind": "verdict", "object": "uniprot:Q96P20", "ok": true, "paper": "PPR1223124", "sentence": "Through specific protein-protein interaction with NLRP3, MG53 disrupts the critical oligomerization of ASC adaptor proteins, thereby inhibiting preventing inflammasome assembly and subsequent caspase-1 activation during inflammasome activation.", "subject": "uniprot:Q6ZMU5", "t": "2026-11-30T23:14:29Z", "trail": [["cheap", "NLRP3", true], ["cheap", "ACTB", false], ["cheap", "GAPDH", false], ["mid", "NLRP3", true], ["mid", "ACTB", false], ["strong", "NLRP3", true], ["strong", "LEP", false]]}
 {"kind": "verdict", "object": "chebi:5292", "ok": false, "paper": "PPR773651", "sentence": "In this assay, inhibitors were tested for their ability to displace FITC-labeled geldanamycin (a well-known Hsp90 inhibitor) from the ATP pocket ( 40 ).", "subject": "uniprot:P07900", "t": "2026-11-30T23:14:36Z", "trail": [["cheap", "FITC-labeled geldanamycin (geldanamycin)", true], ["cheap", "heparin", false], ["cheap", "zinc", false], ["mid", "FITC-labeled geldanamycin (geldanamycin)", true], ["mid", "heparin", false], ["strong", "FITC-labeled geldanamycin (geldanamycin)", false]]}
 {"candidates": 2, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.9669, "t": "2026-11-30T23:15:14Z"}
+{"chars": 1559, "kind": "distil", "n": 1, "paper": "PPR981243", "t": "2026-11-30T23:25:10Z"}
+{"code": "unresolved", "gene": "GPR4", "kind": "refuse", "paper": "PPR981243", "partner": "LPC", "t": "2026-11-30T23:25:11Z"}
+{"chars": 1733, "kind": "distil", "n": 1, "paper": "PPR920547", "t": "2026-11-30T23:25:13Z"}
+{"code": "unresolved", "gene": "nM2PI", "kind": "refuse", "paper": "PPR920547", "partner": "INSR", "t": "2026-11-30T23:25:14Z"}
+{"kind": "skip", "paper": "PPR1015393", "t": "2026-11-30T23:25:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR971361", "t": "2026-11-30T23:25:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1092351", "t": "2026-11-30T23:25:14Z", "why": "no cue window"}
+{"chars": 608, "kind": "distil", "n": 1, "paper": "PPR989322", "t": "2026-11-30T23:25:15Z"}
+{"code": "unresolved", "gene": "hilD", "kind": "refuse", "paper": "PPR989322", "partner": "hilD", "t": "2026-11-30T23:25:16Z"}
+{"chars": 427, "kind": "distil", "n": 0, "paper": "PPR927194", "t": "2026-11-30T23:25:16Z"}
+{"kind": "skip", "paper": "PPR989069", "t": "2026-11-30T23:25:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1032498", "t": "2026-11-30T23:25:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR699592", "t": "2026-11-30T23:25:16Z", "why": "no cue window"}
+{"chars": 3009, "kind": "distil", "n": 2, "paper": "PPR804603", "t": "2026-11-30T23:25:18Z"}
+{"chars": 5383, "kind": "distil", "n": 2, "paper": "PPR505103", "t": "2026-11-30T23:25:22Z"}
+{"code": "unresolved", "gene": "phnK", "kind": "refuse", "paper": "PPR505103", "partner": "AMPPNP", "t": "2026-11-30T23:25:24Z"}
+{"chars": 361, "kind": "distil", "n": 1, "paper": "PPR875032", "t": "2026-11-30T23:25:26Z"}
+{"code": "unresolved", "gene": "pelA", "kind": "refuse", "paper": "PPR875032", "partner": "Zn 2+", "t": "2026-11-30T23:25:29Z"}
+{"chars": 4010, "kind": "distil", "n": 2, "paper": "PPR634665", "t": "2026-11-30T23:25:30Z"}
+{"kind": "skip", "paper": "PPR1035806", "t": "2026-11-30T23:25:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR990276", "t": "2026-11-30T23:25:31Z", "why": "no cue window"}
+{"chars": 940, "kind": "distil", "n": 0, "paper": "PPR862455", "t": "2026-11-30T23:25:32Z"}
+{"kind": "skip", "paper": "PPR802228", "t": "2026-11-30T23:25:32Z", "why": "no cue window"}
+{"chars": 2762, "kind": "distil", "n": 2, "paper": "PPR512020", "t": "2026-11-30T23:25:34Z"}
+{"code": "unresolved", "gene": "fhuA", "kind": "refuse", "paper": "PPR512020", "partner": "pb5", "t": "2026-11-30T23:25:37Z"}
+{"code": "unresolved", "gene": "fhuA", "kind": "refuse", "paper": "PPR512020", "partner": "llp", "t": "2026-11-30T23:25:38Z"}
+{"kind": "skip", "paper": "PPR1078184", "t": "2026-11-30T23:25:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1114938", "t": "2026-11-30T23:25:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1211888", "t": "2026-11-30T23:25:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1008058", "t": "2026-11-30T23:25:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR974539", "t": "2026-11-30T23:25:38Z", "why": "no cue window"}
+{"chars": 1705, "kind": "distil", "n": 0, "paper": "PPR837432", "t": "2026-11-30T23:25:39Z"}
+{"kind": "skip", "paper": "PPR1232024", "t": "2026-11-30T23:25:39Z", "why": "no cue window"}
+{"chars": 4046, "kind": "distil", "n": 3, "paper": "PPR652759", "t": "2026-11-30T23:25:41Z"}
+{"chars": 1206, "kind": "distil", "n": 1, "paper": "PPR1115569", "t": "2026-11-30T23:25:46Z"}
+{"code": "unresolved", "gene": "SLIV_17110", "kind": "refuse", "paper": "PPR1115569", "partner": "SlpT2", "t": "2026-11-30T23:25:48Z"}
+{"chars": 1259, "kind": "distil", "n": 1, "paper": "PPR962651", "t": "2026-11-30T23:25:50Z"}
+{"code": "unresolved", "gene": "NA", "kind": "refuse", "paper": "PPR962651", "partner": "NA", "t": "2026-11-30T23:25:50Z"}
+{"chars": 2409, "kind": "distil", "n": 0, "paper": "PPR822237", "t": "2026-11-30T23:25:51Z"}
+{"kind": "verdict", "object": "uniprot:Q5VY09", "ok": false, "paper": "PPR804603", "sentence": "This is exemplified by IER2 versus IER5 binding to B55\u03b1.", "subject": "uniprot:P63151", "t": "2026-11-30T23:25:55Z", "trail": [["cheap", "IER5", true], ["cheap", "TTR", false], ["cheap", "ACTB", false], ["mid", "IER5", true], ["mid", "TTR", false], ["strong", "IER5", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y580", "ok": false, "paper": "PPR804603", "sentence": "This revealed a critical role of RBM7 R143 in binding to B55\u03b1, which we confirmed by immunopurifications of YFP-tagged full-length RBM7 in cells and by affinity measurements of RBM7 peptides spanning residues 129 to 158 ( Fig. 4B , fig. S16, and see Materials and Methods for peptide sequences).", "subject": "uniprot:P63151", "t": "2026-11-30T23:25:59Z", "trail": [["cheap", "RBM7", true], ["cheap", "CRP", false], ["cheap", "ALB", false], ["mid", "RBM7", false]]}
+{"kind": "verdict", "object": "uniprot:P16688", "ok": true, "paper": "PPR505103", "sentence": "The specific interaction of PhnK with the CID of PhnJ is driven primarily by electrostatic interactions involving negatively charged residues on PhnJ (Glu149, Asp226, Asp228, and Asp229) and a positive patch on PhnK (Arg78, Arg82, and Arg116) (Fig. 1 c, d ).", "subject": "uniprot:P16678", "t": "2026-11-30T23:26:04Z", "trail": [["cheap", "phnJ", true], ["cheap", "ACTB", false], ["cheap", "GAPDH", false], ["mid", "phnJ", true], ["mid", "ACTB", false], ["strong", "phnJ", true], ["strong", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:P0A8V2", "ok": false, "paper": "PPR634665", "sentence": "RapA Binds Directly to Core RNAP on DNA.", "subject": "uniprot:P60240", "t": "2026-11-30T23:26:04Z", "trail": [["cheap", "core RNAP (rpoB)", false]]}
+{"kind": "verdict", "object": "chebi:15422", "ok": false, "paper": "PPR634665", "sentence": "When we added 5 nM RapA 650 and 1 mM ATP to a chamber containing only DNA with no RNAP, we observed little RapA binding to DNA; 4% (9 of 226) of DNA molecules were observed to interact with RapA for at least two consecutive frames (2 s) over 500 s.", "subject": "uniprot:P60240", "t": "2026-11-30T23:26:05Z", "trail": [["cheap", "1 mM ATP (ATP)", false]]}
+{"kind": "verdict", "object": "uniprot:P51587", "ok": true, "paper": "PPR652759", "sentence": "We observed that tetrameric HSF2BP mainly forms an 880 \u00b1 30 kDa ( n = 2) complex when bound to BRCA2-HBD (N2291-Q2342), as measured by SEC-MALS ( Fig. 2A and fig. S1A).", "subject": "uniprot:O75031", "t": "2026-11-30T23:26:12Z", "trail": [["cheap", "BRCA2-HBD (BRCA2)", true], ["cheap", "CRP", false], ["cheap", "ALB", false], ["mid", "BRCA2-HBD (BRCA2)", true], ["mid", "CRP", false], ["strong", "BRCA2-HBD (BRCA2)", true], ["strong", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:Q0VDD7", "ok": true, "paper": "PPR652759", "sentence": "Thus, the C-terminal region BRME1-M (E602-K641) directly interacts with the HSF2BP N-terminal helix \u03b11.", "subject": "uniprot:O75031", "t": "2026-11-30T23:26:18Z", "trail": [["cheap", "BRME1-M (BRME1)", true], ["cheap", "ACTB", false], ["cheap", "APOA1", false], ["mid", "BRME1-M (BRME1)", true], ["mid", "ACTB", false], ["strong", "BRME1-M (BRME1)", true], ["strong", "HBB", false]]}
+{"candidates": 7, "kind": "turn", "papers": 30, "released": 3, "sealed": 4, "spent": 4.331, "t": "2026-11-30T23:26:46Z"}
