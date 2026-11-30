@@ -213,3 +213,55 @@
 {"kind": "verdict", "object": "uniprot:P20336", "ok": false, "paper": "PPR783521", "sentence": "However, mutant RPH3A unable to bind RAB3A/RAB27A (\u2206RAB3A/RAB27A, Fukuda et al., 2004 ) and a mutant that lacked a CaMKII-dependent phosphorylation site (\u2206CAMKII-phos. site) showed no, or less, punctate distribution ( Figure 1\u2014figure supplement 1D and E ).", "subject": "uniprot:Q9Y2J0", "t": "2026-11-30T21:50:29Z", "trail": [["cheap", "RAB3A", false]]}
 {"kind": "verdict", "object": "uniprot:P60880", "ok": false, "paper": "PPR783521", "sentence": "Taken together, these results suggest that RAB3A/RAB27A binding is not essential for the limiting effect of RPH3A on DCV exocytosis, but that the interaction with SNAP25 appears to contribute to this effect.", "subject": "uniprot:Q9Y2J0", "t": "2026-11-30T21:50:35Z", "trail": [["cheap", "SNAP25", true], ["cheap", "GAPDH", false], ["cheap", "CRP", false], ["mid", "SNAP25", true], ["mid", "GAPDH", false], ["strong", "SNAP25", false]]}
 {"candidates": 6, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 1.4815, "t": "2026-11-30T21:51:05Z"}
+{"kind": "skip", "paper": "PPR599207", "t": "2026-11-30T22:27:41Z", "why": "no cue window"}
+{"chars": 2875, "kind": "distil", "n": 3, "paper": "PPR103956", "t": "2026-11-30T22:27:44Z"}
+{"chars": 542, "kind": "distil", "n": 1, "paper": "PPR88035", "t": "2026-11-30T22:27:46Z"}
+{"chars": 2230, "kind": "distil", "n": 0, "paper": "PPR63250", "t": "2026-11-30T22:27:46Z"}
+{"kind": "verdict", "object": "uniprot:P46934", "ok": false, "paper": "PPR103956", "sentence": "Immunoblot analysis of affinity-purified synaptosome extracts confirmed the interaction of SUSD4 with NEDD4, ITCH, and WWP1 ( Figure 5B ).", "subject": "uniprot:Q5VX71", "t": "2026-11-30T22:27:49Z", "trail": [["cheap", "NEDD4 ubiquitin ligases (NEDD4)", true], ["cheap", "CRP", false], ["cheap", "LEP", false], ["mid", "NEDD4 ubiquitin ligases (NEDD4)", false]]}
+{"kind": "verdict", "object": "uniprot:P42262", "ok": false, "paper": "PPR103956", "sentence": "In accordance with our results obtained using SEP-GluA2 as a bait ( Figure 4\u2014figure supplement 2 ), GluA2 was detected in extracts obtained by affinity purification of the HA-tagged full-length SUSD4 (HA-SUSD4), while it was absent if HA-SUSD4 was replaced by a control transmembrane protein, PVRL3\u03b1 ( Figure 5D and Figure 5\u2014figure supplement 2 ).", "subject": "uniprot:Q5VX71", "t": "2026-11-30T22:27:54Z", "trail": [["cheap", "GluA2 (GRIA2)", true], ["cheap", "INS", false], ["cheap", "HBB", false], ["mid", "GluA2 (GRIA2)", true], ["mid", "INS", false], ["strong", "GluA2 (GRIA2)", false]]}
+{"kind": "verdict", "object": "uniprot:P35222", "ok": false, "paper": "PPR88035", "sentence": "When required for biological cues, \u03b2 -catenin is allowed for release from physical interaction with E-cadherin to translocate the nucleus and acts as a coactivator to bind one of its partner transcription factors LEF or TCF (including TCF1, TCF3, or TCF4).", "subject": "uniprot:P12830", "t": "2026-11-30T22:27:58Z", "trail": [["cheap", "\u03b2-catenin (CTNNB1)", true], ["cheap", "APOA1", false], ["cheap", "ALB", false], ["mid", "\u03b2-catenin (CTNNB1)", true], ["mid", "APOA1", false], ["strong", "\u03b2-catenin (CTNNB1)", false]]}
+{"candidates": 3, "kind": "turn", "papers": 4, "released": 0, "sealed": 0, "spent": 2.6587, "t": "2026-11-30T22:27:58Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 3.7904, "t": "2026-11-30T23:08:08Z"}
+{"chars": 653, "kind": "distil", "n": 0, "paper": "PPR87876", "t": "2026-11-30T23:19:07Z"}
+{"candidates": 0, "kind": "turn", "papers": 1, "released": 0, "sealed": 0, "spent": 4.0403, "t": "2026-11-30T23:19:07Z"}
+{"kind": "skip", "paper": "PPR304511", "t": "2026-11-30T23:49:59Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR660689", "t": "2026-11-30T23:49:59Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR557494", "t": "2026-11-30T23:49:59Z", "why": "no cue window"}
+{"chars": 3476, "kind": "distil", "n": 4, "paper": "PPR94526", "t": "2026-11-30T23:50:02Z"}
+{"code": "unresolved", "gene": "lin-9", "kind": "refuse", "paper": "PPR94526", "partner": "myb", "t": "2026-11-30T23:50:03Z"}
+{"code": "unresolved", "gene": "lin-52", "kind": "refuse", "paper": "PPR94526", "partner": "myb", "t": "2026-11-30T23:50:04Z"}
+{"code": "unresolved", "gene": "lin-9", "kind": "refuse", "paper": "PPR94526", "partner": "myb", "t": "2026-11-30T23:50:04Z"}
+{"code": "unresolved", "gene": "lin-52", "kind": "refuse", "paper": "PPR94526", "partner": "myb", "t": "2026-11-30T23:50:04Z"}
+{"chars": 2608, "kind": "distil", "n": 1, "paper": "PPR164021", "t": "2026-11-30T23:50:05Z"}
+{"kind": "skip", "paper": "PPR169157", "t": "2026-11-30T23:50:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR541302", "t": "2026-11-30T23:50:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR508123", "t": "2026-11-30T23:50:07Z", "why": "no cue window"}
+{"chars": 446, "kind": "distil", "n": 0, "paper": "PPR486679", "t": "2026-11-30T23:50:08Z"}
+{"kind": "skip", "paper": "PPR541371", "t": "2026-11-30T23:50:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR694055", "t": "2026-11-30T23:50:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR761816", "t": "2026-11-30T23:50:08Z", "why": "no cue window"}
+{"chars": 2767, "kind": "distil", "n": 1, "paper": "PPR482382", "t": "2026-11-30T23:50:10Z"}
+{"code": "unresolved", "gene": "Sls", "kind": "refuse", "paper": "PPR482382", "partner": "Sls", "t": "2026-11-30T23:50:10Z"}
+{"kind": "skip", "paper": "PPR368848", "t": "2026-11-30T23:50:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR387316", "t": "2026-11-30T23:50:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR692312", "t": "2026-11-30T23:50:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR874823", "t": "2026-11-30T23:50:10Z", "why": "no cue window"}
+{"chars": 414, "kind": "distil", "n": 1, "paper": "PPR201297", "t": "2026-11-30T23:50:13Z"}
+{"chars": 2338, "kind": "distil", "n": 0, "paper": "PPR182758", "t": "2026-11-30T23:50:15Z"}
+{"kind": "skip", "paper": "PPR630010", "t": "2026-11-30T23:50:15Z", "why": "no cue window"}
+{"chars": 517, "kind": "distil", "n": 0, "paper": "PPR203891", "t": "2026-11-30T23:50:16Z"}
+{"kind": "skip", "paper": "PPR240528", "t": "2026-11-30T23:50:16Z", "why": "no cue window"}
+{"chars": 449, "kind": "distil", "n": 0, "paper": "PPR112248", "t": "2026-11-30T23:50:17Z"}
+{"chars": 926, "kind": "distil", "n": 2, "paper": "PPR303408", "t": "2026-11-30T23:50:18Z"}
+{"code": "unresolved", "gene": "FAR1", "kind": "refuse", "paper": "PPR303408", "partner": "lipid mediators", "t": "2026-11-30T23:50:19Z"}
+{"code": "unresolved", "gene": "FAR2", "kind": "refuse", "paper": "PPR303408", "partner": "lipid mediators", "t": "2026-11-30T23:50:20Z"}
+{"chars": 1710, "kind": "distil", "n": 0, "paper": "PPR159414", "t": "2026-11-30T23:50:21Z"}
+{"chars": 1648, "kind": "distil", "n": 1, "paper": "PPR613324", "t": "2026-11-30T23:50:22Z"}
+{"kind": "skip", "paper": "PPR532085", "t": "2026-11-30T23:50:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR920048", "t": "2026-11-30T23:50:22Z", "why": "no cue window"}
+{"chars": 510, "kind": "distil", "n": 0, "paper": "PPR390922", "t": "2026-11-30T23:50:24Z"}
+{"kind": "skip", "paper": "PPR435825", "t": "2026-11-30T23:50:24Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q11186", "ok": true, "paper": "PPR164021", "sentence": "Thus, the transcription factor HLH-11 binds directly to the atgl-1 promoter, and 5-HT signaling diminishes this interaction, ultimately promoting fat loss.", "subject": "uniprot:P34474", "t": "2026-11-30T23:50:29Z", "trail": [["cheap", "atgl-1 promoter (atgl-1)", true], ["cheap", "APOA1", false], ["cheap", "MB", false], ["mid", "atgl-1 promoter (atgl-1)", true], ["mid", "APOA1", false], ["strong", "atgl-1 promoter (atgl-1)", true], ["strong", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:Q9U2I0", "ok": true, "paper": "PPR201297", "sentence": "These results support our hypothesis that CRH-1 binds this putative CRE in the daf-7 promoter to regulate its expression in ASI neurons.", "subject": "uniprot:P92172", "t": "2026-11-30T23:50:36Z", "trail": [["cheap", "crh-1", true], ["cheap", "TTR", false], ["cheap", "ACTB", false], ["mid", "crh-1", true], ["mid", "TTR", false], ["strong", "crh-1", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:P48061", "ok": false, "paper": "PPR613324", "sentence": "Altogether, our results support a model in which CXCL12 secreted by SVZ cortical progenitors binds to ciliary-located CXCR4 receptors on tangentially migrating MGE cells, thereby reducing ciliary cAMP levels.", "subject": "uniprot:P61073", "t": "2026-11-30T23:50:39Z", "trail": [["cheap", "CXCL12 chemokine (CXCL12)", true], ["cheap", "CALM1", false], ["cheap", "HBB", false], ["mid", "CXCL12 chemokine (CXCL12)", false]]}
+{"candidates": 3, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 4.9298, "t": "2026-11-30T23:51:07Z"}

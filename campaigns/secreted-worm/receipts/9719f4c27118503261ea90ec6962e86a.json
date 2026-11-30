@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34260587",
+  "root": "77b70071fcd66981d307c97a432fedc58e426b54c9a2ec78d5c317e7476653f3",
+  "receipt": {
+    "success": true,
+    "transaction": "77b70071fcd66981d307c97a432fedc58e426b54c9a2ec78d5c317e7476653f3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "03238cf4f35ebcb3b4d5f16320457830754314028ac85251c24c206f1e119d54",
+            "id": "pmid:34260587",
+            "root": "77b70071fcd66981d307c97a432fedc58e426b54c9a2ec78d5c317e7476653f3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:51:07.592Z"
+          },
+          "sig": "ilnOWw3hUHN4WACBR8hcHN_DZhpSodrM-NCvPq75gdEFUMtH3DdRL6uRoTLEeE6QzBiA0xaiEJ_e3Z-CdDfBAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CREB mediates the C. elegans dauer polyphenism through direct and cell-autonomous regulation of TGF-\u03b2 expression."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34260587%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c49684dafaa0e48262645f105826d66b3bfec919b0d10f945749156d30496da7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34260587"
+    }
+  ]
+}

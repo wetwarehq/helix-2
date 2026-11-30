@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33078707",
+  "root": "86dd2efe6a920b4a76a2be9752beaa4db768f46fc952f2c0d59c2d3fd7f2d0ae",
+  "receipt": {
+    "success": true,
+    "transaction": "86dd2efe6a920b4a76a2be9752beaa4db768f46fc952f2c0d59c2d3fd7f2d0ae",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cd0b735b21f9ecc1220ac316e6a8f4daae955961cc72d3b6989a2f47c7238d29",
+            "id": "pmid:33078707",
+            "root": "86dd2efe6a920b4a76a2be9752beaa4db768f46fc952f2c0d59c2d3fd7f2d0ae",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:51:05.316Z"
+          },
+          "sig": "PzJQGNZFfdXudUUjE0rV3lk6avIDOD_u6lg3N5X_3PCudQsMpwEve30hL_l-N-_7FmQHowFuLP_lOEn6KG_QAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A feedback loop governs the relationship between lipid metabolism and longevity."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33078707%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4c2c83096c657f90cdca7f52d00caeb9ccfb996968e309298ce497c834b4eed5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33078707"
+    }
+  ]
+}
