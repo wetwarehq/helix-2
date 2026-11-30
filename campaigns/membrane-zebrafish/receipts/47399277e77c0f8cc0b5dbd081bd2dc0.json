@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41532831",
+  "root": "4c2acb1541ff0bd93f0253930ff0e3ef86722bce6b7af298daa6e8cb066bfa3f",
+  "receipt": {
+    "success": true,
+    "transaction": "4c2acb1541ff0bd93f0253930ff0e3ef86722bce6b7af298daa6e8cb066bfa3f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "373cebecfd5e186cdccd3f06b4a9dd457a607e7e7ef327d376e94f2ad271fe6d",
+            "id": "pmid:41532831",
+            "root": "4c2acb1541ff0bd93f0253930ff0e3ef86722bce6b7af298daa6e8cb066bfa3f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:13:08.840Z"
+          },
+          "sig": "kFZUDPAJeCSEKvz3FaY1jQFFJIeYX8C5N189qVcRElY8IXB-TOgQ4-nG26jFI1YK8C6gP2Gme_WMxwhZ_WcPBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Fish CDK2 recruits Dtx4 to degrade TBK1 through ubiquitination in the antiviral response."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41532831%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9f0149197603a42825674b5c8a3a680ce170cf5bbe3fc0ed13f2ef50920a91c2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41532831"
+    }
+  ]
+}
