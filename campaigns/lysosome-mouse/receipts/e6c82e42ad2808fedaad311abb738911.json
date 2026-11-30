@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40928944",
+  "root": "77b385b5fb5f58d133d0ebef2b98399409c8bc95d943daf830786099634c6302",
+  "receipt": {
+    "success": true,
+    "transaction": "77b385b5fb5f58d133d0ebef2b98399409c8bc95d943daf830786099634c6302",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "12b15ae400904308771597d22b174eb2575ceccfb11734d783a21172b53fdb76",
+            "id": "pmid:40928944",
+            "root": "77b385b5fb5f58d133d0ebef2b98399409c8bc95d943daf830786099634c6302",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:25:17.484Z"
+          },
+          "sig": "lu4KmEevhVcIusBnrysO-MYSBbZV0dsGpntuZEfVR1aLS5UT3wXHbMiLl2x1jEXT-4mHP4YoWF5lvSUscRR7Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Dynamic regulation of the oxidative stress response by the E3 ligase TRIP12."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40928944%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cfc1376add7d61a030e7d9546554c256b6c3d3fc8bb6f53cb159a798cdb0afba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40928944"
+    }
+  ]
+}
