@@ -262,3 +262,42 @@
 {"kind": "verdict", "object": "uniprot:P05623", "ok": false, "paper": "PPR761812", "sentence": "From our predictions, SP binds to SPR with relatively high confidence, with interface pTM (ipTM) of 55, predicted aligned error (PAE) of 2.3 \u00c5 ( supplementary fig. S1, Supplementary Material online), and pDockQ of 0.47.", "subject": "uniprot:Q8SWR3", "t": "2026-11-30T21:39:06Z", "trail": [["cheap", "SP", true], ["cheap", "CRP", false], ["cheap", "HBB", false], ["strong", "SP", false]]}
 {"kind": "verdict", "object": "uniprot:Q9VVF7", "ok": false, "paper": "PPR761812", "sentence": "Interestingly, we found that all five MIP\u2013SPR complexes share similar binding interfaces to the SP\u2013SPR complex ( Fig. 3 ).", "subject": "uniprot:Q8SWR3", "t": "2026-11-30T21:39:10Z", "trail": [["cheap", "MIP peptides (MIP)", true], ["cheap", "GAPDH", false], ["cheap", "INS", false], ["strong", "MIP peptides (MIP)", false]]}
 {"candidates": 8, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 1.136, "t": "2026-11-30T21:39:26Z"}
+{"chars": 1072, "kind": "distil", "n": 3, "paper": "PPR870014", "t": "2026-11-30T21:43:09Z"}
+{"kind": "skip", "paper": "PPR990807", "t": "2026-11-30T21:43:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR857611", "t": "2026-11-30T21:43:09Z", "why": "no cue window"}
+{"chars": 899, "kind": "distil", "n": 1, "paper": "PPR663903", "t": "2026-11-30T21:43:11Z"}
+{"chars": 512, "kind": "distil", "n": 0, "paper": "PPR607638", "t": "2026-11-30T21:43:12Z"}
+{"kind": "skip", "paper": "PPR975388", "t": "2026-11-30T21:43:12Z", "why": "no cue window"}
+{"chars": 460, "kind": "distil", "n": 0, "paper": "PPR706599", "t": "2026-11-30T21:43:13Z"}
+{"chars": 2149, "kind": "distil", "n": 2, "paper": "PPR365467", "t": "2026-11-30T21:43:15Z"}
+{"kind": "skip", "paper": "PPR996735", "t": "2026-11-30T21:43:16Z", "why": "no cue window"}
+{"chars": 474, "kind": "distil", "n": 0, "paper": "PPR296824", "t": "2026-11-30T21:43:17Z"}
+{"kind": "skip", "paper": "PPR831358", "t": "2026-11-30T21:43:17Z", "why": "no cue window"}
+{"chars": 747, "kind": "distil", "n": 0, "paper": "PPR667941", "t": "2026-11-30T21:43:18Z"}
+{"kind": "skip", "paper": "PPR183662", "t": "2026-11-30T21:43:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR800669", "t": "2026-11-30T21:43:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR415522", "t": "2026-11-30T21:43:18Z", "why": "no cue window"}
+{"chars": 1501, "kind": "distil", "n": 1, "paper": "PPR483013", "t": "2026-11-30T21:43:19Z"}
+{"code": "unresolved", "gene": "ITPR1", "kind": "refuse", "paper": "PPR483013", "partner": "IP3", "t": "2026-11-30T21:43:20Z"}
+{"chars": 479, "kind": "distil", "n": 1, "paper": "PPR362289", "t": "2026-11-30T21:43:22Z"}
+{"kind": "skip", "paper": "PPR378908", "t": "2026-11-30T21:43:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR376523", "t": "2026-11-30T21:43:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR378955", "t": "2026-11-30T21:43:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR677600", "t": "2026-11-30T21:43:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR588432", "t": "2026-11-30T21:43:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR609290", "t": "2026-11-30T21:43:23Z", "why": "no cue window"}
+{"chars": 1143, "kind": "distil", "n": 0, "paper": "PPR111288", "t": "2026-11-30T21:43:24Z"}
+{"kind": "skip", "paper": "PPR201253", "t": "2026-11-30T21:43:24Z", "why": "no cue window"}
+{"chars": 768, "kind": "distil", "n": 1, "paper": "PPR103076", "t": "2026-11-30T21:43:26Z"}
+{"kind": "skip", "paper": "PPR524803", "t": "2026-11-30T21:43:26Z", "why": "no cue window"}
+{"chars": 851, "kind": "distil", "n": 2, "paper": "PPR164963", "t": "2026-11-30T21:43:28Z"}
+{"kind": "skip", "paper": "PPR79816", "t": "2026-11-30T21:43:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR463559", "t": "2026-11-30T21:43:30Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P36975", "ok": false, "paper": "PPR870014", "sentence": "In the crystal structures of Syt1\u2013SNARE complexes, SNAP25 E52 and syntaxin-1 D231, E234, and E238 are close to R398 and R399 of the Syt1 C 2 B domain, while SNAP25 D51 and E55 interact with other basic residues of Syt1, R281, and K288 ( Fig. 1 A ).", "subject": "uniprot:P21521", "t": "2026-11-30T21:43:31Z", "trail": [["cheap", "SNAP25 E52 (SNAP25)", false]]}
+{"kind": "verdict", "object": "uniprot:P63027", "ok": false, "paper": "PPR663903", "sentence": "D166Y showed profoundly increased interactions with SUVs containing either syntaxin-1, or VAMP2, or Syt1/VAMP2, and the combination used in the fusion assay ( Figure 9D ; Figure 9\u2014figure supplement 1 ).", "subject": "uniprot:P21579", "t": "2026-11-30T21:43:32Z", "trail": [["cheap", "Syt1/VAMP2 SUVs (VAMP2)", false]]}
+{"kind": "verdict", "object": "uniprot:P63027", "ok": false, "paper": "PPR365467", "sentence": "To understand if the aforementioned CPX acc -VAMP2 interaction is also part of the clamping mechanism in our cell-free system, we used a mCPX mutant (K33E R37E A40K A44E; non-clamp mutant 2, mCPX NC2 ) that reverses the charge on key binding residues and is thus expected to disrupt this interaction ( Malsam et al., 2020 ).", "subject": "uniprot:P36551", "t": "2026-11-30T21:43:36Z", "trail": [["cheap", "VAMP2", true], ["cheap", "TTR", false], ["cheap", "MB", false], ["strong", "VAMP2", false]]}
+{"kind": "verdict", "object": "uniprot:P04117", "ok": true, "paper": "PPR362289", "sentence": "These results show that VGLUT1 is directly recognized and binds to AP-2 via its acidic cluster dileucine motif.", "subject": "uniprot:Q3TXX4", "t": "2026-11-30T21:43:41Z", "trail": [["cheap", "AP-2 (AP2)", true], ["cheap", "APOA1", false], ["cheap", "CALM1", false], ["strong", "AP-2 (AP2)", true], ["strong", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:P63027", "ok": false, "paper": "PPR103076", "sentence": "Because Cpx A40BPA displays a prominent cross-link with VAMP2 at the prefusion state ( Figure 2A ), this finding suggests that a fusion/Ca 2+ dependent conformational rearrangement now allows Syt1 to interact with Cpx at its VAMP2 pre-fusion interface.", "subject": "uniprot:P36551", "t": "2026-11-30T21:43:46Z", "trail": [["cheap", "VAMP2", true], ["cheap", "LEP", false], ["cheap", "GCG", false], ["strong", "VAMP2", false]]}
+{"kind": "verdict", "object": "uniprot:Q8NCU7", "ok": true, "paper": "PPR164963", "sentence": "Receptor-type tyrosine-protein phosphatase-like N (PTPRN; insulinoma-associated protein 2 [IA-2]) and PTPRN2; phogrin/IA-2\u03b2/islet cell antigen 512 [ICA512]) bound to both C2CD4A and C2CD4B.", "subject": "uniprot:Q16849", "t": "2026-11-30T21:43:50Z", "trail": [["cheap", "C2CD4A", true], ["cheap", "APOA1", false], ["cheap", "CRP", false], ["strong", "C2CD4A", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:Q8NCU7", "ok": true, "paper": "PPR164963", "sentence": "Receptor-type tyrosine-protein phosphatase-like N (PTPRN; insulinoma-associated protein 2 [IA-2]) and PTPRN2; phogrin/IA-2\u03b2/islet cell antigen 512 [ICA512]) bound to both C2CD4A and C2CD4B.", "subject": "uniprot:Q92932", "t": "2026-11-30T21:43:54Z", "trail": [["cheap", "C2CD4A", true], ["cheap", "CRP", false], ["cheap", "HBB", false], ["strong", "C2CD4A", true], ["strong", "TTR", false]]}
+{"candidates": 7, "kind": "turn", "papers": 30, "released": 3, "sealed": 5, "spent": 1.3556, "t": "2026-11-30T21:44:27Z"}

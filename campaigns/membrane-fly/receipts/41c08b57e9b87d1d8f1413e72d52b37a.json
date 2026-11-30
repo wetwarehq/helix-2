@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35014951",
+  "root": "04741497aba7dc08101d2bf6117da94d8447aecad2520d9055dcbec34b8bb549",
+  "receipt": {
+    "success": true,
+    "transaction": "04741497aba7dc08101d2bf6117da94d8447aecad2520d9055dcbec34b8bb549",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9ff6abe5a1e37cf795d5c45986a89c329b9380bc180082a6b2f3503c2b35cf7b",
+            "id": "pmid:35014951",
+            "root": "04741497aba7dc08101d2bf6117da94d8447aecad2520d9055dcbec34b8bb549",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:44:27.200Z"
+          },
+          "sig": "HdaDxxvhMa0fqmh55790DgsldB1uSFPQThxfy2Vknx_8a9-VhA8Pv4loIv8EN0mt0ZgTCkcmOXQguMdEykQ1DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Clathrin-independent endocytic retrieval of SV proteins mediated by the clathrin adaptor AP-2 at mammalian central synapses."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35014951%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2c92cdeb91d219bee55e95bd05586a41275c3d2b46fc3c142ddfef6b74c1a969"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35014951"
+    }
+  ]
+}

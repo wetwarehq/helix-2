@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q16849",
+  "root": "027868337c372152cc92404af5bcc0808a48c48792442056a9d592ca57956f46",
+  "receipt": {
+    "success": true,
+    "transaction": "027868337c372152cc92404af5bcc0808a48c48792442056a9d592ca57956f46",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "76d85b27c85d871f1c70d2eadd234de7db5761721765d50c04c09e61d60695a0",
+            "id": "uniprot:Q16849",
+            "root": "027868337c372152cc92404af5bcc0808a48c48792442056a9d592ca57956f46",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:44:00.335Z"
+          },
+          "sig": "OUIrvwfL7UwdFg74vTeKEfiuGQor9TYBZINK_r02VzsBi-G5mZc8WBdgUdsyCXW6QeYKdjYtFByIe3qFdmfxBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Receptor-type tyrosine-protein phosphatase-like N"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q16849.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:d0330c1ea2965d2df72866b78ba4f45f0deba3a10c3a03a2a8c79239db03c66a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q16849"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "979"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q16849.json",
+        "field": "/sequence/length",
+        "digest": "sha256:8590ac062555493444893ec5871609dffedf8cf684d93f7533bc52ffc5611dc8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q16849"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8NCU7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33492421%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0125007346918e69657167e710c79dceae61d2d313cdbec9b85f42e3d6d4eac0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q16849",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "AXzgDBrdGhMVjZ4vxQXbFr8rOCaa0GVuRgpnkR9SvhIMPkJMtujFF8hrWSPfVtgCLH9dBnY_nYJVxUoPuLkcCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33492421"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33492421%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0125007346918e69657167e710c79dceae61d2d313cdbec9b85f42e3d6d4eac0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q16849",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "8HEF-Wc_re6Eu4eWoIHbr_4crKkV6nx2NSj1n3IYjyk5rsPYGo_7GIfrX79wd89X1LC3I6BIe7xq9JxOBypmAg"
+        }
+      ]
+    }
+  ]
+}
