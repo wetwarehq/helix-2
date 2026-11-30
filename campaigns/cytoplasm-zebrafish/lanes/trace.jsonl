@@ -50,3 +50,51 @@
 {"kind": "verdict", "object": "uniprot:P17252", "ok": false, "paper": "PPR659224", "sentence": "Consequently, SMO can bind and inhibit PKA-C in the ciliary shaft, leading to GLI activation ( Fig 8 , right panel).", "subject": "uniprot:Q9NWM0", "t": "2026-11-30T22:13:32Z", "trail": [["cheap", "PKA-C (PRKACA)", true], ["cheap", "GCG", false], ["cheap", "TTR", false], ["mid", "PKA-C (PRKACA)", true], ["mid", "GCG", false], ["strong", "PKA-C (PRKACA)", false]]}
 {"kind": "verdict", "object": "uniprot:P00450", "ok": false, "paper": "PPR926297", "sentence": "Surface plasmon resonance (SPR) analysis further confirmed a direct interaction between MmMYL3 and CP, with kinetics revealing association rate constant (Ka), dissociation rate constant (Kd), and equilibrium dissociation constant (K D ) of 1.448\u00d710 4 M \u22121 s \u22121 , 1.679\u00d710 \u22124 s \u22121 , and 2.95 \u03bcM, respectively ( Figure 1E ).", "subject": "uniprot:P08590", "t": "2026-11-30T22:13:36Z", "trail": [["cheap", "CP", true], ["cheap", "GAPDH", false], ["cheap", "CALM1", false], ["mid", "CP", false]]}
 {"candidates": 11, "kind": "turn", "papers": 30, "released": 2, "sealed": 3, "spent": 2.2971, "t": "2026-11-30T22:13:47Z"}
+{"chars": 812, "kind": "distil", "n": 0, "paper": "PPR757487", "t": "2026-11-30T22:22:50Z"}
+{"chars": 1443, "kind": "distil", "n": 0, "paper": "PPR854691", "t": "2026-11-30T22:22:51Z"}
+{"chars": 917, "kind": "distil", "n": 2, "paper": "PPR881523", "t": "2026-11-30T22:22:53Z"}
+{"code": "unresolved", "gene": "hira", "kind": "refuse", "paper": "PPR881523", "partner": "h3-3", "t": "2026-11-30T22:22:55Z"}
+{"chars": 2860, "kind": "distil", "n": 1, "paper": "PPR729001", "t": "2026-11-30T22:22:57Z"}
+{"code": "unresolved", "gene": "HSF5", "kind": "refuse", "paper": "PPR729001", "partner": "DNA", "t": "2026-11-30T22:22:58Z"}
+{"chars": 2395, "kind": "distil", "n": 1, "paper": "PPR750669", "t": "2026-11-30T22:22:59Z"}
+{"kind": "skip", "paper": "PPR1114012", "t": "2026-11-30T22:23:01Z", "why": "no cue window"}
+{"chars": 5899, "kind": "distil", "n": 1, "paper": "PPR847998", "t": "2026-11-30T22:23:02Z"}
+{"kind": "skip", "paper": "PPR918985", "t": "2026-11-30T22:23:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR859986", "t": "2026-11-30T22:23:04Z", "why": "no cue window"}
+{"chars": 585, "kind": "distil", "n": 0, "paper": "PPR796619", "t": "2026-11-30T22:23:04Z"}
+{"chars": 543, "kind": "distil", "n": 0, "paper": "PPR877960", "t": "2026-11-30T22:23:05Z"}
+{"chars": 1434, "kind": "distil", "n": 2, "paper": "PPR840995", "t": "2026-11-30T22:23:07Z"}
+{"code": "unresolved", "gene": "VezA", "kind": "refuse", "paper": "PPR840995", "partner": "Arp1", "t": "2026-11-30T22:23:08Z"}
+{"kind": "skip", "paper": "PPR799257", "t": "2026-11-30T22:23:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR552631", "t": "2026-11-30T22:23:11Z", "why": "no cue window"}
+{"chars": 1163, "kind": "distil", "n": 2, "paper": "PPR570098", "t": "2026-11-30T22:23:12Z"}
+{"code": "unresolved", "gene": "calaxin", "kind": "refuse", "paper": "PPR570098", "partner": "DC", "t": "2026-11-30T22:23:16Z"}
+{"code": "unresolved", "gene": "calaxin", "kind": "refuse", "paper": "PPR570098", "partner": "DC", "t": "2026-11-30T22:23:16Z"}
+{"kind": "skip", "paper": "PPR793448", "t": "2026-11-30T22:23:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR589097", "t": "2026-11-30T22:23:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1091127", "t": "2026-11-30T22:23:16Z", "why": "no cue window"}
+{"chars": 3051, "kind": "distil", "n": 1, "paper": "PPR642778", "t": "2026-11-30T22:23:17Z"}
+{"code": "unresolved", "gene": "ELMO1", "kind": "refuse", "paper": "PPR642778", "partner": "SifA", "t": "2026-11-30T22:23:19Z"}
+{"chars": 2057, "kind": "distil", "n": 3, "paper": "PPR525826", "t": "2026-11-30T22:23:21Z"}
+{"code": "unresolved", "gene": "sgPml", "kind": "refuse", "paper": "PPR525826", "partner": "dsDNA", "t": "2026-11-30T22:23:22Z"}
+{"code": "unresolved", "gene": "zfPlex9.1", "kind": "refuse", "paper": "PPR525826", "partner": "ssDNA", "t": "2026-11-30T22:23:22Z"}
+{"code": "unresolved", "gene": "zfPlex9.1", "kind": "refuse", "paper": "PPR525826", "partner": "dsDNA", "t": "2026-11-30T22:23:22Z"}
+{"chars": 614, "kind": "distil", "n": 0, "paper": "PPR813063", "t": "2026-11-30T22:23:23Z"}
+{"chars": 3640, "kind": "distil", "n": 0, "paper": "PPR904479", "t": "2026-11-30T22:23:24Z"}
+{"kind": "skip", "paper": "PPR431784", "t": "2026-11-30T22:23:24Z", "why": "no cue window"}
+{"chars": 4063, "kind": "distil", "n": 1, "paper": "PPR501285", "t": "2026-11-30T22:23:26Z"}
+{"chars": 5205, "kind": "distil", "n": 4, "paper": "PPR494361", "t": "2026-11-30T22:23:30Z"}
+{"code": "unresolved", "gene": "ahr", "kind": "refuse", "paper": "PPR494361", "partner": "hsp90aa1.1", "t": "2026-11-30T22:23:31Z"}
+{"chars": 448, "kind": "distil", "n": 0, "paper": "PPR532012", "t": "2026-11-30T22:23:33Z"}
+{"kind": "skip", "paper": "PPR920041", "t": "2026-11-30T22:23:33Z", "why": "no cue window"}
+{"chars": 776, "kind": "distil", "n": 0, "paper": "PPR958217", "t": "2026-11-30T22:23:34Z"}
+{"chars": 595, "kind": "distil", "n": 0, "paper": "PPR1037447", "t": "2026-11-30T22:23:35Z"}
+{"kind": "skip", "paper": "PPR973299", "t": "2026-11-30T22:23:35Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P68431", "ok": false, "paper": "PPR881523", "sentence": "We knocked down Stem-loop binding protein (Slbp), which specifically binds and stabilizes the mRNAs of RD histones, including H3, but does not interact with H3.3 mRNAs (Lanzotti et al, 2002 ; Marzluff et al, 2008 ; Wagner et al, 2005 ).", "subject": "uniprot:Q14493", "t": "2026-11-30T22:23:40Z", "trail": [["cheap", "RD histones, including H3 (h3c1)", true], ["cheap", "TTR", false], ["cheap", "APOA1", false], ["mid", "RD histones, including H3 (h3c1)", true], ["mid", "TTR", false], ["strong", "RD histones, including H3 (h3c1)", false]]}
+{"kind": "verdict", "object": "uniprot:P35268", "ok": false, "paper": "PPR750669", "sentence": "To obtain further insights into how DDX6 interacts with the ribosome, we compared the interactions of different DDX6 mutants with the large ribosomal subunit protein RPL22 in HEK293T cells.", "subject": "uniprot:P26196", "t": "2026-11-30T22:23:40Z", "trail": [["cheap", "the large ribosomal subunit protein RPL22 (RPL22)", false]]}
+{"kind": "verdict", "object": "uniprot:P51532", "ok": false, "paper": "PPR847998", "sentence": "Unsuccessful immunoprecipitation attempts to detect the interaction between mCrip2 and Brg1 suggest a transient and weak association, which supports the hypothesis that mCrip2 acts as an indirect facilitator or activator for major transcriptional regulators.", "subject": "uniprot:P52943", "t": "2026-11-30T22:23:41Z", "trail": [["cheap", "Brg1", false]]}
+{"kind": "verdict", "object": "uniprot:O80822", "ok": false, "paper": "PPR840995", "sentence": "Interestingly, p50 is still stable without p150 ( Figures 6D , 6E , and S7B ), but its association with p25-GFP is almost non-detectable in pull-downs ( Figures 6F , 6G , and S7B ).", "subject": "uniprot:Q43731", "t": "2026-11-30T22:23:42Z", "trail": [["cheap", "p25-GFP (p25)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9R0I7", "ok": false, "paper": "PPR501285", "sentence": "Because KHNYN interacts with ZAP and is required for its antiviral activity against retroviruses, we conducted an evolutionary analysis to determine how specific amino acids in KHNYN evolved after ZAP emerged.", "subject": "uniprot:Q80U38", "t": "2026-11-30T22:23:42Z", "trail": [["cheap", "ZAP", false]]}
+{"kind": "verdict", "object": "uniprot:O00170", "ok": false, "paper": "PPR494361", "sentence": "The interaction between AHR and XAP2 (1165 \u00c5 2 ) is mainly conferred through helix F\u03b1 of PAS-B (I338, I341, K342) and the carboxy-terminal extension (F404, F406, G409-E415, P420-I423) on the AHR side, while the XAP2 regions in contact with AHR include the loop between strand \u03b2C\u2019 and helix \u03b1II (K66-K69) within the PPIase domain, helix \u03b12 and the loop \u03b12-\u03b13 of the TPR domain (Y203, I206, A207, M214-", "subject": "uniprot:P35869", "t": "2026-11-30T22:23:46Z", "trail": [["cheap", "xap2", true], ["cheap", "ALB", false], ["cheap", "TTR", false], ["mid", "xap2", false]]}
+{"kind": "verdict", "object": "chebi:183083", "ok": true, "paper": "PPR494361", "sentence": "In the cryo-EM structure, the indirubin binding site is unambiguously resolved within the PAS-B pocket (Fig. 6d ).", "subject": "uniprot:P35869", "t": "2026-11-30T22:23:52Z", "trail": [["cheap", "indirubin", true], ["cheap", "ATP", false], ["cheap", "calcium", false], ["mid", "indirubin", true], ["mid", "ATP", false], ["strong", "indirubin", true], ["strong", "biotin", false]]}
+{"candidates": 7, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 2.5545, "t": "2026-11-30T22:24:14Z"}

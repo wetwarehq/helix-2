@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P35869",
+  "root": "c4af3f41f8afc916ff50c4f42c3629b3462fe35ecd13e022221996ee36c9d39a",
+  "receipt": {
+    "success": true,
+    "transaction": "c4af3f41f8afc916ff50c4f42c3629b3462fe35ecd13e022221996ee36c9d39a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6ff26f76cbeae9ea02f950c5fe6fbd26d1fb15ca77808a9b7bd68d8465788e24",
+            "id": "uniprot:P35869",
+            "root": "c4af3f41f8afc916ff50c4f42c3629b3462fe35ecd13e022221996ee36c9d39a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:24:11.571Z"
+          },
+          "sig": "AiQuUX_jZI779cQXNiOKaRNa5sZ-g5H7J7u5KyXjHuIWkD4BRsmZ2hvjaZ2XWSnSO7A60u5BVqIHXf4YsVi7AQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Aryl hydrocarbon receptor"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P35869.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:bb944f21f23c32e6164fae7e92d55d9397622668f86548a9c194f445292bb2c5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35869"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "848"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P35869.json",
+        "field": "/sequence/length",
+        "digest": "sha256:de498b9901677f58da56b38a515db0a6a3b93840bde5fd0b74437502163e9fb1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35869"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:183083"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36385050%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9899cfa8b06069d3e001cd32c354571a9fa739b94c8027768979e655b4d19b76"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35869",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "PonWB-DhE14CxzksNB7wz2P_VyTFd7U_qCl2OPvNGOHVFVYEwBFORxO5xHeSWXgd-AEoecq0v9bIwQVMYN5jCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36385050"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36385050%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9899cfa8b06069d3e001cd32c354571a9fa739b94c8027768979e655b4d19b76"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35869",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "arNLgSECEpzTGQ3px6gSIL_C6cXwP8TP9mnINZVGNoJGKVEWQXwqfLVtcQbl0QnAXBA3bQ5k0RTN3uqP5zG0Ag"
+        }
+      ]
+    }
+  ]
+}

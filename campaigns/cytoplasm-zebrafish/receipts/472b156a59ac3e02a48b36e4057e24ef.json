@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36385050",
+  "root": "3f11c29488e7045b508d2b771dd67c8d7fab54f027c433dd4ecaa9553bf4e0e2",
+  "receipt": {
+    "success": true,
+    "transaction": "3f11c29488e7045b508d2b771dd67c8d7fab54f027c433dd4ecaa9553bf4e0e2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c833dba365c04e422a495bfbec42d3ca506a6bcd691f0b8ca0b8c21ab45bdd32",
+            "id": "pmid:36385050",
+            "root": "3f11c29488e7045b508d2b771dd67c8d7fab54f027c433dd4ecaa9553bf4e0e2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:24:14.405Z"
+          },
+          "sig": "idb8BwsX7Oz3RKVg4d76tI81fS6n6FIdqvYUzDKSt7OjSc6ozLkc2bcyQQ-tzXpXV6cYdJ5rsG4EblXF_GrGCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-EM structure of the agonist-bound Hsp90-XAP2-AHR cytosolic complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36385050%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:07174f7a79e9502d88a1f0beb06acc96936679500aba7eb466211f7e782d40b6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36385050"
+    }
+  ]
+}
