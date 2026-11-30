@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40210636",
+  "root": "e5eabb256cc18ba7f64562d4f0d83b35975e71915a1c9d4e46824fbec8cf64b0",
+  "receipt": {
+    "success": true,
+    "transaction": "e5eabb256cc18ba7f64562d4f0d83b35975e71915a1c9d4e46824fbec8cf64b0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cc0b6e58447520571180ca0be94ef365104bcff7b7b3346cb980382c04e38a9e",
+            "id": "pmid:40210636",
+            "root": "e5eabb256cc18ba7f64562d4f0d83b35975e71915a1c9d4e46824fbec8cf64b0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:23:20.532Z"
+          },
+          "sig": "P6dx-2EUjXX9X1yTRGb34JFW3VdlFiAUCMROML1ObgaHHzGaRdFkUJAZPyFjPZcg2ppFwMLWd6CREZ5byRnwCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "An unconventional autophagic pathway that inhibits ATP secretion during apoptotic cell death."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40210636%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c135613d95ae704886ba264a336559f05dfdd0e0dc7b9efdde084441c98c5bda"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40210636"
+    }
+  ]
+}

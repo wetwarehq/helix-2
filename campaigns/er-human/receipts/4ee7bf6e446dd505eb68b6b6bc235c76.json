@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q16611",
+  "root": "e401c49721fd75cce942e746958ec95630c942de1bb41fb6421b37a0ee6b544b",
+  "receipt": {
+    "success": true,
+    "transaction": "e401c49721fd75cce942e746958ec95630c942de1bb41fb6421b37a0ee6b544b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e11ad860c3064e369f83bae5c149a4fd274250bea4173bfd1f08d0c6f72f5e76",
+            "id": "uniprot:Q16611",
+            "root": "e401c49721fd75cce942e746958ec95630c942de1bb41fb6421b37a0ee6b544b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:22:44.936Z"
+          },
+          "sig": "mXt5tfH8ZIHUyxQYwEa1KOCKRWGGOozVomAHat3RPP-MT2u5hYkqb0HVNVTvnfosf-KfpO5jAySk1obB29BrCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Bcl-2 homologous antagonist/killer"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q16611.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:919f3867f163b5d4759f8425efcb9ebe35dce562e8a7ad3d1663a1ea8551c0a9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q16611"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "211"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q16611.json",
+        "field": "/sequence/length",
+        "digest": "sha256:093434a3ee9e0a010bb2c2aae06c2614dd24894062a1caf26718a01e175569b8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q16611"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q99623"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40210636%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:88e801caf2f489fce2ac1e050fec678eb99d763047b35b0718366a0d626b6f42"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q16611",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "4XK37pSvkBnUK7BeZNbyaMpSDRyoYa32ruoulcRaYITix9hpNaso4MSElvZtkWIs-cbKCHY4NvNaIZ4zhgCeAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40210636"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40210636%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:88e801caf2f489fce2ac1e050fec678eb99d763047b35b0718366a0d626b6f42"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q16611",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "0FPMTVF160wDxWGNRRdTkNPAHzi2WUhVSYsh48F1Pjg0Hvk9hqK1aI69JZeg-xLErfwREpBz_upUKemRp8N1AQ"
+        }
+      ]
+    }
+  ]
+}

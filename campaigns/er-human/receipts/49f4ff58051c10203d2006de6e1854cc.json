@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37100772",
+  "root": "4a7cc613ecd0d7f43be07bc5926569d9edda817e2405ab880e60ac11c63f1179",
+  "receipt": {
+    "success": true,
+    "transaction": "4a7cc613ecd0d7f43be07bc5926569d9edda817e2405ab880e60ac11c63f1179",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8f08aadb5d372902414a6c5ff592ff731ad1ab626c503e614fe9ca752f15e546",
+            "id": "pmid:37100772",
+            "root": "4a7cc613ecd0d7f43be07bc5926569d9edda817e2405ab880e60ac11c63f1179",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:23:06.925Z"
+          },
+          "sig": "yzfHdaEHyL8CAJTVyu0M7FiDyU2UK0CtMwkYh8h-IF9MxC3YH8OQn2gsWNPnPcHBTZ6dKE3urGAHI1X0_sPuCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Large-scale phage-based screening reveals extensive pan-viral mimicry of host short linear motifs."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37100772%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1a7e3e23a2d1d4d862c77b41cdf6f5c7c0a36a645cee6ae79b7e462f216f91be"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37100772"
+    }
+  ]
+}

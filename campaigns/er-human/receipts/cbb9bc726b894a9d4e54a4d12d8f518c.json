@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O75190",
+  "root": "ea19cc0e5b48a1a0a740226a8998c134a63ff413d124717965bf1ffb257ddec6",
+  "receipt": {
+    "success": true,
+    "transaction": "ea19cc0e5b48a1a0a740226a8998c134a63ff413d124717965bf1ffb257ddec6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b47dd002eecfa96ee844009e59e7351260ad4dbebceec002fc9b5f6aef92fc89",
+            "id": "uniprot:O75190",
+            "root": "ea19cc0e5b48a1a0a740226a8998c134a63ff413d124717965bf1ffb257ddec6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:07:39.292Z"
+          },
+          "sig": "GYViEWmB1w73OSAh3Wkknn-PIUDyQpiHcX4EPslHF6TTLJNYLmYjdOLqE0Hlx3GH4akf02e60bTi_qPDIx7NDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DnaJ homolog subfamily B member 6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O75190.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:bc82a7f9a810213e15792916c670ba3fa0c0b161ba3cdf1ecee6c49511ac528e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75190"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "326"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O75190.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a4e987d17584557e2fbed011cddf66dc5185338bc3ef33d4226f86c32b7364dd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75190"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P11142"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40450039%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7f2d93dce8916f466105f12855c9d5326d6a8ae4acd7bd0c4aa2a10e031b40bb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75190",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "maJ7lzbTMY1yRrCBYeeXSvtDMbCwRafqwrdc9Qp_84wFNrMmL3GhlN3qVANLIafrrePE60L6vCboKhJYS1YIAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40450039"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40450039%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7f2d93dce8916f466105f12855c9d5326d6a8ae4acd7bd0c4aa2a10e031b40bb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75190",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "RO-Vo6tMprdtzivIzoMrw0yNcew4spmToUXJbVw8ROANkQqMwNuClGNQkel_qOPWCcsNPnNum2dAXEG_L-2GAw"
+        }
+      ]
+    }
+  ]
+}

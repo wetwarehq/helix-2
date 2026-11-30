@@ -1,0 +1,22 @@
+{
+  "campaign": 2,
+  "id": "er-human",
+  "steward": "mc",
+  "endpoint": "https://getwetware.xyz",
+  "frontier": {
+    "compartment": "er",
+    "locationTerm": "endoplasmic reticulum",
+    "organism": 9606,
+    "organismName": "human",
+    "query": "\"endoplasmic reticulum\" AND \"human\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")"
+  },
+  "gate": {
+    "read": "fulltext-claim-checked",
+    "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
+  },
+  "cursor": {
+    "(\"endoplasmic reticulum\" AND \"human\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:PPR AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:\"cc by\" AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\" AND HAS_PUBLISHED_VERSION:Y": "AoIIP58CoSgzNjI4MjcxMg==",
+    "(\"endoplasmic reticulum\" AND \"human\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"Aifm1\" OR \"App\" OR \"BRL1\" OR \"DYRK1A\" OR \"HMGB1\" OR \"Rapgef3\" OR \"SNF1\" OR \"Setdb1\" OR \"Usp7\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIQGIkCig1NTMzNDI0NA==",
+    "(\"endoplasmic reticulum\" AND \"human\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"Aifm1\" OR \"App\" OR \"BRL1\" OR \"DYRK1A\" OR \"HMGB1\" OR \"Rapgef3\" OR \"SFPQ\" OR \"SNF1\" OR \"Setdb1\" OR \"Usp7\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIQDE5jig1MjY3NTQyOQ=="
+  }
+}
