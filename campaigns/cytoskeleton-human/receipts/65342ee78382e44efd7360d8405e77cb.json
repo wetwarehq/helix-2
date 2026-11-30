@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41102184",
+  "root": "383800c0456fa95c36dbec41cb9b5801a22848eefc2c2bc7fd64854255d9f6ba",
+  "receipt": {
+    "success": true,
+    "transaction": "383800c0456fa95c36dbec41cb9b5801a22848eefc2c2bc7fd64854255d9f6ba",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8b5819392743bad96acb47dc792dd375d4d6764fdf9afe00d148b246696cf701",
+            "id": "pmid:41102184",
+            "root": "383800c0456fa95c36dbec41cb9b5801a22848eefc2c2bc7fd64854255d9f6ba",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:35:06.201Z"
+          },
+          "sig": "fsX9qspij_g8vNzgf4ABheWdBIg59PtwY8Q5othXiP_nFWkxiQhOu7ZPZKPHWqzWUoJB85VT0tDaobp391WGDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Zinc finger domains bind low-complexity domain polymers."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41102184%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3ff17c39c6165356a06a7e9c5f5dca5e5b09c7de92dc8dec304bb8c04496ecd7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41102184"
+    }
+  ]
+}

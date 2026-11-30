@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39951520",
+  "root": "b6e6e69c4fe2f21f8d0ebfc62997a34a46bf38747cbdd7ac69706491dc84468d",
+  "receipt": {
+    "success": true,
+    "transaction": "b6e6e69c4fe2f21f8d0ebfc62997a34a46bf38747cbdd7ac69706491dc84468d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "653b9d1bb9346c9588137f1eafbd8406715080b0ed1c69dce72a5eda81b3a4dc",
+            "id": "pmid:39951520",
+            "root": "b6e6e69c4fe2f21f8d0ebfc62997a34a46bf38747cbdd7ac69706491dc84468d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:34:49.372Z"
+          },
+          "sig": "XAC7wATtjTuxElupWTtteYrtx7iK4XFpZ0mnN2G8qdjpe6oklAiXAV5f4DYJqXJu2JeFyoLYEI5ycmwBBHZqDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Afadin mediates cadherin-catenin complex clustering on F-actin linked to cooperative binding and filament curvature."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39951520%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e3426ced9363f68d09834ea6e5531b0ec1cd5f065deff52090479b7cc79edbd6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39951520"
+    }
+  ]
+}

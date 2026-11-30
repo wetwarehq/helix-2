@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41741724",
+  "root": "8955cc6cef2e22899b3e7e5fa4f5246ce34c2ff120b6daa32efc1e04a9983b70",
+  "receipt": {
+    "success": true,
+    "transaction": "8955cc6cef2e22899b3e7e5fa4f5246ce34c2ff120b6daa32efc1e04a9983b70",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a0b7f81d8ad8c6d6888346db3731f1d067d033aa0a4df238e3e990f8ee3623f7",
+            "id": "pmid:41741724",
+            "root": "8955cc6cef2e22899b3e7e5fa4f5246ce34c2ff120b6daa32efc1e04a9983b70",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:35:15.827Z"
+          },
+          "sig": "jSZEyueoSyoZKqNJ-QwvX9Z9uAVpjW4bdcGkAEXfTzohOz9_TlqnDmkatg3wNLCwOIIeQaFh4SSvDh2vi8l6Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mechanical force regulates the inhibitory function of PD-1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41741724%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:32b3f2b8aab1ac9cd7dcd046bdb2c275552a708393345fb979b4a99ff66520d5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41741724"
+    }
+  ]
+}
