@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38177501",
+  "root": "7266022ad13bfdf8f30396f9a6d4db8bcd6e1a6d3b76a891cf7ca5e2ad76e3f2",
+  "receipt": {
+    "success": true,
+    "transaction": "7266022ad13bfdf8f30396f9a6d4db8bcd6e1a6d3b76a891cf7ca5e2ad76e3f2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "edd5796a1dae69893fb84796721a6dabe5e8a94a9525e55e73da2b5f8449eb5e",
+            "id": "pmid:38177501",
+            "root": "7266022ad13bfdf8f30396f9a6d4db8bcd6e1a6d3b76a891cf7ca5e2ad76e3f2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:34:36.299Z"
+          },
+          "sig": "9G3eS7E-rcnP2XuJACKMsnt48yDSUNcy2vFE7F7HPR8fBSq5iziStuli7JnzSNnIJCoeHXCnao_YNOhlgRKgDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Activation of goblet-cell stress sensor IRE1\u03b2 is controlled by the mucin chaperone AGR2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38177501%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1d5f63c6525ef0bc198963a036a433f387f3ef980ddb979aed88932e97d93f21"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38177501"
+    }
+  ]
+}

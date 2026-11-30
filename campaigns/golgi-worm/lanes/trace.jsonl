@@ -65,3 +65,54 @@
 {"kind": "verdict", "object": "uniprot:P61020", "ok": true, "paper": "PPR405418", "sentence": "FHIP1B coimmunoprecipitated with Rab5B, as expected, but we did not detect an interaction with any of the 12 other Rab GTPases tested ( Figure 5G ).", "subject": "uniprot:Q8N612", "t": "2026-11-30T22:03:45Z", "trail": [["cheap", "RAB5B", true], ["cheap", "CALM1", false], ["cheap", "APOA1", false], ["mid", "RAB5B", true], ["mid", "CALM1", false], ["strong", "RAB5B", true], ["strong", "LEP", false]]}
 {"kind": "verdict", "object": "uniprot:P22980", "ok": false, "paper": "PPR746912", "sentence": "Finally, disrupting either of two motifs in the gene hlh-1 only slightly reduces endogenous hlh-1::gfp expression; however, disrupting both together completely abolishes expression (Fig. 5D ), suggesting that in some contexts, LET-381 binds multiple sites in the same gene.", "subject": "uniprot:P91278", "t": "2026-11-30T22:03:46Z", "trail": [["cheap", "the gene hlh-1 (hlh-1)", false]]}
 {"candidates": 15, "kind": "turn", "papers": 30, "released": 3, "sealed": 6, "spent": 2.0733, "t": "2026-11-30T22:04:54Z"}
+{"chars": 1657, "kind": "distil", "n": 1, "paper": "PPR196068", "t": "2026-11-30T22:32:27Z"}
+{"kind": "skip", "paper": "PPR431257", "t": "2026-11-30T22:32:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR618710", "t": "2026-11-30T22:32:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1011754", "t": "2026-11-30T22:32:28Z", "why": "no cue window"}
+{"chars": 2058, "kind": "distil", "n": 1, "paper": "PPR494381", "t": "2026-11-30T22:32:29Z"}
+{"code": "unresolved", "gene": "TNKS", "kind": "refuse", "paper": "PPR494381", "partner": "YFP", "t": "2026-11-30T22:32:31Z"}
+{"chars": 2250, "kind": "distil", "n": 0, "paper": "PPR387108", "t": "2026-11-30T22:32:31Z"}
+{"chars": 3639, "kind": "distil", "n": 4, "paper": "PPR507009", "t": "2026-11-30T22:32:34Z"}
+{"code": "unresolved", "gene": "rme-8", "kind": "refuse", "paper": "PPR507009", "partner": "snx-1", "t": "2026-11-30T22:32:35Z"}
+{"code": "unresolved", "gene": "rme-8", "kind": "refuse", "paper": "PPR507009", "partner": "rme-8", "t": "2026-11-30T22:32:35Z"}
+{"code": "unresolved", "gene": "rme-8", "kind": "refuse", "paper": "PPR507009", "partner": "rme-8", "t": "2026-11-30T22:32:35Z"}
+{"code": "unresolved", "gene": "rme-8", "kind": "refuse", "paper": "PPR507009", "partner": "rme-8", "t": "2026-11-30T22:32:35Z"}
+{"kind": "skip", "paper": "PPR518394", "t": "2026-11-30T22:32:35Z", "why": "no cue window"}
+{"chars": 364, "kind": "distil", "n": 0, "paper": "PPR586213", "t": "2026-11-30T22:32:36Z"}
+{"chars": 1818, "kind": "distil", "n": 0, "paper": "PPR443697", "t": "2026-11-30T22:32:37Z"}
+{"chars": 502, "kind": "distil", "n": 1, "paper": "PPR483012", "t": "2026-11-30T22:32:39Z"}
+{"code": "unresolved", "gene": "ES27L", "kind": "refuse", "paper": "PPR483012", "partner": "MetAP", "t": "2026-11-30T22:32:41Z"}
+{"chars": 3311, "kind": "distil", "n": 2, "paper": "PPR525752", "t": "2026-11-30T22:32:43Z"}
+{"chars": 4654, "kind": "distil", "n": 4, "paper": "PPR540245", "t": "2026-11-30T22:32:48Z"}
+{"kind": "skip", "paper": "PPR567249", "t": "2026-11-30T22:32:50Z", "why": "no cue window"}
+{"chars": 996, "kind": "distil", "n": 1, "paper": "PPR405905", "t": "2026-11-30T22:32:51Z"}
+{"kind": "skip", "paper": "PPR208399", "t": "2026-11-30T22:32:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR647371", "t": "2026-11-30T22:32:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR470708", "t": "2026-11-30T22:32:52Z", "why": "no cue window"}
+{"chars": 2738, "kind": "distil", "n": 1, "paper": "PPR687852", "t": "2026-11-30T22:32:54Z"}
+{"kind": "skip", "paper": "PPR683732", "t": "2026-11-30T22:32:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR481211", "t": "2026-11-30T22:32:55Z", "why": "no cue window"}
+{"chars": 1644, "kind": "distil", "n": 2, "paper": "PPR152152", "t": "2026-11-30T22:32:57Z"}
+{"code": "unresolved", "gene": "tmem-16K", "kind": "refuse", "paper": "PPR152152", "partner": "rab-7", "t": "2026-11-30T22:32:58Z"}
+{"code": "unresolved", "gene": "tmem-16K", "kind": "refuse", "paper": "PPR152152", "partner": "phosphatidylinositol 3-phosphate", "t": "2026-11-30T22:32:59Z"}
+{"chars": 953, "kind": "distil", "n": 1, "paper": "PPR419356", "t": "2026-11-30T22:33:00Z"}
+{"code": "unresolved", "gene": "TBC1D18", "kind": "refuse", "paper": "PPR419356", "partner": "RAB5A", "t": "2026-11-30T22:33:01Z"}
+{"chars": 1919, "kind": "distil", "n": 2, "paper": "PPR237029", "t": "2026-11-30T22:33:03Z"}
+{"code": "unresolved", "gene": "ZDHHC14", "kind": "refuse", "paper": "PPR237029", "partner": "PSD93", "t": "2026-11-30T22:33:06Z"}
+{"code": "unresolved", "gene": "ZDHHC14", "kind": "refuse", "paper": "PPR237029", "partner": "PSD93", "t": "2026-11-30T22:33:06Z"}
+{"kind": "skip", "paper": "PPR706025", "t": "2026-11-30T22:33:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR433018", "t": "2026-11-30T22:33:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR45600", "t": "2026-11-30T22:33:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR242873", "t": "2026-11-30T22:33:06Z", "why": "no cue window"}
+{"chars": 689, "kind": "distil", "n": 0, "paper": "PPR437644", "t": "2026-11-30T22:33:07Z"}
+{"chars": 4013, "kind": "distil", "n": 2, "paper": "PPR188054", "t": "2026-11-30T22:33:08Z"}
+{"kind": "verdict", "object": "uniprot:P84077", "ok": false, "paper": "PPR196068", "sentence": "As with Arf1-V5, phosphorylated GBF1 displayed increased binding to purified Arf1-del17-His ( Figure 3\u2014figure supplement 1F ).", "subject": "uniprot:Q92538", "t": "2026-11-30T22:33:13Z", "trail": [["cheap", "Arf1-del17-His (ARF1)", true], ["cheap", "ALB", false], ["cheap", "GCG", false], ["mid", "Arf1-del17-His (ARF1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q12769", "ok": true, "paper": "PPR525752", "sentence": "This analysis revealed a previously unknown direct interaction of either Ct Nup120 or Ct Nup133 with the integral membrane nucleoporin Ct Ndc1, whereas Ct Nup84 is another component of the Nup84 subcomplex ( Thierbach et al., 2013 ) did not bind to Ct Ndc1 ( Fig. 1 A ).", "subject": "uniprot:Q9BTX1", "t": "2026-11-30T22:33:20Z", "trail": [["cheap", "Ct Nup120 (Nup120)", true], ["cheap", "GAPDH", false], ["cheap", "CALM1", false], ["mid", "Ct Nup120 (Nup120)", true], ["mid", "GAPDH", false], ["strong", "Ct Nup120 (Nup120)", true], ["strong", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:Q8WUM0", "ok": true, "paper": "PPR525752", "sentence": "This analysis revealed a previously unknown direct interaction of either Ct Nup120 or Ct Nup133 with the integral membrane nucleoporin Ct Ndc1, whereas Ct Nup84 is another component of the Nup84 subcomplex ( Thierbach et al., 2013 ) did not bind to Ct Ndc1 ( Fig. 1 A ).", "subject": "uniprot:Q9BTX1", "t": "2026-11-30T22:33:25Z", "trail": [["cheap", "Ct Nup133 (Nup133)", true], ["cheap", "GCG", false], ["cheap", "HBB", false], ["mid", "Ct Nup133 (Nup133)", true], ["mid", "GCG", false], ["strong", "Ct Nup133 (Nup133)", true], ["strong", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9H4G0", "ok": false, "paper": "PPR540245", "sentence": "AMPAR traffic is regulated by the interaction between GluA1 C-ter. domain and 4.1N or SAP97 GluA1 IT and PM localization is dependent on the expression of 4.1 N and SAP97.", "subject": "uniprot:P42261", "t": "2026-11-30T22:33:26Z", "trail": [["cheap", "4.1N (EPB41L1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q12959", "ok": false, "paper": "PPR540245", "sentence": "AMPAR traffic is regulated by the interaction between GluA1 C-ter. domain and 4.1N or SAP97 GluA1 IT and PM localization is dependent on the expression of 4.1 N and SAP97.", "subject": "uniprot:P42261", "t": "2026-11-30T22:33:32Z", "trail": [["cheap", "SAP97 (DLG1)", true], ["cheap", "TTR", false], ["cheap", "GCG", false], ["mid", "SAP97 (DLG1)", true], ["mid", "TTR", false], ["strong", "SAP97 (DLG1)", false]]}
+{"kind": "verdict", "object": "uniprot:P46822", "ok": false, "paper": "PPR405905", "sentence": "UNC-83 is an outer nuclear membrane KASH protein that interacts with the kinesin light chain, KLC-2, to recruit kinesin-1 heavy chain, UNC-116, to the surface of nuclei.", "subject": "uniprot:Q23064", "t": "2026-11-30T22:33:36Z", "trail": [["cheap", "the kinesin light chain, KLC-2 (klc-2)", true], ["cheap", "ACTB", false], ["cheap", "TTR", false], ["mid", "the kinesin light chain, KLC-2 (klc-2)", true], ["mid", "ACTB", false], ["strong", "the kinesin light chain, KLC-2 (klc-2)", false]]}
+{"kind": "verdict", "object": "uniprot:O95994", "ok": true, "paper": "PPR687852", "sentence": "For further validation of the specificity of the interaction between IRE1\u03b2 and AGR2, an antibody-free system was utilized, in which both IRE1 paralogues were biotin-tagged using the Avi-tag (Fairhead and Howarth, 2015 ), which can only be biotinylated and pulled down by streptavidin beads upon co-expression of the E. coli biotin ligase BirA.", "subject": "uniprot:Q76MJ5", "t": "2026-11-30T22:33:41Z", "trail": [["cheap", "AGR2", true], ["cheap", "MB", false], ["cheap", "ALB", false], ["mid", "AGR2", true], ["mid", "MB", false], ["strong", "AGR2", true], ["strong", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:P35080", "ok": false, "paper": "PPR188054", "sentence": "We conclude that human NAA80 binds specifically to PFN2 and that this binding is mediated through a polyproline stretch located at residues 259-272.", "subject": "uniprot:Q93015", "t": "2026-11-30T22:33:45Z", "trail": [["cheap", "PFN2", true], ["cheap", "APOA1", false], ["cheap", "TTR", false], ["mid", "PFN2", false]]}
+{"kind": "verdict", "object": "uniprot:P60709", "ok": false, "paper": "PPR188054", "sentence": "Although NAA80 can also bind actin, the actin/NAA80 interaction is not essential for NAA80/profilin binding, providing further evidence that these interactions occur at different interfaces ( 38 ).", "subject": "uniprot:Q93015", "t": "2026-11-30T22:33:46Z", "trail": [["cheap", "actin (ACTB)", false]]}
+{"candidates": 9, "kind": "turn", "papers": 30, "released": 3, "sealed": 4, "spent": 2.9619, "t": "2026-11-30T22:34:36Z"}

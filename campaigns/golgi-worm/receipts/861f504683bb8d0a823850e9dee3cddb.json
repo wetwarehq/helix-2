@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37154843",
+  "root": "7e6701b198dfbf3be088edd467976dd3906c71d59f143a00ec258152f600dcb4",
+  "receipt": {
+    "success": true,
+    "transaction": "7e6701b198dfbf3be088edd467976dd3906c71d59f143a00ec258152f600dcb4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f020363b9a5c44a744f4cc7949ddb64f286c362599b5d1f2397c58e40ea63a12",
+            "id": "pmid:37154843",
+            "root": "7e6701b198dfbf3be088edd467976dd3906c71d59f143a00ec258152f600dcb4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:34:27.443Z"
+          },
+          "sig": "uG6h16KaHZdmUFKACscvrgGcc30QUcd9BqEi8jCMbq2ELKZDnhsiA5gUTjfhfqjEWOliMO6tTa4vLTPI9vPYDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Distinct domains in Ndc1 mediate its interaction with the Nup84 complex and the nuclear membrane."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37154843%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:85dbc24700a71a763783ff1152f5457df06961c210c7d22d503ed4490135e662"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37154843"
+    }
+  ]
+}
