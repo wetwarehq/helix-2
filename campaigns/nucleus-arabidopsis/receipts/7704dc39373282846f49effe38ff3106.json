@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9LKZ3",
+  "root": "ac8937175516b3c80ea1643c8fba5350aaf950fb8588a50f1642616f85a0c3c4",
+  "receipt": {
+    "success": true,
+    "transaction": "ac8937175516b3c80ea1643c8fba5350aaf950fb8588a50f1642616f85a0c3c4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f56540d997faccc7a5693b1edf469f3a5edf9a5c1ca489d2dcdffcd1673e4899",
+            "id": "uniprot:Q9LKZ3",
+            "root": "ac8937175516b3c80ea1643c8fba5350aaf950fb8588a50f1642616f85a0c3c4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:45:54.708Z"
+          },
+          "sig": "XROBQ6e1EVRFaQ0Iz0Lj8S06cpY2sGLeaAZTcQRn8-YtwwXuMILWCu3E1iWwXEAqbLZ_4qnVluhLBBk3peY4CQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Retinoblastoma-related protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9LKZ3.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a691cf82653cc568f24ea12fb1fc08c75ee40a7c067c86cec2753e8eae4fd0f0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9LKZ3"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1013"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9LKZ3.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2ec42bc1f3e672fc1cf7fdcfc23246415dcf20f03c0d4a5bbbd92a185708f5b7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9LKZ3"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9S775"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33917959%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a25aaf0765afc33ae383b287c1b89318ee9af7590db815d18873999065025579"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9LKZ3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "XZEMMtRoiLrRphFtv-e2LGL9KfSHj39HA3zlmozptwloAZFAPhYy5vHIDdlxlNSEZq-nlnlxOEyNeTpZKMjyBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33917959"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33917959%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a25aaf0765afc33ae383b287c1b89318ee9af7590db815d18873999065025579"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9LKZ3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "WzJTiEgGMgPY6B9gcFaxlZFyXO9_ncXW7J8oq48ttJm8ldDC06v5eipv9GMEr2KiR1j07tZoQ4vu14dKPbB7Ag"
+        }
+      ]
+    }
+  ]
+}
