@@ -1,0 +1,27 @@
+{"chars": 1378, "kind": "distil", "n": 2, "paper": "PPR1223786", "t": "2026-11-30T20:30:50Z"}
+{"chars": 357, "kind": "distil", "n": 0, "paper": "PPR1106352", "t": "2026-11-30T20:30:56Z"}
+{"chars": 471, "kind": "distil", "n": 1, "paper": "PPR1099363", "t": "2026-11-30T20:30:57Z"}
+{"code": "unresolved", "gene": "cydA", "kind": "refuse", "paper": "PPR1099363", "partner": "phosphatidylglycerol", "t": "2026-11-30T20:30:59Z"}
+{"chars": 2196, "kind": "distil", "n": 1, "paper": "PPR992820", "t": "2026-11-30T20:31:00Z"}
+{"code": "unresolved", "gene": "tolC", "kind": "refuse", "paper": "PPR992820", "partner": "ybjP", "t": "2026-11-30T20:31:02Z"}
+{"kind": "skip", "paper": "PPR1041797", "t": "2026-11-30T20:31:02Z", "why": "no cue window"}
+{"chars": 469, "kind": "distil", "n": 1, "paper": "PPR921588", "t": "2026-11-30T20:31:03Z"}
+{"code": "unresolved", "gene": "dnaA", "kind": "refuse", "paper": "PPR921588", "partner": "dnaA", "t": "2026-11-30T20:31:04Z"}
+{"kind": "skip", "paper": "PPR961557", "t": "2026-11-30T20:31:04Z", "why": "no cue window"}
+{"chars": 457, "kind": "distil", "n": 0, "paper": "PPR977205", "t": "2026-11-30T20:31:05Z"}
+{"chars": 609, "kind": "distil", "n": 1, "paper": "PPR786394", "t": "2026-11-30T20:31:06Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR786394", "partner": "", "t": "2026-11-30T20:31:06Z"}
+{"chars": 4835, "kind": "distil", "n": 3, "paper": "PPR764598", "t": "2026-11-30T20:31:08Z"}
+{"code": "unresolved", "gene": "csx23", "kind": "refuse", "paper": "PPR764598", "partner": "cA 4", "t": "2026-11-30T20:31:10Z"}
+{"code": "unresolved", "gene": "csx23", "kind": "refuse", "paper": "PPR764598", "partner": "cA 4", "t": "2026-11-30T20:31:10Z"}
+{"code": "unresolved", "gene": "csx23", "kind": "refuse", "paper": "PPR764598", "partner": "csx23", "t": "2026-11-30T20:31:10Z"}
+{"kind": "skip", "paper": "PPR1018038", "t": "2026-11-30T20:31:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1015360", "t": "2026-11-30T20:31:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR970968", "t": "2026-11-30T20:31:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR752663", "t": "2026-11-30T20:31:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR658368", "t": "2026-11-30T20:31:10Z", "why": "no cue window"}
+{"kind": "verdict", "object": "chebi:15422", "ok": true, "paper": "PPR1223786", "sentence": "Binding curves revealed sub-micromolar dissociation constants (K d,ATP \u2217 = 18 \u00b1 5 nM; Figure 2 C).", "subject": "uniprot:P0A9X4", "t": "2026-11-30T20:31:17Z", "trail": [["cheap", "ATP", true], ["cheap", "heparin", false], ["cheap", "dopamine", false], ["strong", "ATP", true], ["strong", "cholesterol", false]]}
+{"kind": "verdict", "object": "chebi:16761", "ok": true, "paper": "PPR1223786", "sentence": "Identical measurements using the fluorescent equivalent ADP analog (N 6 -(6-amino)hexyl-ADP-ATTO-488, ADP \u2217 ) indicated that ADP binds MreB Gs with similar\u2014only slightly lower\u2014affinity than ATP (K d,ADP \u2217 = 27 \u00b1 7 nM; Figure S1 A; Table 1 ).", "subject": "uniprot:P0A9X4", "t": "2026-11-30T20:31:21Z", "trail": [["cheap", "ADP", true], ["cheap", "cholesterol", false], ["cheap", "calcium", false], ["strong", "ADP", true], ["strong", "serotonin", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:42237545\"}", "kind": "refused", "page": "pmid:42237545", "status": 503, "t": "2026-11-30T20:32:13Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:42237545\"}", "kind": "refused", "page": "pmid:42237545", "status": 503, "t": "2026-11-30T20:32:34Z"}
+{"candidates": 2, "kind": "turn", "papers": 15, "released": 2, "sealed": 1, "spent": 0.0995, "t": "2026-11-30T20:32:34Z"}
