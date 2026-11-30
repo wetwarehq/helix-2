@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35776542",
+  "root": "ee594d6e0bba5d58337ea56fb110bbd3cb245a8d10863c56d27aa0310ab86d4c",
+  "receipt": {
+    "success": true,
+    "transaction": "ee594d6e0bba5d58337ea56fb110bbd3cb245a8d10863c56d27aa0310ab86d4c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6865f8494e870f9d7e4d75eadd34f3d178cd39d37ff3f1955ed1c1bf1f3bd02e",
+            "id": "pmid:35776542",
+            "root": "ee594d6e0bba5d58337ea56fb110bbd3cb245a8d10863c56d27aa0310ab86d4c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:50:57.556Z"
+          },
+          "sig": "0rQ8b0H4dCohYtIBJQ8uO-qemXh9F6L94JYjyx-VrQ4sfhko9q_kSu2mEn5WI8S2lHpD_lj_CLcNCsEuUrqYDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "C16orf72/HAPSTR1 is a molecular rheostat in an integrated network of stress response pathways."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35776542%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:21159dcae91f18b56c5be993f2238778810fe3292b4e98c37aa8c76bc17e4955"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35776542"
+    }
+  ]
+}

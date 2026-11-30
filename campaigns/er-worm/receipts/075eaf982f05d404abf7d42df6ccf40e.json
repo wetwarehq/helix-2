@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q14CZ0",
+  "root": "cd2d457fb24cd41d514a6d4faa43a8bd7c24f486e3209700e7b7cff80747754b",
+  "receipt": {
+    "success": true,
+    "transaction": "cd2d457fb24cd41d514a6d4faa43a8bd7c24f486e3209700e7b7cff80747754b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "695bcb219eb5d01399a400806e65bbc209c83f9a81bd2a26b8071a1fedef8bea",
+            "id": "uniprot:Q14CZ0",
+            "root": "cd2d457fb24cd41d514a6d4faa43a8bd7c24f486e3209700e7b7cff80747754b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:50:35.561Z"
+          },
+          "sig": "t2RtdJfNv19V19S33VcJLfMkgWqYaGhJZNK6uGU8qZqDiYeQ6pCGqHRfwmf5F234DCKuyKboWNq1TOdrqUnPBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "HUWE1-associated protein modifying stress responses 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14CZ0.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:4576a89056b94556973ae9049fb65e4890b28670e199a55190c1c118f08d6131"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14CZ0"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "275"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14CZ0.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3a1dfb05d7257530e6349233688c3e121945c5de50f1273a7620537755d61e45"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14CZ0"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q7Z6Z7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35776542%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b756a74288893d0e50eaeedef7097aab7884442dba64b97d9131453a63aa9c89"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14CZ0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ieR8MwTto1nKLzWi18y7XbAz5UXnQACARoV10_bHRal-5YSX-kqNwOGNjmOg6Hwvgt9xlEG6TSxArn2uVz2iAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35776542"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35776542%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b756a74288893d0e50eaeedef7097aab7884442dba64b97d9131453a63aa9c89"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14CZ0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "KYNxlWrNbFZSXB-9VTdMBZN8a_dReif6c6N_y0glx68PCCErScVx7Dwcexn7P8_bDNbRHfRWYtXIDUcKBsbnAg"
+        }
+      ]
+    }
+  ]
+}
