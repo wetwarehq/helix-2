@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41524724",
+  "root": "ba4b5a1dc9226c4b2b6db2f53fa49dc22d8e7629efa50e6ddbf6846c156899a7",
+  "receipt": {
+    "success": true,
+    "transaction": "ba4b5a1dc9226c4b2b6db2f53fa49dc22d8e7629efa50e6ddbf6846c156899a7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ec33e4e50c45680601ea30e41205439fe28f61fb87f63e9b2baf1ea31e57ba1e",
+            "id": "pmid:41524724",
+            "root": "ba4b5a1dc9226c4b2b6db2f53fa49dc22d8e7629efa50e6ddbf6846c156899a7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:27:07.451Z"
+          },
+          "sig": "g4GelIrilkxhopmTHJWmJAi46vKTzARuVJdKM9-TWfZ1ERTq1dSA3V_WaQjZkMpk3ILxDbs9k-f1WudHonDDCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Aberrant Hippo-YAP/TEAD Signaling Drives Malignant Transcriptional Reprogramming in External Auditory Canal Squamous Cell Carcinoma."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41524724%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:08f5c6e46c66810f6a46cce32380f6015ba4dabed0d7e0c5325b15f14bd7dce1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41524724"
+    }
+  ]
+}

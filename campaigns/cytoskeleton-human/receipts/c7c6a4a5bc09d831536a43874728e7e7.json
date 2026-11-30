@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38267598",
+  "root": "262ee187f9d8851e7d1881806be5bf15d0ff1a8431230cd40a742d907d3eddd7",
+  "receipt": {
+    "success": true,
+    "transaction": "262ee187f9d8851e7d1881806be5bf15d0ff1a8431230cd40a742d907d3eddd7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4aee3fb15383f36177a34fb4af808ce1fa185864d372526358619f2d3eb4338b",
+            "id": "pmid:38267598",
+            "root": "262ee187f9d8851e7d1881806be5bf15d0ff1a8431230cd40a742d907d3eddd7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:27:05.909Z"
+          },
+          "sig": "sWPq9NTag8OFS08pRlR3My1HgNHCzkUqqL6VAwUZOrdRpi8xUzZBQpHOUWMo9fTr_3mj7Cnak9-7lGUn220DBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cortactin stabilizes actin branches by bridging activated Arp2/3 to its nucleated actin filament."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38267598%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:76f312b92089c6b9b3fec4aa9d17d9f0f90c682311dcb291478b1620d054eff7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38267598"
+    }
+  ]
+}

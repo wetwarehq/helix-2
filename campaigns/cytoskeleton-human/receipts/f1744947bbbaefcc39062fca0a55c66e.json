@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P46937",
+  "root": "7c212ac03d0f35e5a2ee03321ec618337ae686d35e328294c25a5f3f2a827ff8",
+  "receipt": {
+    "success": true,
+    "transaction": "7c212ac03d0f35e5a2ee03321ec618337ae686d35e328294c25a5f3f2a827ff8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "86094a863d6ace6d2ffd773d833f3ab012192bee8fd0e687b5ec7782b9f6083b",
+            "id": "uniprot:P46937",
+            "root": "7c212ac03d0f35e5a2ee03321ec618337ae686d35e328294c25a5f3f2a827ff8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:26:51.950Z"
+          },
+          "sig": "PtHUN9KN-Vmy0YlmfZSb04xwRNmmMUQrVVViFvw36QnW0_MdvurCVpK3cVlY6yuz9BOfM3tBy2iTyTRAPllKAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Transcriptional coactivator YAP1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P46937.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:809b3e588d9bc3b25c47f47ca8863a8dd2e02de7d3ca3446fcd85641fd987d52"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46937"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "504"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P46937.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ba689abd93c9c6a7d08b5b5c04dd27f6d69755ebe9a87fb969e73dfc11660e38"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46937"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q99697"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41524724%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6148eae41b7e19aa53007d42a8a9a3a611a875370d61c7f9db4f550532953b13"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46937",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "OlcGPAeL_ahtUXkX9iHKFye68_c1iDailFgerGjBAmRkDRjqHbMq8I8m-La3Fq8NJihT87G6vD-cTu29o9GwCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41524724"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41524724%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6148eae41b7e19aa53007d42a8a9a3a611a875370d61c7f9db4f550532953b13"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46937",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "xL0pd_GziBt-XBg_7yX3fuDJqMG1Nr2pjQ8Sm8UVm_vY9nL9-75zBkb29OaEegzyXbZYCb5at0gr2CV6ELEnDQ"
+        }
+      ]
+    }
+  ]
+}

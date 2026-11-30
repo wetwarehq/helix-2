@@ -513,3 +513,50 @@
 {"kind": "verdict", "object": "uniprot:O75153", "ok": false, "paper": "PPR367593", "sentence": "The endogenous CLUH protein co-immunoprecipitated with both GFP-KNSTRN and GFP-SPAG5.", "subject": "uniprot:Q96R06", "t": "2026-11-30T23:21:27Z", "trail": [["cheap", "CLUH", true], ["cheap", "MB", false], ["cheap", "CRP", false], ["mid", "CLUH", false]]}
 {"kind": "verdict", "object": "uniprot:O75153", "ok": false, "paper": "PPR367593", "sentence": "The endogenous CLUH protein co-immunoprecipitated with both GFP-KNSTRN and GFP-SPAG5.", "subject": "uniprot:Q9Y448", "t": "2026-11-30T23:21:27Z", "trail": [["cheap", "CLUH", false]]}
 {"candidates": 13, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 4.1905, "t": "2026-11-30T23:22:27Z"}
+{"kind": "skip", "paper": "PPR1098651", "t": "2026-11-30T23:25:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1262727", "t": "2026-11-30T23:25:36Z", "why": "no cue window"}
+{"chars": 717, "kind": "distil", "n": 0, "paper": "PPR1079399", "t": "2026-11-30T23:25:36Z"}
+{"chars": 572, "kind": "distil", "n": 1, "paper": "PPR971496", "t": "2026-11-30T23:25:38Z"}
+{"code": "unresolved", "gene": "TUBB", "kind": "refuse", "paper": "PPR971496", "partner": "probe 2", "t": "2026-11-30T23:25:39Z"}
+{"kind": "skip", "paper": "PPR1031040", "t": "2026-11-30T23:25:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1009512", "t": "2026-11-30T23:25:39Z", "why": "no cue window"}
+{"chars": 1939, "kind": "distil", "n": 1, "paper": "PPR897450", "t": "2026-11-30T23:25:40Z"}
+{"code": "unresolved", "gene": "FSCN1", "kind": "refuse", "paper": "PPR897450", "partner": "Z1362873773", "t": "2026-11-30T23:25:42Z"}
+{"chars": 4037, "kind": "distil", "n": 3, "paper": "PPR975939", "t": "2026-11-30T23:25:45Z"}
+{"chars": 2638, "kind": "distil", "n": 1, "paper": "PPR967382", "t": "2026-11-30T23:25:47Z"}
+{"code": "unresolved", "gene": "RPA1", "kind": "refuse", "paper": "PPR967382", "partner": "ssDNA", "t": "2026-11-30T23:25:49Z"}
+{"kind": "skip", "paper": "PPR746285", "t": "2026-11-30T23:25:49Z", "why": "no full text"}
+{"chars": 828, "kind": "distil", "n": 1, "paper": "PPR1072272", "t": "2026-11-30T23:25:50Z"}
+{"kind": "skip", "paper": "PPR777522", "t": "2026-11-30T23:25:51Z", "why": "no cue window"}
+{"chars": 3858, "kind": "distil", "n": 4, "paper": "PPR706007", "t": "2026-11-30T23:25:54Z"}
+{"kind": "skip", "paper": "PPR971394", "t": "2026-11-30T23:25:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1249719", "t": "2026-11-30T23:25:55Z", "why": "no cue window"}
+{"chars": 2156, "kind": "distil", "n": 2, "paper": "PPR1019177", "t": "2026-11-30T23:25:57Z"}
+{"code": "unresolved", "gene": "SRC", "kind": "refuse", "paper": "PPR1019177", "partner": "SRC", "t": "2026-11-30T23:25:57Z"}
+{"code": "unresolved", "gene": "SRC", "kind": "refuse", "paper": "PPR1019177", "partner": "SRC", "t": "2026-11-30T23:25:57Z"}
+{"chars": 4241, "kind": "distil", "n": 3, "paper": "PPR884736", "t": "2026-11-30T23:25:59Z"}
+{"kind": "skip", "paper": "PPR1037530", "t": "2026-11-30T23:25:59Z", "why": "no cue window"}
+{"chars": 468, "kind": "distil", "n": 1, "paper": "PPR1073930", "t": "2026-11-30T23:26:00Z"}
+{"kind": "skip", "paper": "PPR1003388", "t": "2026-11-30T23:26:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1098711", "t": "2026-11-30T23:26:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1018736", "t": "2026-11-30T23:26:01Z", "why": "no cue window"}
+{"chars": 1165, "kind": "distil", "n": 1, "paper": "PPR891737", "t": "2026-11-30T23:26:03Z"}
+{"chars": 550, "kind": "distil", "n": 1, "paper": "PPR1093649", "t": "2026-11-30T23:26:04Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR1093649", "partner": "MethylTetrazine-PEG 4", "t": "2026-11-30T23:26:05Z"}
+{"chars": 2212, "kind": "distil", "n": 0, "paper": "PPR934313", "t": "2026-11-30T23:26:06Z"}
+{"chars": 683, "kind": "distil", "n": 1, "paper": "PPR1229904", "t": "2026-11-30T23:26:08Z"}
+{"code": "unresolved", "gene": "TUBA1A", "kind": "refuse", "paper": "PPR1229904", "partner": "GEF-H1", "t": "2026-11-30T23:26:08Z"}
+{"kind": "skip", "paper": "PPR1218582", "t": "2026-11-30T23:26:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR968189", "t": "2026-11-30T23:26:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1030822", "t": "2026-11-30T23:26:08Z", "why": "no cue window"}
+{"chars": 2256, "kind": "distil", "n": 0, "paper": "PPR881019", "t": "2026-11-30T23:26:10Z"}
+{"kind": "verdict", "object": "uniprot:Q71U36", "ok": false, "paper": "PPR975939", "sentence": "To determine which domain(s) of Trim69 was responsible for its association with MTs, we used an in-home AlphaFold 2.0 (PRABI Lyon-Gerland Facility Service) to model the interaction between Trim69 and a single \u03b1/\u03b2-tubulin heterodimer [ Fig. 2 A and SI Appendix, Fig. S2 C and D ( 23 )].", "subject": "uniprot:Q86WT6", "t": "2026-11-30T23:26:11Z", "trail": [["cheap", "\u03b1/\u03b2-tubulin heterodimer (TUBA1A)", false]]}
+{"kind": "verdict", "object": "uniprot:P07437", "ok": false, "paper": "PPR975939", "sentence": "Therefore, these results indicate that the C-terminal tails of \u03b1- and \u03b2-tubulins are required for efficient association of Trim69 to MTs.", "subject": "uniprot:Q86WT6", "t": "2026-11-30T23:26:16Z", "trail": [["cheap", "C-terminal tails of tubulins (TUBB)", true], ["cheap", "GAPDH", false], ["cheap", "CRP", false], ["mid", "C-terminal tails of tubulins (TUBB)", true], ["mid", "GAPDH", false], ["strong", "C-terminal tails of tubulins (TUBB)", false]]}
+{"kind": "verdict", "object": "uniprot:P07437", "ok": false, "paper": "PPR1072272", "sentence": "This generates distinct \u201ccomet tails\u201d that represent the visible length of time an EB1 molecule remains bound to a growing MT plus end, and is used as a read-out of MT dynamics.", "subject": "uniprot:Q15691", "t": "2026-11-30T23:26:17Z", "trail": [["cheap", "MTs (TUBB)", false]]}
+{"kind": "verdict", "object": "uniprot:P61158", "ok": false, "paper": "PPR706007", "sentence": "Cortactin preferentially binds to activated Arp3 Cortactin NtA domain residues 21\u201379 form electrostatic and hydrophobic interactions with all four Arp3 subdomains, as well as contacting ArpC2 (Fig. 2a and Extended Data Fig. 5a\u2013d ).", "subject": "uniprot:Q14247", "t": "2026-11-30T23:26:20Z", "trail": [["cheap", "ARP3", true], ["cheap", "GAPDH", false], ["cheap", "HBB", false], ["mid", "ARP3", false]]}
+{"kind": "verdict", "object": "uniprot:O15144", "ok": true, "paper": "PPR706007", "sentence": "Cortactin preferentially binds to activated Arp3 Cortactin NtA domain residues 21\u201379 form electrostatic and hydrophobic interactions with all four Arp3 subdomains, as well as contacting ArpC2 (Fig. 2a and Extended Data Fig. 5a\u2013d ).", "subject": "uniprot:Q14247", "t": "2026-11-30T23:26:26Z", "trail": [["cheap", "ARPC2", true], ["cheap", "ACTB", false], ["cheap", "CRP", false], ["mid", "ARPC2", true], ["mid", "ACTB", false], ["strong", "ARPC2", true], ["strong", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:P60709", "ok": false, "paper": "PPR706007", "sentence": "Our model shows that the second repeat would bind along the daughter filament in the same way as the first repeat does, bridging acoss DA3 and DA5 (Fig. 3b ).", "subject": "uniprot:Q14247", "t": "2026-11-30T23:26:29Z", "trail": [["cheap", "F-actin (ACTB)", true], ["cheap", "MB", false], ["cheap", "CALM1", false], ["mid", "F-actin (ACTB)", false]]}
+{"kind": "verdict", "object": "uniprot:P00533", "ok": false, "paper": "PPR884736", "sentence": "This confirms that EGFR-mApple-F-tractin interacts with CA, and its dynamics are influenced by this interaction.", "subject": "uniprot:P60709", "t": "2026-11-30T23:26:30Z", "trail": [["cheap", "EGFR-mApple-F-tractin (EGFR)", false]]}
+{"kind": "verdict", "object": "uniprot:Q99697", "ok": true, "paper": "PPR1073930", "sentence": "Strikingly, YAP bound to PITX2 upon VT104 treatment, whereas dissociation between YAP and TEAD1 was observed in Co-IP assays ( Fig. 3D ).", "subject": "uniprot:P46937", "t": "2026-11-30T23:26:36Z", "trail": [["cheap", "PITX2", true], ["cheap", "GAPDH", false], ["cheap", "INS", false], ["mid", "PITX2", true], ["mid", "GAPDH", false], ["strong", "PITX2", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NR61", "ok": false, "paper": "PPR891737", "sentence": "To test the importance of Notch-binding affinity in SNAG design, we generated a PDL1-SNAG Fc incorporating wild-type DLL4 (Supplementary Fig. 2d ), which binds to Notch1 with ~1,000-fold decreased affinity ( K D = 24.7 \u00b5M) compared to Delta MAX ( K D = 24 nM).", "subject": "uniprot:P46531", "t": "2026-11-30T23:26:40Z", "trail": [["cheap", "wild-type DLL4 (DLL4)", true], ["cheap", "GAPDH", false], ["cheap", "CRP", false], ["mid", "wild-type DLL4 (DLL4)", false]]}
+{"candidates": 9, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 4.3567, "t": "2026-11-30T23:27:07Z"}
