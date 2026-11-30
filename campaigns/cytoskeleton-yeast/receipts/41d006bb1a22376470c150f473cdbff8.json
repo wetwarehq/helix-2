@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34157114",
+  "root": "a0fc3844808f89ebd16929dff1db2fa402ef7d77d7adf86f11c9d85625186370",
+  "receipt": {
+    "success": true,
+    "transaction": "a0fc3844808f89ebd16929dff1db2fa402ef7d77d7adf86f11c9d85625186370",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "717a1506fc0b0ab8b41980ab712915de2e928e4049dec09002aa294b03adda56",
+            "id": "pmid:34157114",
+            "root": "a0fc3844808f89ebd16929dff1db2fa402ef7d77d7adf86f11c9d85625186370",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:52:24.805Z"
+          },
+          "sig": "6sEQ2VqJg8vFGiSupb5OgoU6bDAGf-KCyVAFSJWKZbgmo2rue03A2-W40gsG2TkkNSM_x7jqetjb-H_VnrYHDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Rrp1 translocase and ubiquitin ligase activities restrict the genome destabilising effects of Rad51 in fission yeast."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34157114%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3ff72bde1a682b7963ce70a0312843b8ad1e3e3e51d01ffaacf205a140c32a83"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34157114"
+    }
+  ]
+}

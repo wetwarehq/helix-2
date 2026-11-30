@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32737079",
+  "root": "d98e50f97131f83562da700727cab54a37b0be8abcb2ec50afdcd84ed7eaae95",
+  "receipt": {
+    "success": true,
+    "transaction": "d98e50f97131f83562da700727cab54a37b0be8abcb2ec50afdcd84ed7eaae95",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3ab8831844f31ef374614dde88b922ee5198842862735396de7842e3f10a3082",
+            "id": "pmid:32737079",
+            "root": "d98e50f97131f83562da700727cab54a37b0be8abcb2ec50afdcd84ed7eaae95",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:52:23.150Z"
+          },
+          "sig": "bt5HnEroLh-UD7bmpRl5H1KvtYIfBZEzV3c0TBQI0TOflbYkBEubmZiGY-vBz5UNAoXLiPHbhSQbpLuwb5RhCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A time-resolved interaction analysis of Bem1 reconstructs the flow of Cdc42 during polar growth."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32737079%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:016cf2e4df66219b52e909053cee20393c40240f2afec78d0705a4da6e300d45"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32737079"
+    }
+  ]
+}
