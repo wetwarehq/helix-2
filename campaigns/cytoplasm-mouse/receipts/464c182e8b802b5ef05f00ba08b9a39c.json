@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P25446",
+  "root": "0258bacf3d750967778b5a30fcf75cf62b1023ba9f873242082402a167f2f65b",
+  "receipt": {
+    "success": true,
+    "transaction": "0258bacf3d750967778b5a30fcf75cf62b1023ba9f873242082402a167f2f65b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bef4ba088cf8d4e00bbe2e0cf01d33e7bbfc592a1bd81bdd59589ff0b3db5e37",
+            "id": "uniprot:P25446",
+            "root": "0258bacf3d750967778b5a30fcf75cf62b1023ba9f873242082402a167f2f65b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:53:02.199Z"
+          },
+          "sig": "Dj-WQ9EIkDVdaiyjITaxJmNS2TWsoZLPIV4ZGdAEqzRrxhfOFIRG4siUpmOdQL9hYIBj08oSruriBUV8xECHDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tumor necrosis factor receptor superfamily member 6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P25446.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7b7ecd05fc8b4c3957efeb6e7a627db81dc5de9359a422808c6c6990e4b40f2e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25446"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "327"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P25446.json",
+        "field": "/sequence/length",
+        "digest": "sha256:02cca3803b564ede11ccf9f303c9910b39c532061e7a8c3b773169bc3d3c140b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25446"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8CJ61"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41634378%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:58bb1faf9e02898926d927214f3d4c8cd7bb6894a0886b56459f50f3d06edf48"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25446",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "tZBSpom1juNwxF5a9mvICa3_pE75wkq8dHEXGEvRIQzvmHrejTBpc442zPzRBNsmbTbGS130OkxFmipDqcYmDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41634378"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41634378%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:58bb1faf9e02898926d927214f3d4c8cd7bb6894a0886b56459f50f3d06edf48"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25446",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "u0GfcFUHHEbhzPz2TJJZca997c8Ei3rHJxdlVe6E3mFtRyOjaBglR8hTp0_ShwM6OnEpldX39TneGbGJMM1cAg"
+        }
+      ]
+    }
+  ]
+}

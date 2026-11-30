@@ -470,3 +470,66 @@
 {"kind": "verdict", "object": "uniprot:Q6ZPR4", "ok": false, "paper": "PPR803511", "sentence": "We found that the levels of FMRP and CYFIP1 bound to Slack were higher in lysates from Slack-R455H mice than those from wild-type mice, with no difference in the levels of total or immunoprecipitated Slack in the two conditions ( Fig. 5, A and C ).", "subject": "uniprot:Q7TMB8", "t": "2026-11-30T23:45:46Z", "trail": [["cheap", "Slack (Kcnt1)", false]]}
 {"kind": "verdict", "object": "uniprot:P35922", "ok": false, "paper": "PPR803511", "sentence": "Both in cells expressing the wild-type and Slack-R455H mutant channels, however, treatment with niclosamide resulted in higher levels of FMRP, p-FMRP, and CYFIP1 bound to Slack ( Fig. 6, B and D ) but lower levels bound to eIF4E ( Fig. 6, C and D ).", "subject": "uniprot:P63073", "t": "2026-11-30T23:45:47Z", "trail": [["cheap", "FMRP (Fmr1)", false]]}
 {"candidates": 12, "kind": "turn", "papers": 30, "released": 3, "sealed": 6, "spent": 4.835, "t": "2026-11-30T23:46:10Z"}
+{"chars": 2209, "kind": "distil", "n": 0, "paper": "PPR875575", "t": "2026-11-30T23:51:20Z"}
+{"chars": 1323, "kind": "distil", "n": 0, "paper": "PPR1024790", "t": "2026-11-30T23:51:21Z"}
+{"chars": 3468, "kind": "distil", "n": 4, "paper": "PPR1111600", "t": "2026-11-30T23:51:24Z"}
+{"kind": "skip", "paper": "PPR1020419", "t": "2026-11-30T23:51:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1103957", "t": "2026-11-30T23:51:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1214633", "t": "2026-11-30T23:51:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1223481", "t": "2026-11-30T23:51:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1015449", "t": "2026-11-30T23:51:27Z", "why": "no cue window"}
+{"chars": 1675, "kind": "distil", "n": 1, "paper": "PPR1008068", "t": "2026-11-30T23:51:29Z"}
+{"code": "unresolved", "gene": "ACE2", "kind": "refuse", "paper": "PPR1008068", "partner": "RBD", "t": "2026-11-30T23:51:29Z"}
+{"chars": 372, "kind": "distil", "n": 1, "paper": "PPR1211988", "t": "2026-11-30T23:51:30Z"}
+{"chars": 7779, "kind": "distil", "n": 4, "paper": "PPR926440", "t": "2026-11-30T23:51:33Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR926440", "t": "2026-11-30T23:51:34Z"}
+{"chars": 4445, "kind": "distil", "n": 4, "paper": "PPR951068", "t": "2026-11-30T23:51:36Z"}
+{"code": "unresolved", "gene": "S", "kind": "refuse", "paper": "PPR951068", "partner": "S", "t": "2026-11-30T23:51:36Z"}
+{"code": "unresolved", "gene": "ACE2", "kind": "refuse", "paper": "PPR951068", "partner": "S", "t": "2026-11-30T23:51:36Z"}
+{"code": "unresolved", "gene": "S", "kind": "refuse", "paper": "PPR951068", "partner": "S", "t": "2026-11-30T23:51:36Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR951068", "t": "2026-11-30T23:51:36Z"}
+{"chars": 1280, "kind": "distil", "n": 1, "paper": "PPR1032484", "t": "2026-11-30T23:51:37Z"}
+{"chars": 4923, "kind": "distil", "n": 4, "paper": "PPR1020808", "t": "2026-11-30T23:51:42Z"}
+{"chars": 919, "kind": "distil", "n": 1, "paper": "PPR1053816", "t": "2026-11-30T23:51:45Z"}
+{"code": "unresolved", "gene": "VHL", "kind": "refuse", "paper": "PPR1053816", "partner": "VH032", "t": "2026-11-30T23:51:45Z"}
+{"chars": 2331, "kind": "distil", "n": 1, "paper": "PPR989477", "t": "2026-11-30T23:51:47Z"}
+{"code": "unresolved", "gene": "NR3C1", "kind": "refuse", "paper": "PPR989477", "partner": "RU-486", "t": "2026-11-30T23:51:47Z"}
+{"chars": 1408, "kind": "distil", "n": 1, "paper": "PPR944769", "t": "2026-11-30T23:51:49Z"}
+{"code": "unresolved", "gene": "Tfrc", "kind": "refuse", "paper": "PPR944769", "partner": "Tfrc", "t": "2026-11-30T23:51:49Z"}
+{"chars": 1754, "kind": "distil", "n": 2, "paper": "PPR900317", "t": "2026-11-30T23:51:50Z"}
+{"kind": "skip", "paper": "PPR1088566", "t": "2026-11-30T23:51:51Z", "why": "no cue window"}
+{"chars": 392, "kind": "distil", "n": 0, "paper": "PPR1106210", "t": "2026-11-30T23:51:53Z"}
+{"chars": 1209, "kind": "distil", "n": 0, "paper": "PPR936508", "t": "2026-11-30T23:51:54Z"}
+{"chars": 1982, "kind": "distil", "n": 1, "paper": "PPR918488", "t": "2026-11-30T23:51:55Z"}
+{"code": "unresolved", "gene": "Chi37", "kind": "refuse", "paper": "PPR918488", "partner": "Tfos", "t": "2026-11-30T23:51:56Z"}
+{"chars": 568, "kind": "distil", "n": 0, "paper": "PPR1216029", "t": "2026-11-30T23:51:57Z"}
+{"kind": "skip", "paper": "PPR950392", "t": "2026-11-30T23:51:57Z", "why": "no cue window"}
+{"chars": 1712, "kind": "distil", "n": 1, "paper": "PPR873241", "t": "2026-11-30T23:51:59Z"}
+{"chars": 1336, "kind": "distil", "n": 2, "paper": "PPR947180", "t": "2026-11-30T23:52:01Z"}
+{"code": "unresolved", "gene": "Tlr4", "kind": "refuse", "paper": "PPR947180", "partner": "GM", "t": "2026-11-30T23:52:02Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR947180", "t": "2026-11-30T23:52:02Z"}
+{"chars": 536, "kind": "distil", "n": 0, "paper": "PPR830811", "t": "2026-11-30T23:52:03Z"}
+{"chars": 1321, "kind": "distil", "n": 3, "paper": "PPR951093", "t": "2026-11-30T23:52:05Z"}
+{"code": "unresolved", "gene": "BANF1", "kind": "refuse", "paper": "PPR951093", "partner": "MGF360-21R", "t": "2026-11-30T23:52:06Z"}
+{"code": "unresolved", "gene": "BANF1", "kind": "refuse", "paper": "PPR951093", "partner": "A151R", "t": "2026-11-30T23:52:07Z"}
+{"code": "unresolved", "gene": "BANF1", "kind": "refuse", "paper": "PPR951093", "partner": "A151R", "t": "2026-11-30T23:52:07Z"}
+{"kind": "skip", "paper": "PPR1047804", "t": "2026-11-30T23:52:07Z", "why": "no cue window"}
+{"chars": 1737, "kind": "distil", "n": 4, "paper": "PPR983090", "t": "2026-11-30T23:52:09Z"}
+{"code": "unresolved", "gene": "ACE2", "kind": "refuse", "paper": "PPR983090", "partner": "S", "t": "2026-11-30T23:52:09Z"}
+{"code": "unresolved", "gene": "ACE2", "kind": "refuse", "paper": "PPR983090", "partner": "S", "t": "2026-11-30T23:52:09Z"}
+{"code": "unresolved", "gene": "S", "kind": "refuse", "paper": "PPR983090", "partner": "WS6", "t": "2026-11-30T23:52:10Z"}
+{"code": "unresolved", "gene": "S", "kind": "refuse", "paper": "PPR983090", "partner": "WS6", "t": "2026-11-30T23:52:10Z"}
+{"kind": "verdict", "object": "uniprot:P26687", "ok": false, "paper": "PPR1111600", "sentence": "LYN kinase phosphorylates TWIST1 to disrupt its interaction with G3BP2 at high ECM rigidities 10 .", "subject": "uniprot:P97379", "t": "2026-11-30T23:52:11Z", "trail": [["cheap", "TWIST1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9R117", "ok": true, "paper": "PPR1111600", "sentence": "Mechanistically, we found that the active TYK2 kinase associated with EPHA2 at 320 Pa, but this interaction was markedly reduced at high stiffnesses of 1100 Pa and 5700 Pa, which coincided with increased S897 phosphorylation on EPHA2 (Fig. 3l ).", "subject": "uniprot:Q03145", "t": "2026-11-30T23:52:17Z", "trail": [["cheap", "TYK2", true], ["cheap", "ACTB", false], ["cheap", "GCG", false], ["mid", "TYK2", true], ["mid", "ACTB", false], ["strong", "TYK2", true], ["strong", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:Q9R117", "ok": false, "paper": "PPR1111600", "sentence": "Matrix stiffness regulates TYK2/IFNAR1 interaction to control TYK2 membrane localization independent of the IFN/JAK/STAT signaling We next focused on cytokine receptors, the known direct upstream regulators of TYK2.", "subject": "uniprot:P33896", "t": "2026-11-30T23:52:22Z", "trail": [["cheap", "TYK2", true], ["cheap", "CALM1", false], ["cheap", "GAPDH", false], ["mid", "TYK2", true], ["mid", "CALM1", false], ["strong", "TYK2", false]]}
+{"kind": "verdict", "object": "uniprot:P33896", "ok": false, "paper": "PPR1111600", "sentence": "Co-immunoprecipitation revealed that TYK2 interacted with IFNAR1 and EPHA2 at 320 Pa, but this association was largely lost at higher stiffnesses (1100 Pa and 5700 Pa) (Fig. 5m ).", "subject": "uniprot:Q9R117", "t": "2026-11-30T23:52:26Z", "trail": [["cheap", "IFNAR1", true], ["cheap", "CALM1", false], ["cheap", "TTR", false], ["mid", "IFNAR1", true], ["mid", "CALM1", false], ["strong", "IFNAR1", false]]}
+{"kind": "verdict", "object": "uniprot:O09106", "ok": true, "paper": "PPR1211988", "sentence": "Co-IP assay further confirmed an enhanced interaction between HDAC1 and MDM2 following HSV-1 infection ( Figure 4C ).", "subject": "uniprot:P23804", "t": "2026-11-30T23:52:32Z", "trail": [["cheap", "HDAC1", true], ["cheap", "MB", false], ["cheap", "GCG", false], ["mid", "HDAC1", true], ["mid", "MB", false], ["strong", "HDAC1", true], ["strong", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:P29341", "ok": false, "paper": "PPR926440", "sentence": "In addition, the interaction between DDX3 and PABP1 was confirmed using co\u2010IP (Figure 6E ), GST pull\u2010down (Figure 6F,G ), and confocal microscopy (Figure 6H ).", "subject": "uniprot:Q62167", "t": "2026-11-30T23:52:37Z", "trail": [["cheap", "PABP1", true], ["cheap", "INS", false], ["cheap", "LEP", false], ["mid", "PABP1", true], ["mid", "INS", false], ["strong", "PABP1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y5K2", "ok": false, "paper": "PPR1032484", "sentence": "C8Nb recognizes PstS-1 protein bound to TLR2 but not to MR and TLR4 Additionally, we aimed to identify the PRR involved in tracer binding with macrophages treated with PstS-1 protein.", "subject": "uniprot:O60603", "t": "2026-11-30T23:52:38Z", "trail": [["cheap", "PstS-1 protein (PSTS)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9CZ69", "ok": false, "paper": "PPR1020808", "sentence": "Importantly, we observed that cell-death receptor FAS strongly interacted with CMTM6 and was very weakly associated with CMTM4 but not with other CMTM family members (Fig. 1A,B ).", "subject": "uniprot:P25446", "t": "2026-11-30T23:52:41Z", "trail": [["cheap", "Cmtm6", true], ["cheap", "TTR", false], ["cheap", "HBB", false], ["mid", "Cmtm6", false]]}
+{"kind": "verdict", "object": "uniprot:Q8CJ61", "ok": true, "paper": "PPR1020808", "sentence": "Altogether, these data showed that FAS interacted with both CMTM4 and CMTM6 via the transmembrane region or potentially via several amino acids flanking this domain.", "subject": "uniprot:P25446", "t": "2026-11-30T23:52:47Z", "trail": [["cheap", "Cmtm4", true], ["cheap", "GCG", false], ["cheap", "ACTB", false], ["mid", "Cmtm4", true], ["mid", "GCG", false], ["strong", "Cmtm4", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9CZ69", "ok": false, "paper": "PPR1020808", "sentence": "Immunoprecipitation of cell lysates using anti-Flag antibody revealed a strong interaction of CMTM6 with overexpressed human PD-L1 but not with human FAS (Fig. 6C ).", "subject": "uniprot:Q9EP73", "t": "2026-11-30T23:52:52Z", "trail": [["cheap", "Cmtm6", true], ["cheap", "ALB", false], ["cheap", "CALM1", false], ["mid", "Cmtm6", true], ["mid", "ALB", false], ["strong", "Cmtm6", false]]}
+{"kind": "verdict", "object": "uniprot:P47738", "ok": false, "paper": "PPR900317", "sentence": "ALDH2 Competitively Binds eIF3E to Modulate Translation eIF3E protein levels decreased significantly in infarct tissues on day 3 after MI compared with sham left ventricular tissues ( Figure S10C and S10D ), likely because of hypoxia-induced ROS-mediated translation inhibition.", "subject": "uniprot:P60229", "t": "2026-11-30T23:52:53Z", "trail": [["cheap", "ALDH2", false]]}
+{"kind": "verdict", "object": "uniprot:Q6NZJ6", "ok": false, "paper": "PPR900317", "sentence": "The predicted ALDH2 interaction sites on elF3E (A9, H12, Q241, T248, and T287) reside within its N-terminal two-thirds ( Figure S10E ), a region critical for eIF4G1 binding.", "subject": "uniprot:P60229", "t": "2026-11-30T23:52:54Z", "trail": [["cheap", "EIF4G1", false]]}
+{"kind": "verdict", "object": "uniprot:Q3TKT4", "ok": false, "paper": "PPR873241", "sentence": "These data suggest that MLF2 interacts with SWI/SNF complexes in the nucleus, where it acts as a chaperone to promote complex assembly and stability rather than the abundance of individual subunits.", "subject": "uniprot:Q99KX1", "t": "2026-11-30T23:52:55Z", "trail": [["cheap", "Smarca4", false]]}
+{"candidates": 13, "kind": "turn", "papers": 30, "released": 3, "sealed": 6, "spent": 5.1006, "t": "2026-11-30T23:53:13Z"}

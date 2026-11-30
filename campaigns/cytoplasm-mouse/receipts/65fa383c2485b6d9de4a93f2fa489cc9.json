@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q03145",
+  "root": "58adec7a07b773e10aee0847effef092e3bf73817832293ada90787d6ae2292f",
+  "receipt": {
+    "success": true,
+    "transaction": "58adec7a07b773e10aee0847effef092e3bf73817832293ada90787d6ae2292f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7efdd61e1688f8d658502f82af961444fe00ade22eac0b7dab44f290275d2041",
+            "id": "uniprot:Q03145",
+            "root": "58adec7a07b773e10aee0847effef092e3bf73817832293ada90787d6ae2292f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:53:07.504Z"
+          },
+          "sig": "QTGayWNwmRORELyUSn9qIRhU5KnDJ6xWb5ZwjMNaC8GK-3OurLeydVmWh5n7vgL31QVIolgztinkzOE82n05BQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ephrin type-A receptor 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q03145.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ce3dacc82355874096272c53bbbca265eea9026fb2f15ffa4a02da7531a629b0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q03145"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "977"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q03145.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3837e1aa083f578c9179bdd9e3b2b0ebe980361d800f99637c7b331c29a26e87"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q03145"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9R117"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41882003%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b03a8902e811211a766c609135dddda078ba8079bcd7d3a6094bc542c6945587"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q03145",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "jaH_6R0fPbX2VYBJWp7nSQ-jiENHK79BFf5OQ0QDnB2KQ_eVTGMU9wHBVehh--fu9koIeJGn2WjnWazUF1ypDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41882003"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41882003%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b03a8902e811211a766c609135dddda078ba8079bcd7d3a6094bc542c6945587"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q03145",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "iArYAcsGtSVby_a567D1bzjhafI2OXdzryM3IFNE2Y4NyvQ_8AD34RV_viucUBMdxhraqVDiHAfVxGPTkNpnAg"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41634378",
+  "root": "49596d0ff0a1ae446bc5a0d5c606a39db7f73d2f2f6f91afcc0337c51c970d4d",
+  "receipt": {
+    "success": true,
+    "transaction": "49596d0ff0a1ae446bc5a0d5c606a39db7f73d2f2f6f91afcc0337c51c970d4d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "def7261f8a34bba8d05d9b0e5b1465c55be92b512694fe99ff8c7d00e0a9cbe9",
+            "id": "pmid:41634378",
+            "root": "49596d0ff0a1ae446bc5a0d5c606a39db7f73d2f2f6f91afcc0337c51c970d4d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:53:10.325Z"
+          },
+          "sig": "yClZk6t4PvSMoeB0XCR_2YHlEa83exJfHkl6IWG4TWErU3NF8P1PLISo5LhQUjcDNhI-ai5MA5wQAPMqzm8CDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CMTM6 suppresses cell-surface expression of death receptor FAS in mice but not in humans."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41634378%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:95af0aac5e06a47611bb194eb2f21e262395ff007d68a73c221d63daca89b6f4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41634378"
+    }
+  ]
+}

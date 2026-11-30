@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41882003",
+  "root": "79dc919e822fc994fa43dcdc3bce0c4f7a8c8ef2fdc2e81dcd6350465e172ee3",
+  "receipt": {
+    "success": true,
+    "transaction": "79dc919e822fc994fa43dcdc3bce0c4f7a8c8ef2fdc2e81dcd6350465e172ee3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8954c397b3e09ae5739c9b4c5fe7609d02854faf9302df10cceebbe428120198",
+            "id": "pmid:41882003",
+            "root": "79dc919e822fc994fa43dcdc3bce0c4f7a8c8ef2fdc2e81dcd6350465e172ee3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:53:11.998Z"
+          },
+          "sig": "UECdsOpCuOs_bBasuYukPuwFw5biGrrGv5FYRP518ENPsd7Ydc60U-rlsKLPlULY-VBzM202dUmylnZLVv4mBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Extracellular matrix rigidity controls breast cancer metastasis via TYK2-mediated mechanotransduction."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41882003%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:813f7cf453c7777b3a4f8ae845ddfce196f27d981d109b6b2bc701abad897724"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41882003"
+    }
+  ]
+}

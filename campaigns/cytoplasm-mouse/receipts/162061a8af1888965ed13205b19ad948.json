@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42423462",
+  "root": "79e41f4119aa0775c64cc1306ca453f6e9fc8bc37a7882f186a4e43d9cf0aeff",
+  "receipt": {
+    "success": true,
+    "transaction": "79e41f4119aa0775c64cc1306ca453f6e9fc8bc37a7882f186a4e43d9cf0aeff",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e562c65fcafad1afc463b80777195256e2f68ada5a617d35d4b7bf32bda31583",
+            "id": "pmid:42423462",
+            "root": "79e41f4119aa0775c64cc1306ca453f6e9fc8bc37a7882f186a4e43d9cf0aeff",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:53:13.732Z"
+          },
+          "sig": "OtDMhKqsnb1bpMmbfCCSA7LxKWbPAulbxsvuCP2fy0FMXEhAF5yzL7qZppq-ERbJ6NiEvUO8o5jQ2XjgJzFcDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The targeted cytosolic degradation of class I histone deacetylases is essential for efficient alphaherpesvirus replication."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42423462%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e75f64aebaa6d3db574b73a8cbdcde3c0acabc9d8af70f9728dc98428492f472"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42423462"
+    }
+  ]
+}
