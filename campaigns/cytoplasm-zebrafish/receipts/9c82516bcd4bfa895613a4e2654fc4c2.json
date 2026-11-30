@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38801077",
+  "root": "db39ada1192e4101fc07b4acffc801c029c6b19993fd640c5af2e5f7442568a0",
+  "receipt": {
+    "success": true,
+    "transaction": "db39ada1192e4101fc07b4acffc801c029c6b19993fd640c5af2e5f7442568a0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c53e2f105783b051cd88d3ff2e9459275014b929c71d841fbfbdf38b19edad34",
+            "id": "pmid:38801077",
+            "root": "db39ada1192e4101fc07b4acffc801c029c6b19993fd640c5af2e5f7442568a0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:13:47.801Z"
+          },
+          "sig": "DEu3rsbksxPyr8tfXh0SWUgZR0wrBwO_7POY3KMFGwLhb8ncfieAAZJzkscZdd0D3K6VmN2V-FdRRt-54OcoCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "IRF2BP2 counteracts the ATF7/JDP2 AP-1 heterodimer to prevent inflammatory overactivation in acute myeloid leukemia (AML) cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38801077%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0b9e42a8560d689fc8cd31acf1a69a6c085d9325022fd6f124a0142b75e66bf5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38801077"
+    }
+  ]
+}

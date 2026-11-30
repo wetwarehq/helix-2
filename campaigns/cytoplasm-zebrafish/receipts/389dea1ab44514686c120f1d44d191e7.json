@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q7T2G1",
+  "root": "7676a443e3eb6cf80a62cb137857d53eacf470fc46f142d43de9776e7bc140e6",
+  "receipt": {
+    "success": true,
+    "transaction": "7676a443e3eb6cf80a62cb137857d53eacf470fc46f142d43de9776e7bc140e6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7dee2c0c47b09a4a789bbdcc80c297d4821dd672dbbe8b4ec524f6fb5ebfc451",
+            "id": "uniprot:Q7T2G1",
+            "root": "7676a443e3eb6cf80a62cb137857d53eacf470fc46f142d43de9776e7bc140e6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:13:39.869Z"
+          },
+          "sig": "IyOd51obGgxUKs_en9CM44iz5SwwT92Vhwqe2E37AcXWCDAwdt3DscaDgluLNYJ_kCaC68NFOKyyN8JrXtpRBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Interferon regulatory factor 2-binding protein 2-B"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q7T2G1.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:bc9c1e8b81f6756af7fec107e879cd8664da82c2b5db4ddc5fe3fff9d08ec266"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7T2G1"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "501"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q7T2G1.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1158e7e12c5e7362318e5e3c2e1f2f1ab49578ab1d1691e9818a7c3f6b30b528"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7T2G1"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q1LV17"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38801077%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d5d99059fdbe06b5966afda60346b51ca050a97d469492c550e6f20ab6c8776a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7T2G1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "65NW569qxI_mSG6GIeGD1aMEOvRxFQkWulbXcxCuPvRqqUZIYSZVHJRNQ8w9r4rce6w40b-jVZs3AbcYUt-WAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38801077"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38801077%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d5d99059fdbe06b5966afda60346b51ca050a97d469492c550e6f20ab6c8776a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7T2G1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "KpAXa_dfLp8_2kjA7kw5JTXr7q7Fh6-4h33TVNMk3pt0ymsQypMbrm9VS5F2iFRAdFU47TXr-U5EzFv8z2F5Aw"
+        }
+      ]
+    }
+  ]
+}
