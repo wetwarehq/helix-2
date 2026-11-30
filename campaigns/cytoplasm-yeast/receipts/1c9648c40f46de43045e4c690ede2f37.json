@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37712304",
+  "root": "38a16530a45064258da7bee36c171e2d3fbc4385275d564a416f77a81910c32a",
+  "receipt": {
+    "success": true,
+    "transaction": "38a16530a45064258da7bee36c171e2d3fbc4385275d564a416f77a81910c32a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ff011ebeccf39a4b8f96e545d9aaf84372fc311ad5d16b68a741fe32c33b099b",
+            "id": "pmid:37712304",
+            "root": "38a16530a45064258da7bee36c171e2d3fbc4385275d564a416f77a81910c32a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:04:11.521Z"
+          },
+          "sig": "XqeEPAFMd5rtr2s1db3wYXkmoJdTKvBx6uF3dIZT9nIF-ZZYyRMG_tspcpyNJmeAvuOVxXxH8rea7Ja_gJprCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cdc42 couples septin recruitment to the axial landmark assembly via Axl2 in budding yeast."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37712304%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bddd515af9a973fb42ba5fbc0a47f842fd2d8f3fa9b507b74c4523bbc0e9a83a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37712304"
+    }
+  ]
+}

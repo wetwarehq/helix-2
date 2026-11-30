@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39601790",
+  "root": "bed9de991ac02d10a170ce9757d88cc24fe4d4b8f5ae39b011dd126429f5dd2e",
+  "receipt": {
+    "success": true,
+    "transaction": "bed9de991ac02d10a170ce9757d88cc24fe4d4b8f5ae39b011dd126429f5dd2e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "05f3bab29475f177a8f4db880d04350d1c2ac97e38f06c151029c7669e7ac6eb",
+            "id": "pmid:39601790",
+            "root": "bed9de991ac02d10a170ce9757d88cc24fe4d4b8f5ae39b011dd126429f5dd2e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:04:14.528Z"
+          },
+          "sig": "pHwfwQeOk7pVstZ0VNLLZp7uMXAMRoTXve-GXLlh6yBqCAkHtj3Pvl45MWF_Hn5n9AXMoFQ1DM4EA6hsFNErDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nap1 and Kap114 co-chaperone H2A-H2B and facilitate targeted histone release in the nucleus."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39601790%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:57e7caa4d7a29100cf909be5cb52b857db2d660391ab58955173f6e3e6d12d7d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39601790"
+    }
+  ]
+}

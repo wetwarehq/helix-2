@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P38928",
+  "root": "5b568011e65e41093541e7f8188924b0552669ecb380538bdd95524ec1d06ff2",
+  "receipt": {
+    "success": true,
+    "transaction": "5b568011e65e41093541e7f8188924b0552669ecb380538bdd95524ec1d06ff2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a4f6c2832d2a76b1a997810c62d1c3540152e4910a6342f7956c6370d798df67",
+            "id": "uniprot:P38928",
+            "root": "5b568011e65e41093541e7f8188924b0552669ecb380538bdd95524ec1d06ff2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:03:57.324Z"
+          },
+          "sig": "zHSJCKI3NR9lL9VX8wUvJLa6nMxgmuqgjCcdpx93d6K9eMd5KlhRZmyOA_9rdmmJ2KG73QCeXWeDYRV4_5PCBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Axial budding pattern protein 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P38928.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f87e95b045c4d1003131c0d3213d6c263e383c55a11d027bce461ac59fa8bcba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38928"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "823"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P38928.json",
+        "field": "/sequence/length",
+        "digest": "sha256:7a84ae249fa744b8c1acb6c5247c2cf443e31870aa7217f4a9cd9b157dbd54ef"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38928"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P19073"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37712304%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:96e238e79c0236965061b84dc089ac9dce18d7850a034486a2f0774801ff5aea"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38928",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "mnlRT-ctGmaOwaGamXntDa6CO-wCUCjynkrBQtcUdMUy4eqWFa9XrH7Fe-YSHbYmtIbtjWIJuFpbZAwqofW8CA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37712304"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37712304%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:96e238e79c0236965061b84dc089ac9dce18d7850a034486a2f0774801ff5aea"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38928",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "-r8ZaJKiGngzL375IlxhawqQ6VduVPyJIg8UelUQaP3ZkldRfqFhZUQZUrFmpJsm1IuZdHHcHy4jQG4xosdkAA"
+        }
+      ]
+    }
+  ]
+}

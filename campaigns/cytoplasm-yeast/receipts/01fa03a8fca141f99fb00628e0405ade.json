@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40396489",
+  "root": "a3ffe23cd00c3b5b41687711dc576e867cb398cea5ad685c5f9d6ede3de4be04",
+  "receipt": {
+    "success": true,
+    "transaction": "a3ffe23cd00c3b5b41687711dc576e867cb398cea5ad685c5f9d6ede3de4be04",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2b309fcd3e02fa7bc863bc2c51f635a8e90adc344caae4269d994e44b2d9d9b9",
+            "id": "pmid:40396489",
+            "root": "a3ffe23cd00c3b5b41687711dc576e867cb398cea5ad685c5f9d6ede3de4be04",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:04:24.380Z"
+          },
+          "sig": "lTzVimqISPuia0wt7LVG_jCTGVnjCEIhFWaAnI58tBJNzgXmkG4CpAz_hwmvFBsGnk57lu7zYwEkjsfD1N2BDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Functional divergence of TBP homologs through distinct DNA-binding dynamics."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40396489%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9eb5b8ce63a7e152abc148b3282256922024e2a97801b5df0bf87d96ce55076a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40396489"
+    }
+  ]
+}

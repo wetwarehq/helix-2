@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P20226",
+  "root": "75724fc63672419eb390f0f51415b00e6a2fe85d3d89636873a99d3728f80642",
+  "receipt": {
+    "success": true,
+    "transaction": "75724fc63672419eb390f0f51415b00e6a2fe85d3d89636873a99d3728f80642",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c289a88c5dd53ce9247ebbe7ce2fddd01499ca6a098fcd70015ba94d755de760",
+            "id": "uniprot:P20226",
+            "root": "75724fc63672419eb390f0f51415b00e6a2fe85d3d89636873a99d3728f80642",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:03:38.232Z"
+          },
+          "sig": "GTIcU4Vmx7XgiQNgnLGJnKB_52XPAD2caxgkg5uy9TU4_h67apJUWM0fZJan1EDkqpujjhEByOtOGvuBNtTOBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TATA-box-binding protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P20226.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:fba34131598b03fffa05a3332f16285038396d0badd50bf3b385360fbdb196f2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P20226"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "339"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P20226.json",
+        "field": "/sequence/length",
+        "digest": "sha256:fc95ce176603e9e1d1ffee39023b31dd856e00ad030526902604ed2a68a12c4b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P20226"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q92994"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40396489%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:bc2eba90589ac9b595e92a7d5752f39ed1af6cac6221f374669f2a0f927e5716"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P20226",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "TelfqWSilZNV6ysKHikNVZirjmbVYYRdIvScbMgXjrMRITBSZ2bTNASF7-RQGwzQ_XqeCLEkFAhwJmK5mYDmCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40396489"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40396489%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:bc2eba90589ac9b595e92a7d5752f39ed1af6cac6221f374669f2a0f927e5716"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P20226",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "JRSQUuiwenQLmOlgRz9UJw52lH6XRRFAffrXIYSa1vjHHwqpnCiA6uIJ8PBK6YsZh1JygHjAbM5-G-dBacCLAg"
+        }
+      ]
+    }
+  ]
+}
