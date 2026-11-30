@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33871640",
+  "root": "ca7a471511366f7a3b14502c0b8146aa7c9a9db91b6d84aedb945c299ee109f0",
+  "receipt": {
+    "success": true,
+    "transaction": "ca7a471511366f7a3b14502c0b8146aa7c9a9db91b6d84aedb945c299ee109f0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ced456d2eedf42d0795e313e6a4ef97130344f84f7ce2eb32797516c2b032915",
+            "id": "pmid:33871640",
+            "root": "ca7a471511366f7a3b14502c0b8146aa7c9a9db91b6d84aedb945c299ee109f0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:24.143Z"
+          },
+          "sig": "0sGjL3_kpuBA1SmsfKkswZ6g3jnIOu1RplL0o5WoRw8ZFQu32VVySlcr2jJf6QOZfU5KOsNQkne564jqVx6fAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Arabidopsis myosin XIK interacts with the exocyst complex to facilitate vesicle tethering during exocytosis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33871640%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3e12c3264419086c6e77f1bf36646df88f0b7aed0cf35205aa86ec7b6accc18a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33871640"
+    }
+  ]
+}

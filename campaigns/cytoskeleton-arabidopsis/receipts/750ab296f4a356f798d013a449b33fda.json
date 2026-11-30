@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33949948",
+  "root": "82c56f56741b3158dc661f708517426e89cd8007ca4db28424f8cc627a1109a6",
+  "receipt": {
+    "success": true,
+    "transaction": "82c56f56741b3158dc661f708517426e89cd8007ca4db28424f8cc627a1109a6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fe63c745012330aca84745436a36d6ed2776f969982f8b4eefa87b4e3509c33d",
+            "id": "pmid:33949948",
+            "root": "82c56f56741b3158dc661f708517426e89cd8007ca4db28424f8cc627a1109a6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:25.950Z"
+          },
+          "sig": "k4_OiHTlqBtD17Pwm8Y_mOGD9xfeTiu852AEepOQbBR5kpc_d7IHQH6EdwB2rr7OduMPIpuAFPuwY2CjWN6cBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CM1-driven assembly and activation of yeast \u03b3-tubulin small complex underlies microtubule nucleation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33949948%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1d435ad560b421c2b01e3a305e21b022f2ab0823db18354bf4082057a94e1b5f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33949948"
+    }
+  ]
+}
