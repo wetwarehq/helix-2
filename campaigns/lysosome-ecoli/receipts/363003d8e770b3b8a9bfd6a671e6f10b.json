@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33067390",
+  "root": "59f464122c989bcd2b8f3b42129933352d6adf5dcac55597017df9b24d87041d",
+  "receipt": {
+    "success": true,
+    "transaction": "59f464122c989bcd2b8f3b42129933352d6adf5dcac55597017df9b24d87041d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1ba7b12a39e7e038e6219346f966de4fa56ed43fc45d3572ef335cd5a20e99a2",
+            "id": "pmid:33067390",
+            "root": "59f464122c989bcd2b8f3b42129933352d6adf5dcac55597017df9b24d87041d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:59:41.353Z"
+          },
+          "sig": "W7HrE06sm9uEdSsjS5r9lwvh7bkDIlC_ByDKw-YZy0n9nnQMQLtDy8856DPXRswbWBHjUJ-beW2lSB4YzafqBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mapping glycan-mediated galectin-3 interactions by live cell proximity labeling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33067390%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:72d96422a725a8c28c93817c022c238cbf05059d7c1e474abaad56f4bc4efbc8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33067390"
+    }
+  ]
+}

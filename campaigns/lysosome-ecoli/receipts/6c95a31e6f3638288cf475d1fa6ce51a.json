@@ -1,0 +1,44 @@
+{
+  "page": "pmid:29778605",
+  "root": "d565e14fb052857c530df7e6f9a4cd70ff8215d0236ad3b71acde93d8a2e7eaf",
+  "receipt": {
+    "success": true,
+    "transaction": "d565e14fb052857c530df7e6f9a4cd70ff8215d0236ad3b71acde93d8a2e7eaf",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "402f4f269c1d362c3353332b7c34cb724f76a9bbeea531bf4914b519ede9761f",
+            "id": "pmid:29778605",
+            "root": "d565e14fb052857c530df7e6f9a4cd70ff8215d0236ad3b71acde93d8a2e7eaf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:59:38.036Z"
+          },
+          "sig": "R6YE7L9JTG3kow33qLHNz1HV4CKCSTl4RdkHwhGlytTegKp_bl3HdclWrkSy_c5VHr0d0oz_5W2QqTQDEBepAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Proteomic and Biochemical Comparison of the Cellular Interaction Partners of Human VPS33A and VPS33B."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29778605%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:90c3806401c339f673a939180552ada24d22f13616f0acd7b3c35ebcdd151ffa"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:29778605"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32437499",
+  "root": "b58fba9e0c3f3d7c514c4de1356bc4a42d1d366ead8aa0bf6fcad806824fda82",
+  "receipt": {
+    "success": true,
+    "transaction": "b58fba9e0c3f3d7c514c4de1356bc4a42d1d366ead8aa0bf6fcad806824fda82",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0c608011cbcc7002a5bd3c745f92927f2b62c27f31a6de7224ffe5181c828dae",
+            "id": "pmid:32437499",
+            "root": "b58fba9e0c3f3d7c514c4de1356bc4a42d1d366ead8aa0bf6fcad806824fda82",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:59:39.763Z"
+          },
+          "sig": "oRO9rQUe6FBXtu1CinHSimSz2l7M2O-NC6Wc0sYCmUVKXEyqNvKL7KxEaicN6Q3VVum5h4UxE9CMvn9AtPQJCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A PI3K-WIPI2 positive feedback loop allosterically activates LC3 lipidation in autophagy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32437499%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a685f73443401b457905835181c07c90f67821c722d3a89f23db364c3a6ed6f1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32437499"
+    }
+  ]
+}

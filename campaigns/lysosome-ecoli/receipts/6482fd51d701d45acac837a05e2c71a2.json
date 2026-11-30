@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9Y4P8",
+  "root": "c8c3e26571093e9c8362897886d6d3b84286fb84b152752c141bb61b9afafe91",
+  "receipt": {
+    "success": true,
+    "transaction": "c8c3e26571093e9c8362897886d6d3b84286fb84b152752c141bb61b9afafe91",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2df36bdd5bf5f1e4a4f445872921353a5c7c38be8533cff6a6447903419ccdc3",
+            "id": "uniprot:Q9Y4P8",
+            "root": "c8c3e26571093e9c8362897886d6d3b84286fb84b152752c141bb61b9afafe91",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:59:36.327Z"
+          },
+          "sig": "WlZHLIt3D710CoFUoB1ExpiBdZYFin5jVUSfpqJJvWkMnsHsetsi_N0C29_uxz1UD1b-DzNUX4Gz8PEl6Z0XDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "WD repeat domain phosphoinositide-interacting protein 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y4P8.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:21726f2e32db506ced0ad29cefd4638743f7b944f7dbb23e6a9d71d5eed7d8b0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y4P8"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "454"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y4P8.json",
+        "field": "/sequence/length",
+        "digest": "sha256:48f89b630677c2cbb70e2ba05bf7a3633294e368a45bdc2c7df9d832f9e0c941"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y4P8"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q676U5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32437499%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:118ac36a099d251a4af369b1d98caa6328eac35ab3c399190ba89233e8fa6ff3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y4P8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "J1W6Kbvbs9hfy4fLqVHMXaJdIPLab4IQzx2gZXoF_TOdjS8JZiJqBPmoCOFNXbQD6iKFJm_p7S3YySwVHEcFAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32437499"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32437499%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:118ac36a099d251a4af369b1d98caa6328eac35ab3c399190ba89233e8fa6ff3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y4P8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zsUZdFgrr_PynbBMOsCwVTijU9BuDW0ov-foc0KeL5Xon7kfoEusmH4GY0jnlnvjv7tKk1BLZwFQMg7rEY4VBg"
+        }
+      ]
+    }
+  ]
+}
