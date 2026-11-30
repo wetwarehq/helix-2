@@ -237,3 +237,66 @@
 {"kind": "verdict", "object": "chebi:15422", "ok": false, "paper": "PPR706867", "sentence": "Thermal shift assays confirmed that ADP, ATP, and AMP-PNP, each in the presence of Mg 2+ , bind and stabilize monomeric Ph PINK1 (fig. S1).", "subject": "uniprot:Q9BXM7", "t": "2026-11-30T21:39:49Z", "trail": [["cheap", "ATP", true], ["cheap", "dopamine", false], ["cheap", "cholesterol", false], ["strong", "ATP", false]]}
 {"kind": "verdict", "object": "uniprot:P40926", "ok": true, "paper": "PPR660675", "sentence": "However, when mtHsp60 is incubated with chemically denatured FITC-mtMDH (FITC-mtMDH denat ), the A 495 peak shifts to an elution volume corresponding to that of mtHsp60 heptamers, indicating that mtHsp60 stably binds unfolded mtMDH.", "subject": "uniprot:P10809", "t": "2026-11-30T21:39:53Z", "trail": [["cheap", "unfolded mtMDH (MDH2)", true], ["cheap", "HBB", false], ["cheap", "MB", false], ["strong", "unfolded mtMDH (MDH2)", true], ["strong", "TTR", false]]}
 {"candidates": 11, "kind": "turn", "papers": 30, "released": 3, "sealed": 6, "spent": 1.2706, "t": "2026-11-30T21:40:21Z"}
+{"chars": 920, "kind": "distil", "n": 1, "paper": "PPR600845", "t": "2026-11-30T21:49:44Z"}
+{"chars": 3619, "kind": "distil", "n": 4, "paper": "PPR876363", "t": "2026-11-30T21:49:47Z"}
+{"code": "unresolved", "gene": "CASP11", "kind": "refuse", "paper": "PPR876363", "partner": "VGRG2B", "t": "2026-11-30T21:49:49Z"}
+{"code": "unresolved", "gene": "NLRP3", "kind": "refuse", "paper": "PPR876363", "partner": "VGRG2B", "t": "2026-11-30T21:49:49Z"}
+{"code": "unresolved", "gene": "CASP4", "kind": "refuse", "paper": "PPR876363", "partner": "VGRG2B", "t": "2026-11-30T21:49:51Z"}
+{"kind": "skip", "paper": "PPR1225687", "t": "2026-11-30T21:49:51Z", "why": "no cue window"}
+{"chars": 1079, "kind": "distil", "n": 0, "paper": "PPR784994", "t": "2026-11-30T21:49:52Z"}
+{"chars": 1333, "kind": "distil", "n": 3, "paper": "PPR868355", "t": "2026-11-30T21:49:55Z"}
+{"code": "unresolved", "gene": "ACC1", "kind": "refuse", "paper": "PPR868355", "partner": "ACC1", "t": "2026-11-30T21:49:57Z"}
+{"kind": "skip", "paper": "PPR675873", "t": "2026-11-30T21:49:59Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1214174", "t": "2026-11-30T21:49:59Z", "why": "no cue window"}
+{"chars": 2448, "kind": "distil", "n": 3, "paper": "PPR494317", "t": "2026-11-30T21:50:01Z"}
+{"kind": "skip", "paper": "PPR989681", "t": "2026-11-30T21:50:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR858144", "t": "2026-11-30T21:50:05Z", "why": "no cue window"}
+{"chars": 1247, "kind": "distil", "n": 2, "paper": "PPR525744", "t": "2026-11-30T21:50:08Z"}
+{"code": "unresolved", "gene": "HeLEA1", "kind": "refuse", "paper": "PPR525744", "partner": "POPS", "t": "2026-11-30T21:50:14Z"}
+{"code": "unresolved", "gene": "HeLEA1", "kind": "refuse", "paper": "PPR525744", "partner": "phosphatidylinositol", "t": "2026-11-30T21:50:15Z"}
+{"chars": 783, "kind": "distil", "n": 2, "paper": "PPR960404", "t": "2026-11-30T21:50:17Z"}
+{"code": "unresolved", "gene": "ChREBP", "kind": "refuse", "paper": "PPR960404", "partner": "glucose-6-phosphate", "t": "2026-11-30T21:50:19Z"}
+{"code": "unresolved", "gene": "ChREBP", "kind": "refuse", "paper": "PPR960404", "partner": "glycerol-3-phosphate", "t": "2026-11-30T21:50:20Z"}
+{"chars": 542, "kind": "distil", "n": 1, "paper": "PPR920194", "t": "2026-11-30T21:50:22Z"}
+{"code": "unresolved", "gene": "PNPT1", "kind": "refuse", "paper": "PPR920194", "partner": "DNA20", "t": "2026-11-30T21:50:27Z"}
+{"chars": 1848, "kind": "distil", "n": 1, "paper": "PPR787888", "t": "2026-11-30T21:50:28Z"}
+{"code": "unresolved", "gene": "MGME1", "kind": "refuse", "paper": "PPR787888", "partner": "MGME1", "t": "2026-11-30T21:50:29Z"}
+{"kind": "skip", "paper": "PPR892112", "t": "2026-11-30T21:50:29Z", "why": "no cue window"}
+{"chars": 2024, "kind": "distil", "n": 3, "paper": "PPR654548", "t": "2026-11-30T21:50:32Z"}
+{"chars": 4516, "kind": "distil", "n": 3, "paper": "PPR890196", "t": "2026-11-30T21:50:54Z"}
+{"code": "unresolved", "gene": "FIP200", "kind": "refuse", "paper": "PPR890196", "partner": "ATG13", "t": "2026-11-30T21:50:58Z"}
+{"code": "unresolved", "gene": "ULK1", "kind": "refuse", "paper": "PPR890196", "partner": "FIP200", "t": "2026-11-30T21:50:58Z"}
+{"kind": "skip", "paper": "PPR1218294", "t": "2026-11-30T21:50:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR886162", "t": "2026-11-30T21:50:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR840837", "t": "2026-11-30T21:50:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR978983", "t": "2026-11-30T21:50:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR705582", "t": "2026-11-30T21:50:58Z", "why": "no cue window"}
+{"chars": 3082, "kind": "distil", "n": 3, "paper": "PPR803016", "t": "2026-11-30T21:51:01Z"}
+{"code": "unresolved", "gene": "HTT", "kind": "refuse", "paper": "PPR803016", "partner": "ssRNA", "t": "2026-11-30T21:51:07Z"}
+{"code": "unresolved", "gene": "HTT", "kind": "refuse", "paper": "PPR803016", "partner": "RNA motif", "t": "2026-11-30T21:51:08Z"}
+{"code": "unresolved", "gene": "HTT", "kind": "refuse", "paper": "PPR803016", "partner": "NEAT1", "t": "2026-11-30T21:51:09Z"}
+{"kind": "skip", "paper": "PPR954183", "t": "2026-11-30T21:51:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR926361", "t": "2026-11-30T21:51:09Z", "why": "no cue window"}
+{"chars": 3450, "kind": "distil", "n": 2, "paper": "PPR646558", "t": "2026-11-30T21:51:11Z"}
+{"code": "unresolved", "gene": "bL38", "kind": "refuse", "paper": "PPR646558", "partner": "uL6", "t": "2026-11-30T21:51:13Z"}
+{"code": "unresolved", "gene": "bL38", "kind": "refuse", "paper": "PPR646558", "partner": "uL14", "t": "2026-11-30T21:51:14Z"}
+{"chars": 1052, "kind": "distil", "n": 0, "paper": "PPR857576", "t": "2026-11-30T21:51:15Z"}
+{"chars": 805, "kind": "distil", "n": 0, "paper": "PPR1076872", "t": "2026-11-30T21:51:16Z"}
+{"kind": "skip", "paper": "PPR1008034", "t": "2026-11-30T21:51:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR887834", "t": "2026-11-30T21:51:16Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P26641", "ok": false, "paper": "PPR600845", "sentence": "Our results showed that TRAP1 binds EEF1G in HeLa cells directly, thus also confirming the presence of TRAP1 in the cytosolic compartment and its association with the cytosolic translational machinery ( Fig. 4 A).", "subject": "uniprot:Q12931", "t": "2026-11-30T21:51:18Z", "trail": [["cheap", "EEF1G", true], ["cheap", "ACTB", false], ["cheap", "MB", false], ["mid", "EEF1G", false]]}
+{"kind": "verdict", "object": "uniprot:Q8TDX7", "ok": false, "paper": "PPR876363", "sentence": "The binding of NLRP3 to NEK7 was immensely inhibited by the C-terminus of VgrG2b ( Figure 5I ).", "subject": "uniprot:Q96P20", "t": "2026-11-30T21:51:23Z", "trail": [["cheap", "NEK7", true], ["cheap", "CRP", false], ["cheap", "LEP", false], ["mid", "NEK7", true], ["mid", "CRP", false], ["strong", "NEK7", false]]}
+{"kind": "verdict", "object": "chebi:15956", "ok": true, "paper": "PPR868355", "sentence": "The biotin binds to a pocket formed by a CT-N and two CT-C subdomains ( Fig. 4A ).", "subject": "uniprot:Q13085", "t": "2026-11-30T21:51:29Z", "trail": [["cheap", "the biotin (biotin)", true], ["cheap", "dopamine", false], ["cheap", "cholesterol", false], ["mid", "the biotin (biotin)", true], ["mid", "dopamine", false], ["strong", "the biotin (biotin)", true], ["strong", "serotonin", false]]}
+{"kind": "verdict", "object": "chebi:15351", "ok": true, "paper": "PPR868355", "sentence": "In the structure of the ACC-inact filaments, no biotin is observed, but an acetyl-CoA is observed to bind to a pocket formed by the CT-N of one protomer and CT-C of the other protomer in each ACC1 homodimer ( Fig. 4B ).", "subject": "uniprot:Q13085", "t": "2026-11-30T21:51:37Z", "trail": [["cheap", "an acetyl-CoA (acetyl-CoA)", true], ["cheap", "dopamine", false], ["cheap", "calcium", false], ["mid", "an acetyl-CoA (acetyl-CoA)", true], ["mid", "dopamine", false], ["strong", "an acetyl-CoA (acetyl-CoA)", true], ["strong", "zinc", false]]}
+{"kind": "verdict", "object": "chebi:16474", "ok": true, "paper": "PPR494317", "sentence": "Subunit NDUFA9 binds one molecule of NADPH.", "subject": "uniprot:Q16795", "t": "2026-11-30T21:51:43Z", "trail": [["cheap", "NADPH", true], ["cheap", "serotonin", false], ["cheap", "glucose", false], ["mid", "NADPH", true], ["mid", "serotonin", false], ["strong", "NADPH", true], ["strong", "heparin", false]]}
+{"kind": "verdict", "object": "uniprot:Q16795", "ok": true, "paper": "PPR494317", "sentence": "In state 1, tether 1 is exposed on the surface of the membrane arm, extends across the tip of the NDUFA9 latch, and interacts with the latch via a salt bridge between Arg114 NDUFS2 and Glu368 NDUFA9 close to the \u03b21-\u03b22 loop ( Fig. 6 , inset a).", "subject": "uniprot:O75306", "t": "2026-11-30T21:51:48Z", "trail": [["cheap", "Glu368 NDUFA9 (NDUFA9)", true], ["cheap", "GAPDH", false], ["cheap", "HBB", false], ["mid", "Glu368 NDUFA9 (NDUFA9)", true], ["mid", "GAPDH", false], ["strong", "Glu368 NDUFA9 (NDUFA9)", true], ["strong", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:P03923", "ok": false, "paper": "PPR494317", "sentence": "In this state 1, Ser360 in the NDUFA9 latch interacts with the conserved Glu98 ND6 .", "subject": "uniprot:Q16795", "t": "2026-11-30T21:51:53Z", "trail": [["cheap", "conserved Glu98 ND6 (ND6)", true], ["cheap", "CRP", false], ["cheap", "INS", false], ["mid", "conserved Glu98 ND6 (ND6)", true], ["mid", "CRP", false], ["strong", "conserved Glu98 ND6 (ND6)", false]]}
+{"kind": "verdict", "object": "uniprot:O00429", "ok": true, "paper": "PPR654548", "sentence": "Consistent with the idea that the Fis1 arm might act kinetically, Fis1 has a similar affinity for Drp1 ( K D = 13 \u00b1 3 \u03bcM).", "subject": "uniprot:Q9Y3D6", "t": "2026-11-30T21:51:59Z", "trail": [["cheap", "Drp1 (DNM1L)", true], ["cheap", "INS", false], ["cheap", "ALB", false], ["mid", "Drp1 (DNM1L)", true], ["mid", "INS", false], ["strong", "Drp1 (DNM1L)", true], ["strong", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:O75143", "ok": false, "paper": "PPR890196", "sentence": "We confirmed that the ULK1 FIP2A mutant retains substantial affinity with ATG13 in vitro by ITC ( Figure 3\u2014figure supplement 1 ).", "subject": "uniprot:O75385", "t": "2026-11-30T21:52:00Z", "trail": [["cheap", "ATG13", false]]}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"uniprot:O75306\"}", "kind": "refused", "page": "uniprot:O75306", "status": 400, "t": "2026-11-30T21:52:06Z"}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"uniprot:O75306\"}", "kind": "refused", "page": "uniprot:O75306", "status": 400, "t": "2026-11-30T21:52:10Z"}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"uniprot:Q16795\"}", "kind": "refused", "page": "uniprot:Q16795", "status": 400, "t": "2026-11-30T21:52:26Z"}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"uniprot:Q16795\"}", "kind": "refused", "page": "uniprot:Q16795", "status": 400, "t": "2026-11-30T21:52:30Z"}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:36427319\"}", "kind": "refused", "page": "pmid:36427319", "status": 400, "t": "2026-11-30T21:52:35Z"}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:36427319\"}", "kind": "refused", "page": "pmid:36427319", "status": 400, "t": "2026-11-30T21:52:36Z"}
+{"candidates": 9, "kind": "turn", "papers": 30, "released": 5, "sealed": 4, "spent": 1.6661, "t": "2026-11-30T21:52:45Z"}

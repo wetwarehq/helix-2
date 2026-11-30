@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9Y3D6",
+  "root": "5372e182049b4cf9468f181e59489472101cba008979aa9ab4a6d05a969b86d2",
+  "receipt": {
+    "success": true,
+    "transaction": "5372e182049b4cf9468f181e59489472101cba008979aa9ab4a6d05a969b86d2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a952198e587d41e06f9c0cde4a7cadaf715c3066a9ca9f21a369c0bad8421915",
+            "id": "uniprot:Q9Y3D6",
+            "root": "5372e182049b4cf9468f181e59489472101cba008979aa9ab4a6d05a969b86d2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:52:34.134Z"
+          },
+          "sig": "NmVpP7V9S5r8CgITUMHZC2cVZxjxQHlJUixO3Gl5Gqs_cW6U-__g1C2zqwv83iXV8ZM0tg227AbIkXlmMemiCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mitochondrial fission 1 protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y3D6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2497a1e5900f6171479185711176d83c00c69d8d9f80cc4808c69864105a21e3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y3D6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "152"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y3D6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:043066daf2109523a7490d4bfad4766da5719950a2b5f96d192fc0537e84f32a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y3D6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O00429"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37866629%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cd7f64100e3f109967d9d1ca6fc6dfdb72c7f0d134460b6cf2e7b6fde91a6110"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y3D6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zZzRBLEtglm5tPM7_qjeLC8EGyDvIEI98ueuhuUxausxNxYwMbJYMJsx1PrjFldweoxgxslPzT0yNAbi9j4lBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37866629"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37866629%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cd7f64100e3f109967d9d1ca6fc6dfdb72c7f0d134460b6cf2e7b6fde91a6110"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y3D6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "0b37uDcq-QZ7wPBHkO9ZDusxVomCbIAL9kjDKhF2LIDrZynkC9ftm_UMLidLIKqPfTq_TOrbN_OvpOcN6EGVDg"
+        }
+      ]
+    }
+  ]
+}

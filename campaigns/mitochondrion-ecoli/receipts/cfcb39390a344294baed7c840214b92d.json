@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39383219",
+  "root": "9597e41189529f0e394bb92ea8e43ef9971820c04b374201a300b136dced37a4",
+  "receipt": {
+    "success": true,
+    "transaction": "9597e41189529f0e394bb92ea8e43ef9971820c04b374201a300b136dced37a4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1e1e6550ab4a515051dccbc57a20a0d9fe5c219b9b6a5dad961bd6c22d27d9ca",
+            "id": "pmid:39383219",
+            "root": "9597e41189529f0e394bb92ea8e43ef9971820c04b374201a300b136dced37a4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:52:45.337Z"
+          },
+          "sig": "GNWH7vd-tmzSA654dKY8W744NRUypb_xU2K8a2mPULvKoghMTP-AUEM61YVcdpmGGy5EZsxffNyN2O0RZ_JcBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Filament structures unveil the dynamic organization of human acetyl-CoA carboxylase."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39383219%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:55bf25fd297fae8879bf9f6b9c0446b7ec4dd5d29b7a604cf8580202cdd5553d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39383219"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37866629",
+  "root": "b80bb94fef02fd5e7b10d651d2ab446b8da37f6cea602c1831cce39961c453bd",
+  "receipt": {
+    "success": true,
+    "transaction": "b80bb94fef02fd5e7b10d651d2ab446b8da37f6cea602c1831cce39961c453bd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cbc45b00ed29505403e68ae34f05ced8ee48b67282ff13340862247ec624da87",
+            "id": "pmid:37866629",
+            "root": "b80bb94fef02fd5e7b10d651d2ab446b8da37f6cea602c1831cce39961c453bd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:52:43.354Z"
+          },
+          "sig": "XwygEAe2K4-NDJPa8fdADXVVc3iYG_tj07zHxcsIryWD2XDTRdWj_DhickYg4zAofJnhzW00akh6O-y1xYwpCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Human Fis1 directly interacts with Drp1 in an evolutionarily conserved manner to promote mitochondrial fission."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37866629%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6ea0a5d8153df4751cace6dddda45da51e276eb5be6069fd3129a22519edc710"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37866629"
+    }
+  ]
+}
