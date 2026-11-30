@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36322753",
+  "root": "d403b17bbd017acfe811b58fcb68bcc9ae1257757913df3d4edc0556aea7cff1",
+  "receipt": {
+    "success": true,
+    "transaction": "d403b17bbd017acfe811b58fcb68bcc9ae1257757913df3d4edc0556aea7cff1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d4cc7251389ec8e984034b6ce567e039fff4ede26e1e3ef7235eb969aab60c1d",
+            "id": "pmid:36322753",
+            "root": "d403b17bbd017acfe811b58fcb68bcc9ae1257757913df3d4edc0556aea7cff1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:51:05.766Z"
+          },
+          "sig": "i3IPy0J-UvKs5UhSRywVBlXs8WY5dP2T-u7lmJTMUe71tSdp7zmf85SINGJzggdEfwRaxUlU2sLzZd7SKnMpCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "IGF2BP2 promotes cancer progression by degrading the RNA transcript encoding a v-ATPase subunit."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36322753%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:13dfc24624fdd86294a76ab192ec0e8c93f1031705bb539c2053e74c2707d845"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36322753"
+    }
+  ]
+}

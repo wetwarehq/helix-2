@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9Y6M1",
+  "root": "973818cb4d736615d3059c0805d2db06707867d133a95dd14ce174bf104b05bd",
+  "receipt": {
+    "success": true,
+    "transaction": "973818cb4d736615d3059c0805d2db06707867d133a95dd14ce174bf104b05bd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9af254fff3068c5954bb5bb7feff518aaaf71be3ea9dad481013f74f9d806000",
+            "id": "uniprot:Q9Y6M1",
+            "root": "973818cb4d736615d3059c0805d2db06707867d133a95dd14ce174bf104b05bd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:50:54.243Z"
+          },
+          "sig": "lNwWtL7TObGknXpKmsGoJBTUjvTFAcMCNPNA4ixOQPY9fhY923dz1fvgSrFIgtAGd_Wi8fxkreT53SNE2bS0Bw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Insulin-like growth factor 2 mRNA-binding protein 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y6M1.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:d3f815012e215292e10284d5df2f69c118a5151fa38d140d7401210570452be5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y6M1"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "599"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y6M1.json",
+        "field": "/sequence/length",
+        "digest": "sha256:182dc6b90f1c9cd913c39a6b5506f582caba9ddeadafe32f5bdbac25efd705ac"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y6M1"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9H0D6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36322753%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7736c0338c15b11bb55f54bc1ce0a6cd460bd4c2edf8500eed60ed09a2d0de3c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y6M1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "jCPOp8U8sxRMBoHIukinxz1cs74fG-jZ--lGj163pHmFPBs_1JfSfIWW_-We00Md6qeNPveJ-b5qJpKcW-i6Cg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36322753"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36322753%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7736c0338c15b11bb55f54bc1ce0a6cd460bd4c2edf8500eed60ed09a2d0de3c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y6M1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "FixkGDuDaUEb6X0WlUu6_FK8mdpHFuyDOzbXDfvhivY2bYNckUxj8UAweM60EXC6v84y3h9ky995V7gLm3ecDg"
+        }
+      ]
+    }
+  ]
+}
