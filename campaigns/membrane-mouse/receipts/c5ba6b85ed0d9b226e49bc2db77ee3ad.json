@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42748138",
+  "root": "ac4f9592a7cb7f2e385131d8594b8ae845a1e3eee809d62bb5a7c911d7fdedb4",
+  "receipt": {
+    "success": true,
+    "transaction": "ac4f9592a7cb7f2e385131d8594b8ae845a1e3eee809d62bb5a7c911d7fdedb4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ef80a8e55f6209b3f34b5923d4ea7e924598062013ee53603366b294b6011853",
+            "id": "pmid:42748138",
+            "root": "ac4f9592a7cb7f2e385131d8594b8ae845a1e3eee809d62bb5a7c911d7fdedb4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:02:10.673Z"
+          },
+          "sig": "JNxuuc31qgz9f9VmnUboPaQox-gdn2YgobZSB89_51vSZh_jHaB2ia7PMGpQXMn7xpxLEHCNXqO4p--Q_V04Cg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TRPM2 is a direct pain transducer."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42748138%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5e8075de78566bf5f0d23ae340ae2ff1cdac7f8675c16d82ed616d3113237462"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42748138"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P26450",
+  "root": "373176b37f1575d2e13d61e12ad1596078afe9624bc17a5b0f02aa738d3990aa",
+  "receipt": {
+    "success": true,
+    "transaction": "373176b37f1575d2e13d61e12ad1596078afe9624bc17a5b0f02aa738d3990aa",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a94b82bec662aecd09c60911266a3694f1b6ebcb1a95c50faed4c99ca3c3f44a",
+            "id": "uniprot:P26450",
+            "root": "373176b37f1575d2e13d61e12ad1596078afe9624bc17a5b0f02aa738d3990aa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:01:56.719Z"
+          },
+          "sig": "vXX4bqmqCSQH7g74DqzyVQwvkZIlSt3kkjv0IOqxO76A40LdiWWzzx9rZzJ7LQfNNEv-gpr9MDr8g49TmPOqAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Phosphatidylinositol 3-kinase regulatory subunit alpha"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P26450.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1891920e1f6649b9b230ab169a26b608eebd9618e74590324763ada63eec942f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P26450"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "724"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P26450.json",
+        "field": "/sequence/length",
+        "digest": "sha256:68c6c6e9ad314d1a5c4d647cfb6ed84265e47cbc2a05a54fb58ae74c0085ef29"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P26450"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P35569"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39835783%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:48754d4889d4df6dbc4b7d40ec09beb84942d29950afc2ab2c912d43dfd9ee78"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P26450",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2qq80cJRUoHsbV7H1jpQmsCEk0wdCgCQCRAkIn2qXmS72K8_OWrVe7N5W98kutbY4jlf1eDRrqBbxsUs7YAYAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39835783"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39835783%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:48754d4889d4df6dbc4b7d40ec09beb84942d29950afc2ab2c912d43dfd9ee78"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P26450",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rttcCYr59Xda4J2yfV440-LxZ8kVwK7LZZpndR2_lgPD-2Wuk427eVeCQjmFJudF6Oc-FjFjN7KfBS-0wt1mAw"
+        }
+      ]
+    }
+  ]
+}
