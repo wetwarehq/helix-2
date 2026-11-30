@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9QZ88",
+  "root": "b8d0093dbe6ef641b7bfc90f0833e74b356446f089fd280455e5aa96f9dcbb1c",
+  "receipt": {
+    "success": true,
+    "transaction": "b8d0093dbe6ef641b7bfc90f0833e74b356446f089fd280455e5aa96f9dcbb1c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a646f3abf89b697274909a248da942a6b32eea8ae3581881ef3fec7ed50395e8",
+            "id": "uniprot:Q9QZ88",
+            "root": "b8d0093dbe6ef641b7bfc90f0833e74b356446f089fd280455e5aa96f9dcbb1c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:36:25.974Z"
+          },
+          "sig": "cVLmGyrghzIbZM1Gxv4DGfogz2TLaXRixqsz5kwrV-Qpd41xdXJlhkdAHDffZnYMbYKdNPbClEGLZcKupgKvCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Vacuolar protein sorting-associated protein 29"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9QZ88.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2cfa842b262a94d28279ea3a6637f124922ba5f6527e2426e1f36092e0c174ad"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9QZ88"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "182"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9QZ88.json",
+        "field": "/sequence/length",
+        "digest": "sha256:bfa7634640c53da7cb5e9c39031128c4e583399f936896f27f999f1d58d7b37e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9QZ88"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q6PGL7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38607248%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6d371bcc24e963096fe81807e51b1fc022ba0c7858170f2a9d20adfd609a4bad"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9QZ88",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "BaDLgNW0A4Jy5YDoAZ_wK4LPOnQhCvf083uxwh5olYyDm9UDxiyPPsXfEoi3b0WBmSqGDo4n0nyPl5g890WOBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38607248"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38607248%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6d371bcc24e963096fe81807e51b1fc022ba0c7858170f2a9d20adfd609a4bad"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9QZ88",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Xf9yCJnXIEufrA-VntSkY163d2XjmoqfgO5NcDycDr3IQqKLpC4U1QNGwD-GsVTKehV8y16428wdEYztJNbhDg"
+        }
+      ]
+    }
+  ]
+}

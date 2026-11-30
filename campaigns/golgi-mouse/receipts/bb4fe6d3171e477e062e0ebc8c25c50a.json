@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41271618",
+  "root": "0b3c824775c90a799de27720c3a6896b76141a67fe7d56d97aaec261a37c82a7",
+  "receipt": {
+    "success": true,
+    "transaction": "0b3c824775c90a799de27720c3a6896b76141a67fe7d56d97aaec261a37c82a7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0dbae921f1966886536730a0e21a81d2eb4778792c58a95eaaac0b6371f17cc8",
+            "id": "pmid:41271618",
+            "root": "0b3c824775c90a799de27720c3a6896b76141a67fe7d56d97aaec261a37c82a7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:36:42.855Z"
+          },
+          "sig": "4Iyq2Tt69U9xaNSW3nPg_q4IxObDcrxsgOlCCNYeCS7ucIilGqGyB0zYujiigAXcvhbA5yWb7qyJlIegnvrSDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Effect of OASL on oxaliplatin-induced immunogenic cell death in gastric cancer via the cGAS-STING signaling pathway."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41271618%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f50b45c8ebc6b492f485a20d33d641e158bcfb8c5001b08609b3f43038ac3172"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41271618"
+    }
+  ]
+}

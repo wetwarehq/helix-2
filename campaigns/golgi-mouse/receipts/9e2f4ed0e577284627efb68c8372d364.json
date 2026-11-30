@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38607248",
+  "root": "4029ecf7d69430bc9c13ac97e25219cf4fd6fc15ea33f040528702323180903f",
+  "receipt": {
+    "success": true,
+    "transaction": "4029ecf7d69430bc9c13ac97e25219cf4fd6fc15ea33f040528702323180903f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1b3bd61c0f401e84a35c879e5b869cb9c078a655ebc9ca6591ebc90e4e228fa1",
+            "id": "pmid:38607248",
+            "root": "4029ecf7d69430bc9c13ac97e25219cf4fd6fc15ea33f040528702323180903f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:36:41.120Z"
+          },
+          "sig": "klrkmribhwV1UtU6Qr4lj8JhtAaLUMdt-ceKgW9wD8NB7naTymV4axYvNlVQsWrI4aDw1-56KsOkMjiyDv8bDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Retromer-mediated recruitment of the WASH complex involves discrete interactions between VPS35, VPS29, and FAM21."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38607248%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cd3e75a34afcfc46b5ce3b796d56ea70643e76ec2ddc1e51df28e586f144b31a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38607248"
+    }
+  ]
+}
