@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38316984",
+  "root": "e6ec9142651e939619c3e81e6a89fe0886452ea8c6a1dd508cc82511d4d6f851",
+  "receipt": {
+    "success": true,
+    "transaction": "e6ec9142651e939619c3e81e6a89fe0886452ea8c6a1dd508cc82511d4d6f851",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8bc029d5076897196211e0c299e28b3819ba2af067fbe347a34d05d4eb014bb1",
+            "id": "pmid:38316984",
+            "root": "e6ec9142651e939619c3e81e6a89fe0886452ea8c6a1dd508cc82511d4d6f851",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:46:52.029Z"
+          },
+          "sig": "vlIOlfZXcfibnMB5uE17OTuxLu4px14bVB_aOezCds8gbZ_Hp1sTQp3V9M7QyngMsPBalskO5UB2-PIWTBq3Cg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A metabolite sensor subunit of the Atg1/ULK complex regulates selective autophagy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38316984%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:75e86e282be5e2cff1f08067386c44d632e97d7941054cd9520769c296db10f6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38316984"
+    }
+  ]
+}

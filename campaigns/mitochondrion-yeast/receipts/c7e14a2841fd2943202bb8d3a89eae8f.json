@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36164978",
+  "root": "f38ae79f90ee7d349763d336c08276f3883543f46f2c99ec6b24053727c7c5cc",
+  "receipt": {
+    "success": true,
+    "transaction": "f38ae79f90ee7d349763d336c08276f3883543f46f2c99ec6b24053727c7c5cc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c29725835769818c841652771487c1147eb417061efdfe139f328046e1824a1a",
+            "id": "pmid:36164978",
+            "root": "f38ae79f90ee7d349763d336c08276f3883543f46f2c99ec6b24053727c7c5cc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:46:47.542Z"
+          },
+          "sig": "4fgDJvA5hcx2hLJ6cCubLYp52qotCJ7M69Z3PsdFacxacXLd-d0bDAA4n_LN3htgiaj5E_75g64eVC-ekcnmCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Systematic multi-level analysis of an organelle proteome reveals new peroxisomal functions."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36164978%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:06220395c90fef8374d819a4fbdc4d0850c1c28f0e6be32eb8cef71d7d32b30d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36164978"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35876647",
+  "root": "d1d82a502d4aa0b872d6ccd5608ab374781e83e26622c51d483bbed7c2de697c",
+  "receipt": {
+    "success": true,
+    "transaction": "d1d82a502d4aa0b872d6ccd5608ab374781e83e26622c51d483bbed7c2de697c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7e73a2c873789374a11191049b24ba6b723b56d9ffb361ede3a09b740e135ba0",
+            "id": "pmid:35876647",
+            "root": "d1d82a502d4aa0b872d6ccd5608ab374781e83e26622c51d483bbed7c2de697c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:46:43.418Z"
+          },
+          "sig": "qWtd3bh06mIzEaqlTDUuqU1KOKi9WlqP9rlopQlo0Uz6ZuHpOWh0efPKRmY3BoHNq_TcyOlCyk7tT8UzTQShCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A network of cytosolic (co)chaperones promotes the biogenesis of mitochondrial signal-anchored outer membrane proteins."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35876647%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2b304f386bb5e60aa24f49b1e3d80dfdc944ecc97d6223ef2b03116606ca69f6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35876647"
+    }
+  ]
+}

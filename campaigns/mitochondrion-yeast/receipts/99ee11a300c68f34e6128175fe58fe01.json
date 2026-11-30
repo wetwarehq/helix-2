@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P36060",
+  "root": "a162cf22ef3f26f2b5f528d452dd78bb9e4229ed4de425131fc5da9b20afcbe9",
+  "receipt": {
+    "success": true,
+    "transaction": "a162cf22ef3f26f2b5f528d452dd78bb9e4229ed4de425131fc5da9b20afcbe9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c87a69066edd425baf74ee6683b000fb6dbede1b4d78a80e6c3e491b40df6c8d",
+            "id": "uniprot:P36060",
+            "root": "a162cf22ef3f26f2b5f528d452dd78bb9e4229ed4de425131fc5da9b20afcbe9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:46:31.678Z"
+          },
+          "sig": "SpwdlMM66YsQvgVLbuzozYfW8VjnOWRIZObhKciRi2-QqruV-5BtUtg0T7DVndvSuqIWbABhP3VRboyE_j6VAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "NADH-cytochrome b5 reductase 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P36060.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:818cd4876f2932da2f0b3219c61bb1eb1bb09390fefd1930950c47363cdadfcd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P36060"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "302"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P36060.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f32828acecb4282c87eaa554d2e1db74e418cd6845843012463a3324028bdd9d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P36060"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P10591"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35876647%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f1475098ae3b16f0e1f26be58d72330b75183a817aa077a216c706842e602467"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P36060",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "UhkZQhhI3IZPWcQI-UO_y9mH9FZOOFFpqNppj0Opckge2wD09pkaPoA14n3EutP46C-zJVlwj8ZCWIR312lbDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35876647"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35876647%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f1475098ae3b16f0e1f26be58d72330b75183a817aa077a216c706842e602467"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P36060",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "N2NERTlnQjRwxJSDlG8AoFhKopxXEY1h18DNsatYkcgrriDallBXmMsgyR_csohnEerK8sIAARqWdoX9zKtQDg"
+        }
+      ]
+    }
+  ]
+}
