@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39179739",
+  "root": "726e01c1197dc1763183f17542d77e034279d8713d3eaa5f62e94409463b2d27",
+  "receipt": {
+    "success": true,
+    "transaction": "726e01c1197dc1763183f17542d77e034279d8713d3eaa5f62e94409463b2d27",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "85a8dd8677305d2ff3cbb7651ae9999b03eba86e03b906390bc6784a57049f2d",
+            "id": "pmid:39179739",
+            "root": "726e01c1197dc1763183f17542d77e034279d8713d3eaa5f62e94409463b2d27",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:52:59.517Z"
+          },
+          "sig": "ZUN9JhV3NoTmEI8ql3qqTPAkJQgt-q7nENOvYzqUazPCNVEKouWAd5iG-PWMrUqc8l0cPozjyzmRFBsP9b4uAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis of the bacterial flagellar motor rotational switching."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39179739%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d737d5da71271296eb5bfa1465da857427307f11937345bccb8cc2fb2037bbdd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39179739"
+    }
+  ]
+}

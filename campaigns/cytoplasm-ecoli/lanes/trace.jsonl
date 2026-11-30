@@ -348,3 +348,74 @@
 {"kind": "verdict", "object": "uniprot:P0AB38", "ok": true, "paper": "PPR954715", "sentence": "PBP1b and LpoB form a transient complex Given that LpoB-mediated activation is critical for PBP1b catalysis in vivo, we sought to explore how LpoB contributes to each step of the polymerization reaction by measuring LpoB binding to PBP1b in the presence of lipid II substrate and glycan chain intermediates.", "subject": "uniprot:P02919", "t": "2026-11-30T21:39:09Z", "trail": [["cheap", "lpoB", true], ["cheap", "CRP", false], ["cheap", "APOA1", false], ["strong", "lpoB", true], ["strong", "GAPDH", false]]}
 {"kind": "verdict", "object": "uniprot:P23485", "ok": false, "paper": "PPR963803", "sentence": "The AlphaFold3 model also predicts that the FecR CTD fragment interacts with the N-terminal region of FecA through a \u03b2 -augmentation mechanism ( Fig. 5 A , Right Middle and Lower, SI Appendix , Fig. S5 A ).", "subject": "uniprot:P13036", "t": "2026-11-30T21:39:13Z", "trail": [["cheap", "FecR CTD fragment (fecR)", true], ["cheap", "MB", false], ["cheap", "HBB", false], ["strong", "FecR CTD fragment (fecR)", false]]}
 {"candidates": 4, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 1.168, "t": "2026-11-30T21:39:31Z"}
+{"chars": 1738, "kind": "distil", "n": 2, "paper": "PPR970100", "t": "2026-11-30T21:49:59Z"}
+{"code": "unresolved", "gene": "yukB", "kind": "refuse", "paper": "PPR970100", "partner": "yukD", "t": "2026-11-30T21:50:01Z"}
+{"code": "unresolved", "gene": "yukB", "kind": "refuse", "paper": "PPR970100", "partner": "yukB", "t": "2026-11-30T21:50:01Z"}
+{"kind": "skip", "paper": "PPR1091114", "t": "2026-11-30T21:50:01Z", "why": "no cue window"}
+{"chars": 598, "kind": "distil", "n": 1, "paper": "PPR1029473", "t": "2026-11-30T21:50:03Z"}
+{"code": "unresolved", "gene": "clfA", "kind": "refuse", "paper": "PPR1029473", "partner": "fibrinogen", "t": "2026-11-30T21:50:10Z"}
+{"chars": 2554, "kind": "distil", "n": 2, "paper": "PPR1041704", "t": "2026-11-30T21:50:12Z"}
+{"code": "unresolved", "gene": "GOLPH3", "kind": "refuse", "paper": "PPR1041704", "partner": "COPI", "t": "2026-11-30T21:50:21Z"}
+{"kind": "skip", "paper": "PPR1227716", "t": "2026-11-30T21:50:22Z", "why": "no cue window"}
+{"chars": 3248, "kind": "distil", "n": 2, "paper": "PPR846437", "t": "2026-11-30T21:50:24Z"}
+{"chars": 2496, "kind": "distil", "n": 1, "paper": "PPR1043338", "t": "2026-11-30T21:50:30Z"}
+{"chars": 565, "kind": "distil", "n": 1, "paper": "PPR1010035", "t": "2026-11-30T21:50:43Z"}
+{"kind": "skip", "paper": "PPR1056948", "t": "2026-11-30T21:50:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1215482", "t": "2026-11-30T21:50:44Z", "why": "no cue window"}
+{"chars": 1100, "kind": "distil", "n": 4, "paper": "PPR881578", "t": "2026-11-30T21:50:47Z"}
+{"code": "unresolved", "gene": "D24", "kind": "refuse", "paper": "PPR881578", "partner": "T158", "t": "2026-11-30T21:50:48Z"}
+{"code": "unresolved", "gene": "L28", "kind": "refuse", "paper": "PPR881578", "partner": "L162", "t": "2026-11-30T21:50:50Z"}
+{"code": "unresolved", "gene": "D148", "kind": "refuse", "paper": "PPR881578", "partner": "phenamil", "t": "2026-11-30T21:50:56Z"}
+{"code": "unresolved", "gene": "D24", "kind": "refuse", "paper": "PPR881578", "partner": "phenamil", "t": "2026-11-30T21:50:56Z"}
+{"chars": 1196, "kind": "distil", "n": 1, "paper": "PPR965202", "t": "2026-11-30T21:50:58Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR965202", "t": "2026-11-30T21:50:58Z"}
+{"chars": 509, "kind": "distil", "n": 0, "paper": "PPR1046723", "t": "2026-11-30T21:50:59Z"}
+{"chars": 5662, "kind": "distil", "n": 3, "paper": "PPR1047915", "t": "2026-11-30T21:51:01Z"}
+{"code": "unresolved", "gene": "EGAGB", "kind": "refuse", "paper": "PPR1047915", "partner": "lipopolysaccharide", "t": "2026-11-30T21:51:03Z"}
+{"code": "unresolved", "gene": "EGAGB", "kind": "refuse", "paper": "PPR1047915", "partner": "lipopolysaccharide", "t": "2026-11-30T21:51:03Z"}
+{"code": "unresolved", "gene": "EGAGB", "kind": "refuse", "paper": "PPR1047915", "partner": "polymyxin B", "t": "2026-11-30T21:51:04Z"}
+{"kind": "skip", "paper": "PPR868203", "t": "2026-11-30T21:51:04Z", "why": "no cue window"}
+{"chars": 1264, "kind": "distil", "n": 1, "paper": "PPR994581", "t": "2026-11-30T21:51:05Z"}
+{"code": "unresolved", "gene": "plaF", "kind": "refuse", "paper": "PPR994581", "partner": "GW4869", "t": "2026-11-30T21:51:09Z"}
+{"chars": 1654, "kind": "distil", "n": 0, "paper": "PPR917373", "t": "2026-11-30T21:51:10Z"}
+{"chars": 2930, "kind": "distil", "n": 1, "paper": "PPR998081", "t": "2026-11-30T21:51:12Z"}
+{"code": "unresolved", "gene": "PKG", "kind": "refuse", "paper": "PPR998081", "partner": "UA2239", "t": "2026-11-30T21:51:14Z"}
+{"chars": 2828, "kind": "distil", "n": 0, "paper": "PPR811082", "t": "2026-11-30T21:51:15Z"}
+{"chars": 3121, "kind": "distil", "n": 4, "paper": "PPR986219", "t": "2026-11-30T21:51:18Z"}
+{"chars": 1862, "kind": "distil", "n": 2, "paper": "PPR1001324", "t": "2026-11-30T21:51:20Z"}
+{"chars": 3724, "kind": "distil", "n": 4, "paper": "PPR989387", "t": "2026-11-30T21:51:28Z"}
+{"code": "unresolved", "gene": "rne", "kind": "refuse", "paper": "PPR989387", "partner": "Cu2+", "t": "2026-11-30T21:51:29Z"}
+{"code": "unresolved", "gene": "rne", "kind": "refuse", "paper": "PPR989387", "partner": "Zn2+", "t": "2026-11-30T21:51:30Z"}
+{"code": "unresolved", "gene": "rne", "kind": "refuse", "paper": "PPR989387", "partner": "Cu2+", "t": "2026-11-30T21:51:30Z"}
+{"code": "unresolved", "gene": "rne", "kind": "refuse", "paper": "PPR989387", "partner": "Cu2+", "t": "2026-11-30T21:51:30Z"}
+{"chars": 4922, "kind": "distil", "n": 4, "paper": "PPR863074", "t": "2026-11-30T21:51:33Z"}
+{"code": "unresolved", "gene": "arfA", "kind": "refuse", "paper": "PPR863074", "partner": "delta", "t": "2026-11-30T21:51:34Z"}
+{"code": "unresolved", "gene": "arfA", "kind": "refuse", "paper": "PPR863074", "partner": "delta", "t": "2026-11-30T21:51:34Z"}
+{"code": "unresolved", "gene": "arfA", "kind": "refuse", "paper": "PPR863074", "partner": "delta", "t": "2026-11-30T21:51:34Z"}
+{"code": "unresolved", "gene": "arfA", "kind": "refuse", "paper": "PPR863074", "partner": "beta3", "t": "2026-11-30T21:51:35Z"}
+{"chars": 1508, "kind": "distil", "n": 1, "paper": "PPR960656", "t": "2026-11-30T21:51:37Z"}
+{"code": "unresolved", "gene": "popZ", "kind": "refuse", "paper": "PPR960656", "partner": "chpT", "t": "2026-11-30T21:51:38Z"}
+{"chars": 2105, "kind": "distil", "n": 3, "paper": "PPR1078794", "t": "2026-11-30T21:51:40Z"}
+{"kind": "skip", "paper": "PPR832446", "t": "2026-11-30T21:51:42Z", "why": "no cue window"}
+{"chars": 448, "kind": "distil", "n": 1, "paper": "PPR1028713", "t": "2026-11-30T21:51:43Z"}
+{"code": "unresolved", "gene": "SIGLEC9", "kind": "refuse", "paper": "PPR1028713", "partner": "AG85B", "t": "2026-11-30T21:51:45Z"}
+{"chars": 1050, "kind": "distil", "n": 1, "paper": "PPR796510", "t": "2026-11-30T21:51:46Z"}
+{"code": "unresolved", "gene": "ftsN", "kind": "refuse", "paper": "PPR796510", "partner": "denuded PG", "t": "2026-11-30T21:51:47Z"}
+{"chars": 563, "kind": "distil", "n": 1, "paper": "PPR1037588", "t": "2026-11-30T21:51:49Z"}
+{"code": "unresolved", "gene": "ppdA", "kind": "refuse", "paper": "PPR1037588", "partner": "DNA", "t": "2026-11-30T21:51:49Z"}
+{"chars": 2861, "kind": "distil", "n": 4, "paper": "PPR932347", "t": "2026-11-30T21:51:52Z"}
+{"code": "unresolved", "gene": "CpaF", "kind": "refuse", "paper": "PPR932347", "partner": "ADP", "t": "2026-11-30T21:51:54Z"}
+{"code": "unresolved", "gene": "CpaF", "kind": "refuse", "paper": "PPR932347", "partner": "Mg2+", "t": "2026-11-30T21:51:54Z"}
+{"code": "unresolved", "gene": "CpaG", "kind": "refuse", "paper": "PPR932347", "partner": "CpaF", "t": "2026-11-30T21:51:55Z"}
+{"code": "unresolved", "gene": "CpaH", "kind": "refuse", "paper": "PPR932347", "partner": "CpaF", "t": "2026-11-30T21:51:56Z"}
+{"kind": "verdict", "object": "uniprot:P53621", "ok": false, "paper": "PPR1041704", "sentence": "Thus, the key functional interaction that the C-terminal folded domain of GOLPH3 makes with the COPI coat appears to be that with \u03b1-COP.", "subject": "uniprot:Q9H4A6", "t": "2026-11-30T21:51:59Z", "trail": [["cheap", "GOLPH3", true], ["cheap", "ALB", false], ["cheap", "HBB", false], ["mid", "GOLPH3", false]]}
+{"kind": "verdict", "object": "uniprot:P06974", "ok": true, "paper": "PPR846437", "sentence": "At the interface with FliM, CheY** interacts with FliM M and the N-terminal loop and the \u03b1 N helix of FliM N (Fig. 4f ).", "subject": "uniprot:P0AE67", "t": "2026-11-30T21:52:05Z", "trail": [["cheap", "FliM M (fliM)", true], ["cheap", "INS", false], ["cheap", "GAPDH", false], ["mid", "FliM M (fliM)", true], ["mid", "INS", false], ["strong", "FliM M (fliM)", true], ["strong", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:P0ABZ1", "ok": false, "paper": "PPR846437", "sentence": "In the interactions with FliG, the L6 and L8 loops of CheY** clamp the \u03b111 helix of FliG M (Supplementary information, Fig.", "subject": "uniprot:P0AE67", "t": "2026-11-30T21:52:06Z", "trail": [["cheap", "FliG M (fliG)", false]]}
+{"kind": "verdict", "object": "uniprot:P04626", "ok": false, "paper": "PPR1043338", "sentence": "Nanovials conjugated with biotinylated \u03b1ICAM-1 antibody and incubated with HER2/EABR vesicles bound both \u03b1HER2 CAR-T cells and UTX T cells indiscriminately; this nonspecific binding of UTX cells is significantly reduced when HER2/EABR+ICAM-1 vesicles are instead immobilized on the \u03b1ICAM-1 nanovials, suggesting that the HER2/EABR+ICAM-1 vesicles are saturating the \u03b1ICAM-1 antibody present on the na", "subject": "uniprot:P05362", "t": "2026-11-30T21:52:07Z", "trail": [["cheap", "HER2/EABR vesicles (ERBB2)", false]]}
+{"kind": "verdict", "object": "uniprot:P0DP23", "ok": true, "paper": "PPR1010035", "sentence": "HS-AFM imaging of the CaMKII\u03b2 homooligomer in the presence of Ca 2+ /CaM and ATP showed Ca 2+ /CaM bound to the proximal site of the kinase domain, as observed in the absence of ATP.", "subject": "uniprot:Q13554", "t": "2026-11-30T21:52:13Z", "trail": [["cheap", "Ca 2+ /CaM (CALM1)", true], ["cheap", "GCG", false], ["cheap", "ACTB", false], ["mid", "Ca 2+ /CaM (CALM1)", true], ["mid", "GCG", false], ["strong", "Ca 2+ /CaM (CALM1)", true], ["strong", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:P46940", "ok": false, "paper": "PPR986219", "sentence": "The results showed significantly stronger binding of GTP-bound RAC1 proteins to IQGAP1 C794 compared to PAK1 RBD under serum-stimulated conditions (Fig. 4A , upper panel).", "subject": "uniprot:P63000", "t": "2026-11-30T21:52:16Z", "trail": [["cheap", "IQGAP1 C794 (IQGAP1)", true], ["cheap", "ACTB", false], ["cheap", "LEP", false], ["mid", "IQGAP1 C794 (IQGAP1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q13153", "ok": true, "paper": "PPR986219", "sentence": "Under serum starvation, high levels of RAC1 P29S \u2022GTP were pulled down with GST-PAK1 RBD, corroborating in vitro findings and indicating temporal accumulation of RAC1 P29S in its GTP-bound state (Fig. 4A , lower panel).", "subject": "uniprot:P63000", "t": "2026-11-30T21:52:22Z", "trail": [["cheap", "GST-PAK1 RBD (PAK1)", true], ["cheap", "MB", false], ["cheap", "GCG", false], ["mid", "GST-PAK1 RBD (PAK1)", true], ["mid", "MB", false], ["strong", "GST-PAK1 RBD (PAK1)", true], ["strong", "CRP", false]]}
+{"kind": "verdict", "object": "chebi:17879", "ok": false, "paper": "PPR1001324", "sentence": "To confirm that SlyA directly binds 4-HB and 2,3-DHB, isothermal titration calorimetry (ITC) was performed ( Fig. 4 ).", "subject": "uniprot:P0A8W2", "t": "2026-11-30T21:52:29Z", "trail": [["cheap", "4-HB (4-hydroxybenzoate)", true], ["cheap", "glucose", false], ["cheap", "dopamine", false], ["mid", "4-HB (4-hydroxybenzoate)", true], ["mid", "glucose", false], ["strong", "4-HB (4-hydroxybenzoate)", false]]}
+{"kind": "verdict", "object": "chebi:36654", "ok": false, "paper": "PPR1001324", "sentence": "Together, these data indicate that both 4-HB and 2,3-DHB can directly bind and inhibit SlyA, with 2,3-DHB being the most effective endogenous allosteric inhibitor.", "subject": "uniprot:P0A8W2", "t": "2026-11-30T21:52:32Z", "trail": [["cheap", "2,3-DHB (2,3-dihydroxybenzoate)", true], ["cheap", "cholesterol", false], ["cheap", "ATP", false], ["mid", "2,3-DHB (2,3-dihydroxybenzoate)", false]]}
+{"kind": "verdict", "object": "uniprot:P35228", "ok": false, "paper": "PPR1078794", "sentence": "As expected, the native iNOS interaction motif KEEKDINNNVKKT (iNOS peptide) exhibited a strong \u0394T m of 14.1 \u00b1 0.1 \u00b0C, in agreement with the published nanomolar affinity of this degron.", "subject": "uniprot:Q99619", "t": "2026-11-30T21:52:38Z", "trail": [["cheap", "iNOS peptide (NOS2)", true], ["cheap", "MB", false], ["cheap", "HBB", false], ["mid", "iNOS peptide (NOS2)", true], ["mid", "MB", false], ["strong", "iNOS peptide (NOS2)", false]]}
+{"candidates": 10, "kind": "turn", "papers": 30, "released": 3, "sealed": 6, "spent": 1.6778, "t": "2026-11-30T21:53:08Z"}

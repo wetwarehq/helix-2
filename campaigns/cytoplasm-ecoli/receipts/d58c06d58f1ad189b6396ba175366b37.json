@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41034404",
+  "root": "0e96a1baa2b9012382daf8dcddab61e5893891b1800de9ad3216877ad151a583",
+  "receipt": {
+    "success": true,
+    "transaction": "0e96a1baa2b9012382daf8dcddab61e5893891b1800de9ad3216877ad151a583",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "abf158fef116902be680eb8b126bd1f228420fa5b300966cf4551fc9db484eb5",
+            "id": "pmid:41034404",
+            "root": "0e96a1baa2b9012382daf8dcddab61e5893891b1800de9ad3216877ad151a583",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:05.016Z"
+          },
+          "sig": "__29dCSo26hbjxYNOmd0xWkOqfPfK3DQYxp8YVzT4IXXM3G9AD_JWqEe6z6d12NomRkjtqes8K-o0IXGLmC9AQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "New insights into the classification of the RAC1 P29S hotspot mutation in melanoma as an oncogene."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41034404%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0ed64b75477a5e51ea1db48dee6dc0a1e722378e16f533d8723b7dac30d3e700"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41034404"
+    }
+  ]
+}
