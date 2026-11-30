@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36543541",
+  "root": "2346384096f845f18240e368914048653105389a9b0c6cfddc22e5e7d082b518",
+  "receipt": {
+    "success": true,
+    "transaction": "2346384096f845f18240e368914048653105389a9b0c6cfddc22e5e7d082b518",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d1e6a4507df262c48eb5b61d402d23fa7b87df79728a0c0a662cedac54a4ede2",
+            "id": "pmid:36543541",
+            "root": "2346384096f845f18240e368914048653105389a9b0c6cfddc22e5e7d082b518",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:41:16.758Z"
+          },
+          "sig": "kMq3wsT6_Q1cQeVfNYOQGYeN1x-pYAMNTNKM3K33XLg_Xt7J6dK9tU3ePAzQJ2XD7hwDj6EHXzhoRM6yMe-KDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "An isoform-specific function of Cdc42 in regulating mammalian Exo70 during axon formation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36543541%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:020800e8b612b12ffb8506b17c48d686d6c8037304e1a33579a9486efd2f3ee1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36543541"
+    }
+  ]
+}

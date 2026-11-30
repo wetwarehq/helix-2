@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35080977",
+  "root": "02caca83564a2ffb14a0177346d270b6884097a23bd65f5a680970bf5cfebabf",
+  "receipt": {
+    "success": true,
+    "transaction": "02caca83564a2ffb14a0177346d270b6884097a23bd65f5a680970bf5cfebabf",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "308c66fde8b79bda8d48536a62512288d4bf33ad1943db5536981f359d3057bf",
+            "id": "pmid:35080977",
+            "root": "02caca83564a2ffb14a0177346d270b6884097a23bd65f5a680970bf5cfebabf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:41:15.030Z"
+          },
+          "sig": "APykZS78GUSyytll526JfqVpbrClEgU6XT7T69oNlxy9gV8WIhoA5X9eX1clfOtOe5xirF9Z_0N5TXaVfZVcBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis for assembly of TRAPPII complex and specific activation of GTPase Ypt31/32."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35080977%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1e426a93cc0aa02647b41078202c5bbdb3ee39a17642e488d5612cc5940e242f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35080977"
+    }
+  ]
+}

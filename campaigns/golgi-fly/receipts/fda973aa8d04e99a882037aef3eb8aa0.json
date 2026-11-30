@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39503213",
+  "root": "d1def0ef54fefec13880803c20792b66dbbbf4967f3e0afaa7ab9ff46e423cb3",
+  "receipt": {
+    "success": true,
+    "transaction": "d1def0ef54fefec13880803c20792b66dbbbf4967f3e0afaa7ab9ff46e423cb3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "07af05253cdf70af6cd54279f6337ee6704e3c09670a78e26105027bdabc80c8",
+            "id": "pmid:39503213",
+            "root": "d1def0ef54fefec13880803c20792b66dbbbf4967f3e0afaa7ab9ff46e423cb3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:41:37.705Z"
+          },
+          "sig": "kfXtOtQKKpRlc2UtkGhNupaAakAtuOjbUi-IVHcFZ69nbuNB-GpYtWV6W5XaQ_8C6HPPtiK9XodmZ1RKZgWMDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Contributions of the Dachsous intracellular domain to Dachsous-Fat signaling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39503213%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:14ecf4814f77778035be98d01d3bd79acf7302b41bffee2ba4bbe3139fdc19e3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39503213"
+    }
+  ]
+}

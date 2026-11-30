@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37105961",
+  "root": "a0f09beefb6c4ce5eb9c32a26bfe625548805fac50e2f0ef4063352cbffd73bd",
+  "receipt": {
+    "success": true,
+    "transaction": "a0f09beefb6c4ce5eb9c32a26bfe625548805fac50e2f0ef4063352cbffd73bd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "152b22561229cbd95e47fc574afbb8d0f674026dec4c048b5da7e1a4fe8fcdda",
+            "id": "pmid:37105961",
+            "root": "a0f09beefb6c4ce5eb9c32a26bfe625548805fac50e2f0ef4063352cbffd73bd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:41:31.305Z"
+          },
+          "sig": "M0SvLquj8gSEa-oeZd0EDislb-438kqpbNKvp-W0BqVYsdqCZCUNGQzGGbZCx2udxOglJLkPx8EPDdaslwMoAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "BICD2 phosphorylation regulates dynein function and centrosome separation in G2 and M."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37105961%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5aa71618d0b3b8c3e9b67200962a51e1909ecf4a9e860ec40822490d16532652"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37105961"
+    }
+  ]
+}

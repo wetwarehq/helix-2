@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P32613",
+  "root": "c8dc838bd48bb77c0b85ec6a553f4b0f02af536d794ba28116c77b64b887e6f2",
+  "receipt": {
+    "success": true,
+    "transaction": "c8dc838bd48bb77c0b85ec6a553f4b0f02af536d794ba28116c77b64b887e6f2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "956af27ab3aaf99ee7001581d20af20b2085e590d198f176756d89feab9a84c6",
+            "id": "uniprot:P32613",
+            "root": "c8dc838bd48bb77c0b85ec6a553f4b0f02af536d794ba28116c77b64b887e6f2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:18.969Z"
+          },
+          "sig": "wF1vjW1DUcrcfDDmZ1iSlCgNDiCkcZYsi-KG2t3iZOYVGYvdQTBHYK4OtqaQgObPu4yYinxXh0Ebw_EMM_UxCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TRAPP-associated protein TCA17"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P32613.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7cca74d603a92dd9f92d818471d25552f245f5ceb6ef3f0158db7050caef05f7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32613"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "152"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P32613.json",
+        "field": "/sequence/length",
+        "digest": "sha256:043066daf2109523a7490d4bfad4766da5719950a2b5f96d192fc0537e84f32a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32613"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q99394"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35080977%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:04b1d1b6244b87e5770c73cb9d2cd90dcb3c4efcf4c7c511e230bfb4b1a197cf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32613",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "iB8B6a6ADwPC4rShRBCxBSklmE_LdpJFwDxg179opaG5Ru-TTQYRINQNFPOb9u52r0v8mI1Qq701WGqO6uTjBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35080977"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35080977%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:04b1d1b6244b87e5770c73cb9d2cd90dcb3c4efcf4c7c511e230bfb4b1a197cf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32613",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "JBJH2Zow5oqK_SSTAhGP_n3eO7EBI2h2lcGMH67jOi6L0Zoxfm_QYVNPF6MaEXtdcunXHodDKkKrHr1g91fqCA"
+        }
+      ]
+    }
+  ]
+}

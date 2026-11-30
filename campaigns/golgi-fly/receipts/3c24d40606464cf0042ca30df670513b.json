@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9BSB4",
+  "root": "b4903793c2eac4002139053680a0442a6a05e868faa303c92dc5a323abdbde44",
+  "receipt": {
+    "success": true,
+    "transaction": "b4903793c2eac4002139053680a0442a6a05e868faa303c92dc5a323abdbde44",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8cdbfb7ffb83debbe879d6234285754add9ebd654f902df97cfa2275961bb056",
+            "id": "uniprot:Q9BSB4",
+            "root": "b4903793c2eac4002139053680a0442a6a05e868faa303c92dc5a323abdbde44",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:52.057Z"
+          },
+          "sig": "XYqozYFqA2i1YHcNhJqlte-gj5kGV9ygstlW1jm4WrQQk9r_inRyRqkq9E8s6SdVKZdUQiuvg5bQS8wd6mrOAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Autophagy-related protein 101"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BSB4.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c33c90fee2a66d11bb65fd1ff342edb3a22930eae6cf523091db3a3270bb009b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BSB4"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "218"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BSB4.json",
+        "field": "/sequence/length",
+        "digest": "sha256:5966abd0cbfc86f98a186531b2b4ee5f6e910120ce13222f98207203dfc9a9a2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BSB4"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q7Z3C6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36791199%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ab9776e6304b492878d25bc6328e7b0397421ad1531c8f5fbec8add2d376c697"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BSB4",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "EhU9FeyPh4JRVBB_AkoNMRw_KYGpJ2TADDuWiytwhWMlMh4-jSByhK4LLkWNtauuvomx1D_w1FhqQdZ36Z4rDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36791199"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36791199%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ab9776e6304b492878d25bc6328e7b0397421ad1531c8f5fbec8add2d376c697"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BSB4",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "SNsksRojEJdBI0KNf1sAEcay65fmgzpqiXMZYMG5aO_3XNmZtl7zJF1mQy0jMU580K5o_rArN6CzPCcY293IBg"
+        }
+      ]
+    }
+  ]
+}

@@ -208,3 +208,58 @@
 {"kind": "post_error", "page": "uniprot:P25386", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:79\n  if (res.status !== 200) throw new Error(`${url}: ${res.status}`);\n                                ^\n\nError: https://rest.uniprot.org/uniprotkb/P25386.json: 429\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:79:33)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:28\n\nNode.js v24.22.2\n", "t": "2026-11-30T21:33:51Z"}
 {"kind": "post_error", "page": "uniprot:Q16623", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:79\n  if (res.status !== 200) throw new Error(`${url}: ${res.status}`);\n                                ^\n\nError: https://rest.uniprot.org/uniprotkb/Q16623.json: 429\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:79:33)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:28\n\nNode.js v24.22.2\n", "t": "2026-11-30T21:33:52Z"}
 {"candidates": 18, "kind": "turn", "papers": 30, "released": 3, "sealed": 3, "spent": 0.8759, "t": "2026-11-30T21:34:14Z"}
+{"kind": "skip", "paper": "PPR1228142", "t": "2026-11-30T21:37:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR945893", "t": "2026-11-30T21:37:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR741646", "t": "2026-11-30T21:37:42Z", "why": "no cue window"}
+{"chars": 1524, "kind": "distil", "n": 3, "paper": "PPR832487", "t": "2026-11-30T21:37:44Z"}
+{"code": "unresolved", "gene": "ds", "kind": "refuse", "paper": "PPR832487", "partner": "sple", "t": "2026-11-30T21:37:47Z"}
+{"code": "unresolved", "gene": "ds", "kind": "refuse", "paper": "PPR832487", "partner": "MyoID", "t": "2026-11-30T21:37:48Z"}
+{"chars": 1819, "kind": "distil", "n": 1, "paper": "PPR811248", "t": "2026-11-30T21:37:49Z"}
+{"code": "unresolved", "gene": "Tango1", "kind": "refuse", "paper": "PPR811248", "partner": "Logjam", "t": "2026-11-30T21:37:52Z"}
+{"kind": "skip", "paper": "PPR1232604", "t": "2026-11-30T21:37:52Z", "why": "no cue window"}
+{"chars": 3029, "kind": "distil", "n": 4, "paper": "PPR513194", "t": "2026-11-30T21:37:54Z"}
+{"kind": "skip", "paper": "PPR427751", "t": "2026-11-30T21:38:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR563707", "t": "2026-11-30T21:38:00Z", "why": "no cue window"}
+{"chars": 1271, "kind": "distil", "n": 1, "paper": "PPR791718", "t": "2026-11-30T21:38:02Z"}
+{"code": "unresolved", "gene": "Hsp104", "kind": "refuse", "paper": "PPR791718", "partner": "TDP43", "t": "2026-11-30T21:38:05Z"}
+{"chars": 4851, "kind": "distil", "n": 4, "paper": "PPR419382", "t": "2026-11-30T21:38:08Z"}
+{"chars": 5474, "kind": "distil", "n": 4, "paper": "PPR415983", "t": "2026-11-30T21:38:24Z"}
+{"kind": "skip", "paper": "PPR1056787", "t": "2026-11-30T21:38:29Z", "why": "no cue window"}
+{"chars": 2782, "kind": "distil", "n": 2, "paper": "PPR594995", "t": "2026-11-30T21:38:32Z"}
+{"code": "unresolved", "gene": "UGGT1", "kind": "refuse", "paper": "PPR594995", "partner": "TAPBPR", "t": "2026-11-30T21:38:49Z"}
+{"code": "unresolved", "gene": "UGGT1", "kind": "refuse", "paper": "PPR594995", "partner": "HLA-A*68:02-TAPBPR", "t": "2026-11-30T21:38:49Z"}
+{"chars": 2059, "kind": "distil", "n": 3, "paper": "PPR517502", "t": "2026-11-30T21:38:51Z"}
+{"chars": 715, "kind": "distil", "n": 1, "paper": "PPR776473", "t": "2026-11-30T21:38:55Z"}
+{"code": "unresolved", "gene": "Arc", "kind": "refuse", "paper": "PPR776473", "partner": "PI3P", "t": "2026-11-30T21:38:57Z"}
+{"kind": "skip", "paper": "PPR1094393", "t": "2026-11-30T21:38:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR960383", "t": "2026-11-30T21:38:57Z", "why": "no cue window"}
+{"chars": 4766, "kind": "distil", "n": 2, "paper": "PPR810801", "t": "2026-11-30T21:38:59Z"}
+{"code": "unresolved", "gene": "VP3", "kind": "refuse", "paper": "PPR810801", "partner": "1,2-dioleoyl-sn-glycero-3-phospho-(1'-myo-inositol)-3-phosphate", "t": "2026-11-30T21:39:03Z"}
+{"code": "unresolved", "gene": "VP3", "kind": "refuse", "paper": "PPR810801", "partner": "1,2-dioleoyl-sn-glycero-3-phospho-(1'-myo-inositol)-3-phosphate", "t": "2026-11-30T21:39:03Z"}
+{"chars": 3466, "kind": "distil", "n": 2, "paper": "PPR526988", "t": "2026-11-30T21:39:05Z"}
+{"code": "unresolved", "gene": "dwg", "kind": "refuse", "paper": "PPR526988", "partner": "Atg8a", "t": "2026-11-30T21:39:06Z"}
+{"code": "unresolved", "gene": "dwg", "kind": "refuse", "paper": "PPR526988", "partner": "Atg8a", "t": "2026-11-30T21:39:06Z"}
+{"kind": "skip", "paper": "PPR1118330", "t": "2026-11-30T21:39:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR944740", "t": "2026-11-30T21:39:06Z", "why": "no cue window"}
+{"chars": 2357, "kind": "distil", "n": 1, "paper": "PPR488738", "t": "2026-11-30T21:39:07Z"}
+{"chars": 1164, "kind": "distil", "n": 1, "paper": "PPR718653", "t": "2026-11-30T21:39:12Z"}
+{"code": "unresolved", "gene": "Arg70", "kind": "refuse", "paper": "PPR718653", "partner": "heme A-propionate", "t": "2026-11-30T21:39:13Z"}
+{"kind": "skip", "paper": "PPR921568", "t": "2026-11-30T21:39:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR883647", "t": "2026-11-30T21:39:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR753388", "t": "2026-11-30T21:39:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR402724", "t": "2026-11-30T21:39:13Z", "why": "no cue window"}
+{"chars": 545, "kind": "distil", "n": 0, "paper": "PPR1108209", "t": "2026-11-30T21:39:14Z"}
+{"kind": "skip", "paper": "PPR796614", "t": "2026-11-30T21:39:14Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q9VKY1", "ok": true, "paper": "PPR832487", "sentence": "Conservation across species of the ability of Ds and Lft to bind to each is further supported by the observation that Lft was co-immunoprecipitated by the DCHS1 ICD ( Fig. 4E ).", "subject": "uniprot:Q24292", "t": "2026-11-30T21:39:19Z", "trail": [["cheap", "Lft", true], ["cheap", "ALB", false], ["cheap", "GAPDH", false], ["strong", "Lft", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:P40793", "ok": true, "paper": "PPR513194", "sentence": "We could identify two Exo70 fragments that interacted but differed in their preference for the GTPases.", "subject": "uniprot:Q9VSJ8", "t": "2026-11-30T21:39:22Z", "trail": [["cheap", "Cdc42b (Cdc42)", true], ["cheap", "HBB", false], ["cheap", "CALM1", false], ["strong", "Cdc42b (Cdc42)", true], ["strong", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:P17081", "ok": true, "paper": "PPR513194", "sentence": "TC10 interacted preferentially with Exo70-H3-H6 ( Fig 2C ), whereas Cdc42b showed a more pronounced binding to Exo70-NT ( Fig 2D ).", "subject": "uniprot:Q9UPT5", "t": "2026-11-30T21:39:27Z", "trail": [["cheap", "TC10", true], ["cheap", "CRP", false], ["cheap", "GCG", false], ["strong", "TC10", true], ["strong", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:Q99394", "ok": true, "paper": "PPR419382", "sentence": "Thus, Tca17 is located on the opposite end of the core TRAPP/TRAPPI rod to Trs20 and interacts with Trs33 in the TRAPPII complex ( Fig. 1, B and C ) ( 16 ).", "subject": "uniprot:P32613", "t": "2026-11-30T21:39:30Z", "trail": [["cheap", "Trs33", true], ["cheap", "ACTB", false], ["cheap", "CRP", false], ["strong", "Trs33", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:P38334", "ok": true, "paper": "PPR419382", "sentence": "Hydrophobic interactions also contribute to the binding between Trs120-NTS and Trs20, as exemplified by the close distances between residues F532, W584, L587, and I591 from Trs120-NTS and I8, P14, F39, I40, L41, A43, and F95 from Trs20 at the interface ( Fig. 2E ).", "subject": "uniprot:Q04183", "t": "2026-11-30T21:39:34Z", "trail": [["cheap", "Trs120-NTS (Trs120)", true], ["cheap", "INS", false], ["cheap", "ACTB", false], ["strong", "Trs120-NTS (Trs120)", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:P32613", "ok": true, "paper": "PPR419382", "sentence": "First, similar to the interaction between Trs120-NTS and Trs20, Trs130-NTS contacts with Tca17 ( Figs. 1, B and C , and 3B ).", "subject": "uniprot:Q03660", "t": "2026-11-30T21:39:38Z", "trail": [["cheap", "Tca17", true], ["cheap", "ALB", false], ["cheap", "GAPDH", false], ["strong", "Tca17", true], ["strong", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:P51996", "ok": true, "paper": "PPR419382", "sentence": "In addition, the main-chain amide group of N694 and carbonyl oxygen (C\u2550O) of F699 from Trs120-IgD1-Loop make H-bonds with the side group of T138 and the main-chain amide group of F152 from Ypt32, respectively ( Fig. 4E ).", "subject": "uniprot:Q04183", "t": "2026-11-30T21:39:43Z", "trail": [["cheap", "Ypt32", true], ["cheap", "CALM1", false], ["cheap", "GCG", false], ["strong", "Ypt32", true], ["strong", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:Q8TD16", "ok": true, "paper": "PPR415983", "sentence": "Additional immunoprecipitations using recombinant fragments of BICD2 indicated that PLK1 preferentially interacted with the region containing the first two coiled-coil regions of the adaptor (BICD2 [1\u2013575]; note that unless otherwise indicated, BICD2 residue numbers in this work refer to the mouse sequence) (Fig. 1B ).", "subject": "uniprot:P53350", "t": "2026-11-30T21:39:47Z", "trail": [["cheap", "BICD2", true], ["cheap", "HBB", false], ["cheap", "GCG", false], ["strong", "BICD2", true], ["strong", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:Q14204", "ok": true, "paper": "PPR415983", "sentence": "Importantly, acute treatment (2 h) with BI 2536 of G2-arrested cells totally abrogated the interaction between BICD2 and dynein.", "subject": "uniprot:Q8TD16", "t": "2026-11-30T21:39:50Z", "trail": [["cheap", "dynein (DYNC1H1)", true], ["cheap", "MB", false], ["cheap", "TTR", false], ["strong", "dynein (DYNC1H1)", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:Q7Z3C6", "ok": true, "paper": "PPR517502", "sentence": "Our ternary crystal structure of the ATG9A HDIR:ATG13 HORMA :ATG101 complex determined that the HDIR binds at the interface between ATG13 and ATG101 HORMA domains.", "subject": "uniprot:O75143", "t": "2026-11-30T21:39:55Z", "trail": [["cheap", "ATG9A HDIR (ATG9A)", true], ["cheap", "ALB", false], ["cheap", "CRP", false], ["strong", "ATG9A HDIR (ATG9A)", true], ["strong", "MB", false]]}
+{"kind": "verdict", "object": "uniprot:Q7Z3C6", "ok": true, "paper": "PPR517502", "sentence": "The loop region of G43-Y45 in ATG101 joins a \u03b2 sheet network between \u03b22 and HDIR residues H837-V839 ( Fig. 3B ).", "subject": "uniprot:Q9BSB4", "t": "2026-11-30T21:39:59Z", "trail": [["cheap", "ATG9A HDIR (ATG9A)", true], ["cheap", "GAPDH", false], ["cheap", "MB", false], ["strong", "ATG9A HDIR (ATG9A)", true], ["strong", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:P32939", "ok": false, "paper": "PPR488738", "sentence": "In the predicted complex of Vps41 (residues 1\u2013919) with Ypt7 (residues 1\u2013185), the GTPase binds directly to the Vps41 \u03b2-propeller, as anticipated.", "subject": "uniprot:P38959", "t": "2026-11-30T21:40:03Z", "trail": [["cheap", "YPT7", true], ["cheap", "INS", false], ["cheap", "CALM1", false], ["strong", "YPT7", false]]}
+{"candidates": 12, "kind": "turn", "papers": 30, "released": 11, "sealed": 15, "spent": 1.2706, "t": "2026-11-30T21:41:37Z"}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8TD16",
+  "root": "9e573ea5cd4806979b2125bd5e4d5cb7532e23d6606943f9084a4f619bf4b385",
+  "receipt": {
+    "success": true,
+    "transaction": "9e573ea5cd4806979b2125bd5e4d5cb7532e23d6606943f9084a4f619bf4b385",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cfd06bb8f3b3c86a7a93cfed4b0a140975ac5a7f6db7610c69a6ef027ea63b8b",
+            "id": "uniprot:Q8TD16",
+            "root": "9e573ea5cd4806979b2125bd5e4d5cb7532e23d6606943f9084a4f619bf4b385",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:48.291Z"
+          },
+          "sig": "JWqSWufr_yqPFtJadn6aQV4VjjmYVN0GEpu-qyecRXj0nYnJLtnvYZ9-Jf21InX5hpGqBDsbbfpbOvZ9PxWpDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein bicaudal D homolog 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8TD16.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:9b05d62b937cc3700c267eee69b553ada72d7adf5f0dd344b5bcb6b0a7c688f8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TD16"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "824"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8TD16.json",
+        "field": "/sequence/length",
+        "digest": "sha256:7a9b1b9dd2e433fc1fc962c38ad571bf1ebb49cb365bfdfb2c36d3f059d6fdd5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TD16"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q14204"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37105961%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1e2b5f99cc8d08ca860ad4828b3c2f5dbe4f5d67a9b95c027a18433edbacee62"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TD16",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Kv0FqIQAx-sjpUoDkcT8N3395C0puRU7SigX_bnJlDTvXP0oIe1PmhcVoL6sXB9BB7SXTI31dXnzSCTJbfjTCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37105961"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37105961%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1e2b5f99cc8d08ca860ad4828b3c2f5dbe4f5d67a9b95c027a18433edbacee62"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TD16",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "KMrSX-Vz3k7tP_SbUPSYSbCnGC73ezbrbuRDatJgpq-EVRcD8MaqneiRmT4utsoUkU0-zbR7cq3n-0eBSUyrCA"
+        }
+      ]
+    }
+  ]
+}

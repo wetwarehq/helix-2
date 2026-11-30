@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36791199",
+  "root": "79a107ed389646f0095e60102c31619cd093736b0083404a446ba40a30cd3c13",
+  "receipt": {
+    "success": true,
+    "transaction": "79a107ed389646f0095e60102c31619cd093736b0083404a446ba40a30cd3c13",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "de1565d8977409e7a3b3db82f5b97d79609dc3afd019f51585ca8190dfe44e11",
+            "id": "pmid:36791199",
+            "root": "79a107ed389646f0095e60102c31619cd093736b0083404a446ba40a30cd3c13",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:41:23.912Z"
+          },
+          "sig": "Qx2GTG67i5uYsJwuS12XGB9ejBY3nATe1z70pzSY_Psd45eqdYuQSraRavf837B5KDp1S-9KJj0ZxQRxcNeYBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis for ATG9A recruitment to the ULK1 complex in mitophagy initiation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36791199%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9a580de88488f99f421b33ce465960b057b79bf04cd43bf12330ce9a7584a992"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36791199"
+    }
+  ]
+}
