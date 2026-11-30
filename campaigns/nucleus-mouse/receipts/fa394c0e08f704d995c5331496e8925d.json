@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41980207",
+  "root": "ac431fc4d578acd0aa007db5fad7cf965966110041b7e1a3f718a2c7f1814f1e",
+  "receipt": {
+    "success": true,
+    "transaction": "ac431fc4d578acd0aa007db5fad7cf965966110041b7e1a3f718a2c7f1814f1e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8d1d851b2e5a63cec56c777bc4b908c98509dbd5b749375ed1b13cf639bedbf7",
+            "id": "pmid:41980207",
+            "root": "ac431fc4d578acd0aa007db5fad7cf965966110041b7e1a3f718a2c7f1814f1e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:14:59.887Z"
+          },
+          "sig": "IDncy76XjIH9wFxoBnee2dCrxFuoY225Ebk4BtkLAZI3-KU6xYXhhMweiaE75kQjOWsD0LvofVP4W48f07nDBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Divergent Roles of mGlu2 and mGlu3 Receptors in Amyloid-\u03b2 Production and Cognitive Dysfunctions in Alzheimer's Disease."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41980207%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:97e822b749437cf2b010fa629038da1fcc7980068abc25582bf63bf00de71cd1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41980207"
+    }
+  ]
+}

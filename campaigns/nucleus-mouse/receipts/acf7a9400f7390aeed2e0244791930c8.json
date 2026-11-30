@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O88974",
+  "root": "3196c862a4c3cabe1dea881039e1708796f8448313d991f0b7726d5875e01ae0",
+  "receipt": {
+    "success": true,
+    "transaction": "3196c862a4c3cabe1dea881039e1708796f8448313d991f0b7726d5875e01ae0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "54a338a958faea61c2deb2a78fddaad2cbda1e74d11e3baac732d92ad1a7b139",
+            "id": "uniprot:O88974",
+            "root": "3196c862a4c3cabe1dea881039e1708796f8448313d991f0b7726d5875e01ae0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:14:08.175Z"
+          },
+          "sig": "8HKM1xze-t22PslAKYLCrIyZR7OB4DnB_XP3G6h3wAmgF_aLqxg2f1nGrOA0v2uudvSYD8J0eQoUrOw7K0pWCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Histone-lysine N-methyltransferase SETDB1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O88974.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:350414a60f46a67e1271f5b120cdf14326096d033e39855f4a502b041272a184"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O88974"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1307"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O88974.json",
+        "field": "/sequence/length",
+        "digest": "sha256:8c144858bb5ea1a931069f55943c55a427e2530405bbe720e97aae0fda85ee8c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O88974"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q7TT18"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40339988%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ebcc9b34dd8dfb16157117012d0c29786249377ca3920bd758de5532ffeb2b56"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O88974",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1vd5vV-S3E4UGqCutQukv0fsIZiImC5xtKeYcs-e8uFZ8F-7ouKzTnmXMQtnTI1-Ls7bUwnjd63HjAfkoOi4Bw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40339988"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40339988%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ebcc9b34dd8dfb16157117012d0c29786249377ca3920bd758de5532ffeb2b56"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O88974",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "sRnrmQjx_tjK83FaqtnVHfOn15QG6x7wkU-U73vjMQ57LKd7uv5wLI56FdZMYhZfXH6qzdYkoEvyPxZLz874Bw"
+        }
+      ]
+    }
+  ]
+}

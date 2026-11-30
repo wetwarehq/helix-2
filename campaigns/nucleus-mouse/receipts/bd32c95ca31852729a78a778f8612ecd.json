@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40339988",
+  "root": "3d0d3bbedc803c450bed8ef363b3750f55abb935999434bb60bfc5e3f456b0b1",
+  "receipt": {
+    "success": true,
+    "transaction": "3d0d3bbedc803c450bed8ef363b3750f55abb935999434bb60bfc5e3f456b0b1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4347cbb9c680575ea84c271a09d761d73340bbe61d9b689afb223134fa859122",
+            "id": "pmid:40339988",
+            "root": "3d0d3bbedc803c450bed8ef363b3750f55abb935999434bb60bfc5e3f456b0b1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:14:28.375Z"
+          },
+          "sig": "JK-GO-By-oQIWH8eSGtnnKYwOmyBdm0K7epzsQs6OiUcikSs4tOKZPbPRchaSyYaU-h3--zqzCCRZCgmJFz9Bg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Setdb1 and Atf7IP form a hetero-trimeric complex that blocks Setdb1 nuclear export."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40339988%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:779aac3f1ef0a5cacc57832821f7c62f296091e03784961a2f146dbdf1e31059"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40339988"
+    }
+  ]
+}

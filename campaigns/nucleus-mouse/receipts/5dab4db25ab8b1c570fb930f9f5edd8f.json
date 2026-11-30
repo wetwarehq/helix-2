@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P63158",
+  "root": "22c50d35dfc01ab66279e94181af515c7a9af607e554660090318da23e936d79",
+  "receipt": {
+    "success": true,
+    "transaction": "22c50d35dfc01ab66279e94181af515c7a9af607e554660090318da23e936d79",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "50c8b18f57893f45cc94b26fcf5fc84a72b8ff0aee48998508431b5f4d389a59",
+            "id": "uniprot:P63158",
+            "root": "22c50d35dfc01ab66279e94181af515c7a9af607e554660090318da23e936d79",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:14:24.740Z"
+          },
+          "sig": "y0rFlgdh9aukLDlJ0dNSf_Sc-DUh_IcznfaOcxnK9dhQ8Se1Vva_M4JO_WUJiDohWRj3CHpetEphpojH3sTfBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "High mobility group protein B1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P63158.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:dcd9c535d236b37d86fe0574a366a7666ab3459a0aab6ea245ef0593d64c1317"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63158"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "215"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P63158.json",
+        "field": "/sequence/length",
+        "digest": "sha256:d86580a57f7bf542e85202283cb845953c9d28f80a8e651db08b2fc0b2d6a731"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63158"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P11103"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40930251%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c542d4d0ca506c48ac81b0b669c311358986252fdf3f0e31567df65355ba7e39"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63158",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "pqVDd6VSr8Zkf1NC1lyRen6XmQtqIkxPDB_BQQBkdXMPzljLrBIC7MU_WfRYojujV4aURpAxPc0vMzfaGiNWAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40930251"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40930251%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c542d4d0ca506c48ac81b0b669c311358986252fdf3f0e31567df65355ba7e39"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63158",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ybkh9ykBHAxfVcAukLBbofhIKxbs-s2KXKlOb5cKttBhvvWOPA3CQbn27GDYaA1nWEncjmvukG0Dl3dciDMzDQ"
+        }
+      ]
+    }
+  ]
+}

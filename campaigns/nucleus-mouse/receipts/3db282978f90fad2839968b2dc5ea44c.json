@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40412525",
+  "root": "408f89bcf02fe6790ac2dc4424cd2e808aed76fca8d92d71f88f6e8ec8b415f8",
+  "receipt": {
+    "success": true,
+    "transaction": "408f89bcf02fe6790ac2dc4424cd2e808aed76fca8d92d71f88f6e8ec8b415f8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8d3cdfea1c94584d9936586f0d3f0616c1f569b7e28cd048d83d1f3637265e36",
+            "id": "pmid:40412525",
+            "root": "408f89bcf02fe6790ac2dc4424cd2e808aed76fca8d92d71f88f6e8ec8b415f8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:14:34.101Z"
+          },
+          "sig": "74SXoqkSaDEY2vCA8vhKv0iNflTUOR83HswpBh3N39eQePYSIkcca2OGRrK84PYJFegwcZuGaJXINzrqwQhnDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A SUMO-interacting motif in the guanine nucleotide exchange factor EPAC1 is required for subcellular targeting and function."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40412525%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c8818832e5cf7fc0909075443d601debdf3d19841ece05502ca7fa53b338e694"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40412525"
+    }
+  ]
+}

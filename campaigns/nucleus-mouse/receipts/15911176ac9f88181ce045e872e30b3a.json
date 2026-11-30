@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40930251",
+  "root": "b1d3716785aad2b58da314ac706b1654b1a35ae722b4ebe5874cb0d3b2521f2e",
+  "receipt": {
+    "success": true,
+    "transaction": "b1d3716785aad2b58da314ac706b1654b1a35ae722b4ebe5874cb0d3b2521f2e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fbbcdb8a6e62e89b070ca40c41cc912bbd7c0a042325219d2854ccdfeec8529f",
+            "id": "pmid:40930251",
+            "root": "b1d3716785aad2b58da314ac706b1654b1a35ae722b4ebe5874cb0d3b2521f2e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:14:46.299Z"
+          },
+          "sig": "caXTp3XSWVBM5Wbof8pWd6GCvBftt1m4bR5i5Ur-4Sc1dI4InV_EMaU6dK9MUu-hJ61XkZ9mq4PHFKMWPeaIDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tubulin hyperacetylation drives HMGB1 nuclear exit via the ROS-PARP1 axis, leading to rotenone-induced G2/M arrest."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40930251%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:df85e349d39643cf3c145ac2c2258b30da8860df8ecc97e4dc9b942ffd9d6767"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40930251"
+    }
+  ]
+}
