@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O75934",
+  "root": "eabf597383b50b03cc5f5ca24a38920825f6d666ed10d3f83ecd0b3bd79ec046",
+  "receipt": {
+    "success": true,
+    "transaction": "eabf597383b50b03cc5f5ca24a38920825f6d666ed10d3f83ecd0b3bd79ec046",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8779c5db0268b381a313a55b2494e59b582c5b84b211a699302f4c8967507db6",
+            "id": "uniprot:O75934",
+            "root": "eabf597383b50b03cc5f5ca24a38920825f6d666ed10d3f83ecd0b3bd79ec046",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:35:17.566Z"
+          },
+          "sig": "HU-UOo5cChO7GL6YIVPxNiZU27QYBa4UT6QoEzVjDY3bAGYzCGF41hMzcjBLzpG0esriQlXn6YHJGghTuyc9Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Pre-mRNA-splicing factor SPF27"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O75934.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:32912d17e8c6a729968ca5c82046aaa0d621aa09504054808ea4063b9089757d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75934"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "225"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O75934.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0e6523810856a138a75dec70a9cf3778a5c70b83ac915f22c33f05db97cb3e68"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75934"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P35222"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40511787%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1ff7147634cbee229da79e142549b1f2bd75861a986f868f13886243da5c5e0d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75934",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5IBbM_kdaKepQ3Zj34J1ppXnyidecqar_PgJ3dG-jgTUPun8Czzdaiv4LeQFfR1qjE8doCl2YpRHIakui5-sBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40511787"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40511787%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1ff7147634cbee229da79e142549b1f2bd75861a986f868f13886243da5c5e0d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75934",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "hO4yy6zLbug28r80DAlljjGYl1_ZgftQ6_56D2njI6awWuZjF9pLwoR6MJqLZVooa5pQtkQf48rAZgdym1syDg"
+        }
+      ]
+    }
+  ]
+}

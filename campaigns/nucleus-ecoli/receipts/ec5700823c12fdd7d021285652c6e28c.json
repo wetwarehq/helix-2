@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38301887",
+  "root": "d0cb0fc0697b341566657dbe83231ff86bf5dacda902cf730bafe24c1a6f5b1f",
+  "receipt": {
+    "success": true,
+    "transaction": "d0cb0fc0697b341566657dbe83231ff86bf5dacda902cf730bafe24c1a6f5b1f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8c6190db49d4e6a44de1b19af473ad99dd6047f18752f947f2a8fe313ed26261",
+            "id": "pmid:38301887",
+            "root": "d0cb0fc0697b341566657dbe83231ff86bf5dacda902cf730bafe24c1a6f5b1f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:39:55.670Z"
+          },
+          "sig": "WWUSqY-AV5YJmtwqCcmhOOmv--NEamCGmGlzkRlevMh25mODAOgnmxUY23kuRmRS7eKsv9F94aQI5twaB0TGDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Actin associates with actively elongating genes and binds directly to the Cdk9 subunit of P-TEFb."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38301887%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c73b9a0b195ad94eabf93737a9f467fdd2e8f770c4cc6e0ed740c733ed14aada"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38301887"
+    }
+  ]
+}
