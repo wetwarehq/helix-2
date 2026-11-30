@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37589718",
+  "root": "367d90e00a3b3e763afb42f85f80df68404591ee7038a7a077cb834a2b46cf2f",
+  "receipt": {
+    "success": true,
+    "transaction": "367d90e00a3b3e763afb42f85f80df68404591ee7038a7a077cb834a2b46cf2f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aba3b6df5b0411003e5a262f5fa0fa42f60bf28ed7ecff427bf47e3387940e1d",
+            "id": "pmid:37589718",
+            "root": "367d90e00a3b3e763afb42f85f80df68404591ee7038a7a077cb834a2b46cf2f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:27:31.052Z"
+          },
+          "sig": "gsDyez_qa5KDoCjkuxvsen4PHK-u1IRYLSd7a664TlSJ9tsM6XpEIxsjMqoW57pPI_HKu4olwYqbs8vqQAk3Bw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cooperative regulation of C1-domain membrane recruitment polarizes atypical protein kinase C."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37589718%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0e5a9f5c9ded4ee3ea3b31e4ed008ccb5df1635e3ccc790579e36613e1ef29ee"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37589718"
+    }
+  ]
+}

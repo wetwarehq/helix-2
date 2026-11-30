@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q19266",
+  "root": "43080ceacc07a4908caeb9609d23052eb38f490791c94af00a73f89e13520698",
+  "receipt": {
+    "success": true,
+    "transaction": "43080ceacc07a4908caeb9609d23052eb38f490791c94af00a73f89e13520698",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4fddc3ebbeaf1538f013e262f2ef337b5b00b37bf9fabb5727a5261517185c85",
+            "id": "uniprot:Q19266",
+            "root": "43080ceacc07a4908caeb9609d23052eb38f490791c94af00a73f89e13520698",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:27:21.870Z"
+          },
+          "sig": "jKd4SefuMWDOpPoRa4llCGasWsK48QOzUTM0YZMP9nvaZj0-v2luC_KhtsjguG7R3Jt8I_7pgoqQCTURkFWdAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein kinase C-like 3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q19266.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:9510dbe05f427de02c06ef1e1d6accb58c91defb7022d449bd3c52e1fe55e3f2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q19266"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "597"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q19266.json",
+        "field": "/sequence/length",
+        "digest": "sha256:fcf1e4bf9cc9c1083647b91463e86f49c6961406c37055c7eb8ad13937a519db"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q19266"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:16247"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37589718%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:970bfa301dd68af61917452c5a48c09ac97e60a7a026f92a2db2acc12adaf844"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q19266",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "f1bH-jy8zQEiHf6JCFEzEhAxIiqw4Va5ZSBIOnodHNTS0dkq4xMxb43i0WrhPQZVaEUqElsmGyL941MhOb56CQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37589718"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37589718%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:970bfa301dd68af61917452c5a48c09ac97e60a7a026f92a2db2acc12adaf844"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q19266",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Wisjq_5Q-IyWy_DaC5WQn8vl6zRfVKwg-CZCCtfOWe7l1S1YnHpMEh1xQe9x-US5LAClk6D0w0pgD38hLBSRBA"
+        }
+      ]
+    }
+  ]
+}
