@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P06104",
+  "root": "cd29fd446b6467dab44f24c0beaf5e5f275c68ccf6af3e2290fa12b75b7fa27f",
+  "receipt": {
+    "success": true,
+    "transaction": "cd29fd446b6467dab44f24c0beaf5e5f275c68ccf6af3e2290fa12b75b7fa27f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "11025ed7bc7d382c717b5e86627927af2bce472e927f3570f529a27e8281f2cd",
+            "id": "uniprot:P06104",
+            "root": "cd29fd446b6467dab44f24c0beaf5e5f275c68ccf6af3e2290fa12b75b7fa27f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:17:28.653Z"
+          },
+          "sig": "kisu-OomxS-rLEJAeCZ23D-lrJcRohsPW5oRAZ5xERdkFACXf5Q7m6aEGYok4uO2n7WA0EAWz_-PxiY_GozaCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ubiquitin-conjugating enzyme E2 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P06104.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:44368e26b2e76d7f75a6fb5daca3360b73cc9f43fab08e51b35ff19fb87a22c0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P06104"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "172"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P06104.json",
+        "field": "/sequence/length",
+        "digest": "sha256:68519a9eca55c68c72658a2a1716aac3788c289859d46d6f5c3f14760fa37c9e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P06104"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q07457"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36912886%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:8d9676e06395e92ac1b7b55c7595e3e2ebf12f8797b5c225d338d86d32f3bac1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P06104",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HuOWcugZfSk8kU-j2GRi34Ocj5RUwCG4ophkTBlBMMmoXbQ5eZnqhMaOu0FYzIsOZ2fq6h6Q4HujrCukzU4nCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36912886"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36912886%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:8d9676e06395e92ac1b7b55c7595e3e2ebf12f8797b5c225d338d86d32f3bac1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P06104",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "cSeerBv4dsyXYp9vA9uhfEIkklM4Zw9qoaMbYNpSLWcYFUgwpB2ChrY3VyzPRLGBO0Xm8D7YwsqLr0biwxC6AA"
+        }
+      ]
+    }
+  ]
+}

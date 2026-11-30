@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P40970",
+  "root": "ac565d323c1402f9ec21cba43992149cc1edcd6aa163c2ee077f0d35f11bfb35",
+  "receipt": {
+    "success": true,
+    "transaction": "ac565d323c1402f9ec21cba43992149cc1edcd6aa163c2ee077f0d35f11bfb35",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7cb5a044510982a2b705d459ddae39cca9672d99ee642f885d32072fce11ead2",
+            "id": "uniprot:P40970",
+            "root": "ac565d323c1402f9ec21cba43992149cc1edcd6aa163c2ee077f0d35f11bfb35",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:17:53.019Z"
+          },
+          "sig": "KkOtw12xTZ_3HNgIROaQNdjHtpinMUi4vF8qH6jdRZ9_OcBip_GJNlPkdqYhO4QPfuk5ZQ_zsq5nHn4uMlBsDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Serine palmitoyltransferase 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40970.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:fc9a8bcc5d32fc3b3525ef3b1f794c0001db3c8cf6aa84fca38d5563c9442299"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40970"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "561"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40970.json",
+        "field": "/sequence/length",
+        "digest": "sha256:04edd1d7736883194af3ddb232c337e53d17bc93cfd2140c4f4c4e0d966798b1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40970"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q3E790"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37794019%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f924199b820ac04f206441adb285d2fbf207c6c538608dcf3b5f39b82dc6f217"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40970",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rxHTTala7_QT3uod0vsfSdZUL5NUf2B7UO3m_Dm2VEisdZprbPpynqOsgtZEWg-0cCyUm0j6wk1FvahEpLAEBA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P32368"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37794019%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f924199b820ac04f206441adb285d2fbf207c6c538608dcf3b5f39b82dc6f217"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40970",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "x0IdUKWgqxk4D06ci-Wvk8EtLYuFvSI9d-gSVdpVsq7ArZ61uvUDYejHB6amB2TjCQ4JrIpbNyBOjfarn4LRAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37794019"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37794019%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f924199b820ac04f206441adb285d2fbf207c6c538608dcf3b5f39b82dc6f217"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40970",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "YuOMHQClDrq9xSHrSb8lwM6Omlk78wFqokxkS2zfCsFcdnhsc4UDBftsToe-Q0Qz_gF385_rC_XGR77V4K1yDQ"
+        }
+      ]
+    }
+  ]
+}

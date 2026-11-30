@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40867051",
+  "root": "887f0e3a109654c665894f4cfbe58fa227c56d432cbdb194cd322c4986adff5d",
+  "receipt": {
+    "success": true,
+    "transaction": "887f0e3a109654c665894f4cfbe58fa227c56d432cbdb194cd322c4986adff5d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1a5bacae9830db21e6ed04c12be019ee39b373bb39403dd4e6619fe927363672",
+            "id": "pmid:40867051",
+            "root": "887f0e3a109654c665894f4cfbe58fa227c56d432cbdb194cd322c4986adff5d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:18:37.609Z"
+          },
+          "sig": "4ej0tnrU-X1AI1cAG80qpa9CblsfA8oOVcp7P9tPHV74y26v79C6wuacuND3ZN1751UWRfgnym0p_KiMyGM7BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A direct interaction between the Chd1 CHCT domain and Rtf1 controls Chd1 distribution and nucleosome positioning on active genes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40867051%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8a4b8911e9cb3884ff86c961ce622ae39158c3d53841aecce5af48725057fc22"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40867051"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36912886",
+  "root": "69c9ee31808b2a7f74b3f46237c474f0a807676b8d6373273f737018efb33475",
+  "receipt": {
+    "success": true,
+    "transaction": "69c9ee31808b2a7f74b3f46237c474f0a807676b8d6373273f737018efb33475",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "33462978d4bad528e0586830f0be80cf7141b9ed2953d5e5683f2ab42529d1d9",
+            "id": "pmid:36912886",
+            "root": "69c9ee31808b2a7f74b3f46237c474f0a807676b8d6373273f737018efb33475",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:18:25.212Z"
+          },
+          "sig": "aiczBXS64-tul59vtSo3cV66edBnY-bilSYdPBoeEDYkjokZp1utWRA3YRTvc97AIolgQGJ21UtZJiTOhqjNCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis for the Rad6 activation by the Bre1 N-terminal domain."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36912886%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ffa5347c5153d609a2933192bfb4e630e5cb80c9f7bee02c4cb37f4f30d88c11"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36912886"
+    }
+  ]
+}

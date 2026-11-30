@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37794019",
+  "root": "9dbe16fa2e4dc0bfade11254477de4fdb264abb2179957fffd7e71850c7233ab",
+  "receipt": {
+    "success": true,
+    "transaction": "9dbe16fa2e4dc0bfade11254477de4fdb264abb2179957fffd7e71850c7233ab",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c80b5be6afcb39a35f4b1265f210708fda71c04db35ad1daea472c13472addab",
+            "id": "pmid:37794019",
+            "root": "9dbe16fa2e4dc0bfade11254477de4fdb264abb2179957fffd7e71850c7233ab",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:18:34.342Z"
+          },
+          "sig": "OdpA_SWrFG5serFW7ttzb28a0Kb2sfs-xE6nsQB1HSdPdP6Tn8a1KlL95nyP5qp-dN07vjIl8GGvOnU6wH49CA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structure of the ceramide-bound SPOTS complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37794019%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:08dd476826e82156689e050511aebaa8945008480174d4d44f7b4da90f88a06d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37794019"
+    }
+  ]
+}
