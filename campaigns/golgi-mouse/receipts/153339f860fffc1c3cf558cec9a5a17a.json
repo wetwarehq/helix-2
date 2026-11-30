@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34089346",
+  "root": "b1dd8f882407441a95459add2909d2f475626ea914c928761779b5f3d6fe4f1d",
+  "receipt": {
+    "success": true,
+    "transaction": "b1dd8f882407441a95459add2909d2f475626ea914c928761779b5f3d6fe4f1d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "14e765274c8039ee869ba5eef20c56769221e883686a484cb6f68e61e7e61147",
+            "id": "pmid:34089346",
+            "root": "b1dd8f882407441a95459add2909d2f475626ea914c928761779b5f3d6fe4f1d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:22:33.717Z"
+          },
+          "sig": "OPIm-WM0cpt6xQLoL_4zx-HAbKdDPXvXiu_jEWEVfPtrs4LNoNhOj0_kLBdvDLy8oqcxw5Tr7C6YjuTXNQePAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ARL15 modulates magnesium homeostasis through N-glycosylation of CNNMs."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34089346%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9d36e13c2b63f613096b5c002989a2190012f89aaa7fd5267119cc8c7776c410"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34089346"
+    }
+  ]
+}
