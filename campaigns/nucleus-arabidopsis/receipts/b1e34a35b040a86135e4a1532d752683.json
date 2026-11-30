@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42014707",
+  "root": "4c1e7ec733bed8dc1246d368ee8624ecc59113a0cb7d83480c7f5a5c7b81a904",
+  "receipt": {
+    "success": true,
+    "transaction": "4c1e7ec733bed8dc1246d368ee8624ecc59113a0cb7d83480c7f5a5c7b81a904",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5004515ba2b629b5281577ddfdf24f5fa402856a098fb0fe824c049bfc7bba1e",
+            "id": "pmid:42014707",
+            "root": "4c1e7ec733bed8dc1246d368ee8624ecc59113a0cb7d83480c7f5a5c7b81a904",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:15:35.297Z"
+          },
+          "sig": "scQCJFPy2ZWTaoOAI0vH3GBd4p42SQHm8QiBw33vNc4APhz3TlLklomIjQ8vetl9oQtYd21pVZ9jII8bMyIlDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "SMG7 and eIF4A constitute a homeostatic module controlling P-body condensation and function of meiotic bodies."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42014707%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:edd9fdfa06e95ae66313b01f2817daae4cd985963fed230ec9635a7adbcfb06d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42014707"
+    }
+  ]
+}
