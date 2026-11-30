@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39727191",
+  "root": "b219d1f475641bc56ee4e25c03efde7cb256bb29527d4f2390a39e0810b52e08",
+  "receipt": {
+    "success": true,
+    "transaction": "b219d1f475641bc56ee4e25c03efde7cb256bb29527d4f2390a39e0810b52e08",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "12e1abb067b93f090c18df4e98a94bfff2f15cffa8504b04081352d856459ba7",
+            "id": "pmid:39727191",
+            "root": "b219d1f475641bc56ee4e25c03efde7cb256bb29527d4f2390a39e0810b52e08",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:44:25.031Z"
+          },
+          "sig": "Y8l8pgLVfIJ1Vmkj37Kh99xcLv3_hxGfwKLg1IZsZSbH6grqBSaUqIZseFtyUe0ZqBcPb026DKH10KYUqSNyDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Autophosphorylation of the Tousled-like kinases TLK1 and TLK2 regulates recruitment to damaged chromatin via PCNA interaction."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39727191%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f75b21180fd8677ab26cfd5c49bfa84dab241076918c4a34f8fbd633524579f5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39727191"
+    }
+  ]
+}
