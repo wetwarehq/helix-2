@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41912517",
+  "root": "803d009a0d6e02aa884da841380c593aed54af13871b51f8c1fcf8d55ce5a148",
+  "receipt": {
+    "success": true,
+    "transaction": "803d009a0d6e02aa884da841380c593aed54af13871b51f8c1fcf8d55ce5a148",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6ac63c1adfb86eb5c42765a9de047cb4686ad18c70332c5a76ded969b4a384dc",
+            "id": "pmid:41912517",
+            "root": "803d009a0d6e02aa884da841380c593aed54af13871b51f8c1fcf8d55ce5a148",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:17:24.964Z"
+          },
+          "sig": "g3_bjTPHJjIqOucC_163tKjfAPugXEOON9K4eqs8837jEKPWsdK3LJYRnAOje8pOA5vG8jbbMXYaFxBxIouGBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "HR3/ROR\u03b1-mediated cholesterol sensing regulates TOR signaling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41912517%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8d2146ed54f3f0661edfd563f1cea4c37b81b05d2237f18170a6ed6b3b7e1a8c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41912517"
+    }
+  ]
+}

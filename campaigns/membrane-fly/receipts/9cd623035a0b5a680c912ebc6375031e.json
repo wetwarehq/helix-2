@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P31396",
+  "root": "afe133a05be43f0cea28265c4ee88ba3145ebf660ce8d3c30d55dc1c0bf1561b",
+  "receipt": {
+    "success": true,
+    "transaction": "afe133a05be43f0cea28265c4ee88ba3145ebf660ce8d3c30d55dc1c0bf1561b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6a9b6105448a70daf63adb2da1b6bb7e2d06c1247c12128d540d211de596e055",
+            "id": "uniprot:P31396",
+            "root": "afe133a05be43f0cea28265c4ee88ba3145ebf660ce8d3c30d55dc1c0bf1561b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:17:15.568Z"
+          },
+          "sig": "nIK4fsJ7sx-j0z52QPP-HXIZ5R8GvqIb1JkBXqMi4HBtOmN1OSoCIUqYGPFfjs-4iUBgDjEE8SvIs0v6k5-OBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Probable nuclear hormone receptor HR3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P31396.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:888b00458510221a9a85d3cdd0670ddd1aefb1749999388980ebe281359cd067"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31396"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "487"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P31396.json",
+        "field": "/sequence/length",
+        "digest": "sha256:9b19f9ab816598a0809e4afd5d60800f2dbef9cbb9b03ad2ce766b3c237b9059"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31396"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:16113"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41912517%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:dd1e9d5e8d8cd89097eac01db6b5f24718c1452c75bc9b998445a599c3dbcd86"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31396",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "DN3B1hYosjVCdo9w-jn8vIzHXjB6ABDtzFZMetPnR2Dhgpn5gs-zOjjUmmif4-89A2JfPptz-aoJemN-PRFQBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41912517"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41912517%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:dd1e9d5e8d8cd89097eac01db6b5f24718c1452c75bc9b998445a599c3dbcd86"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31396",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zEuSdxj235P-yhn78cOVM0975dVYZ65k2QkidKw4DA2Z5RuYMmOqsPdSy8OBIPjISeae6-Vyp6m8Ds2juhrVAA"
+        }
+      ]
+    }
+  ]
+}
