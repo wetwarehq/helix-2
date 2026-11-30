@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9WTQ5",
+  "root": "fb5aeae176869a54679b08f84c8b70737d724fe0b64303b0f81084dde3580b55",
+  "receipt": {
+    "success": true,
+    "transaction": "fb5aeae176869a54679b08f84c8b70737d724fe0b64303b0f81084dde3580b55",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5650cf7a390e34d948ff7c12173d2922a45f0a7c219a5570481666e80bab14fc",
+            "id": "uniprot:Q9WTQ5",
+            "root": "fb5aeae176869a54679b08f84c8b70737d724fe0b64303b0f81084dde3580b55",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:22:09.179Z"
+          },
+          "sig": "rLVkgV6BdCBMY1YTRohHloXDLjKzO9MBd_vs3y6gnC18bYMQrElLsB2npwIFE8xEOFYkAwJobTTNkFlKD2fdBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A-kinase anchor protein 12"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9WTQ5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ead081da6f40973afa4a430724bcd687884f900e86562e931e30a7b0cc08aff3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9WTQ5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1684"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9WTQ5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2f351206009bd31541b52e772dab244c7331af91be90d333165f7e77cde33805"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9WTQ5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P19324"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36193675%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f801fa1a984b7f76156195c7d41e45bbbaa40f4e760aa6278d1c64af6f9aeab8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9WTQ5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "czQRBcpEWnhdRn_cUgeOd_lE62lHBrg403ugOcugz2pfbLH7xYa2jT9Dio51cfyp49yauJFDJgN9-Ee81ppWDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36193675"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36193675%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f801fa1a984b7f76156195c7d41e45bbbaa40f4e760aa6278d1c64af6f9aeab8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9WTQ5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "gJgvKpeVed3hRl8zKOEiC8xx8xEqA6x9Bhi4dfFO4W7rUe6qnC48vL3loTw2qUcc_--KLqZE05GIM0VVlRiFDw"
+        }
+      ]
+    }
+  ]
+}

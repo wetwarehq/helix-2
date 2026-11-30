@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38580884",
+  "root": "3c7999324791fe88b275417329b29b864544ab05ef886d5af5fa334aa29626e2",
+  "receipt": {
+    "success": true,
+    "transaction": "3c7999324791fe88b275417329b29b864544ab05ef886d5af5fa334aa29626e2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9310aaf8095e9f3c892e0fd3c113f83d7d96d1847ea6671a7ce7927af007a6f8",
+            "id": "pmid:38580884",
+            "root": "3c7999324791fe88b275417329b29b864544ab05ef886d5af5fa334aa29626e2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:22:25.831Z"
+          },
+          "sig": "I_rsYr5Mo375Ghy-83561SlHOhEoSvhgDeuyuz7xAurOc5r-ZyXUkcz1_jBjoUmFmDi3p8054fJLgy408NU7BQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Genome-wide CRISPR screens identify novel regulators of wild-type and mutant p53 stability."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38580884%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:afc63eda4844d03b233977d12fc52821f535e7c6deb1ca62df450ce904b8d501"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38580884"
+    }
+  ]
+}

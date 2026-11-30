@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36193675",
+  "root": "a9663324fc26961a677471128c078d959ed4994b2b9a2c55ab0b8269cee953c1",
+  "receipt": {
+    "success": true,
+    "transaction": "a9663324fc26961a677471128c078d959ed4994b2b9a2c55ab0b8269cee953c1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dbab0fecd0cc196aa4a1f96ef5cca0a967a9d96999525cf08030ee1b03ade178",
+            "id": "pmid:36193675",
+            "root": "a9663324fc26961a677471128c078d959ed4994b2b9a2c55ab0b8269cee953c1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:22:16.798Z"
+          },
+          "sig": "rkKnxgM9NcQ6-1WWLfAQJJfAAM1O9b9v-7NoThl0fgtImk4-t22UwK7-3_5BCQ0Bg9PjVxiCdGLSMkKw7d1TAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Targeting A-kinase anchoring protein 12 phosphorylation in hepatic stellate cells regulates liver injury and fibrosis in mouse models."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36193675%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:eb35d6b977a240db95d1709d996f1efdaf3f2ef8ad0389ad26d16019fedb4fa4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36193675"
+    }
+  ]
+}
