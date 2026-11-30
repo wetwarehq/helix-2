@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39483046",
+  "root": "6ee67507ba1bcd4bfbd7213b41538823d5a6541d495b193131331d07161bce65",
+  "receipt": {
+    "success": true,
+    "transaction": "6ee67507ba1bcd4bfbd7213b41538823d5a6541d495b193131331d07161bce65",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2a17579871299b62632012430812ee68bf633683aef7679f9fe013c14209290c",
+            "id": "pmid:39483046",
+            "root": "6ee67507ba1bcd4bfbd7213b41538823d5a6541d495b193131331d07161bce65",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:58:54.889Z"
+          },
+          "sig": "oDhse2ikLIq_PWv6g-f6aIqfVfNSWbbgixbZSFm-oqepHJ0UGghEQYD9Mwcl-xYXLlQtdRobFfN8MyEB1ommCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tanshinone IIA potentiates the therapeutic efficacy of glucocorticoids in lipopolysaccharide-treated HEI-OC1 cells through modulation of the FOXP3/Nrf2 signaling pathway."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39483046%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f7bf24f226af4bf13848dc6a9eb50e68189e466ae6595933b15b6aa5321b5aa3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39483046"
+    }
+  ]
+}

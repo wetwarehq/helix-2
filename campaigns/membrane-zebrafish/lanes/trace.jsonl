@@ -200,3 +200,45 @@
 {"kind": "verdict", "object": "uniprot:Q9NRR6", "ok": false, "paper": "PPR990558", "sentence": "The GTPase domain is essential for the interaction with INPP5E and can act as a guanine nucleotide exchange factor for ARL3 8 , 9 , 12 \u2013 14 .", "subject": "uniprot:Q3SXY8", "t": "2026-11-30T23:53:05Z", "trail": [["cheap", "inpp5e", false]]}
 {"kind": "verdict", "object": "uniprot:Q96KQ7", "ok": true, "paper": "PPR725348", "sentence": "In co-immunoprecipitation (Co-IP) assays, we found that while the MYC-G9a \u0394ANK and MYC-G9a SET proteins bind to Flag-Prdm12, MYC-G9a \u0394SET was unable to do so (Fig. 1 A).", "subject": "uniprot:Q9H4Q4", "t": "2026-11-30T23:53:11Z", "trail": [["cheap", "MYC-G9a (G9a)", true], ["cheap", "APOA1", false], ["cheap", "HBB", false], ["mid", "MYC-G9a (G9a)", true], ["mid", "APOA1", false], ["strong", "MYC-G9a (G9a)", true], ["strong", "GAPDH", false]]}
 {"candidates": 8, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 5.1006, "t": "2026-11-30T23:53:24Z"}
+{"kind": "skip", "paper": "PPR916863", "t": "2026-11-30T23:58:20Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR517497", "t": "2026-11-30T23:58:20Z", "why": "no cue window"}
+{"chars": 1117, "kind": "distil", "n": 0, "paper": "PPR803633", "t": "2026-11-30T23:58:21Z"}
+{"chars": 666, "kind": "distil", "n": 1, "paper": "PPR567219", "t": "2026-11-30T23:58:22Z"}
+{"code": "unresolved", "gene": "tfap2b", "kind": "refuse", "paper": "PPR567219", "partner": "enh-T", "t": "2026-11-30T23:58:25Z"}
+{"chars": 500, "kind": "distil", "n": 1, "paper": "PPR897715", "t": "2026-11-30T23:58:27Z"}
+{"kind": "skip", "paper": "PPR783480", "t": "2026-11-30T23:58:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR831391", "t": "2026-11-30T23:58:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR915359", "t": "2026-11-30T23:58:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR958506", "t": "2026-11-30T23:58:27Z", "why": "no cue window"}
+{"chars": 2342, "kind": "distil", "n": 3, "paper": "PPR593455", "t": "2026-11-30T23:58:29Z"}
+{"code": "unresolved", "gene": "alpo4", "kind": "refuse", "paper": "PPR593455", "partner": "CHAPS", "t": "2026-11-30T23:58:30Z"}
+{"code": "unresolved", "gene": "alpo4", "kind": "refuse", "paper": "PPR593455", "partner": "CHAPS", "t": "2026-11-30T23:58:30Z"}
+{"code": "unresolved", "gene": "alpo4", "kind": "refuse", "paper": "PPR593455", "partner": "CHAPS", "t": "2026-11-30T23:58:30Z"}
+{"kind": "skip", "paper": "PPR843201", "t": "2026-11-30T23:58:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR855512", "t": "2026-11-30T23:58:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1074314", "t": "2026-11-30T23:58:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR581928", "t": "2026-11-30T23:58:30Z", "why": "no cue window"}
+{"chars": 1455, "kind": "distil", "n": 0, "paper": "PPR1023840", "t": "2026-11-30T23:58:31Z"}
+{"chars": 893, "kind": "distil", "n": 0, "paper": "PPR717681", "t": "2026-11-30T23:58:32Z"}
+{"chars": 1194, "kind": "distil", "n": 0, "paper": "PPR496925", "t": "2026-11-30T23:58:33Z"}
+{"kind": "skip", "paper": "PPR811488", "t": "2026-11-30T23:58:33Z", "why": "no cue window"}
+{"chars": 571, "kind": "distil", "n": 0, "paper": "PPR397898", "t": "2026-11-30T23:58:33Z"}
+{"chars": 2671, "kind": "distil", "n": 1, "paper": "PPR108133", "t": "2026-11-30T23:58:36Z"}
+{"code": "unresolved", "gene": "SRP54", "kind": "refuse", "paper": "PPR108133", "partner": "SRP RNA", "t": "2026-11-30T23:58:37Z"}
+{"chars": 3853, "kind": "distil", "n": 1, "paper": "PPR423970", "t": "2026-11-30T23:58:38Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR423970", "t": "2026-11-30T23:58:38Z"}
+{"chars": 862, "kind": "distil", "n": 0, "paper": "PPR578868", "t": "2026-11-30T23:58:39Z"}
+{"kind": "skip", "paper": "PPR832426", "t": "2026-11-30T23:58:39Z", "why": "no cue window"}
+{"chars": 646, "kind": "distil", "n": 1, "paper": "PPR693220", "t": "2026-11-30T23:58:41Z"}
+{"code": "unresolved", "gene": "CFTR", "kind": "refuse", "paper": "PPR693220", "partner": "CFTR", "t": "2026-11-30T23:58:41Z"}
+{"kind": "skip", "paper": "PPR985656", "t": "2026-11-30T23:58:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR539261", "t": "2026-11-30T23:58:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR854923", "t": "2026-11-30T23:58:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR803104", "t": "2026-11-30T23:58:41Z", "why": "no cue window"}
+{"chars": 1352, "kind": "distil", "n": 3, "paper": "PPR265231", "t": "2026-11-30T23:58:44Z"}
+{"code": "unresolved", "gene": "cavin4b", "kind": "refuse", "paper": "PPR265231", "partner": "bin1b", "t": "2026-11-30T23:58:45Z"}
+{"code": "unresolved", "gene": "cavin4b", "kind": "refuse", "paper": "PPR265231", "partner": "bin1b", "t": "2026-11-30T23:58:45Z"}
+{"code": "unresolved", "gene": "cavin4b", "kind": "refuse", "paper": "PPR265231", "partner": "bin1b", "t": "2026-11-30T23:58:45Z"}
+{"kind": "skip", "paper": "PPR425533", "t": "2026-11-30T23:58:45Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q92769", "ok": true, "paper": "PPR897715", "sentence": "A DNA pull-down assay also revealed that NRF2 directly binds to the HDAC2 promoter-WT rather than the HDAC2 promoter-MUT ( Figure 3 G).", "subject": "uniprot:Q16236", "t": "2026-11-30T23:58:50Z", "trail": [["cheap", "HDAC2 promoter-WT (HDAC2)", true], ["cheap", "TTR", false], ["cheap", "LEP", false], ["mid", "HDAC2 promoter-WT (HDAC2)", true], ["mid", "TTR", false], ["strong", "HDAC2 promoter-WT (HDAC2)", true], ["strong", "HBB", false]]}
+{"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.2528, "t": "2026-11-30T23:58:54Z"}
