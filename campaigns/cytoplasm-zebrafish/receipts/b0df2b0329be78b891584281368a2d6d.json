@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38605037",
+  "root": "fb189a983eac1b69dc7a6df7f428cec493b1a1732ba50b72b975a6730d0c303b",
+  "receipt": {
+    "success": true,
+    "transaction": "fb189a983eac1b69dc7a6df7f428cec493b1a1732ba50b72b975a6730d0c303b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b2ba52f194ad183c0549b4e5127854fd764d4814d5a95fe75dbf4f1f906ad89f",
+            "id": "pmid:38605037",
+            "root": "fb189a983eac1b69dc7a6df7f428cec493b1a1732ba50b72b975a6730d0c303b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:16:23.787Z"
+          },
+          "sig": "RN_Juqx-L0jgi-4Fdzm5FUUOA7Q8xtaCmyjjI-kM7RcT6-aiXsDIlQtWege2jG2fTYei7CvuyRJ2u339fOUDBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nardilysin-regulated scission mechanism activates polo-like kinase 3 to suppress the development of pancreatic cancer."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38605037%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d3efc37193eabec55a7d2a03c25e5108cff48e29a3e09dbb0576493999e652e7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38605037"
+    }
+  ]
+}

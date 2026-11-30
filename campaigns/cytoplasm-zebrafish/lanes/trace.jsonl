@@ -140,3 +140,63 @@
 {"kind": "verdict", "object": "uniprot:Q14145", "ok": true, "paper": "PPR519388", "sentence": "Reciprocal immunoprecipitation assays revealed that Nrf2 enabled for the interaction with Keap1, Keap1\u03b1, and Keap1\u03b2 ( Figure 1 H).", "subject": "uniprot:Q16236", "t": "2026-11-30T22:29:22Z", "trail": [["cheap", "keap1", true], ["cheap", "TTR", false], ["cheap", "ALB", false], ["mid", "keap1", true], ["mid", "TTR", false], ["strong", "keap1", true], ["strong", "MB", false]]}
 {"kind": "verdict", "object": "uniprot:Q9BSQ5", "ok": false, "paper": "PPR78405", "sentence": "Intriguingly, we just reported that the cytoplasmic tail of ITGB4 binds to CCM2 protein (submitted).", "subject": "uniprot:P16144", "t": "2026-11-30T22:29:26Z", "trail": [["cheap", "ITGB4", true], ["cheap", "ACTB", false], ["cheap", "TTR", false], ["mid", "ITGB4", true], ["mid", "ACTB", false], ["strong", "ITGB4", false]]}
 {"candidates": 6, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 2.7579, "t": "2026-11-30T22:29:57Z"}
+{"kind": "skip", "paper": "PPR701980", "t": "2026-11-30T22:59:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR204544", "t": "2026-11-30T22:59:05Z", "why": "no cue window"}
+{"chars": 472, "kind": "distil", "n": 1, "paper": "PPR117995", "t": "2026-11-30T22:59:06Z"}
+{"kind": "skip", "paper": "PPR208479", "t": "2026-11-30T22:59:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR296810", "t": "2026-11-30T22:59:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR232799", "t": "2026-11-30T22:59:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR595312", "t": "2026-11-30T22:59:08Z", "why": "no cue window"}
+{"chars": 1001, "kind": "distil", "n": 0, "paper": "PPR62032", "t": "2026-11-30T22:59:09Z"}
+{"kind": "skip", "paper": "PPR117052", "t": "2026-11-30T22:59:09Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P99999", "ok": false, "paper": "PPR117995", "sentence": "During apoptosis, the proapoptotic factor BAX translocates from cytoplasm to the mitochondrial outer membrane, promoting the release of cytochrome c , which, in turn, interacts with APAF1, activating the caspase cascade ( Figure 7 A).", "subject": "uniprot:O14727", "t": "2026-11-30T22:59:10Z", "trail": [["cheap", "cytochrome c (cycs)", false]]}
+{"candidates": 1, "kind": "turn", "papers": 9, "released": 0, "sealed": 0, "spent": 3.6093, "t": "2026-11-30T22:59:10Z"}
+{"kind": "skip", "paper": "PPR989843", "t": "2026-11-30T23:14:21Z", "why": "no cue window"}
+{"chars": 2118, "kind": "distil", "n": 0, "paper": "PPR564751", "t": "2026-11-30T23:14:23Z"}
+{"chars": 2417, "kind": "distil", "n": 0, "paper": "PPR773088", "t": "2026-11-30T23:14:25Z"}
+{"chars": 4852, "kind": "distil", "n": 2, "paper": "PPR586206", "t": "2026-11-30T23:14:27Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR586206", "t": "2026-11-30T23:14:27Z"}
+{"kind": "skip", "paper": "PPR816147", "t": "2026-11-30T23:14:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1026795", "t": "2026-11-30T23:14:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR635697", "t": "2026-11-30T23:14:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR419355", "t": "2026-11-30T23:14:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR805359", "t": "2026-11-30T23:14:29Z", "why": "no cue window"}
+{"chars": 474, "kind": "distil", "n": 0, "paper": "PPR854150", "t": "2026-11-30T23:14:30Z"}
+{"kind": "skip", "paper": "PPR911530", "t": "2026-11-30T23:14:30Z", "why": "no cue window"}
+{"chars": 599, "kind": "distil", "n": 0, "paper": "PPR984101", "t": "2026-11-30T23:14:32Z"}
+{"kind": "skip", "paper": "PPR704854", "t": "2026-11-30T23:14:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR902853", "t": "2026-11-30T23:14:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR693874", "t": "2026-11-30T23:14:32Z", "why": "no cue window"}
+{"chars": 4438, "kind": "distil", "n": 2, "paper": "PPR465929", "t": "2026-11-30T23:14:33Z"}
+{"chars": 3567, "kind": "distil", "n": 3, "paper": "PPR525804", "t": "2026-11-30T23:14:37Z"}
+{"code": "unresolved", "gene": "PLK3", "kind": "refuse", "paper": "PPR525804", "partner": "PLK3", "t": "2026-11-30T23:14:38Z"}
+{"chars": 1884, "kind": "distil", "n": 2, "paper": "PPR554912", "t": "2026-11-30T23:14:40Z"}
+{"code": "unresolved", "gene": "pac", "kind": "refuse", "paper": "PPR554912", "partner": "PIP 2", "t": "2026-11-30T23:14:42Z"}
+{"code": "unresolved", "gene": "pac", "kind": "refuse", "paper": "PPR554912", "partner": "diC 8 -PIP 2", "t": "2026-11-30T23:14:42Z"}
+{"chars": 6568, "kind": "distil", "n": 4, "paper": "PPR182257", "t": "2026-11-30T23:14:46Z"}
+{"code": "unresolved", "gene": "TRPC4", "kind": "refuse", "paper": "PPR182257", "partner": "GFB-8438", "t": "2026-11-30T23:14:50Z"}
+{"code": "unresolved", "gene": "TRPC4", "kind": "refuse", "paper": "PPR182257", "partner": "GFB-9289", "t": "2026-11-30T23:14:52Z"}
+{"code": "unresolved", "gene": "TRPC4", "kind": "refuse", "paper": "PPR182257", "partner": "GFB-8749", "t": "2026-11-30T23:14:54Z"}
+{"chars": 1062, "kind": "distil", "n": 0, "paper": "PPR878132", "t": "2026-11-30T23:14:56Z"}
+{"kind": "skip", "paper": "PPR706010", "t": "2026-11-30T23:14:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR480007", "t": "2026-11-30T23:14:56Z", "why": "no cue window"}
+{"chars": 762, "kind": "distil", "n": 3, "paper": "PPR228331", "t": "2026-11-30T23:14:58Z"}
+{"code": "unresolved", "gene": "VANGL2", "kind": "refuse", "paper": "PPR228331", "partner": "VANGL2", "t": "2026-11-30T23:14:58Z"}
+{"code": "unresolved", "gene": "VANGL2", "kind": "refuse", "paper": "PPR228331", "partner": "VANGL2", "t": "2026-11-30T23:14:58Z"}
+{"kind": "skip", "paper": "PPR1008150", "t": "2026-11-30T23:14:59Z", "why": "no cue window"}
+{"chars": 468, "kind": "distil", "n": 0, "paper": "PPR758185", "t": "2026-11-30T23:15:00Z"}
+{"chars": 711, "kind": "distil", "n": 0, "paper": "PPR537242", "t": "2026-11-30T23:15:05Z"}
+{"kind": "skip", "paper": "PPR657317", "t": "2026-11-30T23:15:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR917347", "t": "2026-11-30T23:15:05Z", "why": "no cue window"}
+{"chars": 618, "kind": "distil", "n": 1, "paper": "PPR622756", "t": "2026-11-30T23:15:07Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR622756", "partner": null, "t": "2026-11-30T23:15:07Z"}
+{"kind": "skip", "paper": "PPR365231", "t": "2026-11-30T23:15:07Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P23116", "ok": false, "paper": "PPR586206", "sentence": "A more detailed IP-based mapping of truncated P1 showed that the N-terminal 1\u2013150 amino acids of PRRC2B contain the eIF3 binding domain while the 1\u2013450 amino acids region interacts with eIF4G2 ( Supplementary Figure S5E, F ).", "subject": "uniprot:Q7TPM1", "t": "2026-11-30T23:15:14Z", "trail": [["cheap", "eIF3", true], ["cheap", "ALB", false], ["cheap", "INS", false], ["mid", "eIF3", true], ["mid", "ALB", false], ["strong", "eIF3", false]]}
+{"kind": "verdict", "object": "uniprot:P40424", "ok": false, "paper": "PPR465929", "sentence": "HAND2 showed preferential interactions with PBX1-bound genomic regions in HL (48%) compared to MF (18%) tissues (Fig. 8d ; Supplementary Table 3 ).", "subject": "uniprot:P61296", "t": "2026-11-30T23:15:15Z", "trail": [["cheap", "Pbx1", false]]}
+{"kind": "verdict", "object": "uniprot:P40424", "ok": false, "paper": "PPR465929", "sentence": "In contrast, HOXA2 exhibited preferential binding to PBX1-bound regions within BA2 (70%) compared to HL (43%) (Fig. 8f ; Supplementary Table 3 ).", "subject": "uniprot:O43364", "t": "2026-11-30T23:15:17Z", "trail": [["cheap", "Pbx1", false]]}
+{"kind": "verdict", "object": "uniprot:P53350", "ok": true, "paper": "PPR525804", "sentence": "Similarly, our results show that NRDC binds to Plk1 (Fig. 4k ) as well, LY294002 indirectly impedes cleavage of Plk1 by NRDC by inhibiting PI3K (Fig. 4l ), and Plk1 cleavage is markedly increased in PTEN-KO but not WT MEFs (Fig. 4m ).", "subject": "uniprot:O43847", "t": "2026-11-30T23:15:24Z", "trail": [["cheap", "PLK1", true], ["cheap", "INS", false], ["cheap", "LEP", false], ["mid", "PLK1", true], ["mid", "INS", false], ["strong", "PLK1", true], ["strong", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:P01100", "ok": false, "paper": "PPR525804", "sentence": "Firstly, co-IP experiment and Duolink assay showed a direct interaction between p41Plk3 (Plk3NT 1-353 ) and c-Fos (Fig. 6a and Supplementary Fig. 6a, b ).", "subject": "uniprot:Q9H4B4", "t": "2026-11-30T23:15:29Z", "trail": [["cheap", "c-Fos (FOS)", true], ["cheap", "GAPDH", false], ["cheap", "TTR", false], ["mid", "c-Fos (FOS)", false]]}
+{"kind": "verdict", "object": "uniprot:P0DP23", "ok": false, "paper": "PPR182257", "sentence": "Therefore, we propose that the novel mechanism of CaM inhibition via binding to the rib helix is paradigmatic for all TRPCs.", "subject": "uniprot:Q9UBN4", "t": "2026-11-30T23:15:34Z", "trail": [["cheap", "CaM (CALM1)", true], ["cheap", "MB", false], ["cheap", "APOA1", false], ["mid", "CaM (CALM1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q8TAA9", "ok": false, "paper": "PPR228331", "sentence": "Thus, we conclude that VANGL2-Long, like VANGL2, is able to interact with VANGL1.", "subject": "uniprot:Q9ULK5", "t": "2026-11-30T23:15:42Z", "trail": [["cheap", "VANGL1", true], ["cheap", "GCG", false], ["cheap", "CALM1", false], ["mid", "VANGL1", false]]}
+{"kind": "post_error", "page": "pmid:38605037", "stderr": "',\n        syscall: 'connect',\n        address: '172.67.185.129',\n        port: 443\n      },\n      Error: connect ENETUNREACH 2606:4700:3030::6815:33c8:443 - Local (:::0)\n          at internalConnectMultiple (node:net:1564:16)\n          at Timeout.internalConnectMultipleTimeout (node:net:2188:5)\n          at listOnTimeout (node:internal/timers:687:11)\n          at process.processTimers (node:internal/timers:618:7) {\n        errno: -101,\n        code: 'ENETUNREACH',\n        syscall: 'connect',\n        address: '2606:4700:3030::6815:33c8',\n        port: 443\n      }\n    ]\n  }\n}\n\nNode.js v24.22.2\n", "t": "2026-11-30T23:16:12Z"}
+{"candidates": 7, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.0251, "t": "2026-11-30T23:16:23Z"}
