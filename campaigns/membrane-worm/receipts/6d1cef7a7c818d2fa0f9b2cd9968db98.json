@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34702444",
+  "root": "afa48d4340e50629b6c04615ca5535e37ec1c557d607fe04c9b12f9195de9ce3",
+  "receipt": {
+    "success": true,
+    "transaction": "afa48d4340e50629b6c04615ca5535e37ec1c557d607fe04c9b12f9195de9ce3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "87ab29dc21e98381c6a35894ada576689072627836537379f95490987482ae75",
+            "id": "pmid:34702444",
+            "root": "afa48d4340e50629b6c04615ca5535e37ec1c557d607fe04c9b12f9195de9ce3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:20:55.223Z"
+          },
+          "sig": "1I83Oa8E6JoiZoak-nOPvImaklgAY-g_hTY5yeqdOgG8G3IiZWADW3WUTcdKAgGMSXybTrWuL2OULxafr49nBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RNF43 inhibits WNT5A-driven signaling and suppresses melanoma invasion and resistance to the targeted therapy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34702444%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cde7f054156fa2e41b8964826ac72c664fa5b6e19213767f0136a88de2245239"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34702444"
+    }
+  ]
+}

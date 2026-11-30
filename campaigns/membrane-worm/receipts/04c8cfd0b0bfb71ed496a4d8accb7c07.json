@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31294692",
+  "root": "3a9f612aeb9850d0af20d9459726233038de58c3712dad12eb917fc17bc262fc",
+  "receipt": {
+    "success": true,
+    "transaction": "3a9f612aeb9850d0af20d9459726233038de58c3712dad12eb917fc17bc262fc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "17c451e4a9024a2be23050515fdf775d21d4ed2629bb8229d35f66b1130a798c",
+            "id": "pmid:31294692",
+            "root": "3a9f612aeb9850d0af20d9459726233038de58c3712dad12eb917fc17bc262fc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:20:50.072Z"
+          },
+          "sig": "5vYf6hVRnzsDgluBt21tVTxtb0uPzxhtbpj9TaRN6K2H0zKZwqiKkevkUtsndt3BsuyXnhA8obJ1Tzpvu4u9AQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "In vivo identification of GTPase interactors by mitochondrial relocalization and proximity biotinylation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31294692%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:aaf71e53165eb696468922cd2aaffa1f185c2622895bc44f45a192a5b72eacb3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31294692"
+    }
+  ]
+}
