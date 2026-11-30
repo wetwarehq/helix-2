@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35323109",
+  "root": "10d78c78d7a22a3c34958187fdb4cea107b5a787fdfe95616cd4be4ccb8b3547",
+  "receipt": {
+    "success": true,
+    "transaction": "10d78c78d7a22a3c34958187fdb4cea107b5a787fdfe95616cd4be4ccb8b3547",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e3e64542ab66be166bc289b8599c04c5b2533de7107d5bc22245daccf6426c17",
+            "id": "pmid:35323109",
+            "root": "10d78c78d7a22a3c34958187fdb4cea107b5a787fdfe95616cd4be4ccb8b3547",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:06:03.029Z"
+          },
+          "sig": "50bEy_BEH1ohaFYjbd6-z5aEppTPG2WNqyS0Vvt6x15vPhtO1xrLWXX_O0YmycUyTBjxgFv-F1yp5APhmpWZAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Drug targeting Nsp1-ribosomal complex shows antiviral activity against SARS-CoV-2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35323109%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d513445278f0863b89549386b51da6b9fc2a0e2a570929acb388e1ff0cdd5192"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35323109"
+    }
+  ]
+}

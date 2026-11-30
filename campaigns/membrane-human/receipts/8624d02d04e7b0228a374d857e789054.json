@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37439223",
+  "root": "7c093b24b7f695c9639b81725ddf4eb9938702dff367405a223d2c9df467ad0a",
+  "receipt": {
+    "success": true,
+    "transaction": "7c093b24b7f695c9639b81725ddf4eb9938702dff367405a223d2c9df467ad0a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "02f4e1c20f17368941e1efba67d1152a5e6bd0c3b0dcac9283e65fd3c1f25dd5",
+            "id": "pmid:37439223",
+            "root": "7c093b24b7f695c9639b81725ddf4eb9938702dff367405a223d2c9df467ad0a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:06:08.784Z"
+          },
+          "sig": "Vv7D5ZT9FE2WgbEbKEcIEGvovCJ-BogGOZ0vMythvS-X2_lPeFvb2oUmij2C7AEl5n8gvzeBdVkl9eRX0ugsCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Comparison of Quantitative Mass Spectrometric Methods for Drug Target Identification by Thermal Proteome Profiling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37439223%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bb15ee7929dd484126452310729d0de00846f8597fb500f9e8c2884b760ff585"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37439223"
+    }
+  ]
+}
