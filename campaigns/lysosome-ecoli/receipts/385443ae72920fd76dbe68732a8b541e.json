@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35913115",
+  "root": "ef56a1325edc5f58216e42506434f1d3bdb22015960a14de54a113a4519ad967",
+  "receipt": {
+    "success": true,
+    "transaction": "ef56a1325edc5f58216e42506434f1d3bdb22015960a14de54a113a4519ad967",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2c3e288a27935435b8e695e00d12f1c0bd849ac7864484dbd9b5cb0d5c96579b",
+            "id": "pmid:35913115",
+            "root": "ef56a1325edc5f58216e42506434f1d3bdb22015960a14de54a113a4519ad967",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:44:30.441Z"
+          },
+          "sig": "sY8UCUqzNMqs1UJUL2I9Z71ujg_HDiLMvjCVBH04N4-1biJWLm1-GZCCT5tIzFkoY8ji6RTQ2ld6MAkvPXU9Cg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Hypoxia-induced proteasomal degradation of DBC1 by SIAH2 in breast cancer progression."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35913115%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:391de64127f520f1662966c98a6e5d31ddd85bc1a59c46f8a1e033ba6c2678cf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35913115"
+    }
+  ]
+}

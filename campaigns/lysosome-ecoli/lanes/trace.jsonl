@@ -143,3 +143,60 @@
 {"kind": "verdict", "object": "uniprot:Q92622", "ok": true, "paper": "PPR152367", "sentence": "In complex with Rubicon RH, we find that Sw I is in a conformation essentially identical to free Rab7\u2013GPPNP.", "subject": "uniprot:P51149", "t": "2026-11-30T23:15:52Z", "trail": [["cheap", "Rubicon RH (RUBCN)", true], ["cheap", "TTR", false], ["cheap", "HBB", false], ["mid", "Rubicon RH (RUBCN)", true], ["mid", "TTR", false], ["strong", "Rubicon RH (RUBCN)", true], ["strong", "LEP", false]]}
 {"kind": "verdict", "object": "uniprot:P40335", "ok": false, "paper": "PPR391290", "sentence": "Triggering fragmentation of the vacuole through a moderate hypertonic shock increased the colocalization between Vps26 and Atg18, particularly at sites of vacuole\u2013vacuole contact.", "subject": "uniprot:P43601", "t": "2026-11-30T23:15:52Z", "trail": [["cheap", "VPS26", false]]}
 {"candidates": 7, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 4.0257, "t": "2026-11-30T23:16:32Z"}
+{"chars": 1603, "kind": "distil", "n": 2, "paper": "PPR270559", "t": "2026-11-30T23:43:02Z"}
+{"code": "unresolved", "gene": "PEBP4", "kind": "refuse", "paper": "PPR270559", "partner": "TYLCV CP", "t": "2026-11-30T23:43:03Z"}
+{"chars": 920, "kind": "distil", "n": 0, "paper": "PPR802246", "t": "2026-11-30T23:43:04Z"}
+{"chars": 3395, "kind": "distil", "n": 2, "paper": "PPR439149", "t": "2026-11-30T23:43:06Z"}
+{"code": "unresolved", "gene": "NSP14", "kind": "refuse", "paper": "PPR439149", "partner": "SIRT5", "t": "2026-11-30T23:43:06Z"}
+{"code": "unresolved", "gene": "NSP14", "kind": "refuse", "paper": "PPR439149", "partner": "SIRT1", "t": "2026-11-30T23:43:06Z"}
+{"kind": "skip", "paper": "PPR579728", "t": "2026-11-30T23:43:06Z", "why": "no cue window"}
+{"chars": 3318, "kind": "distil", "n": 2, "paper": "PPR32564", "t": "2026-11-30T23:43:08Z"}
+{"code": "unresolved", "gene": "GALC", "kind": "refuse", "paper": "PPR32564", "partner": "SAPA", "t": "2026-11-30T23:43:09Z"}
+{"kind": "skip", "paper": "PPR675147", "t": "2026-11-30T23:43:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR505524", "t": "2026-11-30T23:43:09Z", "why": "no cue window"}
+{"chars": 1233, "kind": "distil", "n": 1, "paper": "PPR518366", "t": "2026-11-30T23:43:10Z"}
+{"kind": "skip", "paper": "PPR387062", "t": "2026-11-30T23:43:11Z", "why": "no cue window"}
+{"chars": 3848, "kind": "distil", "n": 4, "paper": "PPR193003", "t": "2026-11-30T23:43:14Z"}
+{"code": "unresolved", "gene": "Mpro", "kind": "refuse", "paper": "PPR193003", "partner": "calpain inhibitor II", "t": "2026-11-30T23:43:15Z"}
+{"code": "unresolved", "gene": "Mpro", "kind": "refuse", "paper": "PPR193003", "partner": "calpain inhibitor XII", "t": "2026-11-30T23:43:16Z"}
+{"code": "unresolved", "gene": "Mpro", "kind": "refuse", "paper": "PPR193003", "partner": "UAWJ246", "t": "2026-11-30T23:43:18Z"}
+{"code": "unresolved", "gene": "Mpro", "kind": "refuse", "paper": "PPR193003", "partner": "boceprevir", "t": "2026-11-30T23:43:19Z"}
+{"kind": "skip", "paper": "PPR973784", "t": "2026-11-30T23:43:19Z", "why": "no cue window"}
+{"chars": 448, "kind": "distil", "n": 0, "paper": "PPR607628", "t": "2026-11-30T23:43:20Z"}
+{"kind": "skip", "paper": "PPR506088", "t": "2026-11-30T23:43:20Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR696911", "t": "2026-11-30T23:43:20Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR160935", "t": "2026-11-30T23:43:20Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR612833", "t": "2026-11-30T23:43:20Z", "why": "no cue window"}
+{"chars": 569, "kind": "distil", "n": 0, "paper": "PPR425113", "t": "2026-11-30T23:43:21Z"}
+{"chars": 4247, "kind": "distil", "n": 2, "paper": "PPR441075", "t": "2026-11-30T23:43:22Z"}
+{"chars": 1166, "kind": "distil", "n": 1, "paper": "PPR215517", "t": "2026-11-30T23:43:26Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR215517", "t": "2026-11-30T23:43:26Z"}
+{"chars": 1659, "kind": "distil", "n": 1, "paper": "PPR105822", "t": "2026-11-30T23:43:27Z"}
+{"code": "unresolved", "gene": "SNAP", "kind": "refuse", "paper": "PPR105822", "partner": "benzylguanine", "t": "2026-11-30T23:43:29Z"}
+{"chars": 5060, "kind": "distil", "n": 3, "paper": "PPR104520", "t": "2026-11-30T23:43:31Z"}
+{"code": "unresolved", "gene": "HSP70", "kind": "refuse", "paper": "PPR104520", "partner": "ATP1A1", "t": "2026-11-30T23:43:31Z"}
+{"kind": "skip", "paper": "PPR785068", "t": "2026-11-30T23:43:32Z", "why": "no cue window"}
+{"chars": 4289, "kind": "distil", "n": 2, "paper": "PPR372030", "t": "2026-11-30T23:43:34Z"}
+{"chars": 496, "kind": "distil", "n": 1, "paper": "PPR230705", "t": "2026-11-30T23:43:36Z"}
+{"code": "unresolved", "gene": "Mieap", "kind": "refuse", "paper": "PPR230705", "partner": "cardiolipin", "t": "2026-11-30T23:43:37Z"}
+{"chars": 867, "kind": "distil", "n": 1, "paper": "PPR646385", "t": "2026-11-30T23:43:39Z"}
+{"code": "unresolved", "gene": "EGFR", "kind": "refuse", "paper": "PPR646385", "partner": "EGFR", "t": "2026-11-30T23:43:39Z"}
+{"kind": "skip", "paper": "PPR208032", "t": "2026-11-30T23:43:39Z", "why": "no cue window"}
+{"chars": 3995, "kind": "distil", "n": 1, "paper": "PPR291792", "t": "2026-11-30T23:43:40Z"}
+{"code": "unresolved", "gene": "VP2", "kind": "refuse", "paper": "PPR291792", "partner": "globoside", "t": "2026-11-30T23:43:42Z"}
+{"kind": "skip", "paper": "PPR392617", "t": "2026-11-30T23:43:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR775924", "t": "2026-11-30T23:43:42Z", "why": "no cue window"}
+{"chars": 1597, "kind": "distil", "n": 3, "paper": "PPR109956", "t": "2026-11-30T23:43:44Z"}
+{"code": "unresolved", "gene": "HBEGF", "kind": "refuse", "paper": "PPR109956", "partner": "LTM", "t": "2026-11-30T23:43:46Z"}
+{"code": "unresolved", "gene": "HBEGF", "kind": "refuse", "paper": "PPR109956", "partner": "LTM-TPP1", "t": "2026-11-30T23:43:47Z"}
+{"kind": "verdict", "object": "uniprot:P04049", "ok": false, "paper": "PPR270559", "sentence": "GST pull-down and Co-IP assays showed that PEBP4 interacted with Raf1 via its conserved PE-binding domain whether CP was present or not (Fig. 4a , b ).", "subject": "uniprot:Q96S96", "t": "2026-11-30T23:43:51Z", "trail": [["cheap", "Raf1", true], ["cheap", "INS", false], ["cheap", "ACTB", false], ["mid", "Raf1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NZJ7", "ok": false, "paper": "PPR32564", "sentence": "While we were unable to purify murine SapC, we observed that murine GALC (mGALC) binds specifically to SapA but not to murine SapB (mSapB) or mSapD (Fig. 5c ).", "subject": "uniprot:P54803", "t": "2026-11-30T23:43:51Z", "trail": [["cheap", "SapB (PSAP)", false]]}
+{"kind": "verdict", "object": "uniprot:Q86T03", "ok": false, "paper": "PPR518366", "sentence": "Indeed, GFP-Tex2 bound to GST-TMEM55B but not GST tag ( Fig. 3 H ).", "subject": "uniprot:Q8IWB9", "t": "2026-11-30T23:43:54Z", "trail": [["cheap", "GST-TMEM55B (TMEM55B)", true], ["cheap", "HBB", false], ["cheap", "ALB", false], ["mid", "GST-TMEM55B (TMEM55B)", false]]}
+{"kind": "verdict", "object": "uniprot:Q8N163", "ok": true, "paper": "PPR441075", "sentence": "Meanwhile, we validated the interaction between endogenous SIAH2 and DBC1 ( Figure 2D , Figure 2\u2014figure supplement 1B and C ), and purified glutathione S-transferase (GST) SIAH2 was able to pull down His-DBC1 in vitro ( Figure 2E ), suggesting that DBC1 could directly interact with SIAH2.", "subject": "uniprot:O43255", "t": "2026-11-30T23:44:00Z", "trail": [["cheap", "DBC1", true], ["cheap", "TTR", false], ["cheap", "MB", false], ["mid", "DBC1", true], ["mid", "TTR", false], ["strong", "DBC1", true], ["strong", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:Q8N163", "ok": true, "paper": "PPR441075", "sentence": "Furthermore, we confirmed that endogenous DBC1 could directly interact with OTUD5 ( Figure 4B , Figure 4\u2014figure supplement 1F ), which was further verified by an in vitro pull-down assay using purified His-tagged DBC1 to pull down OTUD5 from cell lysates ( Figure 4C , Figure 4\u2014figure supplement 1G ).", "subject": "uniprot:Q96G74", "t": "2026-11-30T23:44:06Z", "trail": [["cheap", "DBC1", true], ["cheap", "ALB", false], ["cheap", "TTR", false], ["mid", "DBC1", true], ["mid", "ALB", false], ["strong", "DBC1", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:Q92878", "ok": false, "paper": "PPR104520", "sentence": "We performed 6 UBAIT isolations of tagged HSC70 and HSP70 from cells with the Mre11 shRNA expressed, and found that levels of Rad50 bound to HSC70 increased 3.2-fold compared with samples without Mre11 depletion.", "subject": "uniprot:P11142", "t": "2026-11-30T23:44:12Z", "trail": [["cheap", "RAD50", true], ["cheap", "APOA1", false], ["cheap", "ACTB", false], ["mid", "RAD50", true], ["mid", "APOA1", false], ["strong", "RAD50", false]]}
+{"kind": "verdict", "object": "uniprot:P0DMV8", "ok": false, "paper": "PPR104520", "sentence": "In contrast, the nucleotide exchange factor HSPBP1 is only found with HSP70, not with HSC70, suggesting that this regulatory protein binds stably to the heat-inducible form.", "subject": "uniprot:Q9NZL4", "t": "2026-11-30T23:44:15Z", "trail": [["cheap", "HSP70 (HSPA1A)", true], ["cheap", "ALB", false], ["cheap", "LEP", false], ["mid", "HSP70 (HSPA1A)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9HB90", "ok": false, "paper": "PPR372030", "sentence": "Notably, Gene Ontology (GO) analysis of the galectin interactomes indicated that only LGALS8 showed a clear increased interaction with terms associated with autophagy and MTOR signaling driven by preferential enrichment of RRAGC, LAMTOR1, and LAMTOR2 ( Figure 3G , Figure 4\u2014figure supplement 1A ).", "subject": "uniprot:O00214", "t": "2026-11-30T23:44:16Z", "trail": [["cheap", "RRAGC", false]]}
+{"kind": "verdict", "object": "uniprot:Q9UHD2", "ok": false, "paper": "PPR372030", "sentence": "In addition, TAX1BP1 also contains an N-terminal SKICH domain, which interacts with the TBK1-binding adaptor protein NAP1, to facilitate TBK1 binding ( Fu et al., 2018 ).", "subject": "uniprot:Q86VP1", "t": "2026-11-30T23:44:20Z", "trail": [["cheap", "TBK1-binding adaptor protein NAP1 (TBK1)", true], ["cheap", "CRP", false], ["cheap", "LEP", false], ["mid", "TBK1-binding adaptor protein NAP1 (TBK1)", true], ["mid", "CRP", false], ["strong", "TBK1-binding adaptor protein NAP1 (TBK1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q03001", "ok": false, "paper": "PPR109956", "sentence": "Similar to LTM, mCherry-LTM, and LTM-mCherry, LTM-TPP1 prevents protein synthesis inhibition by 10 pM DT with an IC 50 (median inhibitory concentration) of 17.2 nM ( Fig. 2D ).", "subject": "uniprot:Q99075", "t": "2026-11-30T23:44:21Z", "trail": [["cheap", "DT", false]]}
+{"candidates": 10, "kind": "turn", "papers": 30, "released": 2, "sealed": 3, "spent": 4.7851, "t": "2026-11-30T23:44:30Z"}
