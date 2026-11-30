@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33554859",
+  "root": "0b29d6a7f5b9235ed61971ae9086850de9c04e3c363f87bee8300286e35a69db",
+  "receipt": {
+    "success": true,
+    "transaction": "0b29d6a7f5b9235ed61971ae9086850de9c04e3c363f87bee8300286e35a69db",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7ec10711cec81858a56a3d63441aff9f33a6177ee368ed493d2830389946f33d",
+            "id": "pmid:33554859",
+            "root": "0b29d6a7f5b9235ed61971ae9086850de9c04e3c363f87bee8300286e35a69db",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:42:58.197Z"
+          },
+          "sig": "0MMcH6WCnF3u-v-6HA5XSyPkQq-vczjm4a54vpcTwBZ7Nsv8CB7unQP5xRMbeTgiRUmiiPql4JJlDCD_-i6ODw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TWIST1 and chromatin regulatory proteins interact to guide neural crest cell differentiation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33554859%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:93a282f3a642ad8cca0089c66cd6042066c441ccddb4c00619bb7f87218604b4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33554859"
+    }
+  ]
+}

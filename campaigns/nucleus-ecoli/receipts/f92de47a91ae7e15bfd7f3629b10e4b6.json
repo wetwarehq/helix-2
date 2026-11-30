@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9HCK8",
+  "root": "b5111536b6b96713f98751af2019f5f5c03406c5da080e1913baaf66dbfe8d3c",
+  "receipt": {
+    "success": true,
+    "transaction": "b5111536b6b96713f98751af2019f5f5c03406c5da080e1913baaf66dbfe8d3c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f6d1f76cdd398e61dc69c39c58eedf3ddfd85efea6dc830aa5cf261117fb484f",
+            "id": "uniprot:Q9HCK8",
+            "root": "b5111536b6b96713f98751af2019f5f5c03406c5da080e1913baaf66dbfe8d3c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:42:48.817Z"
+          },
+          "sig": "MN09uPm8UiFxqvoO-8tdwXfjYbB9ibtiXdc7O9zHhAcSil-_daOR6xUO3qxngPejYvDc7oZd1XC4F4uLom3ODg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ATP-dependent chromatin remodeler CHD8"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9HCK8.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:702593a89cf366be6c5c13120758a9f48342ab4c0ba36c0de4590929dbe3a81e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HCK8"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "2581"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9HCK8.json",
+        "field": "/sequence/length",
+        "digest": "sha256:fd77ae3ed92c65f6ff3c609e98bf395f5fdcd89168f67405ab7466651864538b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HCK8"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q15672"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33554859%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:bc0c465ce2113c7a4c8bdf9fd9c0e85db21c277a0b6a7c2e383a2ce13cbbaab7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HCK8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "A6kbZ1btMvmN-raC8jbxgkd9MQZU8yYXkAINHVUAiC4IIrUIFcjIuoiw9gsyNTWbbST_8oDFv9CvCpCRhZtODw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33554859"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33554859%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:bc0c465ce2113c7a4c8bdf9fd9c0e85db21c277a0b6a7c2e383a2ce13cbbaab7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HCK8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Gi0fp7YI2O1LHwXTT9Loh2JZjXqlKzU_mJW1psjCXVhh9pUKaCeEInCmlA0nOzkLIgVrY9FRwrVOypT_DiFjDA"
+        }
+      ]
+    }
+  ]
+}
