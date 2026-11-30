@@ -1,0 +1,44 @@
+{
+  "page": "pmid:29554310",
+  "root": "a0577ade7b221481a80bd81b12c348b98b458fc0e84bb55b4701fe4b4a53d3f7",
+  "receipt": {
+    "success": true,
+    "transaction": "a0577ade7b221481a80bd81b12c348b98b458fc0e84bb55b4701fe4b4a53d3f7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3a8e4ae0f848af2dde6aa8c6ec8d3effece705348901db3277b40bcffdcbe05f",
+            "id": "pmid:29554310",
+            "root": "a0577ade7b221481a80bd81b12c348b98b458fc0e84bb55b4701fe4b4a53d3f7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:48:45.827Z"
+          },
+          "sig": "6MXWgXJ2h8_wUu7xDDzrRJGAQKOZEDm4o14yCgaO0-fMmjogVytRL1lCiLt85jeBWakJzd9TU7lEADgKepR7DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "4EHP-independent repression of endogenous mRNAs by the RNA-binding protein GIGYF2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29554310%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:593d1cc7a7ebe74b24fa485956be77584c32b0f3ee078060a5b66c7942ed79a8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:29554310"
+    }
+  ]
+}

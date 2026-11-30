@@ -56,3 +56,130 @@
 {"kind": "verdict", "object": "uniprot:P01106", "ok": false, "paper": "PPR1088184", "sentence": "Two different WBM mutants with one or three substitutions, respectively, WBM V268E and WBM N225A, L240K, V268E , were found to reduce the interaction with Myc, whereas WIN F133A did not ( Fig. 5B,C ; Fig. S4C,D ).", "subject": "uniprot:P61964", "t": "2026-11-30T21:43:54Z", "trail": [["cheap", "Myc", true], ["cheap", "CALM1", false], ["cheap", "ALB", false], ["strong", "Myc", false]]}
 {"kind": "verdict", "object": "uniprot:Q13547", "ok": false, "paper": "PPR1088184", "sentence": "By contrast, WIN F133A decreased interaction with Hdac1 while mutation of the WBM site increased this interaction ( Fig. S4E,F ).", "subject": "uniprot:P61964", "t": "2026-11-30T21:43:55Z", "trail": [["cheap", "Hdac1", false]]}
 {"candidates": 5, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 1.3418, "t": "2026-11-30T21:44:10Z"}
+{"kind": "skip", "paper": "PPR1051513", "t": "2026-11-30T21:55:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR999304", "t": "2026-11-30T21:55:12Z", "why": "no cue window"}
+{"chars": 712, "kind": "distil", "n": 0, "paper": "PPR974523", "t": "2026-11-30T21:55:13Z"}
+{"kind": "skip", "paper": "PPR998903", "t": "2026-11-30T21:55:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1083766", "t": "2026-11-30T21:55:13Z", "why": "no cue window"}
+{"chars": 809, "kind": "distil", "n": 1, "paper": "PPR904483", "t": "2026-11-30T21:55:14Z"}
+{"chars": 688, "kind": "distil", "n": 1, "paper": "PPR742942", "t": "2026-11-30T21:55:17Z"}
+{"chars": 562, "kind": "distil", "n": 0, "paper": "PPR904044", "t": "2026-11-30T21:55:19Z"}
+{"kind": "skip", "paper": "PPR875535", "t": "2026-11-30T21:55:19Z", "why": "no cue window"}
+{"chars": 364, "kind": "distil", "n": 1, "paper": "PPR910292", "t": "2026-11-30T21:55:20Z"}
+{"code": "unresolved", "gene": "GAL4", "kind": "refuse", "paper": "PPR910292", "partner": "UAS", "t": "2026-11-30T21:55:21Z"}
+{"kind": "skip", "paper": "PPR847313", "t": "2026-11-30T21:55:21Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR964555", "t": "2026-11-30T21:55:21Z", "why": "no cue window"}
+{"chars": 4847, "kind": "distil", "n": 4, "paper": "PPR499177", "t": "2026-11-30T21:55:24Z"}
+{"code": "unresolved", "gene": "Vang", "kind": "refuse", "paper": "PPR499177", "partner": "Pk", "t": "2026-11-30T21:55:25Z"}
+{"code": "unresolved", "gene": "Vang", "kind": "refuse", "paper": "PPR499177", "partner": "Dsh", "t": "2026-11-30T21:55:26Z"}
+{"code": "unresolved", "gene": "Vang", "kind": "refuse", "paper": "PPR499177", "partner": "Pk", "t": "2026-11-30T21:55:26Z"}
+{"code": "unresolved", "gene": "Vang", "kind": "refuse", "paper": "PPR499177", "partner": "Dsh", "t": "2026-11-30T21:55:26Z"}
+{"chars": 1454, "kind": "distil", "n": 1, "paper": "PPR1002483", "t": "2026-11-30T21:55:28Z"}
+{"chars": 680, "kind": "distil", "n": 0, "paper": "PPR923591", "t": "2026-11-30T21:55:30Z"}
+{"kind": "skip", "paper": "PPR915406", "t": "2026-11-30T21:55:30Z", "why": "no cue window"}
+{"chars": 2257, "kind": "distil", "n": 2, "paper": "PPR784264", "t": "2026-11-30T21:55:32Z"}
+{"chars": 1844, "kind": "distil", "n": 1, "paper": "PPR963538", "t": "2026-11-30T21:55:35Z"}
+{"kind": "skip", "paper": "PPR982776", "t": "2026-11-30T21:55:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR931070", "t": "2026-11-30T21:55:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR991220", "t": "2026-11-30T21:55:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR998935", "t": "2026-11-30T21:55:37Z", "why": "no cue window"}
+{"chars": 8433, "kind": "distil", "n": 4, "paper": "PPR557566", "t": "2026-11-30T21:55:40Z"}
+{"code": "unresolved", "gene": "GP", "kind": "refuse", "paper": "PPR557566", "partner": "NPC1", "t": "2026-11-30T21:55:41Z"}
+{"code": "unresolved", "gene": "GP", "kind": "refuse", "paper": "PPR557566", "partner": "REGN3479", "t": "2026-11-30T21:55:42Z"}
+{"code": "unresolved", "gene": "GP", "kind": "refuse", "paper": "PPR557566", "partner": "REGN3470", "t": "2026-11-30T21:55:42Z"}
+{"code": "unresolved", "gene": "GP", "kind": "refuse", "paper": "PPR557566", "partner": "REGN3471", "t": "2026-11-30T21:55:43Z"}
+{"kind": "skip", "paper": "PPR567790", "t": "2026-11-30T21:55:43Z", "why": "no cue window"}
+{"chars": 412, "kind": "distil", "n": 0, "paper": "PPR923091", "t": "2026-11-30T21:55:44Z"}
+{"kind": "skip", "paper": "PPR961269", "t": "2026-11-30T21:55:44Z", "why": "no cue window"}
+{"chars": 7666, "kind": "distil", "n": 2, "paper": "PPR738247", "t": "2026-11-30T21:55:46Z"}
+{"code": "unresolved", "gene": "RH5", "kind": "refuse", "paper": "PPR738247", "partner": "basigin", "t": "2026-11-30T21:55:48Z"}
+{"code": "unresolved", "gene": "RH5", "kind": "refuse", "paper": "PPR738247", "partner": "CyRPA", "t": "2026-11-30T21:55:49Z"}
+{"kind": "skip", "paper": "PPR1020999", "t": "2026-11-30T21:55:49Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1028737", "t": "2026-11-30T21:55:49Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1056159", "t": "2026-11-30T21:55:49Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q9XYF4", "ok": false, "paper": "PPR904483", "sentence": "We next asked whether Dronc\u2019s role in compensatory proliferation depends on its catalytic activity, or if it instead functions through a non-catalytic mechanism, such as serving as a scaffold for other proteins.", "subject": "uniprot:Q24306", "t": "2026-11-30T21:55:51Z", "trail": [["cheap", "Dronc", true], ["cheap", "CRP", false], ["cheap", "TTR", false], ["mid", "Dronc", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y6N7", "ok": false, "paper": "PPR742942", "sentence": "Nedd4 interacts with the slit/Robo pathway both biochemically and genetically", "subject": "uniprot:P46934", "t": "2026-11-30T21:55:53Z", "trail": [["cheap", "Robo1", false]]}
+{"kind": "verdict", "object": "uniprot:P56704", "ok": false, "paper": "PPR1002483", "sentence": "Upon addition of CM, all Wnts, apart from Wnt11, showed specific membrane association to varying degrees, with Wnt3a and Wnt5a presenting the strongest binding.", "subject": "uniprot:Q13467", "t": "2026-11-30T21:55:58Z", "trail": [["cheap", "eGFP-Wnt (Wnt3a)", true], ["cheap", "LEP", false], ["cheap", "APOA1", false], ["mid", "eGFP-Wnt (Wnt3a)", true], ["mid", "LEP", false], ["strong", "eGFP-Wnt (Wnt3a)", false]]}
+{"kind": "verdict", "object": "uniprot:P37275", "ok": false, "paper": "PPR784264", "sentence": "VGLL3 Binds Regulatory Elements in Association with Distinct Transcription Factors in Different Genotypes.", "subject": "uniprot:A8MV65", "t": "2026-11-30T21:55:59Z", "trail": [["cheap", "zeb1", false]]}
+{"kind": "verdict", "object": "uniprot:Q15796", "ok": false, "paper": "PPR784264", "sentence": "These results indicate that VGLL3 interacts with distinct sets of transcription factors that vary depending on the vgll3 genotype; either promoting sexual maturation in vgll3 EE , or putatively inhibiting it in vgll3 LL .", "subject": "uniprot:A8MV65", "t": "2026-11-30T21:56:00Z", "trail": [["cheap", "smad2", false]]}
+{"kind": "verdict", "object": "uniprot:P07766", "ok": false, "paper": "PPR963538", "sentence": "T cell receptors harbor immunoreceptor tyrosine-based activation motifs (ITAMs) containing pairs of tyrosines that, when phosphorylated, selectively recruit the tandem SH2 domain of ZAP70 (ZtSH2).", "subject": "uniprot:P43403", "t": "2026-11-30T21:56:07Z", "trail": [["cheap", "CD3\u03b5 ITAM sequence (CD3E)", true], ["cheap", "CRP", false], ["cheap", "TTR", false], ["mid", "CD3\u03b5 ITAM sequence (CD3E)", true], ["mid", "CRP", false], ["strong", "CD3\u03b5 ITAM sequence (CD3E)", false]]}
+{"candidates": 6, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 1.7331, "t": "2026-11-30T21:56:07Z"}
+{"chars": 407, "kind": "distil", "n": 1, "paper": "PPR470843", "t": "2026-11-30T22:08:16Z"}
+{"code": "unresolved", "gene": "nAChR", "kind": "refuse", "paper": "PPR470843", "partner": "\u03b1-bungarotoxin", "t": "2026-11-30T22:08:17Z"}
+{"kind": "skip", "paper": "PPR388179", "t": "2026-11-30T22:08:17Z", "why": "no cue window"}
+{"chars": 373, "kind": "distil", "n": 1, "paper": "PPR532729", "t": "2026-11-30T22:08:19Z"}
+{"kind": "skip", "paper": "PPR447357", "t": "2026-11-30T22:08:20Z", "why": "no cue window"}
+{"chars": 674, "kind": "distil", "n": 1, "paper": "PPR26528", "t": "2026-11-30T22:08:21Z"}
+{"code": "unresolved", "gene": "parkin", "kind": "refuse", "paper": "PPR26528", "partner": "p21", "t": "2026-11-30T22:08:22Z"}
+{"kind": "skip", "paper": "PPR47730", "t": "2026-11-30T22:08:22Z", "why": "no cue window"}
+{"chars": 1366, "kind": "distil", "n": 1, "paper": "PPR155867", "t": "2026-11-30T22:08:23Z"}
+{"kind": "skip", "paper": "PPR72201", "t": "2026-11-30T22:08:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR10777", "t": "2026-11-30T22:08:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR199112", "t": "2026-11-30T22:08:25Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:O60733", "ok": false, "paper": "PPR532729", "sentence": "In contrast to the drugs, expression of the human PLA2G6 restores Vps35 levels ( Figure 5A, a, b, g\u2013i and B ), consistent with the model that PLA2G6 binds to Vps35 and Vps26 to maintain the levels of the retromer complex.", "subject": "uniprot:Q96QK1", "t": "2026-11-30T22:08:25Z", "trail": [["cheap", "human PLA2G6 (PLA2G6)", false]]}
+{"kind": "verdict", "object": "uniprot:O15230", "ok": false, "paper": "PPR155867", "sentence": "Super-resolution microscopic images revealed that integrins \u03b16 and \u03b21, which form an \u03b16\u03b21 heterodimer that binds to laminin \u03b15 chain-containing laminins 36 , tightly associated with laminin \u03b15 in the interface and hook BMs, suggesting that \u03b16\u03b21 on DP cells interacts with these BMs (Fig. 7d ).", "subject": "uniprot:P23229", "t": "2026-11-30T22:08:26Z", "trail": [["cheap", "laminin \u03b15 chain-containing laminins (Lama5)", false]]}
+{"candidates": 2, "kind": "turn", "papers": 10, "released": 0, "sealed": 0, "spent": 2.102, "t": "2026-11-30T22:08:26Z"}
+{"kind": "skip", "paper": "PPR453224", "t": "2026-11-30T23:37:28Z", "why": "no cue window"}
+{"chars": 902, "kind": "distil", "n": 1, "paper": "PPR348467", "t": "2026-11-30T23:37:30Z"}
+{"kind": "skip", "paper": "PPR110143", "t": "2026-11-30T23:37:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR524713", "t": "2026-11-30T23:37:31Z", "why": "no cue window"}
+{"chars": 3223, "kind": "distil", "n": 2, "paper": "PPR55141", "t": "2026-11-30T23:37:33Z"}
+{"kind": "skip", "paper": "PPR98864", "t": "2026-11-30T23:37:33Z", "why": "no cue window"}
+{"chars": 515, "kind": "distil", "n": 0, "paper": "PPR108289", "t": "2026-11-30T23:37:34Z"}
+{"kind": "skip", "paper": "PPR79039", "t": "2026-11-30T23:37:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR399052", "t": "2026-11-30T23:37:34Z", "why": "no cue window"}
+{"chars": 886, "kind": "distil", "n": 0, "paper": "PPR138079", "t": "2026-11-30T23:37:35Z"}
+{"kind": "skip", "paper": "PPR74011", "t": "2026-11-30T23:37:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR56668", "t": "2026-11-30T23:37:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR60133", "t": "2026-11-30T23:37:35Z", "why": "no cue window"}
+{"chars": 2408, "kind": "distil", "n": 3, "paper": "PPR30947", "t": "2026-11-30T23:37:37Z"}
+{"kind": "skip", "paper": "PPR75643", "t": "2026-11-30T23:37:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR114653", "t": "2026-11-30T23:37:38Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P43121", "ok": false, "paper": "PPR348467", "sentence": "Although we cannot exclude the possibility that the terminal differentiation defects of Hoxc8 MN\u0394 early mice are a consequence of their early MN specification defects, this is unlikely as Hoxc8 binds directly to the cis -regulatory region of terminal differentiation genes ( Mcam, Pappa, Glra2 ) ( Figure 5B ).", "subject": "uniprot:P31273", "t": "2026-11-30T23:37:39Z", "trail": [["cheap", "Mcam", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NYQ7", "ok": false, "paper": "PPR55141", "sentence": "We found that Fc-tagged Dystroglycan bound specifically to Alkaline Phosphatase-tagged Celsr3-LG1 domain (AP-Celsr3-LG1), but surprisingly not the AP-Celsr3-LG2 domain ( Figure 4B ).", "subject": "uniprot:Q14118", "t": "2026-11-30T23:37:43Z", "trail": [["cheap", "Celsr3-LG1 domain (Celsr3)", true], ["cheap", "HBB", false], ["cheap", "APOA1", false], ["mid", "Celsr3-LG1 domain (Celsr3)", false]]}
+{"kind": "verdict", "object": "uniprot:P02462", "ok": false, "paper": "PPR30947", "sentence": "To determine if a direct interaction between SPARC and collagen is required for SPARC to promote invasion, we created two point mutations, R152L and Q159A, in the collagen-binding pocket of SPARC.", "subject": "uniprot:P09486", "t": "2026-11-30T23:37:45Z", "trail": [["cheap", "Sparc", false]]}
+{"candidates": 3, "kind": "turn", "papers": 16, "released": 0, "sealed": 0, "spent": 4.5962, "t": "2026-11-30T23:37:45Z"}
+{"kind": "skip", "paper": "PPR550323", "t": "2026-11-30T23:47:45Z", "why": "no cue window"}
+{"chars": 815, "kind": "distil", "n": 0, "paper": "PPR706384", "t": "2026-11-30T23:47:46Z"}
+{"chars": 506, "kind": "distil", "n": 0, "paper": "PPR869157", "t": "2026-11-30T23:47:47Z"}
+{"kind": "skip", "paper": "PPR340125", "t": "2026-11-30T23:47:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR138781", "t": "2026-11-30T23:47:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR705011", "t": "2026-11-30T23:47:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR91074", "t": "2026-11-30T23:47:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR437664", "t": "2026-11-30T23:47:47Z", "why": "no cue window"}
+{"chars": 986, "kind": "distil", "n": 1, "paper": "PPR523311", "t": "2026-11-30T23:47:49Z"}
+{"code": "unresolved", "gene": "MuSK", "kind": "refuse", "paper": "PPR523311", "partner": "MuSK", "t": "2026-11-30T23:47:49Z"}
+{"kind": "skip", "paper": "PPR20660", "t": "2026-11-30T23:47:49Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR250506", "t": "2026-11-30T23:47:49Z", "why": "no cue window"}
+{"chars": 540, "kind": "distil", "n": 0, "paper": "PPR220705", "t": "2026-11-30T23:47:50Z"}
+{"chars": 6764, "kind": "distil", "n": 3, "paper": "PPR47668", "t": "2026-11-30T23:47:53Z"}
+{"kind": "skip", "paper": "PPR81896", "t": "2026-11-30T23:47:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR114662", "t": "2026-11-30T23:47:56Z", "why": "no full text"}
+{"chars": 1162, "kind": "distil", "n": 1, "paper": "PPR15745", "t": "2026-11-30T23:47:57Z"}
+{"kind": "skip", "paper": "PPR114623", "t": "2026-11-30T23:47:57Z", "why": "no cue window"}
+{"chars": 1193, "kind": "distil", "n": 1, "paper": "PPR138864", "t": "2026-11-30T23:47:59Z"}
+{"chars": 3774, "kind": "distil", "n": 3, "paper": "PPR25424", "t": "2026-11-30T23:48:00Z"}
+{"chars": 4337, "kind": "distil", "n": 4, "paper": "PPR15305", "t": "2026-11-30T23:48:05Z"}
+{"code": "unresolved", "gene": "dome", "kind": "refuse", "paper": "PPR15305", "partner": "Rab4", "t": "2026-11-30T23:48:06Z"}
+{"code": "unresolved", "gene": "dome", "kind": "refuse", "paper": "PPR15305", "partner": "Rab8", "t": "2026-11-30T23:48:07Z"}
+{"code": "unresolved", "gene": "dome", "kind": "refuse", "paper": "PPR15305", "partner": "eb1", "t": "2026-11-30T23:48:07Z"}
+{"code": "unresolved", "gene": "Gp130", "kind": "refuse", "paper": "PPR15305", "partner": "eb1", "t": "2026-11-30T23:48:08Z"}
+{"kind": "skip", "paper": "PPR408370", "t": "2026-11-30T23:48:08Z", "why": "no cue window"}
+{"chars": 1609, "kind": "distil", "n": 0, "paper": "PPR262412", "t": "2026-11-30T23:48:09Z"}
+{"kind": "skip", "paper": "PPR237666", "t": "2026-11-30T23:48:09Z", "why": "no cue window"}
+{"chars": 2415, "kind": "distil", "n": 1, "paper": "PPR176014", "t": "2026-11-30T23:48:10Z"}
+{"code": "unresolved", "gene": "NA", "kind": "refuse", "paper": "PPR176014", "partner": "NBQX", "t": "2026-11-30T23:48:11Z"}
+{"kind": "skip", "paper": "PPR238875", "t": "2026-11-30T23:48:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR57573", "t": "2026-11-30T23:48:11Z", "why": "no cue window"}
+{"chars": 854, "kind": "distil", "n": 0, "paper": "PPR169396", "t": "2026-11-30T23:48:12Z"}
+{"kind": "skip", "paper": "PPR210946", "t": "2026-11-30T23:48:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR238785", "t": "2026-11-30T23:48:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR158667", "t": "2026-11-30T23:48:12Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P04275", "ok": false, "paper": "PPR47668", "sentence": "However, median initial platelet rolling velocity on VWF A1 was 1.76 \u03bcms \u22121 , whereas on A1* this was significantly slower (median 0.23\u03bcms \u22121 ) ( Figure 1b & c ), reflective of its 10-fold higher affinity for GPIb\u03b1 ( Video 1 ).", "subject": "uniprot:P07359", "t": "2026-11-30T23:48:16Z", "trail": [["cheap", "A1 (VWF)", true], ["cheap", "CALM1", false], ["cheap", "LEP", false], ["mid", "A1 (VWF)", false]]}
+{"kind": "verdict", "object": "uniprot:P02679", "ok": false, "paper": "PPR47668", "sentence": "Platelets bound to either FL-VWF, A1 or A1* formed small aggregates after about 2 min ( Figure 2ai ) due to activation of the platelet integrin, \u03b1 IIb \u03b2 3 , and its binding to plasma fibrinogen.", "subject": "uniprot:P08514", "t": "2026-11-30T23:48:17Z", "trail": [["cheap", "fibrinogen (FGG)", false]]}
+{"kind": "verdict", "object": "uniprot:P08514", "ok": false, "paper": "PPR47668", "sentence": "To identify this leukocyte counter-receptor, we analyzed RNA sequencing data from different leukocyte populations, selecting genes that are expressed at higher levels in neutrophils (or in CD4 + T-cells) than in monocytes ( Adams et al., 2012 ; Grassi et al., 2019 ; Figure 7 ).", "subject": "uniprot:Q8IWA5", "t": "2026-11-30T23:48:18Z", "trail": [["cheap", "\u03b1 IIb \u03b2 3 (ITGA2B)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NQB0", "ok": false, "paper": "PPR15745", "sentence": "Within the nucleus, \u03b2\u2010catenin interacts with TCF/LEF transcription factors and activates transcription of Wnt target genes, which mediate cell growth and survival (MacDonald et al , 2009 ).", "subject": "uniprot:P35222", "t": "2026-11-30T23:48:22Z", "trail": [["cheap", "TCF/LEF transcription factors (TCF7L2)", true], ["cheap", "HBB", false], ["cheap", "LEP", false], ["mid", "TCF/LEF transcription factors (TCF7L2)", true], ["mid", "HBB", false], ["strong", "TCF/LEF transcription factors (TCF7L2)", false]]}
+{"kind": "verdict", "object": "uniprot:O15169", "ok": false, "paper": "PPR138864", "sentence": "To test this hypothesis, we assayed the ability of Dvl2 constructs bearing varying degrees of affinity and avidity for Axin binding to restore TOPFLASH signaling in Dvl TKO cells.", "subject": "uniprot:O14641", "t": "2026-11-30T23:48:23Z", "trail": [["cheap", "Axin binding (Axin1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q92600", "ok": true, "paper": "PPR25424", "sentence": "Western blot analysis revealed that endogenous GIGYF2 specifically co-purified with GFP-CNOT9 but not with the GFP control ( Supplementary Figure S4A ).", "subject": "uniprot:Q6Y7W6", "t": "2026-11-30T23:48:28Z", "trail": [["cheap", "GFP-CNOT9 (CNOT9)", true], ["cheap", "INS", false], ["cheap", "HBB", false], ["mid", "GFP-CNOT9 (CNOT9)", true], ["mid", "INS", false], ["strong", "GFP-CNOT9 (CNOT9)", true], ["strong", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:A5YKK6", "ok": false, "paper": "PPR25424", "sentence": "HA-GIGYF2 associated with all the tested CNOT subunits, suggesting an RNA-independent protein\u2013protein interaction with the whole complex.", "subject": "uniprot:Q6Y7W6", "t": "2026-11-30T23:48:34Z", "trail": [["cheap", "CNOT subunits (CNOT1)", true], ["cheap", "CRP", false], ["cheap", "ACTB", false], ["mid", "CNOT subunits (CNOT1)", true], ["mid", "CRP", false], ["strong", "CNOT subunits (CNOT1)", false]]}
+{"candidates": 7, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.8954, "t": "2026-11-30T23:48:45Z"}

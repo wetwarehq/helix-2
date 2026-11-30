@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q6Y7W6",
+  "root": "99aa4f679d0bff3fd60202657f7c715e2c1f20834d5d77958f05ab28355300aa",
+  "receipt": {
+    "success": true,
+    "transaction": "99aa4f679d0bff3fd60202657f7c715e2c1f20834d5d77958f05ab28355300aa",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "999dbd0e3a7f5a966b0ba1f3d8dfebf12a561c7eab0f97708dcbd71009f39262",
+            "id": "uniprot:Q6Y7W6",
+            "root": "99aa4f679d0bff3fd60202657f7c715e2c1f20834d5d77958f05ab28355300aa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:48:38.213Z"
+          },
+          "sig": "4ReKgfNZadGAdw_IlnTrfAFkqVO_ahHgrih_FL09D059hk2Dn_FwjCK6vINlNMJXskhuc51CL6cbrxzb9eB2Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "GRB10-interacting GYF protein 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6Y7W6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:176d5143c8c76e2b0dbd5cc17c00d324a41da07bb13140767dc172fb4598e0ed"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6Y7W6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1299"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6Y7W6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:df4011e630c0cda98a2323d4a528f461abdf6e30f69029dbc6508f6897264bb4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6Y7W6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q92600"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29554310%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d2bede4ba515f70ce8ff2fd31bb72806730522d3014ff420a4f3ee39bc347ef2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6Y7W6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "AOU86RniZ7p_9_qp9JE0q6sJgZj4ZAQmG9b3i1iIPr22oUXIwvf2kyIBJxTN_04jeahCfaVqFT80sATUbPKGCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:29554310"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29554310%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d2bede4ba515f70ce8ff2fd31bb72806730522d3014ff420a4f3ee39bc347ef2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6Y7W6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rDLvTX2EgG9tUfdXJ6F43LF3OdLWB_HIpZhgkrYBDA9fE5ImKpr--zyzuOjnX8aM4J_CVzpNGlywJyJ0cNuZCg"
+        }
+      ]
+    }
+  ]
+}
