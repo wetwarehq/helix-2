@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34686332",
+  "root": "6be15143020ba88c82cdbb749e7a79a57b9987820b4a3d0e91df3a7c016c71d1",
+  "receipt": {
+    "success": true,
+    "transaction": "6be15143020ba88c82cdbb749e7a79a57b9987820b4a3d0e91df3a7c016c71d1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "78fb74132a4a35e97a7977a38182845da9f4f274c1c3b68745a5981063b49575",
+            "id": "pmid:34686332",
+            "root": "6be15143020ba88c82cdbb749e7a79a57b9987820b4a3d0e91df3a7c016c71d1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:32:29.763Z"
+          },
+          "sig": "75DXC6NU7PgKrLb3PAMvP_-t_XcKpx9vMNSyXiiWwUQxVVWkwPXCsxvMxhpVbbFNuGmQN6vIl5WEwsT0LvLtAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Derlin rhomboid pseudoproteases employ substrate engagement and lipid distortion to enable the retrotranslocation of ERAD membrane substrates."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34686332%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:988790c7f13856afdd1ede6213a846c17a15751be8cf47ae986a2b12cd8b49ee"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34686332"
+    }
+  ]
+}
