@@ -37,7 +37,9 @@ RANK = ["unread", "metadata-only", "abstract-read", "fulltext-claim-checked", "s
 LADDER = {"distil": "anthropic/claude-haiku-5.5", "cheap": "anthropic/claude-haiku-5.5", "strong": "anthropic/claude-sonnet-5.5"}
 HERE = Path(__file__).resolve().parent
 ENTITY = re.compile(r"\b(?:[A-Z][A-Za-z]{0,3}[0-9][A-Za-z0-9-]*|[A-Z]{2,}[0-9A-Za-z-]*|[a-z]+-?[0-9]+[a-z]*)\b")
-HEDGE = re.compile(r"\b(hypothesi[sz]ed?|may|might|could|whether|previously|has been (?:shown|reported)|have been (?:shown|reported)|is known)\b", re.I)
+HEDGE = re.compile(r"\b(hypothesi[sz]ed?|may|might|could|whether|previous(?:ly)?|earlier (?:stud|work|report)\w*|(?:is|are|was|were) known|known to|established|has been (?:shown|reported)|have been (?:shown|reported)|is known)\b", re.I)
+# background the paper cites rather than finds: numbered or author-year references in the sentence
+CITED = re.compile(r"\[\s*\d+(?:\s*[,\u2013-]\s*\d+)*\s*\]|\(\s*\d{1,3}(?:\s*[,\u2013-]\s*\d{1,3})*\s*\)|\bet al\.")
 CUES = re.compile(r"\b(binds?|binding to|bound to|interacts? with|interaction (?:with|between)|in complex with|complexed with|associates? with)\b", re.I)
 DECOY_POOL = {
     "protein": ["INS", "GCG", "LEP", "ALB", "HBB", "MB", "CRP", "TTR", "APOA1", "CALM1", "ACTB", "GAPDH"],
@@ -288,7 +290,7 @@ class Frontier:
     def windows(text, pad=1, cap=8):
         """Sentences that state a binding cue between two named entities, with `pad` neighbours each side (P7)."""
         sents = re.split(r"(?<=[.!?])\s+(?=[A-Z(])", text)
-        keep = [i for i, x in enumerate(sents) if CUES.search(x) and len(ENTITY.findall(x)) >= 2 and not HEDGE.search(x)]
+        keep = [i for i, x in enumerate(sents) if CUES.search(x) and len(ENTITY.findall(x)) >= 2 and not HEDGE.search(x) and not CITED.search(x)]
         spans = []
         for i in keep:
             a, b = max(0, i - pad), min(len(sents), i + pad + 1)
