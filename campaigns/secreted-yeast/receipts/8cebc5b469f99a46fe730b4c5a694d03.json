@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P53969",
+  "root": "f2d21b432d1b4cbb266b8cfd13f844975579e4f3d004822971152cc88543ed32",
+  "receipt": {
+    "success": true,
+    "transaction": "f2d21b432d1b4cbb266b8cfd13f844975579e4f3d004822971152cc88543ed32",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f766a6a9961db5e7d43e92cd15dd1d418e7cf3ec2c855bcce5e1da285e4c1d0b",
+            "id": "uniprot:P53969",
+            "root": "f2d21b432d1b4cbb266b8cfd13f844975579e4f3d004822971152cc88543ed32",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:51:48.272Z"
+          },
+          "sig": "yaNqr0FES-lBuMOokbXaDLoGlrxcFIkDYRbOgsnJfOYGIJzEMR4OPbVrB6BXMYVnhwrIpE1EEJSzvVWiMvhPDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Sorting assembly machinery 50 kDa subunit"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P53969.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:b38bac7ac442818f82f06c3f2c48b2f832c20099d9f744a3bf56447ea26724fb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53969"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "484"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P53969.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a42e815c58f3977fe531a80ffd4659121c3b9f876a89869042816c369ed80776"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53969"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P14693"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32620929%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2b16184c4a1d7636c490435125f212b6de95c4e47281ed170adf82c9d00ae92c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53969",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ii32R8qr0axIrG0ndiecM8iUwAgMOcZUmYaQzz45zwM3S6xy-q17tptl3zR27nVU6Fy0xXf0pzJh6W_7sG9BBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32620929"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32620929%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2b16184c4a1d7636c490435125f212b6de95c4e47281ed170adf82c9d00ae92c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53969",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Xsqo97tUMJK36rp2ydW1HgZVc3aQV4Y-OoVWT38yY6tmp9iWDKvhAecFZ2gJS_v-w7SfHTSVRxWY-u2bVLJfDQ"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32620929",
+  "root": "8cf02176a66cd5c2048f7a2acc631b31d9b5bdb2377a3c9e92c66bbb3fcdbf42",
+  "receipt": {
+    "success": true,
+    "transaction": "8cf02176a66cd5c2048f7a2acc631b31d9b5bdb2377a3c9e92c66bbb3fcdbf42",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d9bc2448dc0605bce30a33249189cf1c32cb99ca661157b25fba4a6be6a81955",
+            "id": "pmid:32620929",
+            "root": "8cf02176a66cd5c2048f7a2acc631b31d9b5bdb2377a3c9e92c66bbb3fcdbf42",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:51:55.587Z"
+          },
+          "sig": "0m3zgHetJfZ-Wrhk6hCHPJRNilqZV7d_Jnsr68qXO9RK51Tu7cE0BshKOVSNB8-RUBuN0efKP1NKejJXaPA-Dg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural insight into mitochondrial \u03b2-barrel outer membrane protein biogenesis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32620929%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:932f8daadb026f4d46504ce939d65bf03dea88cca47909ed3df0ffb2e8378659"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32620929"
+    }
+  ]
+}

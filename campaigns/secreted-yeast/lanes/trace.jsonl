@@ -214,3 +214,52 @@
 {"kind": "verdict", "object": "uniprot:Q9CR27", "ok": false, "paper": "PPR572451", "sentence": "This Wash \u0394Pav/Tum mutation reduced binding of both Pav and Tum to Wash in GST pulldown assays, whereas the SHRC component CCDC53 binds to Wash \u0394Pav/Tum and Wash WT ( Fig. 3, G\u2013I ).", "subject": "uniprot:Q8VDD8", "t": "2026-11-30T21:39:46Z", "trail": [["cheap", "the SHRC component CCDC53 (CCDC53)", true], ["cheap", "CRP", false], ["cheap", "GCG", false], ["strong", "the SHRC component CCDC53 (CCDC53)", false]]}
 {"kind": "verdict", "object": "uniprot:P21576", "ok": true, "paper": "PPR296681", "sentence": "Mvp1 coprecipitated with Vps1-GFP, but not with GFP, suggesting that Mvp1 directly binds to Vps1 ( Figure 4M ).", "subject": "uniprot:P40959", "t": "2026-11-30T21:39:50Z", "trail": [["cheap", "Vps1-GFP (VPS1)", true], ["cheap", "LEP", false], ["cheap", "APOA1", false], ["strong", "Vps1-GFP (VPS1)", true], ["strong", "INS", false]]}
 {"candidates": 7, "kind": "turn", "papers": 30, "released": 5, "sealed": 7, "spent": 1.2706, "t": "2026-11-30T21:40:24Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 1.2706, "t": "2026-11-30T21:41:39Z"}
+{"kind": "skip", "paper": "PPR924753", "t": "2026-11-30T21:49:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR548258", "t": "2026-11-30T21:49:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR516538", "t": "2026-11-30T21:49:50Z", "why": "no cue window"}
+{"chars": 892, "kind": "distil", "n": 1, "paper": "PPR638388", "t": "2026-11-30T21:49:51Z"}
+{"code": "unresolved", "gene": "CDPK3", "kind": "refuse", "paper": "PPR638388", "partner": "TgNMTase", "t": "2026-11-30T21:49:52Z"}
+{"chars": 817, "kind": "distil", "n": 1, "paper": "PPR488757", "t": "2026-11-30T21:49:54Z"}
+{"chars": 2434, "kind": "distil", "n": 2, "paper": "PPR540270", "t": "2026-11-30T21:49:58Z"}
+{"code": "unresolved", "gene": "MTF1", "kind": "refuse", "paper": "PPR540270", "partner": "Cu", "t": "2026-11-30T21:50:00Z"}
+{"kind": "skip", "paper": "PPR454898", "t": "2026-11-30T21:50:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR902156", "t": "2026-11-30T21:50:04Z", "why": "no cue window"}
+{"chars": 383, "kind": "distil", "n": 0, "paper": "PPR531199", "t": "2026-11-30T21:50:05Z"}
+{"chars": 960, "kind": "distil", "n": 1, "paper": "PPR615011", "t": "2026-11-30T21:50:06Z"}
+{"code": "unresolved", "gene": "TBP", "kind": "refuse", "paper": "PPR615011", "partner": "TATA box", "t": "2026-11-30T21:50:12Z"}
+{"chars": 1189, "kind": "distil", "n": 3, "paper": "PPR448695", "t": "2026-11-30T21:50:14Z"}
+{"kind": "skip", "paper": "PPR726219", "t": "2026-11-30T21:50:18Z", "why": "no cue window"}
+{"chars": 369, "kind": "distil", "n": 0, "paper": "PPR588818", "t": "2026-11-30T21:50:19Z"}
+{"kind": "skip", "paper": "PPR654564", "t": "2026-11-30T21:50:19Z", "why": "no cue window"}
+{"chars": 416, "kind": "distil", "n": 0, "paper": "PPR629992", "t": "2026-11-30T21:50:20Z"}
+{"chars": 2253, "kind": "distil", "n": 1, "paper": "PPR532707", "t": "2026-11-30T21:50:22Z"}
+{"kind": "skip", "paper": "PPR374328", "t": "2026-11-30T21:50:24Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR778243", "t": "2026-11-30T21:50:24Z", "why": "no cue window"}
+{"chars": 2155, "kind": "distil", "n": 4, "paper": "PPR64144", "t": "2026-11-30T21:50:27Z"}
+{"code": "unresolved", "gene": "RNF43", "kind": "refuse", "paper": "PPR64144", "partner": "RNF43", "t": "2026-11-30T21:50:30Z"}
+{"code": "unresolved", "gene": "ZNRF3", "kind": "refuse", "paper": "PPR64144", "partner": "ZNRF3", "t": "2026-11-30T21:50:31Z"}
+{"code": "unresolved", "gene": "RNF43", "kind": "refuse", "paper": "PPR64144", "partner": "RNF43", "t": "2026-11-30T21:50:31Z"}
+{"kind": "skip", "paper": "PPR920033", "t": "2026-11-30T21:50:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR311173", "t": "2026-11-30T21:50:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1018058", "t": "2026-11-30T21:50:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR979240", "t": "2026-11-30T21:50:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR776470", "t": "2026-11-30T21:50:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR470454", "t": "2026-11-30T21:50:31Z", "why": "no cue window"}
+{"chars": 5701, "kind": "distil", "n": 3, "paper": "PPR150361", "t": "2026-11-30T21:50:33Z"}
+{"chars": 239, "kind": "distil", "n": 0, "paper": "PPR567185", "t": "2026-11-30T21:50:39Z"}
+{"chars": 2058, "kind": "distil", "n": 1, "paper": "PPR750502", "t": "2026-11-30T21:50:40Z"}
+{"kind": "skip", "paper": "PPR669996", "t": "2026-11-30T21:50:42Z", "why": "no cue window"}
+{"chars": 986, "kind": "distil", "n": 1, "paper": "PPR615114", "t": "2026-11-30T21:50:44Z"}
+{"code": "unresolved", "gene": "SEC2", "kind": "refuse", "paper": "PPR615114", "partner": "ubiquitin", "t": "2026-11-30T21:50:46Z"}
+{"kind": "verdict", "object": "uniprot:O43312", "ok": false, "paper": "PPR488757", "sentence": "When we overexpressed full-length Plexin-D1 and Mtss1 together in HEK293T cells, both proteins were successfully pulled down together ( Figure 4B ).", "subject": "uniprot:Q9Y4D7", "t": "2026-11-30T21:50:49Z", "trail": [["cheap", "MTSS1", true], ["cheap", "CALM1", false], ["cheap", "HBB", false], ["mid", "MTSS1", false]]}
+{"kind": "verdict", "object": "uniprot:P40035", "ok": false, "paper": "PPR540270", "sentence": "Pull down of mPiC2 followed by probing for two of the COX subunits, COX1 and COX2, revealed that both subunits are present on the gel, indicating an interaction with mPiC2.", "subject": "uniprot:P00401", "t": "2026-11-30T21:50:55Z", "trail": [["cheap", "mPiC2 (PIC2)", true], ["cheap", "GCG", false], ["cheap", "MB", false], ["mid", "mPiC2 (PIC2)", true], ["mid", "GCG", false], ["strong", "mPiC2 (PIC2)", false]]}
+{"kind": "verdict", "object": "uniprot:O15260", "ok": false, "paper": "PPR448695", "sentence": "SURF4 Interacts with the B-Site of SEC24.", "subject": "uniprot:O95486", "t": "2026-11-30T21:50:56Z", "trail": [["cheap", "SURF4", false]]}
+{"kind": "verdict", "object": "chebi:75317", "ok": false, "paper": "PPR448695", "sentence": "SURF4\u2013SEC24A Interaction Is Disrupted by 4-phenylbutyrate (4-PBA).", "subject": "uniprot:O15260", "t": "2026-11-30T21:50:57Z", "trail": [["cheap", "4-phenylbutyrate (4-PBA) (4-phenylbutyrate)", false]]}
+{"kind": "verdict", "object": "uniprot:P40474", "ok": false, "paper": "PPR532707", "sentence": "Erv14 and Qdr2 showed robust interaction, as indicated by the growth of diploid cells in the selection medium (Ura \u2212 , Trp \u2212 , Leu \u2212 , Ade \u2212 and His \u2212 ) ( Fig. 4 A).", "subject": "uniprot:P53173", "t": "2026-11-30T21:51:02Z", "trail": [["cheap", "QDR2", true], ["cheap", "TTR", false], ["cheap", "CRP", false], ["mid", "QDR2", true], ["mid", "TTR", false], ["strong", "QDR2", false]]}
+{"kind": "verdict", "object": "uniprot:P60568", "ok": false, "paper": "PPR64144", "sentence": "We generated two surrogate RSPO constructs, one targeted to RNF43 and one targeted to ZNRF3, by fusing R5 to IL-2 (R5-IL2) and Z6 to IL-2 (Z6-IL2).", "subject": "uniprot:Q68DV7", "t": "2026-11-30T21:51:03Z", "trail": [["cheap", "IL-2 (IL2)", false]]}
+{"kind": "verdict", "object": "uniprot:P14693", "ok": true, "paper": "PPR150361", "sentence": "Subunit interactions between Sam50 and Sam35 and Sam37 Sam35 interacts with a groove in Sam50 created by loops L4 and L7, primarily through residues near its N-terminus.", "subject": "uniprot:P53969", "t": "2026-11-30T21:51:09Z", "trail": [["cheap", "SAM35", true], ["cheap", "HBB", false], ["cheap", "APOA1", false], ["mid", "SAM35", true], ["mid", "HBB", false], ["strong", "SAM35", true], ["strong", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:P50110", "ok": false, "paper": "PPR150361", "sentence": "In the intermembrane space, the Sam50 POTRA domain interacts with the linker connecting the two predicted transmembrane helices of Sam37 through 8 hydrogen bonds, resulting in a buried surface area of 2789.8 \u00c5 2 (Fig. 5b and Supplementary Tables 1 , 2 ).", "subject": "uniprot:P53969", "t": "2026-11-30T21:51:14Z", "trail": [["cheap", "linker connecting the two predicted transmembrane helices of Sam37 (SAM37)", true], ["cheap", "GCG", false], ["cheap", "GAPDH", false], ["mid", "linker connecting the two predicted transmembrane helices of Sam37 (SAM37)", true], ["mid", "GCG", false], ["strong", "linker connecting the two predicted transmembrane helices of Sam37 (SAM37)", false]]}
+{"kind": "verdict", "object": "uniprot:P50110", "ok": true, "paper": "PPR150361", "sentence": "Sam35 and Sam37 interact extensively on the cytosolic side of the membrane through 9 hydrogen bonds and 2 salt bridges, for a total buried surface area of 2978.5 \u00c5 2 (Fig. 5c and Supplementary Tables 1 , 2 ).", "subject": "uniprot:P14693", "t": "2026-11-30T21:51:24Z", "trail": [["cheap", "SAM37", true], ["cheap", "INS", false], ["cheap", "LEP", false], ["mid", "SAM37", true], ["mid", "INS", false], ["strong", "SAM37", true], ["strong", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:P47895", "ok": false, "paper": "PPR750502", "sentence": "Finally, we tested the potential for interaction in vivo by co-immunoprecipitation and confirmed the interaction of ACSS2 with ALDH1A3 in both A375 whole cells and the nuclear department ( Figure S5 D).", "subject": "uniprot:Q9NR19", "t": "2026-11-30T21:51:27Z", "trail": [["cheap", "ALDH1A3", true], ["cheap", "CRP", false], ["cheap", "APOA1", false], ["mid", "ALDH1A3", false]]}
+{"candidates": 10, "kind": "turn", "papers": 30, "released": 2, "sealed": 3, "spent": 1.5698, "t": "2026-11-30T21:51:55Z"}
