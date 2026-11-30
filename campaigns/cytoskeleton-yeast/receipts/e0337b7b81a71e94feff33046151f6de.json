@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37730751",
+  "root": "4a73727852250f02dca7466a06640605c733cf4b76eab5d8f4c4f48a33b839e5",
+  "receipt": {
+    "success": true,
+    "transaction": "4a73727852250f02dca7466a06640605c733cf4b76eab5d8f4c4f48a33b839e5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f34329e97a98d5d93456dc800af1709ee2bf215d5c39a8f035ee0a64119825ec",
+            "id": "pmid:37730751",
+            "root": "4a73727852250f02dca7466a06640605c733cf4b76eab5d8f4c4f48a33b839e5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:56:54.950Z"
+          },
+          "sig": "D4QoDs-1bGUwZahF9hTdhr12W_1Wj459JaT7gTmNW3W8uReQq6YkfvSlVGmInDtRVNe2R3CL7YoDdpBPb37GCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Conserved roles for the dynein intermediate chain and Ndel1 in assembly and activation of dynein."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37730751%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:039d496e18b3bbdb3cfde0c34340ee025bc246deb70b3115920e2eb4da9f75bf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37730751"
+    }
+  ]
+}

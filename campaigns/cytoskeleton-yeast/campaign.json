@@ -1,0 +1,20 @@
+{
+  "campaign": 2,
+  "id": "cytoskeleton-yeast",
+  "steward": "mc",
+  "endpoint": "https://getwetware.xyz",
+  "frontier": {
+    "compartment": "cytoskeleton",
+    "locationTerm": "cytoskeleton",
+    "organism": 559292,
+    "organismName": "Saccharomyces cerevisiae",
+    "query": "\"cytoskeleton\" AND \"Saccharomyces cerevisiae\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")"
+  },
+  "gate": {
+    "read": "fulltext-claim-checked",
+    "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
+  },
+  "cursor": {
+    "(\"cytoskeleton\" AND \"Saccharomyces cerevisiae\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIQCpmNyg1Mzk4ODQxNQ=="
+  }
+}
