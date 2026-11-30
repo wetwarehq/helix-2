@@ -271,3 +271,63 @@
 {"kind": "verdict", "object": "uniprot:Q9R0Q7", "ok": true, "paper": "PPR1029195", "sentence": "To determine whether AR and PTGES3 directly interact, we performed biochemical reconstitution using recombinant PTGES3 and AR (Extended Data Fig. 7a,b ).", "subject": "uniprot:P19091", "t": "2026-11-30T21:33:17Z", "trail": [["cheap", "PTGES3", true], ["cheap", "GCG", false], ["cheap", "CRP", false], ["strong", "PTGES3", true], ["strong", "GAPDH", false]]}
 {"kind": "verdict", "object": "uniprot:P0DP26", "ok": true, "paper": "PPR921586", "sentence": "Ca 2+ -CaM directly binds and inhibits CHK2 catalytic activity Upon Ca 2+ binding, CaM typically binds to an autoinhibitory site C-terminal to the kinase domain in CAMK family kinases to promote catalytic activity ( Figure 1A ).", "subject": "uniprot:Q9Z265", "t": "2026-11-30T21:33:21Z", "trail": [["cheap", "CaM (Calm1)", true], ["cheap", "APOA1", false], ["cheap", "TTR", false], ["strong", "CaM (Calm1)", true], ["strong", "GCG", false]]}
 {"candidates": 13, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 0.8688, "t": "2026-11-30T21:34:09Z"}
+{"chars": 1348, "kind": "distil", "n": 1, "paper": "PPR907833", "t": "2026-11-30T21:37:48Z"}
+{"code": "unresolved", "gene": "CGAS", "kind": "refuse", "paper": "PPR907833", "partner": "dsDNA", "t": "2026-11-30T21:37:50Z"}
+{"kind": "skip", "paper": "PPR1216587", "t": "2026-11-30T21:37:50Z", "why": "no cue window"}
+{"chars": 1133, "kind": "distil", "n": 0, "paper": "PPR1103080", "t": "2026-11-30T21:37:51Z"}
+{"kind": "skip", "paper": "PPR1214182", "t": "2026-11-30T21:37:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1127308", "t": "2026-11-30T21:37:51Z", "why": "no cue window"}
+{"chars": 1132, "kind": "distil", "n": 3, "paper": "PPR1212590", "t": "2026-11-30T21:37:53Z"}
+{"code": "unresolved", "gene": "SNCA", "kind": "refuse", "paper": "PPR1212590", "partner": "C1q", "t": "2026-11-30T21:37:56Z"}
+{"code": "unresolved", "gene": "SNCA", "kind": "refuse", "paper": "PPR1212590", "partner": "C1q", "t": "2026-11-30T21:37:56Z"}
+{"code": "unresolved", "gene": "SNCA", "kind": "refuse", "paper": "PPR1212590", "partner": "C1q", "t": "2026-11-30T21:37:56Z"}
+{"kind": "skip", "paper": "PPR1093657", "t": "2026-11-30T21:37:57Z", "why": "no cue window"}
+{"chars": 449, "kind": "distil", "n": 0, "paper": "PPR961216", "t": "2026-11-30T21:37:57Z"}
+{"chars": 3361, "kind": "distil", "n": 3, "paper": "PPR1080863", "t": "2026-11-30T21:38:00Z"}
+{"code": "unresolved", "gene": "Herc5", "kind": "refuse", "paper": "PPR1080863", "partner": "L1 ORF1p", "t": "2026-11-30T21:38:01Z"}
+{"code": "unresolved", "gene": "Herc5", "kind": "refuse", "paper": "PPR1080863", "partner": "L1 ORF1p", "t": "2026-11-30T21:38:01Z"}
+{"chars": 2946, "kind": "distil", "n": 4, "paper": "PPR1041243", "t": "2026-11-30T21:38:07Z"}
+{"chars": 5933, "kind": "distil", "n": 3, "paper": "PPR984123", "t": "2026-11-30T21:38:24Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR984123", "t": "2026-11-30T21:38:24Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR984123", "t": "2026-11-30T21:38:28Z"}
+{"chars": 1015, "kind": "distil", "n": 1, "paper": "PPR1077595", "t": "2026-11-30T21:38:30Z"}
+{"kind": "skip", "paper": "PPR973693", "t": "2026-11-30T21:38:41Z", "why": "no cue window"}
+{"chars": 577, "kind": "distil", "n": 0, "paper": "PPR1228975", "t": "2026-11-30T21:38:42Z"}
+{"kind": "skip", "paper": "PPR982343", "t": "2026-11-30T21:38:42Z", "why": "no cue window"}
+{"chars": 841, "kind": "distil", "n": 0, "paper": "PPR1111672", "t": "2026-11-30T21:38:43Z"}
+{"kind": "skip", "paper": "PPR730960", "t": "2026-11-30T21:38:43Z", "why": "no cue window"}
+{"chars": 606, "kind": "distil", "n": 1, "paper": "PPR871733", "t": "2026-11-30T21:38:44Z"}
+{"chars": 2669, "kind": "distil", "n": 1, "paper": "PPR1072951", "t": "2026-11-30T21:38:54Z"}
+{"code": "unresolved", "gene": "Cbx1", "kind": "refuse", "paper": "PPR1072951", "partner": "Cbx1", "t": "2026-11-30T21:38:54Z"}
+{"chars": 672, "kind": "distil", "n": 0, "paper": "PPR1055051", "t": "2026-11-30T21:38:55Z"}
+{"chars": 2111, "kind": "distil", "n": 2, "paper": "PPR857525", "t": "2026-11-30T21:38:57Z"}
+{"kind": "skip", "paper": "PPR1081114", "t": "2026-11-30T21:39:00Z", "why": "no cue window"}
+{"chars": 517, "kind": "distil", "n": 1, "paper": "PPR1226706", "t": "2026-11-30T21:39:02Z"}
+{"chars": 918, "kind": "distil", "n": 2, "paper": "PPR1071781", "t": "2026-11-30T21:39:06Z"}
+{"code": "unresolved", "gene": "FUBP1", "kind": "refuse", "paper": "PPR1071781", "partner": "VILMIR", "t": "2026-11-30T21:39:07Z"}
+{"code": "unresolved", "gene": "PUF60", "kind": "refuse", "paper": "PPR1071781", "partner": "VILMIR", "t": "2026-11-30T21:39:08Z"}
+{"chars": 758, "kind": "distil", "n": 1, "paper": "PPR1222239", "t": "2026-11-30T21:39:10Z"}
+{"code": "unresolved", "gene": "HMGB1", "kind": "refuse", "paper": "PPR1222239", "partner": "DNA", "t": "2026-11-30T21:39:11Z"}
+{"chars": 1329, "kind": "distil", "n": 0, "paper": "PPR913500", "t": "2026-11-30T21:39:12Z"}
+{"chars": 1151, "kind": "distil", "n": 0, "paper": "PPR1245960", "t": "2026-11-30T21:39:15Z"}
+{"chars": 4597, "kind": "distil", "n": 4, "paper": "PPR960631", "t": "2026-11-30T21:39:17Z"}
+{"code": "unresolved", "gene": "YBX1", "kind": "refuse", "paper": "PPR960631", "partner": "HOTAIR", "t": "2026-11-30T21:39:19Z"}
+{"chars": 2143, "kind": "distil", "n": 2, "paper": "PPR965378", "t": "2026-11-30T21:39:21Z"}
+{"chars": 4398, "kind": "distil", "n": 1, "paper": "PPR873716", "t": "2026-11-30T21:39:24Z"}
+{"kind": "verdict", "object": "uniprot:P04406", "ok": false, "paper": "PPR1080863", "sentence": "We also found that HERC5 associates with GAPDH mRNA, a process that depends on the RLD domain (Fig. 5C , right).", "subject": "uniprot:Q9UII4", "t": "2026-11-30T21:39:29Z", "trail": [["cheap", "Herc5", true], ["cheap", "LEP", false], ["cheap", "APOA1", false], ["strong", "Herc5", false]]}
+{"kind": "verdict", "object": "uniprot:P12367", "ok": true, "paper": "PPR1041243", "sentence": "In unstimulated cells, RACK1 predominantly associated with RII\u03b1 and PKAc\u03b1, with minimal interaction observed with CREB and GCGR ( Figure 5 A\u2013B ).", "subject": "uniprot:P68040", "t": "2026-11-30T21:39:36Z", "trail": [["cheap", "RII\u03b1 (Prkar2a)", true], ["cheap", "INS", false], ["cheap", "CRP", false], ["strong", "RII\u03b1 (Prkar2a)", true], ["strong", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:P05132", "ok": true, "paper": "PPR1041243", "sentence": "In unstimulated cells, RACK1 predominantly associated with RII\u03b1 and PKAc\u03b1, with minimal interaction observed with CREB and GCGR ( Figure 5 A\u2013B ).", "subject": "uniprot:P68040", "t": "2026-11-30T21:39:40Z", "trail": [["cheap", "PKAc\u03b1 (Prkaca)", true], ["cheap", "GAPDH", false], ["cheap", "ACTB", false], ["strong", "PKAc\u03b1 (Prkaca)", true], ["strong", "INS", false]]}
+{"kind": "verdict", "object": "uniprot:Q01147", "ok": false, "paper": "PPR1041243", "sentence": "Together, these findings demonstrate that RACK1 directly interacts with both regulatory and catalytic subunits of PKA, as well as upstream and downstream components including GCGR and CREB.", "subject": "uniprot:P68040", "t": "2026-11-30T21:39:41Z", "trail": [["cheap", "CREB (Creb1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q61606", "ok": false, "paper": "PPR1041243", "sentence": "Together, these findings demonstrate that RACK1 directly interacts with both regulatory and catalytic subunits of PKA, as well as upstream and downstream components including GCGR and CREB.", "subject": "uniprot:P68040", "t": "2026-11-30T21:39:44Z", "trail": [["cheap", "Gcgr", true], ["cheap", "ALB", false], ["cheap", "TTR", false], ["strong", "Gcgr", false]]}
+{"kind": "verdict", "object": "uniprot:O09106", "ok": false, "paper": "PPR984123", "sentence": "Examining the molecular details of these interactions, we identified conserved Arg (R189 in MTA1 and R130 in RCOR1) and Lys (K748 in MIDEAS) residues positioned directly towards E63, explaining why these three complexes are most affected by this mutation (Fig. 5B and C).", "subject": "uniprot:Q8K4B0", "t": "2026-11-30T21:39:45Z", "trail": [["cheap", "HDAC1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9D666", "ok": false, "paper": "PPR1077595", "sentence": "This disrupts the interactions of the LINC complex with the cytoskeleton and blocks force transmission across the NE (Lombardi et al, 2011 ).", "subject": "uniprot:Q6ZWQ0", "t": "2026-11-30T21:39:45Z", "trail": [["cheap", "SUN proteins (Sun1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9D6K5", "ok": false, "paper": "PPR871733", "sentence": "As SYNJ2BP can interact with the ribosome binding protein 1 (RRBP1), an ER-localized protein that forms a contact site rich in ribosomes 35 , 36 , we tested RRBP1\u2019s role in PINK1 translation.", "subject": "uniprot:Q99PL5", "t": "2026-11-30T21:39:46Z", "trail": [["cheap", "Synj2bp", false]]}
+{"kind": "verdict", "object": "uniprot:Q61550", "ok": false, "paper": "PPR857525", "sentence": "As expected, NIPBL and ZFP609 co-bind at almost all putative CREs in the region.", "subject": "uniprot:Q6KCD5", "t": "2026-11-30T21:39:47Z", "trail": [["cheap", "Rad21", false]]}
+{"kind": "verdict", "object": "uniprot:P70662", "ok": false, "paper": "PPR857525", "sentence": "These include LDB1\u2014a known self-association factor also used to force loops; LHX2 -a factor involved in the function of the so-called range-extender element at Shh ; LHX3\u2014a known co-factor of LDB1 in loop formation; NGN2\u2014an NPC-specific loop driver, and BRD4\u2014shown to associate with NIPBL to form loops (Supplementary Fig. 5b ) 11 , 12 , 19 , 37 \u2013 41 .", "subject": "uniprot:Q9Z0S2", "t": "2026-11-30T21:39:48Z", "trail": [["cheap", "Ldb1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9JLB0", "ok": false, "paper": "PPR1226706", "sentence": "A minimal portion of Mpp6 comprising amino acid positions 90 through 118 was crystallized in complex with the exosome and shown to bind directly Rrp40.", "subject": "uniprot:Q7TQK4", "t": "2026-11-30T21:39:51Z", "trail": [["cheap", "Mpp6", true], ["cheap", "ACTB", false], ["cheap", "ALB", false], ["strong", "Mpp6", false]]}
+{"kind": "verdict", "object": "uniprot:P62960", "ok": true, "paper": "PPR960631", "sentence": "In summary, across multiple cell lines, both proteins interact directly with each other when expressed recombinantly, or present endogenously or synthesized in vitro .", "subject": "uniprot:Q9ERI5", "t": "2026-11-30T21:39:54Z", "trail": [["cheap", "YBX1", true], ["cheap", "HBB", false], ["cheap", "CALM1", false], ["strong", "YBX1", true], ["strong", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:Q9ERI5", "ok": true, "paper": "PPR960631", "sentence": "These data demonstrate that JMJD6 and YBX1 interacted with one another in all cellular compartments when they were detectable under experimental conditions.", "subject": "uniprot:P62960", "t": "2026-11-30T21:39:58Z", "trail": [["cheap", "JMJD6", true], ["cheap", "HBB", false], ["cheap", "ACTB", false], ["strong", "JMJD6", true], ["strong", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:Q8VDS4", "ok": false, "paper": "PPR965378", "sentence": "Taken together, these results suggest that PSME3 interacts with RPRD1A in C2C12 myoblasts, but does not regulate transcription during myogenesis.", "subject": "uniprot:P61290", "t": "2026-11-30T21:39:59Z", "trail": [["cheap", "Rprd1a", false]]}
+{"kind": "verdict", "object": "uniprot:O35685", "ok": false, "paper": "PPR965378", "sentence": "To verify this interaction, we performed PLA using antibodies targeting FLAG-PSME3 and NUDC, which specifically revealed the association of the two proteins within the nucleus ( Fig 3A and S4A and B ).", "subject": "uniprot:P61290", "t": "2026-11-30T21:39:59Z", "trail": [["cheap", "Nudc", false]]}
+{"kind": "verdict", "object": "uniprot:O35071", "ok": false, "paper": "PPR873716", "sentence": "This interaction persisted when RNA in the lysate was degraded by RNase treatment ( Figure 4C ), suggesting a direct physical association of the two proteins rather than an indirect interaction through binding to common RNA molecules.", "subject": "uniprot:P53996", "t": "2026-11-30T21:40:00Z", "trail": [["cheap", "Kif1c", false]]}
+{"candidates": 16, "kind": "turn", "papers": 30, "released": 4, "sealed": 5, "spent": 1.2706, "t": "2026-11-30T21:40:29Z"}

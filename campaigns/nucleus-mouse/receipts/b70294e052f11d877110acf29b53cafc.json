@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40855961",
+  "root": "751cf0a5741967db9753d257e1f923a21b15035a8780d4d1337c91cfd9b02fae",
+  "receipt": {
+    "success": true,
+    "transaction": "751cf0a5741967db9753d257e1f923a21b15035a8780d4d1337c91cfd9b02fae",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "245f43a30ebce3be4dc08ce715c576c00cbac5d04908382039796c5fb2a22b00",
+            "id": "pmid:40855961",
+            "root": "751cf0a5741967db9753d257e1f923a21b15035a8780d4d1337c91cfd9b02fae",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:27.972Z"
+          },
+          "sig": "_466bLlpejsaEQeDLvFa60Mk-b-g6t4c0Y5fJ-O_zJuZna_EbWaB5PJr7r6QimfhCoIxjqvc6sDDcCopNNSTDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "JMJD6 and YBX1 physically interact and regulate HOTAIR proximal promoter."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40855961%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:25df3bf2813ad5c1500cbb6cb8caaead7347a992789073d159d2c718c510e839"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40855961"
+    }
+  ]
+}

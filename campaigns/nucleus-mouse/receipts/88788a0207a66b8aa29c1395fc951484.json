@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41115526",
+  "root": "1f6548a55b7cb76db711920a2be4f8603c550d65d67c207cdcef88d3b89cca5a",
+  "receipt": {
+    "success": true,
+    "transaction": "1f6548a55b7cb76db711920a2be4f8603c550d65d67c207cdcef88d3b89cca5a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "502d89b17b5af367ccd141c2955ec81156e1a7d9a71fd7b700ee83dfb497f322",
+            "id": "pmid:41115526",
+            "root": "1f6548a55b7cb76db711920a2be4f8603c550d65d67c207cdcef88d3b89cca5a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:29.754Z"
+          },
+          "sig": "q0WwbUDvouFrtzs7M6ksq4YNht26XEvyPZ4U_EjoV3ZoPYru8PJio7LBFBJu4Et8kE8EpEsRfYNZtk5Ve19IAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A Dual-compartment Scaffolding Role for Receptor for Activate C Kinase 1 in Hepatic Glucagon Signaling and Gluconeogenesis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41115526%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7fa65d71f118d8049b3c84a739179bb41ef8c74027cc9e614a8daf5c1d946118"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41115526"
+    }
+  ]
+}

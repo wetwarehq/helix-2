@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9ERI5",
+  "root": "47904ff2bf37b9235a315fff30df268e4c8ca4351256c07bcc2431204c81a281",
+  "receipt": {
+    "success": true,
+    "transaction": "47904ff2bf37b9235a315fff30df268e4c8ca4351256c07bcc2431204c81a281",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "efa05e501aa08016e93a0f55b6eafc3e187d296576fc17341925a13897659584",
+            "id": "uniprot:Q9ERI5",
+            "root": "47904ff2bf37b9235a315fff30df268e4c8ca4351256c07bcc2431204c81a281",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:23.910Z"
+          },
+          "sig": "TwFHHv1TOOwsfsv4OulOPjAc0wDx3KSGrOX56kmQTnPwlSCoL-t7v923KWB7Fp6keRC8ovKAx_tdIZ2Gg4UjDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Bifunctional arginine demethylase and lysyl-hydroxylase JMJD6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9ERI5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:33b7e9b294f9c93fdd6c58f00a682df6698812a7c16ad051da249b359750d627"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9ERI5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "403"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9ERI5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:d26eae87829adde551bf4b852f9da6b8c3c2db9b65b8b68870632a2db5f53e00"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9ERI5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P62960"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40855961%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e08723da187fd9551acda53df0e9c5d0409545451d7878c8aef8de71ca6e774b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9ERI5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Gy95uA0NgnpcjpXFhJ_VNciI-5SmFAHP-yvRuciZZX6QhhVP7kK8eTtAE80MzsnJDmT9Vftfaz-c5Lrtb-lmCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40855961"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40855961%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e08723da187fd9551acda53df0e9c5d0409545451d7878c8aef8de71ca6e774b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9ERI5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "dEPSIhgOzbkBLyEVIKDJdybIT39qL1xP8GKf_19KTZ9XHMK_agz-qoloeqHiUx03LZZ0pNaQAb0GL_IA9XSNBw"
+        }
+      ]
+    }
+  ]
+}

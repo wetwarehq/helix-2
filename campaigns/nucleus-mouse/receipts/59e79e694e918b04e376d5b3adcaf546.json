@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P68040",
+  "root": "b2d2952ee095c1fe8a6561bdeb70a6a4e5310423f1270f9cf4f3240bae0d3cc6",
+  "receipt": {
+    "success": true,
+    "transaction": "b2d2952ee095c1fe8a6561bdeb70a6a4e5310423f1270f9cf4f3240bae0d3cc6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d7c69b59caebe5aafa48eeecf59bd14ebf111bf4a573bb6df7d564a9e150a808",
+            "id": "uniprot:P68040",
+            "root": "b2d2952ee095c1fe8a6561bdeb70a6a4e5310423f1270f9cf4f3240bae0d3cc6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:18.599Z"
+          },
+          "sig": "rkKEJsXG8BPvlLwtPi-7A4GhEKBKXkuLXgFZ7dlqNrCCnnp7_RIxOXOaq0rDRIkgqcFyL-VFOxXNKXR877m4CQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Small ribosomal subunit protein RACK1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P68040.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ce7aee4fa30b9bc0bf110a46f9e0c84abf8944fef87ec4b944c685e84a038456"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P68040"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "317"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P68040.json",
+        "field": "/sequence/length",
+        "digest": "sha256:8d1ede4f889e0ed6f0823d8c1821905b9de37a0f851dc270df0dbf72b3c93641"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P68040"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P12367"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41115526%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3483df582524cecd5f9feb8ba66f500203d5a8078f8580a41e40622638073886"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P68040",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_gC4329rz3PVkLUBpitaGPw48Z9n9E3nN66bX0eyNOAZUNXtKeeag54eYtvqQNnREnqWQ5hofV3db1BqAMMzCg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P05132"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41115526%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3483df582524cecd5f9feb8ba66f500203d5a8078f8580a41e40622638073886"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P68040",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "K4hcn8bpikDQu4BNMFnWH3NIHP8g_iD72RnY6C2MVyDTUIG5LIhYs8QKV0MVN5zWqFgZ1gAlDm4KZS3TisEMDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41115526"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41115526%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3483df582524cecd5f9feb8ba66f500203d5a8078f8580a41e40622638073886"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P68040",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "eboyB9kYurpTFoA3wo_8VikQGumEwrVcI8sNP82SMfZBaiCFbRAfG4pI9kKRWhoIUOZ-xBBJ1_b9WqafcvfWDg"
+        }
+      ]
+    }
+  ]
+}

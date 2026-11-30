@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P62960",
+  "root": "1013777013ea70d2fd5f966463b4948847247f1ec8c7ff9910a526d0caa01675",
+  "receipt": {
+    "success": true,
+    "transaction": "1013777013ea70d2fd5f966463b4948847247f1ec8c7ff9910a526d0caa01675",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2b3d1a5475aa8f3ae29573cc2fad8fa80c588c291d0d17a8660b7feced965e15",
+            "id": "uniprot:P62960",
+            "root": "1013777013ea70d2fd5f966463b4948847247f1ec8c7ff9910a526d0caa01675",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:08.301Z"
+          },
+          "sig": "5kdkM2bOAXzhiaEDIBXt1FFPViz10BJkWOS5ug2_48AXb5unAd5keCGumQXCOxeKZkKEgIWesQrjdGT9mx9FBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Y-box-binding protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P62960.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:6ebb3b7e6ffffcf504f39eaefb6af7b1477ee8c640e399b534807eed2569ce8c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P62960"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "322"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P62960.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f10d91a7596bf5a6773579ff1306afdc363b0be08602c768907c09261cad3a56"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P62960"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9ERI5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40855961%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e08723da187fd9551acda53df0e9c5d0409545451d7878c8aef8de71ca6e774b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P62960",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "i8CGmucinG1yf53FnVjB6sUbXSPdspN9SJG1ZKKewcJIHrXWiU67iKFbr7oXirWKyM14xNEEPT0iyqT4v0QIDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40855961"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40855961%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e08723da187fd9551acda53df0e9c5d0409545451d7878c8aef8de71ca6e774b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P62960",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Jinnuz6hwxCNJTbVzen9xWAjBjgKfyt7A9zhpILl6yURpBZ4EGfS1O6cdbAv5vXloW1YM2Svk34XV4BzO6ZJCA"
+        }
+      ]
+    }
+  ]
+}
