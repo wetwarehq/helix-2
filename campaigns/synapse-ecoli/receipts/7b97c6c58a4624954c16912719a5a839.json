@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39455592",
+  "root": "0fbef60ae49965b1c5ff3ff94b82a2a53da1990f20027297b39b8c94ba339706",
+  "receipt": {
+    "success": true,
+    "transaction": "0fbef60ae49965b1c5ff3ff94b82a2a53da1990f20027297b39b8c94ba339706",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1b710a9fe62fadab806a132d77a9bd0c07a7f01793bf0797e116334d53e6336a",
+            "id": "pmid:39455592",
+            "root": "0fbef60ae49965b1c5ff3ff94b82a2a53da1990f20027297b39b8c94ba339706",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:59:58.875Z"
+          },
+          "sig": "aEXC5wf58NKb-zZgqt1Lkvo2WZEXX4N2C04oucKQ6C5ZnEdNEysJTf355KsfI2ABhe-X4ep76tCDXDBnRD3RCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mefloquine-induced conformational shift in Cx36 N-terminal helix leading to channel closure mediated by lipid bilayer."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39455592%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ae21b29b1bd72421903d83dc4cab89ffde8357e7b58b47be4910f9f9f37687a9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39455592"
+    }
+  ]
+}

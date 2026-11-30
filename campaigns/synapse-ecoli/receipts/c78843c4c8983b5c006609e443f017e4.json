@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38081641",
+  "root": "402ac88592ee29d0c6186315d16cc04617f6f1421800c470eaa2f72449bc9dda",
+  "receipt": {
+    "success": true,
+    "transaction": "402ac88592ee29d0c6186315d16cc04617f6f1421800c470eaa2f72449bc9dda",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "db8e97c9def5d866a031cf858a8389f7ff2bcef92c3943b3ced24aab53807656",
+            "id": "pmid:38081641",
+            "root": "402ac88592ee29d0c6186315d16cc04617f6f1421800c470eaa2f72449bc9dda",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:59:21.455Z"
+          },
+          "sig": "srCDhZtXEQ3GJoLH4C9HoNPDxVA9XlxfdYk6pGx-xFGgCh5sFLKh4ajO55SleZMJSBizsTWPXF2ajTbf7ztZBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Human RAD52 stimulates the RAD51-mediated homology search."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38081641%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:be5646c3a561d5af45451b703835c48238284a9a16377466be8011d028da052b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38081641"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q06787",
+  "root": "ba28310a337852f2b5a6ca5c7b182098c6a838cbca88f25e79c9086a20234b4d",
+  "receipt": {
+    "success": true,
+    "transaction": "ba28310a337852f2b5a6ca5c7b182098c6a838cbca88f25e79c9086a20234b4d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fd7b8cd1d3c743e43c8ea440b67e5a6668782d9038663c1f95805c76b51a55ea",
+            "id": "uniprot:Q06787",
+            "root": "ba28310a337852f2b5a6ca5c7b182098c6a838cbca88f25e79c9086a20234b4d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:58:29.454Z"
+          },
+          "sig": "-lNCIAnllty6-hiJzS1Szs65DsQQ5xU5-y541qtwU8lDu2T2TMo_YYUoamSL3smg9tkMaqX-uxfgeKrsotMuCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Fragile X messenger ribonucleoprotein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q06787.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:8d35d4e48eeef171da9be0d85d8d42fb5d15a7e37e05e635d992f1972fe6cfa7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q06787"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "632"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q06787.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3bcc1340d90b3d55accb9a57998b69708fea2a63c39f7369047469f952ccad4f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q06787"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q08211"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38110032%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1a85f9a2f526fd2ef9af440ace0d652e4de6940ab392e3ea77368adfe97b0149"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q06787",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "g0NQ3ULTAYlw-4KcWeggLvbdMVaOPoq1Tvz5XxyPaj6bdfdhz618ZYOJlaLS6kelE1u6oBenXFyKJ0nZi0oyDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38110032"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38110032%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1a85f9a2f526fd2ef9af440ace0d652e4de6940ab392e3ea77368adfe97b0149"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q06787",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5PZyvyc380rcwVv6Ug560m8g4KQXLDZTk2i3SVL4zXYzuqB2cE7sqA8cuvA1ZuId-Nqx4xagNR0Bwdcwq4hPCA"
+        }
+      ]
+    }
+  ]
+}
