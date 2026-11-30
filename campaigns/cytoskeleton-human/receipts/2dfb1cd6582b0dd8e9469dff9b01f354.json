@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9H1K6",
+  "root": "70da55ab8bedbd955f3b9b842c823ebe6313ab929587e7771aa3c654645541a4",
+  "receipt": {
+    "success": true,
+    "transaction": "70da55ab8bedbd955f3b9b842c823ebe6313ab929587e7771aa3c654645541a4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "efd7c13d0f75fec69f35cce2e694204e83a87659b1557321cdbe8c157d1f7dee",
+            "id": "uniprot:Q9H1K6",
+            "root": "70da55ab8bedbd955f3b9b842c823ebe6313ab929587e7771aa3c654645541a4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:38.293Z"
+          },
+          "sig": "byb54NBRf-pVYHWaGJh31WMlXlRAsyEuMOZ51lGIqy4l7HpOgx_98Qz82zPr_hvbmhxSSdlulLDLXKL-nTMeCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Talin rod domain-containing protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9H1K6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:51eb96683fab78837e70a9fc73c7d41f7af4b87bdfe93f4ea9fd3d15b7d9243b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H1K6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "362"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9H1K6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3963317a2b410e5357f4d839787aedb9ceef495514fe5cd91f846ab3a59621e0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H1K6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9BSQ5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39013281%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b09b5494d1d59c632b6cd22816621931dfc19d6ff627aea9a06edbadc3758be6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H1K6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Oo-3ndYT0FYBp9tDvB9lCKMLSOGplScTMs4w5Un20eyHe3eU98o6FqGnOY9rADjcUjBdnMPuCedeE6IqsyH-Cg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39013281"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39013281%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b09b5494d1d59c632b6cd22816621931dfc19d6ff627aea9a06edbadc3758be6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H1K6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "cmP6G8B8rrfbgy1P8f5rEfXilSeewmY3uOFmKn3L5L_MlYqpi8HCW_SQx1IHBYQfe1jvqczGeSsgp2wraPO-Bw"
+        }
+      ]
+    }
+  ]
+}

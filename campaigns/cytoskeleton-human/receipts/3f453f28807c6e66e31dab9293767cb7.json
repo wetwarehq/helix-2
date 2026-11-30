@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39013281",
+  "root": "409854cd41f201a1b6006709b90bed9972f3e78c1602accf914473960a9be220",
+  "receipt": {
+    "success": true,
+    "transaction": "409854cd41f201a1b6006709b90bed9972f3e78c1602accf914473960a9be220",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b9f183114aedcb0d54cbf149ccece2b965ad80345e599bd02f6d33eb391963cf",
+            "id": "pmid:39013281",
+            "root": "409854cd41f201a1b6006709b90bed9972f3e78c1602accf914473960a9be220",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:44.858Z"
+          },
+          "sig": "v6t7s4bf543ByAJkVBkMs7olgCEcVGQtWWPxigWc02qdeX75HMZjDdwmDhf2ESO1b3Dq47vxUlHZlcDxCQWjDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TLNRD1 is a CCM complex component and regulates endothelial barrier integrity."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39013281%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9164546a4d53674388e733658bc4d09581b92f9fc005a47f91afc0af40100db3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39013281"
+    }
+  ]
+}

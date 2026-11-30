@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41862576",
+  "root": "46df0f5246d9e7cf8437f0d0b47780b671a8942d1f263b400ed6f511269d8f39",
+  "receipt": {
+    "success": true,
+    "transaction": "46df0f5246d9e7cf8437f0d0b47780b671a8942d1f263b400ed6f511269d8f39",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dfb4430d82e6a2e0facc303379a23259a84c216269d87959d9708b960ea4f76d",
+            "id": "pmid:41862576",
+            "root": "46df0f5246d9e7cf8437f0d0b47780b671a8942d1f263b400ed6f511269d8f39",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:53:51.986Z"
+          },
+          "sig": "2qKzXq-xb4mkW7PzCbxATfuWtRLzhAuo8ZDfKIs0NsdDNZwcfxrazPmmHjm2NDrBmPp5rU_UrbjmgTo9aRSUBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Neuronal ARHGAP8 controls synapse structure and AMPA receptor-mediated synaptic transmission."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41862576%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a52e0ab86c791b90416c73d9c39e3ae0d470afe8b5dc574567390cc2b259529d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41862576"
+    }
+  ]
+}
