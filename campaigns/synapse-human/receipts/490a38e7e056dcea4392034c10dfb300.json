@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38587458",
+  "root": "abc5ae4d45f451bdf7990c37efe65842ff98e6c4f2375db3a4cd2d707c773ac9",
+  "receipt": {
+    "success": true,
+    "transaction": "abc5ae4d45f451bdf7990c37efe65842ff98e6c4f2375db3a4cd2d707c773ac9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "675dc4f2678a1262673e75f171a8ea65c50ea95a15b68b5cdfd77072017ae911",
+            "id": "pmid:38587458",
+            "root": "abc5ae4d45f451bdf7990c37efe65842ff98e6c4f2375db3a4cd2d707c773ac9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:43:32.951Z"
+          },
+          "sig": "Xw95fWeE0VwyohYTILwJq-eTJ9C6k-Anb7-ig4w0snvt5o73XTOsylEGTXZnjNUS71HXrhSuLhQXmYXBI_Y0AA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Caskin2 is a novel talin- and Abi1-binding protein that promotes cell motility."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38587458%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0c17b7d8cca6a8daeb3a825eb5055a1601778b7c1a4ba7617574b351f5ca8d49"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38587458"
+    }
+  ]
+}
