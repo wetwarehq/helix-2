@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37802655",
+  "root": "d58d15a5d1afbb76c3e4b223e26bca67eeed3594493030c8890a8e90a496a64e",
+  "receipt": {
+    "success": true,
+    "transaction": "d58d15a5d1afbb76c3e4b223e26bca67eeed3594493030c8890a8e90a496a64e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7f49179e6b948d557b4bc16cbcd461cf1b5071cb49e057a9b4c2af78bdb147d7",
+            "id": "pmid:37802655",
+            "root": "d58d15a5d1afbb76c3e4b223e26bca67eeed3594493030c8890a8e90a496a64e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:44:46.517Z"
+          },
+          "sig": "r_gzN8X5A2fUP37p--DJHcbQlfni5Bwu_hPR5NyowPSkYU_X0R-JiPqJDyhBWA1dSkF7tT35D10LxJbwdyxZAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Identification of FAM53C as a cytosolic-anchoring inhibitory binding protein of the kinase DYRK1A."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37802655%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a58cf01bd1f58202534e10aaf5442b75f6ddcf869ca6c70cb65d729abe2444f8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37802655"
+    }
+  ]
+}

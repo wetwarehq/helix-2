@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38963422",
+  "root": "d0482db6264de3a121b35ef47b1006d4d59a6bf875560494db0a24259ca40261",
+  "receipt": {
+    "success": true,
+    "transaction": "d0482db6264de3a121b35ef47b1006d4d59a6bf875560494db0a24259ca40261",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b83d88e58a94a3a88a03cc9a965ff0ffdaf72be0ede4414414a0dff30b8c4f62",
+            "id": "pmid:38963422",
+            "root": "d0482db6264de3a121b35ef47b1006d4d59a6bf875560494db0a24259ca40261",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:44:49.109Z"
+          },
+          "sig": "OPangek3RNA-IcDQshfZtzcG4_36G5wDkmHSDT1D5M89ComtQXs9fAZ5dKfAhzRPXZQBmXsUEjG2Lh_hbZADCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein SUMOylation promotes cAMP-independent EPAC1 activation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38963422%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8c6e923f8cb640f7ab91f77abd5598b25ed25eddc90368a424e73ea0309efaf3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38963422"
+    }
+  ]
+}

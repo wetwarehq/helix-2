@@ -689,3 +689,59 @@
 {"kind": "verdict", "object": "uniprot:P51587", "ok": true, "paper": "PPR652759", "sentence": "We observed that tetrameric HSF2BP mainly forms an 880 \u00b1 30 kDa ( n = 2) complex when bound to BRCA2-HBD (N2291-Q2342), as measured by SEC-MALS ( Fig. 2A and fig. S1A).", "subject": "uniprot:O75031", "t": "2026-11-30T23:26:12Z", "trail": [["cheap", "BRCA2-HBD (BRCA2)", true], ["cheap", "CRP", false], ["cheap", "ALB", false], ["mid", "BRCA2-HBD (BRCA2)", true], ["mid", "CRP", false], ["strong", "BRCA2-HBD (BRCA2)", true], ["strong", "APOA1", false]]}
 {"kind": "verdict", "object": "uniprot:Q0VDD7", "ok": true, "paper": "PPR652759", "sentence": "Thus, the C-terminal region BRME1-M (E602-K641) directly interacts with the HSF2BP N-terminal helix \u03b11.", "subject": "uniprot:O75031", "t": "2026-11-30T23:26:18Z", "trail": [["cheap", "BRME1-M (BRME1)", true], ["cheap", "ACTB", false], ["cheap", "APOA1", false], ["mid", "BRME1-M (BRME1)", true], ["mid", "ACTB", false], ["strong", "BRME1-M (BRME1)", true], ["strong", "HBB", false]]}
 {"candidates": 7, "kind": "turn", "papers": 30, "released": 3, "sealed": 4, "spent": 4.331, "t": "2026-11-30T23:26:46Z"}
+{"chars": 1487, "kind": "distil", "n": 1, "paper": "PPR1008595", "t": "2026-11-30T23:42:56Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR1008595", "partner": "", "t": "2026-11-30T23:42:56Z"}
+{"kind": "skip", "paper": "PPR1107354", "t": "2026-11-30T23:42:56Z", "why": "no cue window"}
+{"chars": 1057, "kind": "distil", "n": 4, "paper": "PPR814109", "t": "2026-11-30T23:42:59Z"}
+{"code": "unresolved", "gene": "OipA", "kind": "refuse", "paper": "PPR814109", "partner": "MET", "t": "2026-11-30T23:43:00Z"}
+{"code": "unresolved", "gene": "OipA", "kind": "refuse", "paper": "PPR814109", "partner": "HGF", "t": "2026-11-30T23:43:01Z"}
+{"code": "unresolved", "gene": "OipA", "kind": "refuse", "paper": "PPR814109", "partner": "AGRB1", "t": "2026-11-30T23:43:01Z"}
+{"code": "unresolved", "gene": "MET", "kind": "refuse", "paper": "PPR814109", "partner": "OipA", "t": "2026-11-30T23:43:01Z"}
+{"chars": 1911, "kind": "distil", "n": 4, "paper": "PPR1086887", "t": "2026-11-30T23:43:04Z"}
+{"kind": "skip", "paper": "PPR777559", "t": "2026-11-30T23:43:05Z", "why": "no cue window"}
+{"chars": 495, "kind": "distil", "n": 0, "paper": "PPR1001085", "t": "2026-11-30T23:43:06Z"}
+{"kind": "skip", "paper": "PPR1072963", "t": "2026-11-30T23:43:06Z", "why": "no cue window"}
+{"chars": 630, "kind": "distil", "n": 1, "paper": "PPR915991", "t": "2026-11-30T23:43:07Z"}
+{"code": "unresolved", "gene": "comEA", "kind": "refuse", "paper": "PPR915991", "partner": "DNA", "t": "2026-11-30T23:43:08Z"}
+{"kind": "skip", "paper": "PPR853158", "t": "2026-11-30T23:43:08Z", "why": "no cue window"}
+{"chars": 5012, "kind": "distil", "n": 4, "paper": "PPR648642", "t": "2026-11-30T23:43:11Z"}
+{"kind": "skip", "paper": "PPR1003427", "t": "2026-11-30T23:43:14Z", "why": "no cue window"}
+{"chars": 671, "kind": "distil", "n": 0, "paper": "PPR817238", "t": "2026-11-30T23:43:15Z"}
+{"chars": 640, "kind": "distil", "n": 0, "paper": "PPR910168", "t": "2026-11-30T23:43:16Z"}
+{"kind": "skip", "paper": "PPR882900", "t": "2026-11-30T23:43:16Z", "why": "no cue window"}
+{"chars": 1666, "kind": "distil", "n": 2, "paper": "PPR1053262", "t": "2026-11-30T23:43:18Z"}
+{"code": "unresolved", "gene": "pbp", "kind": "refuse", "paper": "PPR1053262", "partner": "Bocillin", "t": "2026-11-30T23:43:21Z"}
+{"chars": 261, "kind": "distil", "n": 1, "paper": "PPR912365", "t": "2026-11-30T23:43:23Z"}
+{"code": "unresolved", "gene": "patA", "kind": "refuse", "paper": "PPR912365", "partner": "patB", "t": "2026-11-30T23:43:25Z"}
+{"kind": "skip", "paper": "PPR1226308", "t": "2026-11-30T23:43:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1030747", "t": "2026-11-30T23:43:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR970133", "t": "2026-11-30T23:43:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1068727", "t": "2026-11-30T23:43:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR999212", "t": "2026-11-30T23:43:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR840968", "t": "2026-11-30T23:43:25Z", "why": "no cue window"}
+{"chars": 736, "kind": "distil", "n": 0, "paper": "PPR805245", "t": "2026-11-30T23:43:26Z"}
+{"kind": "skip", "paper": "PPR1076900", "t": "2026-11-30T23:43:26Z", "why": "no cue window"}
+{"chars": 2694, "kind": "distil", "n": 2, "paper": "PPR315458", "t": "2026-11-30T23:43:27Z"}
+{"code": "unresolved", "gene": "hasR", "kind": "refuse", "paper": "PPR315458", "partner": "hasB", "t": "2026-11-30T23:43:29Z"}
+{"code": "unresolved", "gene": "hasR", "kind": "refuse", "paper": "PPR315458", "partner": "hasB", "t": "2026-11-30T23:43:29Z"}
+{"chars": 2796, "kind": "distil", "n": 2, "paper": "PPR785030", "t": "2026-11-30T23:43:31Z"}
+{"chars": 3262, "kind": "distil", "n": 4, "paper": "PPR727211", "t": "2026-11-30T23:43:34Z"}
+{"code": "unresolved", "gene": "melB", "kind": "refuse", "paper": "PPR727211", "partner": "Sodium", "t": "2026-11-30T23:43:36Z"}
+{"code": "unresolved", "gene": "melB", "kind": "refuse", "paper": "PPR727211", "partner": "Sodium", "t": "2026-11-30T23:43:36Z"}
+{"chars": 3442, "kind": "distil", "n": 2, "paper": "PPR617079", "t": "2026-11-30T23:43:38Z"}
+{"kind": "skip", "paper": "PPR922450", "t": "2026-11-30T23:43:38Z", "why": "no cue window"}
+{"chars": 3565, "kind": "distil", "n": 2, "paper": "PPR528233", "t": "2026-11-30T23:43:39Z"}
+{"code": "unresolved", "gene": "msbA", "kind": "refuse", "paper": "PPR528233", "partner": "copper(II)", "t": "2026-11-30T23:43:41Z"}
+{"code": "unresolved", "gene": "msbA", "kind": "refuse", "paper": "PPR528233", "partner": "KDL", "t": "2026-11-30T23:43:46Z"}
+{"kind": "verdict", "object": "uniprot:Q13148", "ok": false, "paper": "PPR1086887", "sentence": "In this study, we show that HspB1 and HspB5 differentially interact with TDP\u201043 LCD during its condensation and aggregation.", "subject": "uniprot:P04792", "t": "2026-11-30T23:43:51Z", "trail": [["cheap", "TDP\u201043 LCD (TARDBP)", true], ["cheap", "HBB", false], ["cheap", "ALB", false], ["mid", "TDP\u201043 LCD (TARDBP)", true], ["mid", "HBB", false], ["strong", "TDP\u201043 LCD (TARDBP)", false]]}
+{"kind": "verdict", "object": "uniprot:Q13148", "ok": false, "paper": "PPR1086887", "sentence": "In this study, we show that HspB1 and HspB5 differentially interact with TDP\u201043 LCD during its condensation and aggregation.", "subject": "uniprot:P02511", "t": "2026-11-30T23:43:56Z", "trail": [["cheap", "TDP\u201043 LCD (TARDBP)", true], ["cheap", "ACTB", false], ["cheap", "LEP", false], ["mid", "TDP\u201043 LCD (TARDBP)", true], ["mid", "ACTB", false], ["strong", "TDP\u201043 LCD (TARDBP)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NYF3", "ok": false, "paper": "PPR648642", "sentence": "The kinase domain (aa156\u2013479) alone (DYRK1A(K), lane 3 ), but not the N-terminal (aa1-158) (DYRK1A(N), lane 2 ) nor C-terminal (aa481\u2013763) (DYRK1A(C), lane 4 ) domain of DYRK1A, bound to FAM53C.", "subject": "uniprot:Q13627", "t": "2026-11-30T23:43:59Z", "trail": [["cheap", "FAM53C", true], ["cheap", "HBB", false], ["cheap", "APOA1", false], ["mid", "FAM53C", false]]}
+{"kind": "verdict", "object": "uniprot:Q13627", "ok": false, "paper": "PPR648642", "sentence": "DCAF7/WDR68 binds to FAM53C in a DYRK1A-dependent manner.", "subject": "uniprot:P61962", "t": "2026-11-30T23:44:00Z", "trail": [["cheap", "DYRK1A", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y463", "ok": true, "paper": "PPR648642", "sentence": "The results indicated that FAM53C bound to and was co-immunoprecipitated with both DYRK1A and DYRK1B.", "subject": "uniprot:Q9NYF3", "t": "2026-11-30T23:44:09Z", "trail": [["cheap", "DYRK1B", true], ["cheap", "GCG", false], ["cheap", "CRP", false], ["mid", "DYRK1B", true], ["mid", "GCG", false], ["strong", "DYRK1B", true], ["strong", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:P61962", "ok": false, "paper": "PPR648642", "sentence": "These results indicate that DCAF7/WDR68 is not able to bind directly to FAM53C without DYRK1A, and DCAF7/WDR68 binds to FAM53C in a DYRK1A-dependent manner.", "subject": "uniprot:Q9NYF3", "t": "2026-11-30T23:44:10Z", "trail": [["cheap", "DCAF7/WDR68 (DCAF7)", false]]}
+{"kind": "verdict", "object": "chebi:29007", "ok": false, "paper": "PPR1053262", "sentence": "Bocillin labels the PBPs of live cells and, like other \u03b2-lactams, including ceftriaxone, covalently binds to the active site of PBPs at the serine residue, thereby preventing transpeptidase activity.", "subject": "uniprot:Q15648", "t": "2026-11-30T23:44:14Z", "trail": [["cheap", "ceftriaxone", true], ["cheap", "glucose", false], ["cheap", "cholesterol", false], ["mid", "ceftriaxone", true], ["mid", "glucose", false], ["strong", "ceftriaxone", false]]}
+{"kind": "verdict", "object": "uniprot:P63279", "ok": true, "paper": "PPR785030", "sentence": "As shown in Fig. 3 B, full-length WT EPAC1 could interact with SUMOylated or free UBC9.", "subject": "uniprot:O95398", "t": "2026-11-30T23:44:20Z", "trail": [["cheap", "UBC9 (UBE2I)", true], ["cheap", "LEP", false], ["cheap", "GAPDH", false], ["mid", "UBC9 (UBE2I)", true], ["mid", "LEP", false], ["strong", "UBC9 (UBE2I)", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:P62834", "ok": false, "paper": "PPR785030", "sentence": "Analysis of the EPAC1(K561)-SUMO:cAMP:Rap1 revealed that the SUMO moiety moved slightly toward the bound Rap1 to make direct contact (Supplementary Fig. 9D).", "subject": "uniprot:O95398", "t": "2026-11-30T23:44:24Z", "trail": [["cheap", "Rap1 (RAP1A)", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["mid", "Rap1 (RAP1A)", false]]}
+{"kind": "verdict", "object": "uniprot:P02921", "ok": false, "paper": "PPR727211", "sentence": "This conclusion was further supported by the Na + or EIIA Glc binding to the MelB St /Nb complexes ( Table 2 , Figure 1\u2014figure supplement 3c and d ), which showed no inhibition for Na + affinity and even slightly better binding for EIIA Glc .", "subject": "uniprot:P69783", "t": "2026-11-30T23:44:29Z", "trail": [["cheap", "MelB St (melB)", true], ["cheap", "CRP", false], ["cheap", "HBB", false], ["mid", "MelB St (melB)", true], ["mid", "CRP", false], ["strong", "MelB St (melB)", false]]}
+{"kind": "verdict", "object": "uniprot:P50570", "ok": false, "paper": "PPR617079", "sentence": "The holdup assay revealed that the variants Y531S, D537V, and F584S do not detectably bind to the PRR of DNM2, while the other variants display affinities similar to the WT BIN1.", "subject": "uniprot:O00499", "t": "2026-11-30T23:44:35Z", "trail": [["cheap", "PRR of DNM2 (DNM2)", true], ["cheap", "ALB", false], ["cheap", "GCG", false], ["mid", "PRR of DNM2 (DNM2)", true], ["mid", "ALB", false], ["strong", "PRR of DNM2 (DNM2)", false]]}
+{"candidates": 11, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 4.802, "t": "2026-11-30T23:44:49Z"}
