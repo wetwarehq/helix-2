@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41960900",
+  "root": "881beef124bb96a663994bab3a896cc69e7ac996b0a7a0d88299e54fa7912b93",
+  "receipt": {
+    "success": true,
+    "transaction": "881beef124bb96a663994bab3a896cc69e7ac996b0a7a0d88299e54fa7912b93",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a2bee7c95143e92f2760fe10f37de925de2d37f17f52593ed9f16225f270d2bc",
+            "id": "pmid:41960900",
+            "root": "881beef124bb96a663994bab3a896cc69e7ac996b0a7a0d88299e54fa7912b93",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:15:22.679Z"
+          },
+          "sig": "CFnFP_-cG98TLbMWDxfkcggZEXhCRLPpjCSK_S6R7-PcTKFCQrHfCuKMNgzxq8mglBQD7VccTv5bJqYt53R6Cg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Loss of ZNRF3/RNF43 unleashes EGFR in cancer."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41960900%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:fc62b60b14dfaaa83e93f4c0d96e656fb7e4f002f32f00f26beca5df5040fd20"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41960900"
+    }
+  ]
+}
