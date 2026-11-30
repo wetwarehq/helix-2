@@ -55,3 +55,55 @@
 {"kind": "verdict", "object": "uniprot:P28652", "ok": false, "paper": "PPR539899", "sentence": "Deficits in Arc ubiquitination altered Arc self-assembly and enhanced its interaction with calcium/calmodulin-dependent protein kinase IIb (CaMKIIb) and constitutively active forms of CaMKII in HEK293 cells.", "subject": "uniprot:Q9D1X0", "t": "2026-11-30T22:34:00Z", "trail": [["cheap", "calcium/calmodulin-dependent protein kinase IIb (CaMKIIb) (Camk2b)", true], ["cheap", "GAPDH", false], ["cheap", "CRP", false], ["mid", "calcium/calmodulin-dependent protein kinase IIb (CaMKIIb) (Camk2b)", true], ["mid", "GAPDH", false], ["strong", "calcium/calmodulin-dependent protein kinase IIb (CaMKIIb) (Camk2b)", false]]}
 {"kind": "verdict", "object": "uniprot:Q9D1X0", "ok": false, "paper": "PPR539899", "sentence": "While SERCA2A did not co-immunoprecipitate with either ArcWT or ArcKR ( Figure 7B ), co-immunoprecipitation in HEK293 cells reaffirmed interaction of Arc with calnexin and, notably, revealed that ArcKR protein has an enhanced interaction with Calnexin compared to ArcWT ( Figures 7C, D ).", "subject": "uniprot:P35564", "t": "2026-11-30T22:34:05Z", "trail": [["cheap", "ArcKR (Arc)", true], ["cheap", "GAPDH", false], ["cheap", "CRP", false], ["mid", "ArcKR (Arc)", true], ["mid", "GAPDH", false], ["strong", "ArcKR (Arc)", false]]}
 {"candidates": 14, "kind": "turn", "papers": 30, "released": 5, "sealed": 7, "spent": 2.9685, "t": "2026-11-30T22:35:02Z"}
+{"chars": 5446, "kind": "distil", "n": 2, "paper": "PPR171857", "t": "2026-11-30T22:55:17Z"}
+{"kind": "skip", "paper": "PPR456770", "t": "2026-11-30T22:55:18Z", "why": "no cue window"}
+{"chars": 3951, "kind": "distil", "n": 1, "paper": "PPR430790", "t": "2026-11-30T22:55:19Z"}
+{"chars": 394, "kind": "distil", "n": 0, "paper": "PPR334914", "t": "2026-11-30T22:55:21Z"}
+{"chars": 2660, "kind": "distil", "n": 1, "paper": "PPR452881", "t": "2026-11-30T22:55:23Z"}
+{"kind": "skip", "paper": "PPR337355", "t": "2026-11-30T22:55:24Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR410013", "t": "2026-11-30T22:55:24Z", "why": "no cue window"}
+{"chars": 337, "kind": "distil", "n": 2, "paper": "PPR513751", "t": "2026-11-30T22:55:26Z"}
+{"chars": 1970, "kind": "distil", "n": 3, "paper": "PPR410401", "t": "2026-11-30T22:55:30Z"}
+{"code": "unresolved", "gene": "Kdelr", "kind": "refuse", "paper": "PPR410401", "partner": "Kdel", "t": "2026-11-30T22:55:31Z"}
+{"code": "unresolved", "gene": "Kdelr", "kind": "refuse", "paper": "PPR410401", "partner": "Kdel", "t": "2026-11-30T22:55:31Z"}
+{"kind": "skip", "paper": "PPR433908", "t": "2026-11-30T22:55:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR83899", "t": "2026-11-30T22:55:33Z", "why": "no cue window"}
+{"chars": 848, "kind": "distil", "n": 1, "paper": "PPR482784", "t": "2026-11-30T22:55:34Z"}
+{"chars": 7491, "kind": "distil", "n": 4, "paper": "PPR139326", "t": "2026-11-30T22:55:37Z"}
+{"code": "unresolved", "gene": "Sec63", "kind": "refuse", "paper": "PPR139326", "partner": "Ire1a", "t": "2026-11-30T22:55:38Z"}
+{"code": "unresolved", "gene": "Hspa5", "kind": "refuse", "paper": "PPR139326", "partner": "Ire1a", "t": "2026-11-30T22:55:38Z"}
+{"code": "unresolved", "gene": "Hspa5", "kind": "refuse", "paper": "PPR139326", "partner": "Ire1a", "t": "2026-11-30T22:55:38Z"}
+{"code": "unresolved", "gene": "Sec63", "kind": "refuse", "paper": "PPR139326", "partner": "Ire1a", "t": "2026-11-30T22:55:38Z"}
+{"kind": "skip", "paper": "PPR361027", "t": "2026-11-30T22:55:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR402735", "t": "2026-11-30T22:55:38Z", "why": "no cue window"}
+{"chars": 357, "kind": "distil", "n": 0, "paper": "PPR582592", "t": "2026-11-30T22:55:40Z"}
+{"kind": "skip", "paper": "PPR241506", "t": "2026-11-30T22:55:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR418095", "t": "2026-11-30T22:55:40Z", "why": "no cue window"}
+{"chars": 631, "kind": "distil", "n": 1, "paper": "PPR249086", "t": "2026-11-30T22:55:41Z"}
+{"chars": 3687, "kind": "distil", "n": 1, "paper": "PPR301092", "t": "2026-11-30T22:55:43Z"}
+{"code": "unresolved", "gene": "Kdelr2", "kind": "refuse", "paper": "PPR301092", "partner": "Tafa", "t": "2026-11-30T22:55:46Z"}
+{"chars": 2041, "kind": "distil", "n": 1, "paper": "PPR230732", "t": "2026-11-30T22:55:47Z"}
+{"code": "unresolved", "gene": "Seipin", "kind": "refuse", "paper": "PPR230732", "partner": "triacylglycerol", "t": "2026-11-30T22:55:49Z"}
+{"kind": "skip", "paper": "PPR150988", "t": "2026-11-30T22:55:49Z", "why": "no cue window"}
+{"chars": 640, "kind": "distil", "n": 1, "paper": "PPR215643", "t": "2026-11-30T22:55:50Z"}
+{"chars": 538, "kind": "distil", "n": 1, "paper": "PPR385182", "t": "2026-11-30T22:55:52Z"}
+{"chars": 713, "kind": "distil", "n": 0, "paper": "PPR174881", "t": "2026-11-30T22:55:54Z"}
+{"kind": "skip", "paper": "PPR339814", "t": "2026-11-30T22:55:54Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR277749", "t": "2026-11-30T22:55:54Z", "why": "no cue window"}
+{"chars": 398, "kind": "distil", "n": 2, "paper": "PPR339095", "t": "2026-11-30T22:55:56Z"}
+{"code": "unresolved", "gene": "SEC61A1", "kind": "refuse", "paper": "PPR339095", "partner": "mycolactone A", "t": "2026-11-30T22:55:57Z"}
+{"code": "unresolved", "gene": "SEC61A1", "kind": "refuse", "paper": "PPR339095", "partner": "mycolactone B", "t": "2026-11-30T22:55:57Z"}
+{"kind": "skip", "paper": "PPR313184", "t": "2026-11-30T22:55:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR184500", "t": "2026-11-30T22:55:57Z", "why": "no cue window"}
+{"kind": "verdict", "object": "chebi:15422", "ok": false, "paper": "PPR171857", "sentence": "BiP binding to AGAL and other endogenous substrates was sensitive to ATP since the incubation of cell lysates with ATP before IP completely abolished BiP binding to all newly synthesized polypeptides including AGAL ( Fig. 5 F ).", "subject": "uniprot:P20029", "t": "2026-11-30T22:55:58Z", "trail": [["cheap", "ATP", false]]}
+{"kind": "verdict", "object": "uniprot:P20029", "ok": false, "paper": "PPR171857", "sentence": "Sec63 mediates BiP binding to translocating polypeptides in the ER We hypothesized that SSs might direct the recruitment of luminal chaperones to bind onto incoming nascent chains through modulating the Sec61 translocon-associated factors.", "subject": "uniprot:Q8VHE0", "t": "2026-11-30T22:55:59Z", "trail": [["cheap", "BiP (Hspa5)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9D6K5", "ok": false, "paper": "PPR430790", "sentence": "Altogether, our data indicate that while DRP1 mutant fibroblasts show an overall increase in ERMCS, the specific interaction between the ER sheet resident protein RRBP1 and its mitochondrial partner SYNJ2BP is decreased.", "subject": "uniprot:Q99PL5", "t": "2026-11-30T22:56:03Z", "trail": [["cheap", "Synj2bp", true], ["cheap", "CALM1", false], ["cheap", "INS", false], ["mid", "Synj2bp", true], ["mid", "CALM1", false], ["strong", "Synj2bp", false]]}
+{"kind": "verdict", "object": "chebi:53753", "ok": false, "paper": "PPR452881", "sentence": "To further characterize the association of the AH of MOSPD2 to aLDs, we performed aLD\u2013peptide interaction assays ( Fig. 8 D ). aLDs composed of triolein were mixed with the fluorescent peptides.", "subject": "uniprot:Q9CWP6", "t": "2026-11-30T22:56:04Z", "trail": [["cheap", "triolein", false]]}
+{"kind": "verdict", "object": "uniprot:P07309", "ok": false, "paper": "PPR513751", "sentence": "As previously reported, TTR D18G robustly immunopurifies with both BiP and the ER Hsp40 ERdj3 ( Fig. 6 A ).", "subject": "uniprot:P20029", "t": "2026-11-30T22:56:09Z", "trail": [["cheap", "TTR D18G (Ttr)", true], ["cheap", "HBB", false], ["cheap", "MB", false], ["mid", "TTR D18G (Ttr)", true], ["mid", "HBB", false], ["strong", "TTR D18G (Ttr)", false]]}
+{"kind": "verdict", "object": "uniprot:P07309", "ok": true, "paper": "PPR513751", "sentence": "As previously reported, TTR D18G robustly immunopurifies with both BiP and the ER Hsp40 ERdj3 ( Fig. 6 A ).", "subject": "uniprot:Q99KV1", "t": "2026-11-30T22:56:15Z", "trail": [["cheap", "TTR D18G (Ttr)", true], ["cheap", "ACTB", false], ["cheap", "APOA1", false], ["mid", "TTR D18G (Ttr)", true], ["mid", "ACTB", false], ["strong", "TTR D18G (Ttr)", true], ["strong", "MB", false]]}
+{"kind": "verdict", "object": "uniprot:Q9LE15", "ok": false, "paper": "PPR410401", "sentence": "We appended the KDEL sequence to an ER-localized designed coiled-coil forming P3 peptide via a TEVp cleavage site (P3-TEVs-KDEL), which interacts with its complementary peptide P4, located on our POI (SEAP-P4).", "subject": "uniprot:O23044", "t": "2026-11-30T22:56:20Z", "trail": [["cheap", "its complementary peptide P4 (P4)", true], ["cheap", "GCG", false], ["cheap", "GAPDH", false], ["mid", "its complementary peptide P4 (P4)", true], ["mid", "GCG", false], ["strong", "its complementary peptide P4 (P4)", false]]}
+{"kind": "verdict", "object": "uniprot:P07309", "ok": false, "paper": "PPR482784", "sentence": "Although these results do not exclude the possibility that PDIA4 engages destabilized TTR in complex with other ER proteostasis factors, they are consistent with a model whereby PDIA4 can bind destabilized TTR directly in the ER.", "subject": "uniprot:P08003", "t": "2026-11-30T22:56:24Z", "trail": [["cheap", "destabilized TTR (Ttr)", true], ["cheap", "MB", false], ["cheap", "INS", false], ["mid", "destabilized TTR (Ttr)", false]]}
+{"kind": "verdict", "object": "chebi:16113", "ok": false, "paper": "PPR249086", "sentence": "We found that S1R-W9L/W11L-6His bound to cholesterol agarose significantly weaker than the wild-type S1R ( Figure 4E, F ).", "subject": "uniprot:O55242", "t": "2026-11-30T22:56:27Z", "trail": [["cheap", "cholesterol agarose (cholesterol)", true], ["cheap", "zinc", false], ["cheap", "heparin", false], ["mid", "cholesterol agarose (cholesterol)", false]]}
+{"kind": "verdict", "object": "uniprot:P07758", "ok": false, "paper": "PPR215643", "sentence": "Nickel affinity pulldowns indicated that both \u03b11AT WT and \u03b11AT H334D were recovered in complex with 7xHis-SURF4 ( Figures 7 C\u20137E).", "subject": "uniprot:Q64310", "t": "2026-11-30T22:56:28Z", "trail": [["cheap", "\u03b11AT WT (Serpina1a)", false]]}
+{"kind": "verdict", "object": "chebi:63959", "ok": false, "paper": "PPR385182", "sentence": "As shown in Figure 6C , celastrol covalently bound to Cys 41 in the peptide with the sequence of GSEEDKKEDVGTVVGIDLGTTYSC 41 VGVFK.", "subject": "uniprot:P20029", "t": "2026-11-30T22:56:31Z", "trail": [["cheap", "celastrol", true], ["cheap", "ATP", false], ["cheap", "biotin", false], ["mid", "celastrol", false]]}
+{"candidates": 11, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.5347, "t": "2026-11-30T22:56:47Z"}

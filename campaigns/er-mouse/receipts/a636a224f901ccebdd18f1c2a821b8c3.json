@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36244454",
+  "root": "1749cd0ec78b950a04bb733698a91ebae3d4afce17c5773a97772976f4dfd45d",
+  "receipt": {
+    "success": true,
+    "transaction": "1749cd0ec78b950a04bb733698a91ebae3d4afce17c5773a97772976f4dfd45d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a985327a73d4ce1ab612ffc0d47cdcbd35e433881a00294ed52d495147edccb6",
+            "id": "pmid:36244454",
+            "root": "1749cd0ec78b950a04bb733698a91ebae3d4afce17c5773a97772976f4dfd45d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:56:47.196Z"
+          },
+          "sig": "w01LF4aq_lphLmE55sh6FWHWRD39NygTn5rtN8l-Xl-Don8tpVB6we_HFMmLUBTgei3xo1fA2reIuraoAgc_Dg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Heat shock protein Hspa13 regulates endoplasmic reticulum and cytosolic proteostasis through modulation of protein translocation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36244454%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:84c384ae2098ceba28bf05d707bfb9cce9bd3f10a3b08a20896c6f8deae90732"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36244454"
+    }
+  ]
+}
