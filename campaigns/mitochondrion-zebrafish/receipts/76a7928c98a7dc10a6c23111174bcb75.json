@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41053020",
+  "root": "51cd49f13c541f2a769614f7bf7946dd374f9e41fb0750175f14e9c104a5cc00",
+  "receipt": {
+    "success": true,
+    "transaction": "51cd49f13c541f2a769614f7bf7946dd374f9e41fb0750175f14e9c104a5cc00",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cbb0774e00ff2da06bd740e985268d75fe9a4656962e605778efe704c1fc3ae8",
+            "id": "pmid:41053020",
+            "root": "51cd49f13c541f2a769614f7bf7946dd374f9e41fb0750175f14e9c104a5cc00",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:34:48.860Z"
+          },
+          "sig": "25QRYRb6tA4u-YGMEVZDn4FZJYAPLrt6cN7JvAEPc0T4eWixs64UzyaPx7u15VaWmZP_kF_zHv6xUoS_VjiuAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The CHCHD2-CHCHD10 protein complex is modulated by mitochondrial dysfunction and alters lipid homeostasis in the mouse brain."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41053020%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:59edf338a653ae5aa2f5297636c7d905cad7dd29eff5e0bfb2624e4b541726ba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41053020"
+    }
+  ]
+}

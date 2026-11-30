@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36075898",
+  "root": "2b88d3bebecad62f0e58b5252c0c8ef5d57127226906acb3fb0b95251c5e4141",
+  "receipt": {
+    "success": true,
+    "transaction": "2b88d3bebecad62f0e58b5252c0c8ef5d57127226906acb3fb0b95251c5e4141",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e4e465bca721ee33a7afbf1edd7f176e038a878487b1ab2b7fe74ad674355af9",
+            "id": "pmid:36075898",
+            "root": "2b88d3bebecad62f0e58b5252c0c8ef5d57127226906acb3fb0b95251c5e4141",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:34:47.094Z"
+          },
+          "sig": "tP_-UCNiQ0-2lvyUHZamsfy7HmXqAMcgV-DCECvJYFzr7ENNAaxHVvHpOx-BC2xYqv63bhHT6nU6Yk3qt0odBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Rab35 governs apicobasal polarity through regulation of actin dynamics during sprouting angiogenesis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36075898%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:61d932a62403b15e4cd8d82655a1c1a20b1741e006ab0caafb0cb46997c65668"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36075898"
+    }
+  ]
+}
