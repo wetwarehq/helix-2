@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38548018",
+  "root": "10241e1eae59e60f2cb707dcc3be53bd2e9b9a7411e8a894d808cde4088c49a6",
+  "receipt": {
+    "success": true,
+    "transaction": "10241e1eae59e60f2cb707dcc3be53bd2e9b9a7411e8a894d808cde4088c49a6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f18f4fe6724361b0e68735750eeec0834557ec3af1b2a4605a37945988db356a",
+            "id": "pmid:38548018",
+            "root": "10241e1eae59e60f2cb707dcc3be53bd2e9b9a7411e8a894d808cde4088c49a6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:01:30.877Z"
+          },
+          "sig": "T_IvmRU8MTV6dB5E8abmD_e_E8sZJdZaQlQ5DbmYv-9GfxNWPzj1dvJmTJDkXT83WzNaZml7a3BsRw1X0rKpAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein Interaction Map of APOBEC3 Enzyme Family Reveals Deamination-Independent Role in Cellular Function."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38548018%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e8c7a460164c3d331718c4bc08d79ea08cd14b00ffc08a429e94e526162aa9c8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38548018"
+    }
+  ]
+}

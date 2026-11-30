@@ -424,3 +424,44 @@
 {"kind": "verdict", "object": "uniprot:P16070", "ok": false, "paper": "PPR750508", "sentence": "Binding of RhoA to CD44 was enhanced by galectin-9 depletion, which was reduced to WT levels upon treatment with the RhoA activator, indicating CD44 preferentially binds to GDP-bound RhoA.", "subject": "uniprot:P61586", "t": "2026-11-30T21:53:23Z", "trail": [["cheap", "CD44", true], ["cheap", "CALM1", false], ["cheap", "GAPDH", false], ["mid", "CD44", true], ["mid", "CALM1", false], ["strong", "CD44", false]]}
 {"kind": "verdict", "object": "uniprot:P16150", "ok": false, "paper": "PPR563832", "sentence": "We recently reported that the predominant ligand for Siglec-7 expressed on K562 cells is the sialomucin CD43 (ref. 17 ).", "subject": "uniprot:Q9Y286", "t": "2026-11-30T21:53:28Z", "trail": [["cheap", "CD43", true], ["cheap", "GCG", false], ["cheap", "CRP", false], ["mid", "CD43", true], ["mid", "GCG", false], ["strong", "CD43", false]]}
 {"candidates": 19, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 1.6857, "t": "2026-11-30T21:53:52Z"}
+{"kind": "skip", "paper": "PPR973270", "t": "2026-11-30T23:00:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR778207", "t": "2026-11-30T23:00:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR973737", "t": "2026-11-30T23:00:13Z", "why": "no cue window"}
+{"chars": 729, "kind": "distil", "n": 0, "paper": "PPR1088470", "t": "2026-11-30T23:00:14Z"}
+{"kind": "skip", "paper": "PPR1095395", "t": "2026-11-30T23:00:14Z", "why": "no cue window"}
+{"chars": 352, "kind": "distil", "n": 1, "paper": "PPR741644", "t": "2026-11-30T23:00:15Z"}
+{"kind": "skip", "paper": "PPR969380", "t": "2026-11-30T23:00:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1068138", "t": "2026-11-30T23:00:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR749211", "t": "2026-11-30T23:00:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR987894", "t": "2026-11-30T23:00:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR117981", "t": "2026-11-30T23:00:16Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR672808", "t": "2026-11-30T23:00:16Z", "why": "no cue window"}
+{"chars": 4286, "kind": "distil", "n": 4, "paper": "PPR802245", "t": "2026-11-30T23:00:19Z"}
+{"code": "unresolved", "gene": "PFD3", "kind": "refuse", "paper": "PPR802245", "partner": "APOBEC3B", "t": "2026-11-30T23:00:20Z"}
+{"code": "unresolved", "gene": "PFD3", "kind": "refuse", "paper": "PPR802245", "partner": "APOBEC3F", "t": "2026-11-30T23:00:24Z"}
+{"kind": "skip", "paper": "PPR586242", "t": "2026-11-30T23:00:24Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR859697", "t": "2026-11-30T23:00:24Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR760657", "t": "2026-11-30T23:00:24Z", "why": "no cue window"}
+{"chars": 474, "kind": "distil", "n": 0, "paper": "PPR1064482", "t": "2026-11-30T23:00:25Z"}
+{"kind": "skip", "paper": "PPR675041", "t": "2026-11-30T23:00:25Z", "why": "no cue window"}
+{"chars": 624, "kind": "distil", "n": 0, "paper": "PPR729759", "t": "2026-11-30T23:00:26Z"}
+{"kind": "skip", "paper": "PPR907540", "t": "2026-11-30T23:00:26Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR138181", "t": "2026-11-30T23:00:26Z", "why": "no full text"}
+{"chars": 756, "kind": "distil", "n": 1, "paper": "PPR705593", "t": "2026-11-30T23:00:28Z"}
+{"kind": "skip", "paper": "PPR763141", "t": "2026-11-30T23:00:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR615130", "t": "2026-11-30T23:00:28Z", "why": "no cue window"}
+{"chars": 710, "kind": "distil", "n": 1, "paper": "PPR208375", "t": "2026-11-30T23:00:32Z"}
+{"code": "unresolved", "gene": "ACTB", "kind": "refuse", "paper": "PPR208375", "partner": "ABS3", "t": "2026-11-30T23:00:33Z"}
+{"chars": 3908, "kind": "distil", "n": 4, "paper": "PPR410028", "t": "2026-11-30T23:00:36Z"}
+{"kind": "skip", "paper": "PPR811452", "t": "2026-11-30T23:00:38Z", "why": "no cue window"}
+{"chars": 813, "kind": "distil", "n": 1, "paper": "PPR928776", "t": "2026-11-30T23:00:40Z"}
+{"code": "unresolved", "gene": "GRB2", "kind": "refuse", "paper": "PPR928776", "partner": "SHP2", "t": "2026-11-30T23:00:41Z"}
+{"chars": 611, "kind": "distil", "n": 0, "paper": "PPR206917", "t": "2026-11-30T23:00:42Z"}
+{"kind": "skip", "paper": "PPR965187", "t": "2026-11-30T23:00:42Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P63244", "ok": false, "paper": "PPR741644", "sentence": "We observed that TARG1\u2013RACK1 complexes exist outside of stress granules near the GFP\u2013G3BP1 puncta ( Fig. 6 C ).", "subject": "uniprot:Q9Y530", "t": "2026-11-30T23:00:42Z", "trail": [["cheap", "RACK1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9UH17", "ok": false, "paper": "PPR802245", "sentence": "We observed that A3B and A3F had a strong interaction with PFD3 and PFD5 in the NT or +RNAse condition.", "subject": "uniprot:Q99471", "t": "2026-11-30T23:00:47Z", "trail": [["cheap", "A3B (APOBEC3B)", true], ["cheap", "HBB", false], ["cheap", "APOA1", false], ["mid", "A3B (APOBEC3B)", false]]}
+{"kind": "verdict", "object": "uniprot:Q8IUX4", "ok": true, "paper": "PPR802245", "sentence": "We observed that A3B and A3F had a strong interaction with PFD3 and PFD5 in the NT or +RNAse condition.", "subject": "uniprot:Q99471", "t": "2026-11-30T23:00:56Z", "trail": [["cheap", "A3F (APOBEC3F)", true], ["cheap", "LEP", false], ["cheap", "TTR", false], ["mid", "A3F (APOBEC3F)", true], ["mid", "LEP", false], ["strong", "A3F (APOBEC3F)", true], ["strong", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:P49407", "ok": false, "paper": "PPR705593", "sentence": "In addition to diverse GPCRs, 49 , 73 , 74 FLNA also interacts with \u03b2-Arestin and plays a role in modulating cell signaling kinetics in embryonic cortices.", "subject": "uniprot:P21333", "t": "2026-11-30T23:01:01Z", "trail": [["cheap", "\u03b2-Arestin (ARRB1)", true], ["cheap", "HBB", false], ["cheap", "ALB", false], ["mid", "\u03b2-Arestin (ARRB1)", true], ["mid", "HBB", false], ["strong", "\u03b2-Arestin (ARRB1)", false]]}
+{"kind": "verdict", "object": "uniprot:O75153", "ok": false, "paper": "PPR410028", "sentence": "To evaluate whether the interaction domain of astrin that binds to CLUH lies in the N-terminal part of astrin-1, we transfected a construct expressing both astrin-1 and astrin-2 (ATG1-SPAG5, Figure 1\u2014figure supplement 1A ) or an N-terminus deleted variant (\u0394151-SPAG5, Figure 1\u2014figure supplement 1A ) and performed reciprocal IPs in HeLa wildtype and CLUH KO cells ( Wakim et al., 2017 ; Figure 1F ).", "subject": "uniprot:Q96R06", "t": "2026-11-30T23:01:12Z", "trail": [["cheap", "CLUH", true], ["cheap", "MB", false], ["cheap", "ALB", false], ["mid", "CLUH", false]]}
+{"kind": "verdict", "object": "uniprot:O75153", "ok": false, "paper": "PPR410028", "sentence": "CLUH still interacts with astrin-1 upon kinastrin depletion, suggesting that kinastrin is not required for the interaction ( Figure 1\u2014figure supplement 1D ).", "subject": "uniprot:Q9Y448", "t": "2026-11-30T23:01:12Z", "trail": [["cheap", "CLUH", false]]}
+{"candidates": 6, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.6595, "t": "2026-11-30T23:01:30Z"}
