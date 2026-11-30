@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35301439",
+  "root": "445b92627c4eda5ff59f00f7db25766e0007721dd5c7f70e09123acb9af1261c",
+  "receipt": {
+    "success": true,
+    "transaction": "445b92627c4eda5ff59f00f7db25766e0007721dd5c7f70e09123acb9af1261c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ba6ce73453d04c6032e4411c4370db7a62004c60963787f6ea0f65e26053dad7",
+            "id": "pmid:35301439",
+            "root": "445b92627c4eda5ff59f00f7db25766e0007721dd5c7f70e09123acb9af1261c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:23:09.079Z"
+          },
+          "sig": "QhdGrTTpfgQ7QssnojddUjtD4e2EEwVjQFtGJ_KpMOmV_2x-6QJjpI7d4wIu_DnMXbRluF79cMbzSBs6fPoHAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-EM structure of the inner ring from the Xenopus laevis nuclear pore complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35301439%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:059463f2aaa16402755d5962ce91f5237ae899278d2fb71d26ecd6b89c1f1334"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35301439"
+    }
+  ]
+}

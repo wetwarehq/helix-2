@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34982960",
+  "root": "d317345d01bd85b03ad82ceea8b387167ef719370b962b9385add2b833a98dd8",
+  "receipt": {
+    "success": true,
+    "transaction": "d317345d01bd85b03ad82ceea8b387167ef719370b962b9385add2b833a98dd8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4e92d6dfcce27e54b9be4df9e7eac179f87546356fa7faa6982f0f8b38bd5dee",
+            "id": "pmid:34982960",
+            "root": "d317345d01bd85b03ad82ceea8b387167ef719370b962b9385add2b833a98dd8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:23:01.688Z"
+          },
+          "sig": "rrJCSuvQr_Xm-aURndjohDXeysudAFl7-mKjgNOIxYVYr4XHwOUOLBOIje296Q61p6wpSK1r_gUG6zp91UdDDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Comprehensive structure and functional adaptations of the yeast nuclear pore complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34982960%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f13c814989a5c553b054b6fc67c19cfa13fe4311e5e8d171dfdc078e4d800486"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34982960"
+    }
+  ]
+}

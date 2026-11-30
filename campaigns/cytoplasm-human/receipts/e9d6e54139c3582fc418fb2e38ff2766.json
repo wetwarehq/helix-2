@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P34077",
+  "root": "83e1d45d4a3e6657fef07cada2de857f88e5d968387d0505910f1d8fc41d1afc",
+  "receipt": {
+    "success": true,
+    "transaction": "83e1d45d4a3e6657fef07cada2de857f88e5d968387d0505910f1d8fc41d1afc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5fd591c5fa3a37c39c1f8044b23e8787464197c3c01793e3190e66c8d4cb3a50",
+            "id": "uniprot:P34077",
+            "root": "83e1d45d4a3e6657fef07cada2de857f88e5d968387d0505910f1d8fc41d1afc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:22:34.746Z"
+          },
+          "sig": "3AXnzeKi5gqDsyNloBAuTM7SlmPo_31FMMQyCRemWZOwDwKHjmw7h6tSJ59OoXjS_JvNTJtpN3Qq3tNjDnYSCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nucleoporin NIC96"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P34077.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1d250bbbc7eb1d65b6b2ac0bb73856ac4e0202f61713b460a718b635c06fefbb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P34077"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "839"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P34077.json",
+        "field": "/sequence/length",
+        "digest": "sha256:7f3ee9fe1fbf452b0c242614e1cad18b6dce034e5bc80763dff6332e872ad2ff"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P34077"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P52593"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34982960%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e4bf845c22728af10fa1f5da002b6ff3921156a3de6e5a8290b1d2a56b3d5f78"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P34077",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "upDlffRYkn9a-Zr24Jg2KUG0qXYp3xObBXOywmS_Bj5H9dIyQXWV_7Ucd_Y6q5cgT8cJFRu45m57647jzcgyBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34982960"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34982960%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e4bf845c22728af10fa1f5da002b6ff3921156a3de6e5a8290b1d2a56b3d5f78"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P34077",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "tafQE2pWsZxM7pVNVJ5vSCY6D3Ccj4XqzBIcBbRmXiA_d5iwxQJDuLFgz8dUhi9A73WTERb-zRnWqoNeEXt8Cg"
+        }
+      ]
+    }
+  ]
+}
