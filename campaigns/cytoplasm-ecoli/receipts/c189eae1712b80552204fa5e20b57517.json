@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40595649",
+  "root": "9d1af8c798ed7c37c626c2f3c3fc3f1f6e3345d7500d1ce38f2225fbb1538c31",
+  "receipt": {
+    "success": true,
+    "transaction": "9d1af8c798ed7c37c626c2f3c3fc3f1f6e3345d7500d1ce38f2225fbb1538c31",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eaf0f606210e39fa575a190d81a71ae17e32d186b0e41daaa9478d0df5c55ef4",
+            "id": "pmid:40595649",
+            "root": "9d1af8c798ed7c37c626c2f3c3fc3f1f6e3345d7500d1ce38f2225fbb1538c31",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:34:28.910Z"
+          },
+          "sig": "bbhSR129CWWNbtdr_Ekb5OMCnah9kwJYmTNA0vLtRm4yJflod_04_4niKREHjEIr7Izdci-FFLLTgVQRLY7HAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-EM structures of the E. coli Ton and Tol motor complexes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40595649%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8d77dd27612b6e61f4f4ef13262a5937213d57f48cb1c094614979226f1c28bd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40595649"
+    }
+  ]
+}

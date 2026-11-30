@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41530121",
+  "root": "371f69d2572ebee923cf2115603ecc9a5b50ca7dead512a38ae7b459eccecfab",
+  "receipt": {
+    "success": true,
+    "transaction": "371f69d2572ebee923cf2115603ecc9a5b50ca7dead512a38ae7b459eccecfab",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3c0ffc56e564f593668eee8fce292f3212d1e0a8bac1869e6ce7f151c3d63b88",
+            "id": "pmid:41530121",
+            "root": "371f69d2572ebee923cf2115603ecc9a5b50ca7dead512a38ae7b459eccecfab",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:34:46.198Z"
+          },
+          "sig": "PwUbBr48BX6REZ4vNSTRQoopMV7s9Sn8yDhtFxwGUYLhR8ZqWL4ObGPZzZhuG-PSsLvpAB1Dt6h3rxi49TgaDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Intelectin-2 is a broad-spectrum antimicrobial lectin."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41530121%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:fffb8f192898b2b30c6c9ef7408ae420f07e43c112cfbedef8a110eee8110912"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41530121"
+    }
+  ]
+}

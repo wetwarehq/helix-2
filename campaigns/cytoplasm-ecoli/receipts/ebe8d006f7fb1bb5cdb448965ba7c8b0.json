@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P0ABU7",
+  "root": "5100d98cdad7e71059276bdf98caa89fef08de2d78c09b429e4b66187b0cfbd6",
+  "receipt": {
+    "success": true,
+    "transaction": "5100d98cdad7e71059276bdf98caa89fef08de2d78c09b429e4b66187b0cfbd6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8060a772517077dde7d5773f046ab3e8ad299a55e8368ee262a28e02c3ab92d2",
+            "id": "uniprot:P0ABU7",
+            "root": "5100d98cdad7e71059276bdf98caa89fef08de2d78c09b429e4b66187b0cfbd6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:34:06.700Z"
+          },
+          "sig": "2sU1AY37zDtqyPMdGtob-U0dM1-9LY0506Z2RSYtCjYZMXXHqelrkRwX7BRxw_VJLs8FY5lpsu_lg2Okv8ldCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Biopolymer transport protein ExbB"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P0ABU7.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0adebb68841e2f06d3ea63fe4c26487095703c76724f71d95ecac3443f2a4882"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0ABU7"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "244"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P0ABU7.json",
+        "field": "/sequence/length",
+        "digest": "sha256:82c01ce15b431d420eb6a1febfba7d7a2b69e5bcdcb929cb42cd3e9179d43fc4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0ABU7"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P02929"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40595649%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:66ca5632f6d7bf148a2978cad8b4986629f5d7f22ef091386c52e6f72fc49e44"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0ABU7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "D0Cx0_TPd_nrcAZQ6YzEQF0O3uLfaUIW6NuB7uOZOlKWuc4ZXDORlSnWNC6YsgTcWnd7P3Vi6oQS-F8W5grtCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40595649"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40595649%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:66ca5632f6d7bf148a2978cad8b4986629f5d7f22ef091386c52e6f72fc49e44"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0ABU7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "IJ9bKApL7x7cyezhLtJTy1mYBQ1DDDUC1-tF6g8yl_BMB2GktKa7vZQUR1Y0VobB-aX4GsILyZy4iPyVkX61Bw"
+        }
+      ]
+    }
+  ]
+}
