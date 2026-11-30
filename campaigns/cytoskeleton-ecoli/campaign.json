@@ -1,0 +1,20 @@
+{
+  "campaign": 2,
+  "id": "cytoskeleton-ecoli",
+  "steward": "mc",
+  "endpoint": "https://getwetware.xyz",
+  "frontier": {
+    "compartment": "cytoskeleton",
+    "locationTerm": "cytoskeleton",
+    "organism": 83333,
+    "organismName": "Escherichia coli",
+    "query": "\"cytoskeleton\" AND \"Escherichia coli\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")"
+  },
+  "gate": {
+    "read": "fulltext-claim-checked",
+    "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
+  },
+  "cursor": {
+    "(\"cytoskeleton\" AND \"Escherichia coli\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIQDpjJCg1NDQxMTgyNg=="
+  }
+}

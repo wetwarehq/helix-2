@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39910535",
+  "root": "f385fcecd34c1f65cd280a2e850a9d150090ea578573f9151989865d6b0c2480",
+  "receipt": {
+    "success": true,
+    "transaction": "f385fcecd34c1f65cd280a2e850a9d150090ea578573f9151989865d6b0c2480",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "03912c30925d525f42ca99c1be9aeea5ce71d3974b0ab8240e32e64dbb724eb5",
+            "id": "pmid:39910535",
+            "root": "f385fcecd34c1f65cd280a2e850a9d150090ea578573f9151989865d6b0c2480",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:56:47.679Z"
+          },
+          "sig": "fheSbn1KAcS5R180YqngDAsUe4rGITcP2Jom-0e_F8T_s8bVbeSY1N_Og1iHKj6Zpwhy66YP_rXBFiBDq14NAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Extracellular vimentin is a damage-associated molecular pattern protein serving as an agonist of TLR4 in human neutrophils."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39910535%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:54be0820b6da7043fea402baad35023e0f931bb81d450de75395f68d97c4d19b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39910535"
+    }
+  ]
+}
