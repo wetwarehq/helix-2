@@ -16,3 +16,57 @@
 {"kind": "verdict", "object": "uniprot:P47035", "ok": false, "paper": "PPR361035", "sentence": "We constructed a strain carrying a net1-aid conditional allele together with Fob1-eCFP and TetR-YFP/ tetO:487 to visualize the rDNA (Net1 binds to Fob1), the nucleoplasm, and the rDNA distal flank, respectively.", "subject": "uniprot:O13329", "t": "2026-11-30T22:08:26Z", "trail": [["cheap", "NET1", false]]}
 {"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P06782\"}", "kind": "refused", "page": "uniprot:P06782", "status": 503, "t": "2026-11-30T22:08:52Z"}
 {"candidates": 4, "kind": "turn", "papers": 6, "released": 1, "sealed": 2, "spent": 2.1206, "t": "2026-11-30T22:09:00Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 2.3395, "t": "2026-11-30T22:16:33Z"}
+{"chars": 3059, "kind": "distil", "n": 3, "paper": "PPR304564", "t": "2026-11-30T22:37:12Z"}
+{"code": "unresolved", "gene": "ATG39", "kind": "refuse", "paper": "PPR304564", "partner": "INM", "t": "2026-11-30T22:37:13Z"}
+{"kind": "verdict", "object": "uniprot:P38182", "ok": false, "paper": "PPR304564", "sentence": "These results suggest that the interaction of Atg39 with Atg8 on forming autophagosomal membranes mediates higher-order assembly of Atg39.", "subject": "uniprot:Q06159", "t": "2026-11-30T22:37:18Z", "trail": [["cheap", "ATG8", true], ["cheap", "TTR", false], ["cheap", "ACTB", false], ["mid", "ATG8", true], ["mid", "TTR", false], ["strong", "ATG8", false]]}
+{"kind": "verdict", "object": "uniprot:Q12527", "ok": false, "paper": "PPR304564", "sentence": "One would expect that the latter mode of Atg39 assembly is mediated by the interaction with Atg8 or Atg11.", "subject": "uniprot:Q06159", "t": "2026-11-30T22:37:22Z", "trail": [["cheap", "ATG11", true], ["cheap", "ALB", false], ["cheap", "CALM1", false], ["mid", "ATG11", false]]}
+{"candidates": 2, "kind": "turn", "papers": 1, "released": 0, "sealed": 0, "spent": 3.0312, "t": "2026-11-30T22:37:22Z"}
+{"chars": 1504, "kind": "distil", "n": 0, "paper": "PPR722270", "t": "2026-11-30T23:25:17Z"}
+{"kind": "skip", "paper": "PPR844658", "t": "2026-11-30T23:25:17Z", "why": "no cue window"}
+{"chars": 1262, "kind": "distil", "n": 0, "paper": "PPR1019146", "t": "2026-11-30T23:25:18Z"}
+{"chars": 925, "kind": "distil", "n": 1, "paper": "PPR652039", "t": "2026-11-30T23:25:20Z"}
+{"code": "unresolved", "gene": "DECTIN1", "kind": "refuse", "paper": "PPR652039", "partner": "\u03b2-glucan", "t": "2026-11-30T23:25:21Z"}
+{"chars": 511, "kind": "distil", "n": 2, "paper": "PPR987327", "t": "2026-11-30T23:25:23Z"}
+{"code": "unresolved", "gene": "NPC2", "kind": "refuse", "paper": "PPR987327", "partner": "sphingolipids", "t": "2026-11-30T23:25:23Z"}
+{"code": "unresolved", "gene": "NCR1", "kind": "refuse", "paper": "PPR987327", "partner": "sphingolipids", "t": "2026-11-30T23:25:24Z"}
+{"chars": 632, "kind": "distil", "n": 0, "paper": "PPR696149", "t": "2026-11-30T23:25:25Z"}
+{"chars": 679, "kind": "distil", "n": 0, "paper": "PPR533630", "t": "2026-11-30T23:25:26Z"}
+{"chars": 3356, "kind": "distil", "n": 3, "paper": "PPR404878", "t": "2026-11-30T23:25:28Z"}
+{"kind": "skip", "paper": "PPR691556", "t": "2026-11-30T23:25:30Z", "why": "no cue window"}
+{"chars": 5529, "kind": "distil", "n": 2, "paper": "PPR534263", "t": "2026-11-30T23:25:32Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR534263", "t": "2026-11-30T23:25:32Z"}
+{"chars": 8762, "kind": "distil", "n": 4, "paper": "PPR425553", "t": "2026-11-30T23:25:35Z"}
+{"chars": 1552, "kind": "distil", "n": 0, "paper": "PPR525302", "t": "2026-11-30T23:25:41Z"}
+{"kind": "skip", "paper": "PPR362567", "t": "2026-11-30T23:25:41Z", "why": "no cue window"}
+{"chars": 1427, "kind": "distil", "n": 1, "paper": "PPR469142", "t": "2026-11-30T23:25:42Z"}
+{"chars": 3128, "kind": "distil", "n": 1, "paper": "PPR90372", "t": "2026-11-30T23:25:45Z"}
+{"code": "unresolved", "gene": "VAM3", "kind": "refuse", "paper": "PPR90372", "partner": "HOPS", "t": "2026-11-30T23:25:50Z"}
+{"kind": "skip", "paper": "PPR633482", "t": "2026-11-30T23:25:50Z", "why": "no cue window"}
+{"chars": 1284, "kind": "distil", "n": 1, "paper": "PPR398018", "t": "2026-11-30T23:25:52Z"}
+{"chars": 3884, "kind": "distil", "n": 2, "paper": "PPR105228", "t": "2026-11-30T23:25:54Z"}
+{"code": "unresolved", "gene": "POL3", "kind": "refuse", "paper": "PPR105228", "partner": "PCNA", "t": "2026-11-30T23:25:54Z"}
+{"code": "unresolved", "gene": "PCNA", "kind": "refuse", "paper": "PPR105228", "partner": "POL3", "t": "2026-11-30T23:25:54Z"}
+{"kind": "skip", "paper": "PPR587388", "t": "2026-11-30T23:25:54Z", "why": "no cue window"}
+{"chars": 1605, "kind": "distil", "n": 0, "paper": "PPR108696", "t": "2026-11-30T23:25:55Z"}
+{"kind": "skip", "paper": "PPR534279", "t": "2026-11-30T23:25:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR681022", "t": "2026-11-30T23:25:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR260172", "t": "2026-11-30T23:25:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR695202", "t": "2026-11-30T23:25:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR359183", "t": "2026-11-30T23:25:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR902326", "t": "2026-11-30T23:25:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR196007", "t": "2026-11-30T23:25:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR361099", "t": "2026-11-30T23:25:55Z", "why": "no cue window"}
+{"chars": 926, "kind": "distil", "n": 1, "paper": "PPR20541", "t": "2026-11-30T23:25:57Z"}
+{"kind": "skip", "paper": "PPR589729", "t": "2026-11-30T23:25:57Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P46983", "ok": false, "paper": "PPR404878", "sentence": "This region is necessary but not sufficient for Atg36 interaction with Pex1, as a fragment corresponding to the N-terminal 59 amino acids of Atg36, but not a fragment corresponding to the N-terminal 30 amino acids, was able to interact with Pex1 ( Figure 4B ).", "subject": "uniprot:P24004", "t": "2026-11-30T23:26:02Z", "trail": [["cheap", "ATG36", true], ["cheap", "LEP", false], ["cheap", "TTR", false], ["mid", "ATG36", true], ["mid", "LEP", false], ["strong", "ATG36", false]]}
+{"kind": "verdict", "object": "uniprot:P46983", "ok": false, "paper": "PPR404878", "sentence": "In sum, our quantitative interactome analysis revealed a direct physical link between the exportomer and Atg36 bound to Pex3 but found no evidence of exportomer-dependent interactions that mediate Atg36 activation by Hrr25.", "subject": "uniprot:P28795", "t": "2026-11-30T23:26:03Z", "trail": [["cheap", "ATG36", false]]}
+{"kind": "verdict", "object": "uniprot:P33760", "ok": false, "paper": "PPR404878", "sentence": "Importantly, both the Y2H interaction and pexophagy suppression phenotypes were abolished by introduction of a mutation in Pex15 that disrupts the Pex6\u2013Pex15 interaction (L22S) ( Birschmann et al., 2003 ; Figure 4B, C ).", "subject": "uniprot:Q08215", "t": "2026-11-30T23:26:08Z", "trail": [["cheap", "PEX6", true], ["cheap", "CRP", false], ["cheap", "ACTB", false], ["mid", "PEX6", true], ["mid", "CRP", false], ["strong", "PEX6", false]]}
+{"kind": "verdict", "object": "uniprot:P10591", "ok": false, "paper": "PPR534263", "sentence": "HA3-Ste5 also co-immunoprecipitated with Ssa1-GFP ( Fig 2G , lanes 2\u20134, whole cell lysate Fig 2H ) with a better signal when more whole cell lysate was used for the IP ( Fig 2D Lane 4).", "subject": "uniprot:P32917", "t": "2026-11-30T23:26:13Z", "trail": [["cheap", "Ssa1-GFP (SSA1)", true], ["cheap", "ALB", false], ["cheap", "INS", false], ["mid", "Ssa1-GFP (SSA1)", true], ["mid", "ALB", false], ["strong", "Ssa1-GFP (SSA1)", false]]}
+{"kind": "verdict", "object": "uniprot:P0CG63", "ok": false, "paper": "PPR425553", "sentence": "The dissociation constant (Kd) for the interaction between HECT and mono-Ub was quantified by isothermal titration calorimetry (ITC) assay to be approximately 201 \u00b5M ( Figure 4B ).", "subject": "uniprot:P39940", "t": "2026-11-30T23:26:13Z", "trail": [["cheap", "mono-Ub (UBI4)", false]]}
+{"kind": "verdict", "object": "uniprot:P25302", "ok": true, "paper": "PPR425553", "sentence": "Indeed, Art1 and Art5 PY motif containing peptides interact with purified WW domains from Rsp5 (Kd = 3.6 \u00b5M for Art1, Kd = 3.1 \u00b5M for Art5), but not with PY motif mutants ( Figure 5C-D , Figure 5\u2014figure supplement 1A\u20131B ).", "subject": "uniprot:P39940", "t": "2026-11-30T23:26:18Z", "trail": [["cheap", "Art1 PY motif containing peptides (ART1)", true], ["cheap", "CRP", false], ["cheap", "LEP", false], ["mid", "Art1 PY motif containing peptides (ART1)", true], ["mid", "CRP", false], ["strong", "Art1 PY motif containing peptides (ART1)", true], ["strong", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:P30605", "ok": false, "paper": "PPR425553", "sentence": "The art5 K364R can be co-IPed by Itr1-GFP comparable to Art5 WT , indicating that the decrease of Itrt1 ubiquitination upon inositol stimulation is not due to the loss of interaction between adaptor protein Art5 and cargo protein Itr1.", "subject": "uniprot:P53244", "t": "2026-11-30T23:26:21Z", "trail": [["cheap", "ITR1", true], ["cheap", "CALM1", false], ["cheap", "ACTB", false], ["mid", "ITR1", false]]}
+{"kind": "verdict", "object": "uniprot:P40091", "ok": false, "paper": "PPR469142", "sentence": "Mutant Myo2 R1419D has been demonstrated to be unable to interact with Pea2 37 .", "subject": "uniprot:P19524", "t": "2026-11-30T23:26:22Z", "trail": [["cheap", "PEA2", false]]}
+{"kind": "verdict", "object": "uniprot:Q12527", "ok": false, "paper": "PPR398018", "sentence": "When this truncation was introduced into the NanoBiT system, the Atg32 mutant (\u0394151\u2013200) interacted with Atg11 14\u201318-fold more strongly than the full-length protein in the presence of Get1, and at near WT levels even in the absence of Get1 ( Fig 2D ).", "subject": "uniprot:P40458", "t": "2026-11-30T23:26:25Z", "trail": [["cheap", "ATG11", true], ["cheap", "CALM1", false], ["cheap", "ACTB", false], ["mid", "ATG11", false]]}
+{"kind": "verdict", "object": "uniprot:P32939", "ok": false, "paper": "PPR20541", "sentence": "Gdi1 selectively binds and extracts inactive Rab from isolated membranes, allowing us to separate the pool of soluble rGdi1-bound inactive Ypt7 from membrane bound (presumably active) Ypt7 by differential centrifugation ( Brett et al ., 2008 ).", "subject": "uniprot:P39958", "t": "2026-11-30T23:26:31Z", "trail": [["cheap", "inactive Ypt7 (YPT7)", true], ["cheap", "LEP", false], ["cheap", "TTR", false], ["mid", "inactive Ypt7 (YPT7)", true], ["mid", "LEP", false], ["strong", "inactive Ypt7 (YPT7)", false]]}
+{"candidates": 10, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.327, "t": "2026-11-30T23:26:40Z"}

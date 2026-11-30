@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35770973",
+  "root": "e167d31132688bd9804bc5ff8da131835e5d9b76ce7a1b332cfc8ead873fec7d",
+  "receipt": {
+    "success": true,
+    "transaction": "e167d31132688bd9804bc5ff8da131835e5d9b76ce7a1b332cfc8ead873fec7d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0bc545f59b7e08487f4e1433cb61c08333439037bbfed906e3cc3b7bd22076e3",
+            "id": "pmid:35770973",
+            "root": "e167d31132688bd9804bc5ff8da131835e5d9b76ce7a1b332cfc8ead873fec7d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:26:40.494Z"
+          },
+          "sig": "slnud8EraU4JNtfWuvbhSSkC8OYfvnHmYE3JU_j09Ni7BLEw6gLwhzKy8368XDJg78ILu-UV7kXqudXb38ltAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Adaptor linked K63 di-ubiquitin activates Nedd4/Rsp5 E3 ligase."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35770973%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2928bbb790a13f8543761927c601c105fba67c4e67aef37a0aaf091be18a0aec"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35770973"
+    }
+  ]
+}
