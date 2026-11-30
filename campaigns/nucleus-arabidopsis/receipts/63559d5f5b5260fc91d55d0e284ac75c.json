@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36828846",
+  "root": "c19fa7f2716651201a14eb5475c394dfa9ca35306dbd75b8f884b5be96c7a4fa",
+  "receipt": {
+    "success": true,
+    "transaction": "c19fa7f2716651201a14eb5475c394dfa9ca35306dbd75b8f884b5be96c7a4fa",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d97aae044734954e95dbf7ff290a557080c62b4985c1a9b5228fe33c066c2d25",
+            "id": "pmid:36828846",
+            "root": "c19fa7f2716651201a14eb5475c394dfa9ca35306dbd75b8f884b5be96c7a4fa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:45:00.208Z"
+          },
+          "sig": "uMi8kr1UDX0Q-sjRKHJ2UuDEFiJ-DgP_KylXt7T1UWWxfwhkFXXIUQ2X3r0ijV9ViGrKxHCixo335a629WURCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Arabidopsis histone H3 lysine 9 methyltransferases KYP/SUVH5/6 are involved in leaf development by interacting with AS1-AS2 to repress KNAT1 and KNAT2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36828846%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:40fc2a657d6fdc5da3d177e6e492985836e6fb686faebe155f6618cb0492b697"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36828846"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q8GZB6",
+  "root": "bd6dba0ed83ffb6aaf1c6384348ee41efcb1dae8bddc6b167b8f085f92ab0c3f",
+  "receipt": {
+    "success": true,
+    "transaction": "bd6dba0ed83ffb6aaf1c6384348ee41efcb1dae8bddc6b167b8f085f92ab0c3f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ad4127aee1f067516d7c1a91dd444dcfc0f2a37b8474b34709506782abc746e5",
+            "id": "uniprot:Q8GZB6",
+            "root": "bd6dba0ed83ffb6aaf1c6384348ee41efcb1dae8bddc6b167b8f085f92ab0c3f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:44:54.637Z"
+          },
+          "sig": "cXOEI0GEZ_HrrbCegNfk11PrHl3pd3umHeN1e8qifSsM5unJ7baEOhOCzIIOAv7yNKRZhcgkbzlvOnzU2gFADQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Histone-lysine N-methyltransferase, H3 lysine-9 specific SUVH4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8GZB6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:cd14ef8fdf6320ea8f12d5056704306d4e8833d3fc3c79cc01fa3a1187c15f66"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8GZB6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "624"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8GZB6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1b3c33580f2e2094cbde0bfd58f8008ee6e29c06643ca310222045c82fe0ab0e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8GZB6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O80931"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36828846%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:46f9601a1f37e0ca26e3cd691bac4c7fe6a5711b040cbd6db1c46d53bf4b4d9e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8GZB6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "lJ30mKxotVMqniNXIx0JMsHZEqvT9JiXaIN0pXTu8A6Vq5iVEagkDZlMy45a4cMwNU1fiRWazCwJY29hfHDEAw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O04479"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36828846%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:46f9601a1f37e0ca26e3cd691bac4c7fe6a5711b040cbd6db1c46d53bf4b4d9e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8GZB6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "OCv5H4QLimmjhgC6NZCUidUeB36kzHGw_bVh5xoz0PMgndGxLt73zIJdCSeSLrw1H3luGB2JoDO4q43AnMMwCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36828846"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36828846%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:46f9601a1f37e0ca26e3cd691bac4c7fe6a5711b040cbd6db1c46d53bf4b4d9e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8GZB6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "4UqAc-lH9pGZeDTXJvJx44TUJqcJa9JSM5p4O3xWz3E7RyCk2TH6wyI2i5Ls7N9qqqOqIloNOVR2_n45UXcbAw"
+        }
+      ]
+    }
+  ]
+}

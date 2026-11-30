@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37301981",
+  "root": "d46bd60ad208b2ee0135abf7b4f15d7709116f13c4b5b6a65459aa5a1b8f94b8",
+  "receipt": {
+    "success": true,
+    "transaction": "d46bd60ad208b2ee0135abf7b4f15d7709116f13c4b5b6a65459aa5a1b8f94b8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5ed9b6ce9f28bc0dd8c3d36d13211b81dec78b446ae32b4c6f56c5a4ffb4d9f1",
+            "id": "pmid:37301981",
+            "root": "d46bd60ad208b2ee0135abf7b4f15d7709116f13c4b5b6a65459aa5a1b8f94b8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:45:02.272Z"
+          },
+          "sig": "SsMF5HkVjy1P7ahE-3AUS_JQhkj-oWJoY_fjUucbyW7Iyk5tfmLaOm4GEKC6d_tLW78P-Xcw5DJQUXyB6bY3BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ABI5-FLZ13 module transcriptionally represses growth-related genes to delay seed germination in response to ABA."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37301981%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:535ad5c6cb5c8d45aa611a8560c69ef95336756ee206f7962c93f46b15271ff4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37301981"
+    }
+  ]
+}

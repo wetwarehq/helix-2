@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9SJN0",
+  "root": "203e970336b462d0972b318f4743159e27a09f95ccf1ed1c0c7d7167bbaab94f",
+  "receipt": {
+    "success": true,
+    "transaction": "203e970336b462d0972b318f4743159e27a09f95ccf1ed1c0c7d7167bbaab94f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b2c9b50e9eb6ccceff4dbeb02deb444010667ae35e05d62c6f3691968812af49",
+            "id": "uniprot:Q9SJN0",
+            "root": "203e970336b462d0972b318f4743159e27a09f95ccf1ed1c0c7d7167bbaab94f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:44:58.494Z"
+          },
+          "sig": "KhwGQBaqYE7ymFD-YAHSQrip8YA9fk1v_ssEsVI6beYgxNpwqMkkfpQGJRkyEEOa8JjJQbaR66hOYiVGxHxxCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein ABSCISIC ACID-INSENSITIVE 5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9SJN0.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:d7a4627a004f91d29cf9bb2020729e956af8466aefa7095489510cc2c91a2a6d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9SJN0"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "442"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9SJN0.json",
+        "field": "/sequence/length",
+        "digest": "sha256:5627b4a8f9efbd8fbdadaf4177824186f8c734f320935c88e926bc027af6c50f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9SJN0"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8GRN0"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37301981%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:745966163e50de7dec0bcf3256b2bd1675eebc46fd505adf2eaea904272c989d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9SJN0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "dXvJ2W9sZ1v7VkK4uU1RxM02FE8KBiOmRwULqZ57cSN6aNsmNobvhvHudE4ry4wXdL2IuuOQWQyYySYCL8HsCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37301981"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37301981%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:745966163e50de7dec0bcf3256b2bd1675eebc46fd505adf2eaea904272c989d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9SJN0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Qo3QmjRBozkgj3692cCjyoblFAXU5cEfMroKm5LqLJr7ZUiLm3z-ms0Yz72bRBh_eBKVEpCwmIwWvidR_c3aCw"
+        }
+      ]
+    }
+  ]
+}

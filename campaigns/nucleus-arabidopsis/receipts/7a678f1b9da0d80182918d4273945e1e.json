@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8GRN0",
+  "root": "e7c5b63496a5c83a42f90973b376b9bb8a3ca545c112990457fb9e9f19e564e1",
+  "receipt": {
+    "success": true,
+    "transaction": "e7c5b63496a5c83a42f90973b376b9bb8a3ca545c112990457fb9e9f19e564e1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d36e6fd097087515b6de6f71e22a65530975278a7f2b38130a95372065ad6fac",
+            "id": "uniprot:Q8GRN0",
+            "root": "e7c5b63496a5c83a42f90973b376b9bb8a3ca545c112990457fb9e9f19e564e1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:44:48.901Z"
+          },
+          "sig": "mlq8uIDRU7a2nTtVt6sPdtif3iFhiCajOuyAx_iJ0j7ZphpcsaeGGwDaiYRO6ptIDp5pmtd1dChcxTEri7RqAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "FCS-Like Zinc finger 13"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8GRN0.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:4ad69bbe5e0889e6f2ac58feb2a10d00b8bf7e4e875d5d1edfe289b96ee343a9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8GRN0"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "222"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8GRN0.json",
+        "field": "/sequence/length",
+        "digest": "sha256:9b871512327c09ce91dd649b3f96a63b7408ef267c8cc5710114e629730cb61f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8GRN0"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9SJN0"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37301981%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:745966163e50de7dec0bcf3256b2bd1675eebc46fd505adf2eaea904272c989d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8GRN0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "RYQ4CO0qRn7NS5PxEXT1AmaV0J3bPtGXKkYyG-QoBCmiJC95XB-9NnrfW2e73ixcDNndZkoZpSTlJldzVvg2Bg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37301981"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37301981%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:745966163e50de7dec0bcf3256b2bd1675eebc46fd505adf2eaea904272c989d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8GRN0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Scc4-srw-8vf5J4VlyZyVsS6ID-dLqbX_DcBUr38h2_n17O8DgPvzHGw9ZhxZm2gFKHDYKT0V-kVnAt3cyFxBQ"
+        }
+      ]
+    }
+  ]
+}
