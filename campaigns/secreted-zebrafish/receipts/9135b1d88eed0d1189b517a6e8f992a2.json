@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40781479",
+  "root": "4323f25a777bfff4569ab7fe72c860916bd9f2a6d040ae7feac3d813c9075bac",
+  "receipt": {
+    "success": true,
+    "transaction": "4323f25a777bfff4569ab7fe72c860916bd9f2a6d040ae7feac3d813c9075bac",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e369d224b9e2667b52cc5ca12f10e5eb556372773831ebf9016ed245fdf9f8fd",
+            "id": "pmid:40781479",
+            "root": "4323f25a777bfff4569ab7fe72c860916bd9f2a6d040ae7feac3d813c9075bac",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:13:17.651Z"
+          },
+          "sig": "PSm8SHrRg_zUegeHcgughbKImYcKTf3lhbGOgChNMcRjIK_veU8qc3s6UsLLasnfWaybmmLs4bdqDjq1sBYIDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural analyses define the molecular basis of clusterin chaperone function."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40781479%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8a13e09383f2912d4c56898ac64aced936922bfb28a16d750214e3690135c1f8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40781479"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39745873",
+  "root": "c9b5d5f31c22974b0c32c4b6da89a2477df91770f3c0d86f36c7b7def419c6c0",
+  "receipt": {
+    "success": true,
+    "transaction": "c9b5d5f31c22974b0c32c4b6da89a2477df91770f3c0d86f36c7b7def419c6c0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a39c10eb34b5e489bc11381dc9aa01d6a8fcbeeba625d72a5b126574d0fb436a",
+            "id": "pmid:39745873",
+            "root": "c9b5d5f31c22974b0c32c4b6da89a2477df91770f3c0d86f36c7b7def419c6c0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:13:15.422Z"
+          },
+          "sig": "h5ebpTVJtl_XU9DhtO1vdeAdkqlaFGY0MPpLcU1WUtftEAXMrrMjwzBhOYDjcZadrOFQ0Y7VZsr2FORfAV3QBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The co-receptor Tetraspanin12 directly captures Norrin to promote ligand-specific \u03b2-catenin signaling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39745873%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f13065869683db4d96feb76d67747f5ba780043b15fddceb53dd18c738251949"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39745873"
+    }
+  ]
+}
