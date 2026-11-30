@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P63082",
+  "root": "f865b5069710c5ee7ceb43132877692b86ea08a44bbcf77c798735596084fc09",
+  "receipt": {
+    "success": true,
+    "transaction": "f865b5069710c5ee7ceb43132877692b86ea08a44bbcf77c798735596084fc09",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1da02e7c5f50f21267c119118f6c60f261fa6f0b5daf1ecc211db49c0c3544a0",
+            "id": "uniprot:P63082",
+            "root": "f865b5069710c5ee7ceb43132877692b86ea08a44bbcf77c798735596084fc09",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:35:54.671Z"
+          },
+          "sig": "JXSbf1tegb5CFQde58JrwiinA2bJXEd7GJRSbVsp6A2UnpSlGHOfhxjZLloiuGYxgY6MS-ATkMSH2dn9rt5LBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "V-type proton ATPase 16 kDa proteolipid subunit c"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P63082.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:3d64e266a8bfb4cbc60877b946f4b9c48f45acf43b3ee598e817ac8c0914fa78"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63082"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "155"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P63082.json",
+        "field": "/sequence/length",
+        "digest": "sha256:210e3b160c355818509425b9d9e9fd3ea2e287f2c43a13e5be8817140db0b9e6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63082"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P63040"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36899886%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:356dab100110eb4ae072c63fae6c54c0592d6b7d9b8f5ab1664ead31590207c8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63082",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "X1gQjPGQQJbpWbur7p367ftxCZ0R7nuXpuvlk0RvsBHZEoLfgD7NfuI8pkCCe_U-DiqRk2IddUIvtn2JlwkfCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36899886"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36899886%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:356dab100110eb4ae072c63fae6c54c0592d6b7d9b8f5ab1664ead31590207c8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63082",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "JwQXZtDFFFcNdRecpRCQIypRvT83QrkwTcbydOhf6S6lGGKtfZNJXWC6NM-fNUxppcxoDErBOZakYmXwJkC4Cg"
+        }
+      ]
+    }
+  ]
+}

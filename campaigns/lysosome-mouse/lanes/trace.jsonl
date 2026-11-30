@@ -224,3 +224,49 @@
 {"kind": "verdict", "object": "uniprot:O70404", "ok": false, "paper": "PPR892249", "sentence": "Together, these results suggest that ectopic IFITM3 can interact with endosomal Q-SNAREs as well as the R-SNAREs VAMP8 and VAMP7.", "subject": "uniprot:Q9CQW9", "t": "2026-11-30T23:06:17Z", "trail": [["cheap", "the R-SNAREs VAMP8 and VAMP7 (Vamp8)", false]]}
 {"kind": "verdict", "object": "chebi:145108", "ok": false, "paper": "PPR968051", "sentence": "To corroborate that the observed biological effects of BEA are mediated by direct interaction with CTSB, we performed saturation transfer difference (STD) NMR experiments using human CTSB.", "subject": "uniprot:P10605", "t": "2026-11-30T23:06:23Z", "trail": [["cheap", "BEA (bassianolide)", true], ["cheap", "cholesterol", false], ["cheap", "histamine", false], ["mid", "BEA (bassianolide)", true], ["mid", "cholesterol", false], ["strong", "BEA (bassianolide)", false]]}
 {"candidates": 9, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.7749, "t": "2026-11-30T23:06:37Z"}
+{"held": true, "kind": "audit", "object": "uniprot:P22214", "paper": "PPR928921", "subject": "uniprot:P22213", "t": "2026-11-30T23:08:04Z"}
+{"kind": "skip", "paper": "PPR749195", "t": "2026-11-30T23:34:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR893785", "t": "2026-11-30T23:34:27Z", "why": "no cue window"}
+{"chars": 2953, "kind": "distil", "n": 1, "paper": "PPR672044", "t": "2026-11-30T23:34:28Z"}
+{"kind": "skip", "paper": "PPR1094775", "t": "2026-11-30T23:34:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1064451", "t": "2026-11-30T23:34:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1071293", "t": "2026-11-30T23:34:30Z", "why": "no cue window"}
+{"chars": 3762, "kind": "distil", "n": 2, "paper": "PPR647355", "t": "2026-11-30T23:34:32Z"}
+{"code": "unresolved", "gene": "Kif5b", "kind": "refuse", "paper": "PPR647355", "partner": "Zdk", "t": "2026-11-30T23:34:32Z"}
+{"kind": "skip", "paper": "PPR944017", "t": "2026-11-30T23:34:32Z", "why": "no cue window"}
+{"chars": 612, "kind": "distil", "n": 0, "paper": "PPR934403", "t": "2026-11-30T23:34:33Z"}
+{"kind": "skip", "paper": "PPR1231656", "t": "2026-11-30T23:34:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1232543", "t": "2026-11-30T23:34:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1125933", "t": "2026-11-30T23:34:33Z", "why": "no cue window"}
+{"chars": 1470, "kind": "distil", "n": 0, "paper": "PPR928142", "t": "2026-11-30T23:34:34Z"}
+{"kind": "skip", "paper": "PPR845919", "t": "2026-11-30T23:34:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1107853", "t": "2026-11-30T23:34:34Z", "why": "no cue window"}
+{"chars": 920, "kind": "distil", "n": 0, "paper": "PPR832500", "t": "2026-11-30T23:34:35Z"}
+{"kind": "skip", "paper": "PPR802914", "t": "2026-11-30T23:34:35Z", "why": "no cue window"}
+{"chars": 1128, "kind": "distil", "n": 1, "paper": "PPR927197", "t": "2026-11-30T23:34:37Z"}
+{"code": "unresolved", "gene": "Fcgr", "kind": "refuse", "paper": "PPR927197", "partner": "Fcgr", "t": "2026-11-30T23:34:38Z"}
+{"chars": 6098, "kind": "distil", "n": 4, "paper": "PPR909113", "t": "2026-11-30T23:34:41Z"}
+{"code": "unresolved", "gene": "MGF_360-4L", "kind": "refuse", "paper": "PPR909113", "partner": "MDA5", "t": "2026-11-30T23:34:42Z"}
+{"code": "unresolved", "gene": "SQSTM1", "kind": "refuse", "paper": "PPR909113", "partner": "MGF_360-4L", "t": "2026-11-30T23:34:42Z"}
+{"code": "unresolved", "gene": "MGF_360-4L", "kind": "refuse", "paper": "PPR909113", "partner": "OAS1", "t": "2026-11-30T23:34:44Z"}
+{"chars": 499, "kind": "distil", "n": 0, "paper": "PPR949892", "t": "2026-11-30T23:34:45Z"}
+{"kind": "skip", "paper": "PPR991375", "t": "2026-11-30T23:34:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR894742", "t": "2026-11-30T23:34:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1063138", "t": "2026-11-30T23:34:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR873187", "t": "2026-11-30T23:34:45Z", "why": "no cue window"}
+{"chars": 1212, "kind": "distil", "n": 2, "paper": "PPR717666", "t": "2026-11-30T23:34:47Z"}
+{"chars": 4926, "kind": "distil", "n": 4, "paper": "PPR610758", "t": "2026-11-30T23:34:51Z"}
+{"chars": 671, "kind": "distil", "n": 0, "paper": "PPR869786", "t": "2026-11-30T23:34:54Z"}
+{"chars": 584, "kind": "distil", "n": 1, "paper": "PPR821481", "t": "2026-11-30T23:34:56Z"}
+{"code": "unresolved", "gene": "SNCA", "kind": "refuse", "paper": "PPR821481", "partner": "SNCA", "t": "2026-11-30T23:34:56Z"}
+{"chars": 940, "kind": "distil", "n": 0, "paper": "PPR1079820", "t": "2026-11-30T23:34:57Z"}
+{"kind": "skip", "paper": "PPR976035", "t": "2026-11-30T23:34:57Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q9JJC6", "ok": false, "paper": "PPR672044", "sentence": "Truncation mutagenesis revealed the removal of the last eight amino acids of RILPL1 ( Fig. 7, A and B , and fig. S9, A and B), which are evolutionarily conserved ( Fig. 7C ), abolished binding to TMEM55B.", "subject": "uniprot:Q3TWL2", "t": "2026-11-30T23:35:02Z", "trail": [["cheap", "Rilpl1", true], ["cheap", "CRP", false], ["cheap", "CALM1", false], ["mid", "Rilpl1", false]]}
+{"kind": "verdict", "object": "uniprot:P99024", "ok": false, "paper": "PPR647355", "sentence": "However, the resulting protein bound strongly with microtubules due to the presence of basic residues N-terminal to the critical QIAKPIRP sequence, 19 preventing its association with LOV2.", "subject": "uniprot:Q61768", "t": "2026-11-30T23:35:07Z", "trail": [["cheap", "microtubules (Tubb5)", false]]}
+{"kind": "verdict", "object": "uniprot:Q7Z434", "ok": false, "paper": "PPR909113", "sentence": "Co-IP results demonstrated that MGF_360-4L inhibits the interaction between MDA5 and MAVS in a dose-dependent manner ( Fig. 7A ).", "subject": "uniprot:Q9BYX4", "t": "2026-11-30T23:35:13Z", "trail": [["cheap", "MAVS", true], ["cheap", "HBB", false], ["cheap", "CALM1", false], ["mid", "MAVS", true], ["mid", "HBB", false], ["strong", "MAVS", false]]}
+{"kind": "verdict", "object": "uniprot:P35917", "ok": false, "paper": "PPR717666", "sentence": "Decorin Protein Core Binds and Down-Regulates VEGFR3 and Activates Akt in a VEGFR3-Dependent Manner in LECs.", "subject": "uniprot:P28654", "t": "2026-11-30T23:35:17Z", "trail": [["cheap", "VEGFR3 (Flt4)", true], ["cheap", "ACTB", false], ["cheap", "CALM1", false], ["mid", "VEGFR3 (Flt4)", false]]}
+{"kind": "verdict", "object": "uniprot:P63040", "ok": true, "paper": "PPR610758", "sentence": "When complexin was immobilized on ELISA plates, a strong binding of V0c (20 nM) was detected ( Figure 1 A), while up to 1 \u03bcM of V0c did not generate significant binding to BSA-blocked ELISA wells in the absence of complexin ( Figure 1 A and Figure S2 ).", "subject": "uniprot:P63082", "t": "2026-11-30T23:35:24Z", "trail": [["cheap", "complexin (Cplx1)", true], ["cheap", "ALB", false], ["cheap", "GAPDH", false], ["mid", "complexin (Cplx1)", true], ["mid", "ALB", false], ["strong", "complexin (Cplx1)", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:P63044", "ok": false, "paper": "PPR610758", "sentence": "V0c binding to complexin was not inhibited in the presence of VAMP2 suggesting that VAMP2 and complexin interact with V0c through distinct domains ( Figure 1 A).", "subject": "uniprot:P63082", "t": "2026-11-30T23:35:25Z", "trail": [["cheap", "Vamp2", false]]}
+{"kind": "verdict", "object": "uniprot:P63082", "ok": false, "paper": "PPR610758", "sentence": "As shown in Figure 2 A, ELISA experiments revealed that GST\u2212V0d1 bound to immobilized V0c, but did not interact with VAMP2, the dimeric syntaxin/SNAP\u221225 t\u2212SNARE complex, the trimeric SNARE complex, complexin or complexin associated with the SNARE complex.", "subject": "uniprot:P51863", "t": "2026-11-30T23:35:29Z", "trail": [["cheap", "V0c (Atp6v0c)", true], ["cheap", "CALM1", false], ["cheap", "ACTB", false], ["mid", "V0c (Atp6v0c)", false]]}
+{"kind": "verdict", "object": "uniprot:P51863", "ok": false, "paper": "PPR610758", "sentence": "As shown in Figure 2 B, purified recombinant V0c bound stably to immobilized V0d1 and showed no apparent dissociation, in accordance with previous data showing that V0d stably co-partitions with V0 in detergent-resistant membranes [ 11 ].", "subject": "uniprot:P63082", "t": "2026-11-30T23:35:32Z", "trail": [["cheap", "V0d1 (Atp6v0d1)", true], ["cheap", "ALB", false], ["cheap", "LEP", false], ["mid", "V0d1 (Atp6v0d1)", false]]}
+{"candidates": 8, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.5882, "t": "2026-11-30T23:36:06Z"}
