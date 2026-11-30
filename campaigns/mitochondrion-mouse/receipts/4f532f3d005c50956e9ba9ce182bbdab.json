@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39422647",
+  "root": "39ecd0b21f4b45f998df05d71a9a5bee2b0f5ddb94a3babe85ec81b1a6ac73e7",
+  "receipt": {
+    "success": true,
+    "transaction": "39ecd0b21f4b45f998df05d71a9a5bee2b0f5ddb94a3babe85ec81b1a6ac73e7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cadc459de78f595432caa349bc844dfd80aa2303545f6ddf79aeb95de7a66c9c",
+            "id": "pmid:39422647",
+            "root": "39ecd0b21f4b45f998df05d71a9a5bee2b0f5ddb94a3babe85ec81b1a6ac73e7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:02:19.843Z"
+          },
+          "sig": "o_Fe6oSuuWsGx06bdxI1B9LcKGIchU_DJdzw_n7YHQ9CoSJBAJJVRaW_PfwXj6tSAGa1g8P0VHHxUN8DGBWSCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tip60-mediated Rheb acetylation links palmitic acid with mTORC1 activation and insulin resistance."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39422647%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c20c03faf4ee337bb7c3a0b65b6825c3fb4582828230577567a64b34a39a6ff4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39422647"
+    }
+  ]
+}

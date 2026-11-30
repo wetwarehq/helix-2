@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38512027",
+  "root": "13789e43c6f7b10a5db1f20662c519b0a91e1020ef94553119bf1728b6a5ba34",
+  "receipt": {
+    "success": true,
+    "transaction": "13789e43c6f7b10a5db1f20662c519b0a91e1020ef94553119bf1728b6a5ba34",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "591263edbd0886fd3ac70af06d81aee47d86b849eb489c8b24c18560ced61620",
+            "id": "pmid:38512027",
+            "root": "13789e43c6f7b10a5db1f20662c519b0a91e1020ef94553119bf1728b6a5ba34",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:02:15.972Z"
+          },
+          "sig": "2kcZyAR8u51xlls0dSvarut1L9-TDkW4B7FlFxDtbhs62kKSjD55Dg4N0_ehm_VIpXYcxn_6DB4xnjy4M3ADDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RAB3 phosphorylation by pathogenic LRRK2 impairs trafficking of synaptic vesicle precursors."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38512027%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:799b6aefcac4df31683c3b7a6f6e8e25f77cc465ffb23244e7611549aea5b636"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38512027"
+    }
+  ]
+}

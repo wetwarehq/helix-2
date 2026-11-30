@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35436985",
+  "root": "3d66c87bd9532763f34b3d2997360e88cc87ebcfb73b1da82b97ac7547cdca23",
+  "receipt": {
+    "success": true,
+    "transaction": "3d66c87bd9532763f34b3d2997360e88cc87ebcfb73b1da82b97ac7547cdca23",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e55ed6302180a684c143b50d8feae2f36c12cf886d96442041cde629a69314fb",
+            "id": "pmid:35436985",
+            "root": "3d66c87bd9532763f34b3d2997360e88cc87ebcfb73b1da82b97ac7547cdca23",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:02:03.037Z"
+          },
+          "sig": "QP8vQXJ9NFuFgyDXk70pZ5UV62PgaJoMbH6T1Po4oU4zlx5jKubEiqpifB4gzXBgLt391SpBeTAKNdmtlK36Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cancer cells adapt FAM134B/BiP mediated ER-phagy to survive hypoxic stress."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35436985%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6ac67a1d500b4a53e559fb31c6e6173cdd6ef55fe83e41686f483047dc29ae51"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35436985"
+    }
+  ]
+}

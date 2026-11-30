@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9CQV6",
+  "root": "82825e6bcf0372c317969caaa7de592aec6690644e6e74d1511762a8c5f687cd",
+  "receipt": {
+    "success": true,
+    "transaction": "82825e6bcf0372c317969caaa7de592aec6690644e6e74d1511762a8c5f687cd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7baafcb3574b077e9323b1e1975ff404bcd50291002c0702eb94aa386048bd66",
+            "id": "uniprot:Q9CQV6",
+            "root": "82825e6bcf0372c317969caaa7de592aec6690644e6e74d1511762a8c5f687cd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:01:50.106Z"
+          },
+          "sig": "mn7oMVJ21svyYCIYeL4pnCqNcXuTmSeo99eO2EDJV2fgJpr1C6Si7x9NHX99CfhRSW8WrslqKTUNHfQ7H4UlAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Microtubule-associated protein 1 light chain 3 beta"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9CQV6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ce2b1b48b97949b6fffd0139478fe204d166733b4eeb985d3df25e54fb8f9b3a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9CQV6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "125"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9CQV6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0f8ef3377b30fc47f96b48247f463a726a802f62f3faa03d56403751d2f66c67"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9CQV6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8VE91"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35436985%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:46a73bd041e2105d6518703a24ff30562bfb206e3ab74103dcb4dee5e2417ae9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9CQV6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "yPVvMA_Lu4-RrDE76Ezg6PU-Sr6DlODQM60pGkmvmH1aUhoQe_vmvDPQ6DdQqjilFXuV95kzFpQmH9xKp2sZDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35436985"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35436985%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:46a73bd041e2105d6518703a24ff30562bfb206e3ab74103dcb4dee5e2417ae9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9CQV6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "PY0mWBE_AQtJ8eh2ytuXkzWJWtH5wPYBASSbWc3l9sDnHAnF-ut6jLm5JEsUsi8dB4RhPD7AOKZkpY7RnlAIDA"
+        }
+      ]
+    }
+  ]
+}
