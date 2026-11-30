@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34605406",
+  "root": "f4857743a985e8220e5900a6e9cf1e938bf6a4cd44e3adce6ff0e4940a5aeaf2",
+  "receipt": {
+    "success": true,
+    "transaction": "f4857743a985e8220e5900a6e9cf1e938bf6a4cd44e3adce6ff0e4940a5aeaf2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8e140c3e27d4ce49195f927e0bde6d8861318a9754e34b10a1cb33db6125a9eb",
+            "id": "pmid:34605406",
+            "root": "f4857743a985e8220e5900a6e9cf1e938bf6a4cd44e3adce6ff0e4940a5aeaf2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:05:25.305Z"
+          },
+          "sig": "6lASA-bLEZTE6qOmp5UY08cXAZeXmqzSSeKatoJT3nFYh81xQgIBpErcFLRoNrZiqfEWeMAt2vXnZMtBPbE8CQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Myogenin controls via AKAP6 non-centrosomal microtubule-organizing center formation at the nuclear envelope."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34605406%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3ef209db2ae2d52405eb47711027f8685277e5fc2f992d0e543861ac2574d838"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34605406"
+    }
+  ]
+}

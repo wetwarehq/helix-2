@@ -488,3 +488,57 @@
 {"kind": "verdict", "object": "uniprot:P42224", "ok": false, "paper": "PPR530721", "sentence": "The DUX4 protein interacts with STAT1 and additional immune response regulators As an unbiased method to identify proteins that interact with the C-terminal region of DUX4, we conducted two experiments using liquid chromatography mass spectroscopy (LC-MS) to identify proteins that co-immunoprecipitated with DUX4-CTD constructs expressed in MB135 myoblasts.", "subject": "uniprot:Q9UBX2", "t": "2026-11-30T22:55:49Z", "trail": [["cheap", "STAT1", true], ["cheap", "TTR", false], ["cheap", "GCG", false], ["mid", "STAT1", true], ["mid", "TTR", false], ["strong", "STAT1", false]]}
 {"kind": "verdict", "object": "uniprot:Q13332", "ok": true, "paper": "PPR108309", "sentence": "The binding interface in SALM3-PTP\u03c3 complex is formed by three interaction sites (Fig. 4 b, Supplementary Table S2 ), similar to SALM5-PTP\u03b4 (PDB 5XNP, 5XWT) 17 , 18 .", "subject": "uniprot:Q6PJG9", "t": "2026-11-30T22:55:55Z", "trail": [["cheap", "PTP\u03c3 (Ptprs)", true], ["cheap", "APOA1", false], ["cheap", "HBB", false], ["mid", "PTP\u03c3 (Ptprs)", true], ["mid", "APOA1", false], ["strong", "PTP\u03c3 (Ptprs)", true], ["strong", "ALB", false]]}
 {"candidates": 6, "kind": "turn", "papers": 30, "released": 3, "sealed": 6, "spent": 3.5, "t": "2026-11-30T22:56:29Z"}
+{"chars": 1189, "kind": "distil", "n": 2, "paper": "PPR409512", "t": "2026-11-30T22:59:05Z"}
+{"chars": 3225, "kind": "distil", "n": 1, "paper": "PPR141170", "t": "2026-11-30T22:59:09Z"}
+{"chars": 2255, "kind": "distil", "n": 3, "paper": "PPR64070", "t": "2026-11-30T22:59:12Z"}
+{"kind": "verdict", "object": "uniprot:O00203", "ok": false, "paper": "PPR409512", "sentence": "We next tested if the roles of PI4KII\u03b1 and PI4KII\u03b2 in melanosome cargo transport require their kinase activities and respective binding to AP-3 or AP-1.", "subject": "uniprot:Q9BTU6", "t": "2026-11-30T22:59:14Z", "trail": [["cheap", "AP-3 (AP3B1)", false]]}
+{"kind": "verdict", "object": "uniprot:O43747", "ok": false, "paper": "PPR409512", "sentence": "We next tested if the roles of PI4KII\u03b1 and PI4KII\u03b2 in melanosome cargo transport require their kinase activities and respective binding to AP-3 or AP-1.", "subject": "uniprot:Q8TCG2", "t": "2026-11-30T22:59:15Z", "trail": [["cheap", "AP-1 (AP1G1)", false]]}
+{"kind": "verdict", "object": "uniprot:P20340", "ok": false, "paper": "PPR141170", "sentence": "Together, our results show that kinesin-3 KIF13B robustly and specifically interacts with PAUF/Rab6-positive exocytotic vesicles.", "subject": "uniprot:Q9NQT8", "t": "2026-11-30T22:59:16Z", "trail": [["cheap", "Rab6 vesicles (RAB6A)", false]]}
+{"kind": "verdict", "object": "uniprot:Q16825", "ok": false, "paper": "PPR64070", "sentence": "These findings are consistent with the idea that PTPN21 opens the KIF1C motor by binding to its tail domain and thereby relieves autoinhibition and increases the binding rate of the motor.", "subject": "uniprot:O43896", "t": "2026-11-30T22:59:20Z", "trail": [["cheap", "PTPN21", true], ["cheap", "HBB", false], ["cheap", "GAPDH", false], ["mid", "PTPN21", true], ["mid", "HBB", false], ["strong", "PTPN21", false]]}
+{"kind": "verdict", "object": "uniprot:Q86VS8", "ok": false, "paper": "PPR64070", "sentence": "We confirmed that both Hook3 and PTPN21 bind to KIF1C in a stalk-dependent manner using co-immunoprecipitation from HEK293 cells (Fig. 7c , Supplementary Fig. 6 ).", "subject": "uniprot:O43896", "t": "2026-11-30T22:59:24Z", "trail": [["cheap", "HOOK3", true], ["cheap", "CRP", false], ["cheap", "TTR", false], ["mid", "HOOK3", false]]}
+{"candidates": 5, "kind": "turn", "papers": 3, "released": 0, "sealed": 0, "spent": 3.6121, "t": "2026-11-30T22:59:24Z"}
+{"chars": 480, "kind": "distil", "n": 0, "paper": "PPR104718", "t": "2026-11-30T23:03:51Z"}
+{"kind": "skip", "paper": "PPR80516", "t": "2026-11-30T23:03:51Z", "why": "no cue window"}
+{"chars": 542, "kind": "distil", "n": 0, "paper": "PPR441157", "t": "2026-11-30T23:03:52Z"}
+{"chars": 1254, "kind": "distil", "n": 2, "paper": "PPR432347", "t": "2026-11-30T23:03:54Z"}
+{"code": "unresolved", "gene": "LNS2", "kind": "refuse", "paper": "PPR432347", "partner": "Nir2", "t": "2026-11-30T23:03:55Z"}
+{"code": "unresolved", "gene": "DDHD", "kind": "refuse", "paper": "PPR432347", "partner": "LNS2", "t": "2026-11-30T23:03:56Z"}
+{"chars": 1051, "kind": "distil", "n": 1, "paper": "PPR260080", "t": "2026-11-30T23:03:57Z"}
+{"chars": 2974, "kind": "distil", "n": 2, "paper": "PPR94946", "t": "2026-11-30T23:04:00Z"}
+{"chars": 536, "kind": "distil", "n": 0, "paper": "PPR100738", "t": "2026-11-30T23:04:02Z"}
+{"chars": 1015, "kind": "distil", "n": 0, "paper": "PPR150942", "t": "2026-11-30T23:04:03Z"}
+{"kind": "skip", "paper": "PPR569723", "t": "2026-11-30T23:04:03Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR434746", "t": "2026-11-30T23:04:03Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR612459", "t": "2026-11-30T23:04:03Z", "why": "no cue window"}
+{"chars": 2560, "kind": "distil", "n": 3, "paper": "PPR139625", "t": "2026-11-30T23:04:06Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR139625", "t": "2026-11-30T23:04:06Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR139625", "t": "2026-11-30T23:04:06Z"}
+{"chars": 1791, "kind": "distil", "n": 1, "paper": "PPR12101", "t": "2026-11-30T23:04:08Z"}
+{"kind": "skip", "paper": "PPR510534", "t": "2026-11-30T23:04:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR599724", "t": "2026-11-30T23:04:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR665326", "t": "2026-11-30T23:04:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR469033", "t": "2026-11-30T23:04:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR705954", "t": "2026-11-30T23:04:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR201272", "t": "2026-11-30T23:04:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR403317", "t": "2026-11-30T23:04:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR175523", "t": "2026-11-30T23:04:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR235643", "t": "2026-11-30T23:04:09Z", "why": "no cue window"}
+{"chars": 622, "kind": "distil", "n": 0, "paper": "PPR150462", "t": "2026-11-30T23:04:10Z"}
+{"chars": 1028, "kind": "distil", "n": 2, "paper": "PPR238127", "t": "2026-11-30T23:04:11Z"}
+{"code": "unresolved", "gene": "GDAP1", "kind": "refuse", "paper": "PPR238127", "partner": "HA", "t": "2026-11-30T23:04:12Z"}
+{"code": "unresolved", "gene": "GDAP1", "kind": "refuse", "paper": "PPR238127", "partner": "GSH", "t": "2026-11-30T23:04:13Z"}
+{"chars": 2092, "kind": "distil", "n": 1, "paper": "PPR116807", "t": "2026-11-30T23:04:15Z"}
+{"code": "unresolved", "gene": "AGO1", "kind": "refuse", "paper": "PPR116807", "partner": "Psi", "t": "2026-11-30T23:04:15Z"}
+{"chars": 2235, "kind": "distil", "n": 1, "paper": "PPR252774", "t": "2026-11-30T23:04:17Z"}
+{"chars": 551, "kind": "distil", "n": 0, "paper": "PPR358103", "t": "2026-11-30T23:04:20Z"}
+{"kind": "skip", "paper": "PPR652102", "t": "2026-11-30T23:04:20Z", "why": "no cue window"}
+{"chars": 492, "kind": "distil", "n": 2, "paper": "PPR69746", "t": "2026-11-30T23:04:21Z"}
+{"code": "unresolved", "gene": "GFP", "kind": "refuse", "paper": "PPR69746", "partner": "H2B", "t": "2026-11-30T23:04:21Z"}
+{"code": "unresolved", "gene": "GFP", "kind": "refuse", "paper": "PPR69746", "partner": "TOM20", "t": "2026-11-30T23:04:21Z"}
+{"kind": "skip", "paper": "PPR378924", "t": "2026-11-30T23:04:21Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q8N3V7", "ok": false, "paper": "PPR260080", "sentence": "Subsequently, we showed that synaptopodin interacts with myosin II ( Kannan and Tang, 2015 ), implicating a role of myosin II in contractomeric actin assembly in vitro.", "subject": "uniprot:P35579", "t": "2026-11-30T23:04:26Z", "trail": [["cheap", "synaptopodin (Synpo)", true], ["cheap", "HBB", false], ["cheap", "GCG", false], ["mid", "synaptopodin (Synpo)", true], ["mid", "HBB", false], ["strong", "synaptopodin (Synpo)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y2L5", "ok": false, "paper": "PPR94946", "sentence": "Among the prey cDNA clones identified to confer interaction with human TMEM131 Ct (C-terminus) as the bait, we focused on TRAPPC8 in this study, as TRAPPC8-containing TRAPP III is critical for the ER-to-Golgi transport of collagen cargos.", "subject": "uniprot:Q92545", "t": "2026-11-30T23:04:30Z", "trail": [["cheap", "TRAPPC8", true], ["cheap", "GAPDH", false], ["cheap", "ALB", false], ["mid", "TRAPPC8", false]]}
+{"kind": "verdict", "object": "uniprot:Q96D31", "ok": true, "paper": "PPR139625", "sentence": "There was a clear correlation between RHBDL2-SA binding and Orai1 activity: RHBDL2 bound strongly to Orai1 H134S, the mutant that is closest in its properties to a Stim1-gated CRAC channel ( Yeung et al., 2018 ).", "subject": "uniprot:Q9NX52", "t": "2026-11-30T23:04:36Z", "trail": [["cheap", "Orai1 H134S (Orai1)", true], ["cheap", "CALM1", false], ["cheap", "TTR", false], ["mid", "Orai1 H134S (Orai1)", true], ["mid", "CALM1", false], ["strong", "Orai1 H134S (Orai1)", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:P33176", "ok": false, "paper": "PPR12101", "sentence": "Overall, our results suggest that MAP7 recruits kinesin-1 to the microtubule through a transient, ionic interaction between coiled-coil domains, but does not remain stably bound to kinesin-1 as it translocates along the microtubule, consistent with a previously proposed hypothesis 16 .", "subject": "uniprot:Q14244", "t": "2026-11-30T23:04:36Z", "trail": [["cheap", "kinesin-1 (KIF5B)", false]]}
+{"kind": "verdict", "object": "uniprot:Q8NF91", "ok": true, "paper": "PPR252774", "sentence": "PCR amplification was successful from myogenin-precipitated DNA but not from IgG1 control ( Figure 2K ), indicating that myogenin binds the \u03b1-isoform promoter in Syne1 .", "subject": "uniprot:P15173", "t": "2026-11-30T23:04:43Z", "trail": [["cheap", "Syne1 \u03b1-isoform promoter (Syne1)", true], ["cheap", "APOA1", false], ["cheap", "LEP", false], ["mid", "Syne1 \u03b1-isoform promoter (Syne1)", true], ["mid", "APOA1", false], ["strong", "Syne1 \u03b1-isoform promoter (Syne1)", true], ["strong", "CALM1", false]]}
+{"candidates": 5, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 3.7318, "t": "2026-11-30T23:05:30Z"}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9NX52",
+  "root": "5d0fbc0a18385a4bac193176805476724e95ff52a5226a822f0ed147c5ce6464",
+  "receipt": {
+    "success": true,
+    "transaction": "5d0fbc0a18385a4bac193176805476724e95ff52a5226a822f0ed147c5ce6464",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4bcf19080b86651a383ec38331ec77080c0ed84f6c0ba85d064bd7ee082fca4a",
+            "id": "uniprot:Q9NX52",
+            "root": "5d0fbc0a18385a4bac193176805476724e95ff52a5226a822f0ed147c5ce6464",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:05:11.465Z"
+          },
+          "sig": "ahFwTyjb1s2qejJN6ojZAjE9bJYugLDFY4GXVBMj3kAux1za4klVH-W8i6Nk_aSnnO8jm3LdPISrWCxGbTUvBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Rhomboid-related protein 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NX52.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f77651ff34e3e68869f97f2839b88572927465f6bfc264545075cb44a8151ded"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NX52"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "303"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NX52.json",
+        "field": "/sequence/length",
+        "digest": "sha256:8bd9c0d453533757387ed019c45617cdc440ba680a67b1a101c85b998ef715c0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NX52"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q96D31"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34800360%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:217e7d2da02db538e0bf9eb75010980a89e4292704e494c2f35e0be9af5923c6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NX52",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "p_DwTSfyaFgn0HhAhfWEN_FqwHjDGUFNDGN_7XYNzMst44ZHkIntsghXhr6lfQd6ZJp8RSeERLzjkdic1MsUBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34800360"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34800360%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:217e7d2da02db538e0bf9eb75010980a89e4292704e494c2f35e0be9af5923c6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NX52",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_0OOj_ds5hIFb2jeccih4h_rYpk69xxUnGJ-pwM26XS1_rCIWumXDXUlOnisUHCtRVghzwy2ToZ9ajI-YvzJAA"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34800360",
+  "root": "ed19e8add4345157c03972f484c3281bd7b250698fb42483f31b815a9a2434ea",
+  "receipt": {
+    "success": true,
+    "transaction": "ed19e8add4345157c03972f484c3281bd7b250698fb42483f31b815a9a2434ea",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9deb54bbb8fe1977e79114766c69a80799391afcae8c25587d9e62464d128b92",
+            "id": "pmid:34800360",
+            "root": "ed19e8add4345157c03972f484c3281bd7b250698fb42483f31b815a9a2434ea",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:05:30.739Z"
+          },
+          "sig": "MtL2EqDJRqL-Iof1-F0UNbFn5aG0zoOPB9vpeyJQgsalAcyb_4zyYsCAeShRa6ifmUfijSrv3QNiCigPzVO4Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Conformational surveillance of Orai1 by a rhomboid intramembrane protease prevents inappropriate CRAC channel activation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34800360%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ff043f1d880fc702c80f632438cb95a76f4c2aa967f00d1eed688184f794d124"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34800360"
+    }
+  ]
+}
