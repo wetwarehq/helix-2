@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39625975",
+  "root": "7479d53bdfc03dcea25bf46d24cf45bbc0fdff3b4aa84433170d8f99462ca197",
+  "receipt": {
+    "success": true,
+    "transaction": "7479d53bdfc03dcea25bf46d24cf45bbc0fdff3b4aa84433170d8f99462ca197",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "42258dbb7a81d543a4bd0a670dfbdb6ea032d25b61e9c8c7622af5be40bc822b",
+            "id": "pmid:39625975",
+            "root": "7479d53bdfc03dcea25bf46d24cf45bbc0fdff3b4aa84433170d8f99462ca197",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:02:47.213Z"
+          },
+          "sig": "UKEodB6c4iqdjLNSVWZ-Tyo0ddYFLq1POXOZbin4BZtwB8KtjFl4uYJd552AhYwGhwpKNg2tFBSgCM00w84jCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structure of yeast RAVE bound to a partial V&lt;sub&gt;1&lt;/sub&gt; complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39625975%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:52458c206e207a1a0fe2dc1875a710745e012c26463fdfdcb2bc51d497ffc419"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39625975"
+    }
+  ]
+}
