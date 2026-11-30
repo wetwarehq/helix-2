@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40617351",
+  "root": "c528827b26cbcef0b8629c7c77813c0dee97bbcb6a2cafc0229a304a5d0536fb",
+  "receipt": {
+    "success": true,
+    "transaction": "c528827b26cbcef0b8629c7c77813c0dee97bbcb6a2cafc0229a304a5d0536fb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7ae3758fe55f09f30ae52c90819119e5732b8340dee043cbd2509a3332ac8cd2",
+            "id": "pmid:40617351",
+            "root": "c528827b26cbcef0b8629c7c77813c0dee97bbcb6a2cafc0229a304a5d0536fb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:24:36.050Z"
+          },
+          "sig": "mtb-t8WSnuHGUMYGmuc6X1_8sUgIP-g085mtk1prAu8ljuxb5zSdGb2_CD8b6-RSSK8ycf2mDlv7K8oaqbVgBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Dynamic regulation of Sec24C by phosphorylation and O-GlcNAcylation during cell cycle progression."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40617351%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:923e092625cc67441eb26518a89e65429e8c724750c895a79e9abbe258033875"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40617351"
+    }
+  ]
+}

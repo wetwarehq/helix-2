@@ -1,0 +1,46 @@
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.1667, "t": "2026-11-30T20:53:15Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.1872, "t": "2026-11-30T20:56:15Z"}
+{"kind": "skip", "paper": "PPR962517", "t": "2026-11-30T22:22:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR760806", "t": "2026-11-30T22:22:55Z", "why": "no cue window"}
+{"chars": 1279, "kind": "distil", "n": 2, "paper": "PPR868064", "t": "2026-11-30T22:22:57Z"}
+{"kind": "skip", "paper": "PPR725550", "t": "2026-11-30T22:23:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR917731", "t": "2026-11-30T22:23:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR855691", "t": "2026-11-30T22:23:00Z", "why": "no cue window"}
+{"chars": 1235, "kind": "distil", "n": 1, "paper": "PPR866893", "t": "2026-11-30T22:23:01Z"}
+{"code": "unresolved", "gene": "ERp44", "kind": "refuse", "paper": "PPR866893", "partner": "TMX5", "t": "2026-11-30T22:23:03Z"}
+{"chars": 1014, "kind": "distil", "n": 1, "paper": "PPR523057", "t": "2026-11-30T22:23:05Z"}
+{"chars": 842, "kind": "distil", "n": 0, "paper": "PPR931558", "t": "2026-11-30T22:23:08Z"}
+{"kind": "skip", "paper": "PPR970225", "t": "2026-11-30T22:23:08Z", "why": "no cue window"}
+{"chars": 190, "kind": "distil", "n": 2, "paper": "PPR978561", "t": "2026-11-30T22:23:10Z"}
+{"kind": "skip", "paper": "PPR961715", "t": "2026-11-30T22:23:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR824673", "t": "2026-11-30T22:23:13Z", "why": "no cue window"}
+{"chars": 1242, "kind": "distil", "n": 0, "paper": "PPR1041282", "t": "2026-11-30T22:23:15Z"}
+{"kind": "skip", "paper": "PPR609162", "t": "2026-11-30T22:23:15Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR508267", "t": "2026-11-30T22:23:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR786968", "t": "2026-11-30T22:23:15Z", "why": "no cue window"}
+{"chars": 493, "kind": "distil", "n": 0, "paper": "PPR719359", "t": "2026-11-30T22:23:16Z"}
+{"chars": 1768, "kind": "distil", "n": 4, "paper": "PPR837716", "t": "2026-11-30T22:23:19Z"}
+{"code": "unresolved", "gene": "CCDC113", "kind": "refuse", "paper": "PPR837716", "partner": "CENTLEIN", "t": "2026-11-30T22:23:27Z"}
+{"kind": "skip", "paper": "PPR932199", "t": "2026-11-30T22:23:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR316212", "t": "2026-11-30T22:23:27Z", "why": "no cue window"}
+{"chars": 1747, "kind": "distil", "n": 1, "paper": "PPR922327", "t": "2026-11-30T22:23:29Z"}
+{"code": "unresolved", "gene": "SMN1", "kind": "refuse", "paper": "PPR922327", "partner": "SMN1", "t": "2026-11-30T22:23:31Z"}
+{"kind": "skip", "paper": "PPR112978", "t": "2026-11-30T22:23:31Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR863706", "t": "2026-11-30T22:23:31Z", "why": "no cue window"}
+{"chars": 425, "kind": "distil", "n": 0, "paper": "PPR573126", "t": "2026-11-30T22:23:32Z"}
+{"chars": 1092, "kind": "distil", "n": 1, "paper": "PPR703030", "t": "2026-11-30T22:23:33Z"}
+{"chars": 793, "kind": "distil", "n": 1, "paper": "PPR510554", "t": "2026-11-30T22:23:35Z"}
+{"kind": "skip", "paper": "PPR370199", "t": "2026-11-30T22:23:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR648788", "t": "2026-11-30T22:23:36Z", "why": "no cue window"}
+{"chars": 1916, "kind": "distil", "n": 0, "paper": "PPR828704", "t": "2026-11-30T22:23:37Z"}
+{"kind": "verdict", "object": "uniprot:P04899", "ok": false, "paper": "PPR868064", "sentence": "Furthermore, Gi1(Q306K), Gi2, and Gq co-immunoprecipitated with LPHN2, whereas Gi1 did not, indicating that LPHN2 specifically bound to the flow-responsive G\u03b1 proteins defined above (Fig. 2D ).", "subject": "uniprot:O95490", "t": "2026-11-30T22:23:37Z", "trail": [["cheap", "Gi2 (GNAI2)", false]]}
+{"kind": "verdict", "object": "uniprot:P50148", "ok": false, "paper": "PPR868064", "sentence": "Furthermore, Gi1(Q306K), Gi2, and Gq co-immunoprecipitated with LPHN2, whereas Gi1 did not, indicating that LPHN2 specifically bound to the flow-responsive G\u03b1 proteins defined above (Fig. 2D ).", "subject": "uniprot:O95490", "t": "2026-11-30T22:23:43Z", "trail": [["cheap", "Gq (GNAQ)", true], ["cheap", "ALB", false], ["cheap", "TTR", false], ["mid", "Gq (GNAQ)", true], ["mid", "ALB", false], ["strong", "Gq (GNAQ)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NR31", "ok": true, "paper": "PPR523057", "sentence": "To test if SAR1A is a direct substrate of KLHL40, we performed co-immunoprecipitation assays in C2C12 cells that showed SAR1A is a direct interactor of KLHL40 ( Figure 7A ).", "subject": "uniprot:Q2TBA0", "t": "2026-11-30T22:23:50Z", "trail": [["cheap", "SAR1A", true], ["cheap", "TTR", false], ["cheap", "MB", false], ["mid", "SAR1A", true], ["mid", "TTR", false], ["strong", "SAR1A", true], ["strong", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:Q15436", "ok": false, "paper": "PPR978561", "sentence": "for their ability to associate with the obligate binding partners Sec23A and Sec23B to ensure that Sec24C mutants were not grossly misfolded ( Fig. S7 , B \u2013 C ).", "subject": "uniprot:P53992", "t": "2026-11-30T22:23:57Z", "trail": [["cheap", "sec23a", true], ["cheap", "CALM1", false], ["cheap", "HBB", false], ["mid", "sec23a", true], ["mid", "CALM1", false], ["strong", "sec23a", false]]}
+{"kind": "verdict", "object": "uniprot:Q15437", "ok": true, "paper": "PPR978561", "sentence": "for their ability to associate with the obligate binding partners Sec23A and Sec23B to ensure that Sec24C mutants were not grossly misfolded ( Fig. S7 , B \u2013 C ).", "subject": "uniprot:P53992", "t": "2026-11-30T22:24:03Z", "trail": [["cheap", "sec23b", true], ["cheap", "APOA1", false], ["cheap", "INS", false], ["mid", "sec23b", true], ["mid", "APOA1", false], ["strong", "sec23b", true], ["strong", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:Q96MR6", "ok": false, "paper": "PPR837716", "sentence": "CCDC113 was present in both FLAG-CFAP57 and FLAG-CFAP91 immunoprecipitates ( Figure 1C and D ), indicating CCDC113 interacts with both CFAP57 and CFAP91.", "subject": "uniprot:Q9H0I3", "t": "2026-11-30T22:24:04Z", "trail": [["cheap", "FLAG-CFAP57 (CFAP57)", false]]}
+{"kind": "verdict", "object": "uniprot:Q7Z4T9", "ok": false, "paper": "PPR837716", "sentence": "CCDC113 was present in both FLAG-CFAP57 and FLAG-CFAP91 immunoprecipitates ( Figure 1C and D ), indicating CCDC113 interacts with both CFAP57 and CFAP91.", "subject": "uniprot:Q9H0I3", "t": "2026-11-30T22:24:04Z", "trail": [["cheap", "FLAG-CFAP91 (CFAP91)", false]]}
+{"kind": "verdict", "object": "uniprot:P07437", "ok": false, "paper": "PPR837716", "sentence": "To test this, we detected the interaction between CCDC113 and \u03b2-tubulin (TUBB5) and found that CCDC113 was present in MYC-TUBB5 immunoprecipitate ( Figure 1E ).", "subject": "uniprot:Q9H0I3", "t": "2026-11-30T22:24:05Z", "trail": [["cheap", "\u03b2-tubulin (TUBB5) (TUBB5)", false]]}
+{"kind": "verdict", "object": "uniprot:P05067", "ok": false, "paper": "PPR703030", "sentence": "One such example is Apba2, which interacts with and stabilizes the amyloid precursor protein (APP).", "subject": "uniprot:Q99767", "t": "2026-11-30T22:24:12Z", "trail": [["cheap", "amyloid precursor protein (APP) (APP)", true], ["cheap", "LEP", false], ["cheap", "ACTB", false], ["mid", "amyloid precursor protein (APP) (APP)", true], ["mid", "LEP", false], ["strong", "amyloid precursor protein (APP) (APP)", false]]}
+{"kind": "verdict", "object": "chebi:16113", "ok": false, "paper": "PPR510554", "sentence": "We found the docking site with the best binding free energy (\u20138.1 kJ/mol) for cholesterol was indeed located in the conserved sequence pattern that matched the CSD of caveolin, and the mutated aromatic residues (W112 and Y117) above were involved in the interaction between Minar2 and cholesterol ( Figure 7\u2014figure supplement 1 ).", "subject": "uniprot:F1QEA1", "t": "2026-11-30T22:24:12Z", "trail": [["cheap", "cholesterol", false]]}
+{"candidates": 10, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 2.5837, "t": "2026-11-30T22:24:36Z"}

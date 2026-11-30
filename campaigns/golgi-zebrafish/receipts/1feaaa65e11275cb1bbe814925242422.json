@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37432316",
+  "root": "755dc1742c430cc07cd47508b2079a14d11bd300c73bcefb4a758235b9e90f03",
+  "receipt": {
+    "success": true,
+    "transaction": "755dc1742c430cc07cd47508b2079a14d11bd300c73bcefb4a758235b9e90f03",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bf4e5a2258cb0d752cafaf76f669d8765b68d6a0b5be59e2deed0d1180ba1a88",
+            "id": "pmid:37432316",
+            "root": "755dc1742c430cc07cd47508b2079a14d11bd300c73bcefb4a758235b9e90f03",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:24:33.864Z"
+          },
+          "sig": "rUjWq_kgqP_iHFPcOiXznP1sPNhMEMw98WgD9jfkS9a-VAwC-hJJbqONzOx7PxqT4OU33Z0LVt9Z-JT5wWxDDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Dynamic regulation of inter-organelle communication by ubiquitylation controls skeletal muscle development and disease onset."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37432316%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a27d098aea3aed420a7c7b3020309b6a73c54fd39795b40db6dce733c36c2f66"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37432316"
+    }
+  ]
+}
