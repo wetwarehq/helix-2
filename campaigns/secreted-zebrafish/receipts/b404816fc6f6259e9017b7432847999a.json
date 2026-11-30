@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P37023",
+  "root": "830c7d77636ba2aff7740ee41fa094943cf0c8f71d71366fa4d682505ca0ee21",
+  "receipt": {
+    "success": true,
+    "transaction": "830c7d77636ba2aff7740ee41fa094943cf0c8f71d71366fa4d682505ca0ee21",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f2082d3ed9d261ff0f59e29f491923f2ddbe7d4c6fc54ef1e71a0aa9eafcf580",
+            "id": "uniprot:P37023",
+            "root": "830c7d77636ba2aff7740ee41fa094943cf0c8f71d71366fa4d682505ca0ee21",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:33:19.810Z"
+          },
+          "sig": "xHcP1yKfNzw5LXnAOJk0uRLWOiOqAtucSr42cBCF2_9hLE8_oVET7V6ztwRFHM8NBvuJWx-eFdHR3EJ1K23-BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Activin receptor type-1-like"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P37023.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:af946d20d07dd143754f0236a45396f6773a92eb5612ae00b1cd3adf5755b985"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P37023"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "503"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P37023.json",
+        "field": "/sequence/length",
+        "digest": "sha256:7182dd431b5c8833ed3c8a02c8615780df8dca7d83ed4166962b207f45a656b5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P37023"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9UK05"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36635368%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:865dd0536bd14f7fd5534d1e8a474be1c2a7cb11f258795e79f7d1d678320480"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P37023",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "CVMgSs1mE4s7-DT8CAtH47B7p-rk70UOxz50GlwX5K7QHL4YWFWwZpXLGuIQNDvd2EBVZtVAWRDCSqqRm84-Cg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36635368"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36635368%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:865dd0536bd14f7fd5534d1e8a474be1c2a7cb11f258795e79f7d1d678320480"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P37023",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ccOgTIPNts8VoSBplwKx3KziFj2jaY90lpWL3JCc32w3BS4Wg3W6_wH9kMZCL3RiQqfzKjSIu4tLUDlLcke2Cw"
+        }
+      ]
+    }
+  ]
+}
