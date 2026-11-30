@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35581205",
+  "root": "e12aab3f9ac993cc4078062e81b4c8aec170b0ccb6b16f46c881a7252fa6a83f",
+  "receipt": {
+    "success": true,
+    "transaction": "e12aab3f9ac993cc4078062e81b4c8aec170b0ccb6b16f46c881a7252fa6a83f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1ca3f8b9f47a5787e0c099f7088689f021e66d1d574de248cf4311ec21b39bb6",
+            "id": "pmid:35581205",
+            "root": "e12aab3f9ac993cc4078062e81b4c8aec170b0ccb6b16f46c881a7252fa6a83f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:56:29.250Z"
+          },
+          "sig": "IOqMjkuW_7vz6RBmtL7VnQ2Gt_WOgcdl4pts8MHLw8A1rvwbWxmWE_fJ6W-XzRbu1IGywtUyW2R76eCZPzHLBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CUX2 deficiency causes facilitation of excitatory synaptic transmission onto hippocampus and increased seizure susceptibility to kainate."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35581205%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:43aa92724b943ba7bad2347b54ed6337640f479651f048352f9bd536a83301f3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35581205"
+    }
+  ]
+}

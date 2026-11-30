@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32665594",
+  "root": "88566fbcb1c16a2b3ff84f932f56f4bf4374292ffb4f3a68726cf63eed82d6ca",
+  "receipt": {
+    "success": true,
+    "transaction": "88566fbcb1c16a2b3ff84f932f56f4bf4374292ffb4f3a68726cf63eed82d6ca",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0f25adcb3265919e99c48fd0f8c8e4b0229b8be26c0f70f17417a40f21e23505",
+            "id": "pmid:32665594",
+            "root": "88566fbcb1c16a2b3ff84f932f56f4bf4374292ffb4f3a68726cf63eed82d6ca",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:56:27.403Z"
+          },
+          "sig": "7Its7YCaeWKfJmsET-YSx8rX-uUJ08RthHXXo8FI-oQdHdJdcaNK5UM9AIPmL8JdpYhRpM7cVLsER7N9QMoPAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis of SALM3 dimerization and synaptic adhesion complex formation with PTP\u03c3."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32665594%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5f63b768c6187ee85cc5b33f1f0ddb7b0f1728510bd3f964819614a199070aa6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32665594"
+    }
+  ]
+}

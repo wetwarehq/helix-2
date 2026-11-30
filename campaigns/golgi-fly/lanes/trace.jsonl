@@ -447,3 +447,44 @@
 {"kind": "verdict", "object": "uniprot:Q6PJF5", "ok": true, "paper": "PPR19320", "sentence": "We found that exogenous FRMD8 and iRhom2 co-immunoprecipitated with each other in ADAM17 knockout cells ( Figure 4B ).", "subject": "uniprot:Q9BZ67", "t": "2026-11-30T22:51:35Z", "trail": [["cheap", "IRHOM2", true], ["cheap", "LEP", false], ["cheap", "GCG", false], ["mid", "IRHOM2", true], ["mid", "LEP", false], ["strong", "IRHOM2", true], ["strong", "TTR", false]]}
 {"body": "{\"code\":\"unavailable\",\"id\":\"pmid:29897333\"}", "kind": "refused", "page": "pmid:29897333", "status": 503, "t": "2026-11-30T22:52:45Z"}
 {"candidates": 5, "kind": "turn", "papers": 26, "released": 4, "sealed": 5, "spent": 3.4097, "t": "2026-11-30T22:52:58Z"}
+{"kind": "skip", "paper": "PPR495261", "t": "2026-11-30T22:55:00Z", "why": "no cue window"}
+{"chars": 382, "kind": "distil", "n": 1, "paper": "PPR396487", "t": "2026-11-30T22:55:01Z"}
+{"chars": 583, "kind": "distil", "n": 0, "paper": "PPR575350", "t": "2026-11-30T22:55:04Z"}
+{"chars": 1517, "kind": "distil", "n": 1, "paper": "PPR480902", "t": "2026-11-30T22:55:05Z"}
+{"chars": 1147, "kind": "distil", "n": 2, "paper": "PPR387222", "t": "2026-11-30T22:55:08Z"}
+{"code": "unresolved", "gene": "Dyn2", "kind": "refuse", "paper": "PPR387222", "partner": "endophilin", "t": "2026-11-30T22:55:10Z"}
+{"chars": 256, "kind": "distil", "n": 1, "paper": "PPR21199", "t": "2026-11-30T22:55:13Z"}
+{"chars": 749, "kind": "distil", "n": 0, "paper": "PPR584203", "t": "2026-11-30T22:55:14Z"}
+{"kind": "skip", "paper": "PPR513765", "t": "2026-11-30T22:55:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR530738", "t": "2026-11-30T22:55:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR316663", "t": "2026-11-30T22:55:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR361537", "t": "2026-11-30T22:55:14Z", "why": "no cue window"}
+{"chars": 4145, "kind": "distil", "n": 1, "paper": "PPR530721", "t": "2026-11-30T22:55:16Z"}
+{"kind": "skip", "paper": "PPR521586", "t": "2026-11-30T22:55:17Z", "why": "no cue window"}
+{"chars": 582, "kind": "distil", "n": 0, "paper": "PPR170733", "t": "2026-11-30T22:55:18Z"}
+{"chars": 2012, "kind": "distil", "n": 1, "paper": "PPR223169", "t": "2026-11-30T22:55:19Z"}
+{"code": "unresolved", "gene": "VPS13D", "kind": "refuse", "paper": "PPR223169", "partner": "VAP-B", "t": "2026-11-30T22:55:20Z"}
+{"chars": 597, "kind": "distil", "n": 0, "paper": "PPR99482", "t": "2026-11-30T22:55:21Z"}
+{"kind": "skip", "paper": "PPR102728", "t": "2026-11-30T22:55:21Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR394749", "t": "2026-11-30T22:55:21Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR293651", "t": "2026-11-30T22:55:21Z", "why": "no cue window"}
+{"chars": 5820, "kind": "distil", "n": 3, "paper": "PPR108309", "t": "2026-11-30T22:55:24Z"}
+{"kind": "skip", "paper": "PPR440608", "t": "2026-11-30T22:55:25Z", "why": "no cue window"}
+{"chars": 1131, "kind": "distil", "n": 1, "paper": "PPR287930", "t": "2026-11-30T22:55:27Z"}
+{"code": "unresolved", "gene": "btl", "kind": "refuse", "paper": "PPR287930", "partner": "bnl", "t": "2026-11-30T22:55:28Z"}
+{"kind": "skip", "paper": "PPR880142", "t": "2026-11-30T22:55:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR615119", "t": "2026-11-30T22:55:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR269433", "t": "2026-11-30T22:55:28Z", "why": "no cue window"}
+{"chars": 1086, "kind": "distil", "n": 1, "paper": "PPR280470", "t": "2026-11-30T22:55:29Z"}
+{"code": "unresolved", "gene": "ATP6AP2", "kind": "refuse", "paper": "PPR280470", "partner": "CG31030", "t": "2026-11-30T22:55:31Z"}
+{"chars": 967, "kind": "distil", "n": 0, "paper": "PPR448067", "t": "2026-11-30T22:55:32Z"}
+{"kind": "skip", "paper": "PPR167605", "t": "2026-11-30T22:55:32Z", "why": "no cue window"}
+{"chars": 402, "kind": "distil", "n": 0, "paper": "PPR502626", "t": "2026-11-30T22:55:33Z"}
+{"kind": "skip", "paper": "PPR162364", "t": "2026-11-30T22:55:33Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:O75718", "ok": true, "paper": "PPR396487", "sentence": "Here we newly found that the CASP protein physically interacts with CUX2 (Figs. S10 and S11 ).", "subject": "uniprot:O14529", "t": "2026-11-30T22:55:37Z", "trail": [["cheap", "CASP protein (CASP)", true], ["cheap", "ALB", false], ["cheap", "TTR", false], ["mid", "CASP protein (CASP)", true], ["mid", "ALB", false], ["strong", "CASP protein (CASP)", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:P23258", "ok": false, "paper": "PPR480902", "sentence": "We determined the amount of \u03b3TuRC bound for each \u03b3TuNA construct by probing for the \u03b3TuRC components GCP5 and \u03b3-tubulin ( Figure 3D\u2013G ).", "subject": "uniprot:Q96RT8", "t": "2026-11-30T22:55:38Z", "trail": [["cheap", "\u03b3-tubulin (TUBG1)", false]]}
+{"kind": "verdict", "object": "uniprot:O00499", "ok": false, "paper": "PPR387222", "sentence": "The inhibitory effect of Bin1 on Dyn2 does not arise from interfering with membrane binding of Dyn2, as revealed by liposome binding assays in which a substantial amount of Dyn2 remained bound to the membrane in the presence of Bin1 ( Fig. 1, F and G ).", "subject": "uniprot:P50570", "t": "2026-11-30T22:55:39Z", "trail": [["cheap", "Bin1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9VAC8", "ok": true, "paper": "PPR21199", "sentence": "We began by defining the Gorab domain responsible for binding Sas6.", "subject": "uniprot:Q8IQQ4", "t": "2026-11-30T22:55:44Z", "trail": [["cheap", "GST-tagged Sas6 (Sas6)", true], ["cheap", "CALM1", false], ["cheap", "HBB", false], ["mid", "GST-tagged Sas6 (Sas6)", true], ["mid", "CALM1", false], ["strong", "GST-tagged Sas6 (Sas6)", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:P42224", "ok": false, "paper": "PPR530721", "sentence": "The DUX4 protein interacts with STAT1 and additional immune response regulators As an unbiased method to identify proteins that interact with the C-terminal region of DUX4, we conducted two experiments using liquid chromatography mass spectroscopy (LC-MS) to identify proteins that co-immunoprecipitated with DUX4-CTD constructs expressed in MB135 myoblasts.", "subject": "uniprot:Q9UBX2", "t": "2026-11-30T22:55:49Z", "trail": [["cheap", "STAT1", true], ["cheap", "TTR", false], ["cheap", "GCG", false], ["mid", "STAT1", true], ["mid", "TTR", false], ["strong", "STAT1", false]]}
+{"kind": "verdict", "object": "uniprot:Q13332", "ok": true, "paper": "PPR108309", "sentence": "The binding interface in SALM3-PTP\u03c3 complex is formed by three interaction sites (Fig. 4 b, Supplementary Table S2 ), similar to SALM5-PTP\u03b4 (PDB 5XNP, 5XWT) 17 , 18 .", "subject": "uniprot:Q6PJG9", "t": "2026-11-30T22:55:55Z", "trail": [["cheap", "PTP\u03c3 (Ptprs)", true], ["cheap", "APOA1", false], ["cheap", "HBB", false], ["mid", "PTP\u03c3 (Ptprs)", true], ["mid", "APOA1", false], ["strong", "PTP\u03c3 (Ptprs)", true], ["strong", "ALB", false]]}
+{"candidates": 6, "kind": "turn", "papers": 30, "released": 3, "sealed": 6, "spent": 3.5, "t": "2026-11-30T22:56:29Z"}

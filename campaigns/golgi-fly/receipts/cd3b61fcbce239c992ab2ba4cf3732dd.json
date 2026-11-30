@@ -1,0 +1,44 @@
+{
+  "page": "pmid:29892014",
+  "root": "4621a2d263d8beee8f0532b6a44d90aa45f22bc4f6c8c604cc3578030ae9b07f",
+  "receipt": {
+    "success": true,
+    "transaction": "4621a2d263d8beee8f0532b6a44d90aa45f22bc4f6c8c604cc3578030ae9b07f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "faecb65137ad77970fe462666950b6e364f5dab74275f8f828d26d9cb65eb920",
+            "id": "pmid:29892014",
+            "root": "4621a2d263d8beee8f0532b6a44d90aa45f22bc4f6c8c604cc3578030ae9b07f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:56:19.486Z"
+          },
+          "sig": "9W4Lk5J499QaQOz-dDi4HrCuCtTfzRpBd14QtTOYrb8Sof2WrW4EWtp98mwV-F0DgNyOam7CEX3zD5U9sbhxCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Gorab is a Golgi protein required for structure and duplication of Drosophila centrioles."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29892014%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ce4bcbb64a479f153a47ef10f2b30349f69c86f2dcd270d44d43867a3f24b7fc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:29892014"
+    }
+  ]
+}
