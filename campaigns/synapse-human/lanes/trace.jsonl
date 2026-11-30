@@ -81,3 +81,90 @@
 {"kind": "verdict", "object": "uniprot:P63027", "ok": false, "paper": "PPR891248", "sentence": "In presynaptic terminals, Ser129 phosphorylation of alpha-synuclein plays a critical role in enhancing its presynaptic targeting, by promoting its interaction with presynaptic proteins such as Vamp2 and synapsin 75 .", "subject": "uniprot:P37840", "t": "2026-11-30T21:56:15Z", "trail": [["cheap", "Vamp2", false]]}
 {"kind": "verdict", "object": "uniprot:P17600", "ok": false, "paper": "PPR891248", "sentence": "In presynaptic terminals, Ser129 phosphorylation of alpha-synuclein plays a critical role in enhancing its presynaptic targeting, by promoting its interaction with presynaptic proteins such as Vamp2 and synapsin 75 .", "subject": "uniprot:P37840", "t": "2026-11-30T21:56:15Z", "trail": [["cheap", "synapsin (Syn1)", false]]}
 {"candidates": 6, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 1.7605, "t": "2026-11-30T21:56:35Z"}
+{"chars": 990, "kind": "distil", "n": 1, "paper": "PPR954057", "t": "2026-11-30T22:09:22Z"}
+{"kind": "skip", "paper": "PPR871753", "t": "2026-11-30T22:09:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR665990", "t": "2026-11-30T22:09:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR868158", "t": "2026-11-30T22:09:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1108367", "t": "2026-11-30T22:09:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR997308", "t": "2026-11-30T22:09:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR732939", "t": "2026-11-30T22:09:22Z", "why": "no cue window"}
+{"chars": 3040, "kind": "distil", "n": 2, "paper": "PPR504188", "t": "2026-11-30T22:09:24Z"}
+{"kind": "skip", "paper": "PPR1083620", "t": "2026-11-30T22:09:25Z", "why": "no cue window"}
+{"chars": 864, "kind": "distil", "n": 0, "paper": "PPR1007993", "t": "2026-11-30T22:09:26Z"}
+{"kind": "skip", "paper": "PPR786284", "t": "2026-11-30T22:09:26Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR974644", "t": "2026-11-30T22:09:26Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR847215", "t": "2026-11-30T22:09:26Z", "why": "no cue window"}
+{"chars": 746, "kind": "distil", "n": 0, "paper": "PPR908365", "t": "2026-11-30T22:09:27Z"}
+{"kind": "skip", "paper": "PPR240473", "t": "2026-11-30T22:09:27Z", "why": "no cue window"}
+{"chars": 440, "kind": "distil", "n": 0, "paper": "PPR897971", "t": "2026-11-30T22:09:27Z"}
+{"kind": "skip", "paper": "PPR969172", "t": "2026-11-30T22:09:27Z", "why": "no cue window"}
+{"chars": 376, "kind": "distil", "n": 1, "paper": "PPR420694", "t": "2026-11-30T22:09:29Z"}
+{"chars": 825, "kind": "distil", "n": 0, "paper": "PPR1047027", "t": "2026-11-30T22:09:31Z"}
+{"kind": "skip", "paper": "PPR644032", "t": "2026-11-30T22:09:31Z", "why": "no cue window"}
+{"chars": 481, "kind": "distil", "n": 0, "paper": "PPR957393", "t": "2026-11-30T22:09:32Z"}
+{"kind": "skip", "paper": "PPR472335", "t": "2026-11-30T22:09:32Z", "why": "no cue window"}
+{"chars": 2774, "kind": "distil", "n": 2, "paper": "PPR827650", "t": "2026-11-30T22:09:33Z"}
+{"kind": "skip", "paper": "PPR112984", "t": "2026-11-30T22:09:34Z", "why": "no cue window"}
+{"chars": 750, "kind": "distil", "n": 1, "paper": "PPR527985", "t": "2026-11-30T22:09:35Z"}
+{"code": "unresolved", "gene": "FMRP", "kind": "refuse", "paper": "PPR527985", "partner": "AP2B1", "t": "2026-11-30T22:09:38Z"}
+{"chars": 413, "kind": "distil", "n": 2, "paper": "PPR969413", "t": "2026-11-30T22:09:40Z"}
+{"code": "unresolved", "gene": "FOXG1", "kind": "refuse", "paper": "PPR969413", "partner": "FOXG1", "t": "2026-11-30T22:09:41Z"}
+{"code": "unresolved", "gene": "FOXG1", "kind": "refuse", "paper": "PPR969413", "partner": "FOXG1", "t": "2026-11-30T22:09:41Z"}
+{"chars": 2435, "kind": "distil", "n": 4, "paper": "PPR906841", "t": "2026-11-30T22:09:44Z"}
+{"code": "unresolved", "gene": "DNMT1", "kind": "refuse", "paper": "PPR906841", "partner": "5\u2032-ApCpTpTpApCpGpGpApApGpGp-3\u2019", "t": "2026-11-30T22:09:48Z"}
+{"code": "unresolved", "gene": "DNMT1", "kind": "refuse", "paper": "PPR906841", "partner": "5'-TpCpCpCpGpTpGpApGpCpCpTpCpCpGpCpApGpGp-3'", "t": "2026-11-30T22:09:50Z"}
+{"code": "unresolved", "gene": "DNMT1", "kind": "refuse", "paper": "PPR906841", "partner": "UMDNA", "t": "2026-11-30T22:09:53Z"}
+{"chars": 566, "kind": "distil", "n": 0, "paper": "PPR782704", "t": "2026-11-30T22:09:55Z"}
+{"kind": "skip", "paper": "PPR864653", "t": "2026-11-30T22:09:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR960386", "t": "2026-11-30T22:09:55Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q06609", "ok": false, "paper": "PPR954057", "sentence": "Together, these observations reveal two distinct modes of RAD52 interaction with RAD51 filaments: (i) segment binding, where RAD52 bridges multiple filaments laterally (Fig. 6d and e ), and (ii) end-binding, where RAD52 links filaments longitudinally (Fig. 6d and f ; Supplementary Fig. S13 ).", "subject": "uniprot:P43351", "t": "2026-11-30T22:10:00Z", "trail": [["cheap", "RAD51 filaments (RAD51)", true], ["cheap", "TTR", false], ["cheap", "ALB", false], ["mid", "RAD51 filaments (RAD51)", true], ["mid", "TTR", false], ["strong", "RAD51 filaments (RAD51)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9HDB5", "ok": false, "paper": "PPR504188", "sentence": "They strongly support the notion that Nrxn3\u03b1 enables GC\u2192MC synaptic function via binding to dystroglycan.", "subject": "uniprot:Q14118", "t": "2026-11-30T22:10:04Z", "trail": [["cheap", "Nrxn3\u03b1 (NRXN3)", true], ["cheap", "ACTB", false], ["cheap", "ALB", false], ["mid", "Nrxn3\u03b1 (NRXN3)", false]]}
+{"kind": "verdict", "object": "uniprot:P23435", "ok": false, "paper": "PPR420694", "sentence": "Commissural axon growth cone-secreted Cbln1 binds to Nrxn2 receptors in commissural axons and growth cones to stimulate commissural axon growth in an autocrine manner ( S5G Fig ).", "subject": "uniprot:Q9P2S2", "t": "2026-11-30T22:10:10Z", "trail": [["cheap", "CBLN1", true], ["cheap", "ALB", false], ["cheap", "HBB", false], ["mid", "CBLN1", true], ["mid", "ALB", false], ["strong", "CBLN1", false]]}
+{"kind": "verdict", "object": "uniprot:P09874", "ok": false, "paper": "PPR827650", "sentence": "SERBP1 PARylation by PARP1 was confirmed in an in vitro assay \u2013 Figure 4E .", "subject": "uniprot:Q8NC51", "t": "2026-11-30T22:10:11Z", "trail": [["cheap", "PARP1", false]]}
+{"kind": "verdict", "object": "uniprot:P52799", "ok": false, "paper": "PPR906841", "sentence": "EFNB2 binds to EPHA4 58 , which is expressed in R", "subject": "uniprot:P54764", "t": "2026-11-30T22:10:16Z", "trail": [["cheap", "EFNB2", true], ["cheap", "TTR", false], ["cheap", "ALB", false], ["mid", "EFNB2", true], ["mid", "TTR", false], ["strong", "EFNB2", false]]}
+{"candidates": 5, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 2.1497, "t": "2026-11-30T22:10:16Z"}
+{"kind": "skip", "paper": "PPR1262933", "t": "2026-11-30T22:18:24Z", "why": "no cue window"}
+{"chars": 645, "kind": "distil", "n": 0, "paper": "PPR859091", "t": "2026-11-30T22:18:25Z"}
+{"kind": "skip", "paper": "PPR923913", "t": "2026-11-30T22:18:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR801555", "t": "2026-11-30T22:18:25Z", "why": "no cue window"}
+{"chars": 491, "kind": "distil", "n": 1, "paper": "PPR675125", "t": "2026-11-30T22:18:26Z"}
+{"kind": "skip", "paper": "PPR290160", "t": "2026-11-30T22:18:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR738868", "t": "2026-11-30T22:18:28Z", "why": "no cue window"}
+{"chars": 4585, "kind": "distil", "n": 3, "paper": "PPR554308", "t": "2026-11-30T22:18:30Z"}
+{"kind": "skip", "paper": "PPR763254", "t": "2026-11-30T22:18:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR882414", "t": "2026-11-30T22:18:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR847741", "t": "2026-11-30T22:18:31Z", "why": "no cue window"}
+{"chars": 1125, "kind": "distil", "n": 0, "paper": "PPR765797", "t": "2026-11-30T22:18:32Z"}
+{"chars": 2878, "kind": "distil", "n": 3, "paper": "PPR470811", "t": "2026-11-30T22:18:34Z"}
+{"kind": "skip", "paper": "PPR653170", "t": "2026-11-30T22:18:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR984955", "t": "2026-11-30T22:18:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR791088", "t": "2026-11-30T22:18:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR487605", "t": "2026-11-30T22:18:36Z", "why": "no cue window"}
+{"chars": 493, "kind": "distil", "n": 1, "paper": "PPR723999", "t": "2026-11-30T22:18:37Z"}
+{"code": "unresolved", "gene": "GRIA1", "kind": "refuse", "paper": "PPR723999", "partner": "AF-Cre", "t": "2026-11-30T22:18:38Z"}
+{"kind": "skip", "paper": "PPR287083", "t": "2026-11-30T22:18:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR706713", "t": "2026-11-30T22:18:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR510512", "t": "2026-11-30T22:18:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR977801", "t": "2026-11-30T22:18:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1002620", "t": "2026-11-30T22:18:38Z", "why": "no cue window"}
+{"chars": 5126, "kind": "distil", "n": 4, "paper": "PPR108023", "t": "2026-11-30T22:18:41Z"}
+{"chars": 848, "kind": "distil", "n": 1, "paper": "PPR1019277", "t": "2026-11-30T22:18:46Z"}
+{"kind": "skip", "paper": "PPR1218265", "t": "2026-11-30T22:18:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR899607", "t": "2026-11-30T22:18:46Z", "why": "no cue window"}
+{"chars": 656, "kind": "distil", "n": 0, "paper": "PPR732952", "t": "2026-11-30T22:18:47Z"}
+{"chars": 2654, "kind": "distil", "n": 0, "paper": "PPR916983", "t": "2026-11-30T22:18:48Z"}
+{"kind": "skip", "paper": "PPR1074378", "t": "2026-11-30T22:18:48Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q05513", "ok": false, "paper": "PPR675125", "sentence": "We generated a CT-KIBRA-AAA mutant in which 3 residues, R965, S967, and R969, were changed to alanine residues (R965A, S967A, and R969A), which blocks the binding of KIBRA to PKM\u03b6 ( 41 ).", "subject": "uniprot:Q8IX03", "t": "2026-11-30T22:18:53Z", "trail": [["cheap", "HA-PKM\u03b6 (PRKCZ)", true], ["cheap", "GCG", false], ["cheap", "APOA1", false], ["mid", "HA-PKM\u03b6 (PRKCZ)", true], ["mid", "GCG", false], ["strong", "HA-PKM\u03b6 (PRKCZ)", false]]}
+{"kind": "verdict", "object": "uniprot:P06730", "ok": false, "paper": "PPR554308", "sentence": "We got evidence that FOXG1 interacts with two of them, EIF4E and EEF1D, implicated in translation initiation and polypeptide elongation, respectively.", "subject": "uniprot:P55316", "t": "2026-11-30T22:18:56Z", "trail": [["cheap", "EIF4E", true], ["cheap", "GAPDH", false], ["cheap", "TTR", false], ["mid", "EIF4E", false]]}
+{"kind": "verdict", "object": "uniprot:P29692", "ok": false, "paper": "PPR554308", "sentence": "We got evidence that FOXG1 interacts with two of them, EIF4E and EEF1D, implicated in translation initiation and polypeptide elongation, respectively.", "subject": "uniprot:P55316", "t": "2026-11-30T22:19:01Z", "trail": [["cheap", "EEF1D", true], ["cheap", "APOA1", false], ["cheap", "LEP", false], ["mid", "EEF1D", true], ["mid", "APOA1", false], ["strong", "EEF1D", false]]}
+{"kind": "verdict", "object": "uniprot:Q05586", "ok": false, "paper": "PPR554308", "sentence": "To further support the hypothesis that Foxg1 promotes Grin1 synthesis as a translation factor, we investigated if FOXG1 interacts with Grin1 -mRNA.", "subject": "uniprot:P55316", "t": "2026-11-30T22:19:06Z", "trail": [["cheap", "Grin1 -mRNA (GRIN1)", true], ["cheap", "ALB", false], ["cheap", "APOA1", false], ["mid", "Grin1 -mRNA (GRIN1)", true], ["mid", "ALB", false], ["strong", "Grin1 -mRNA (GRIN1)", false]]}
+{"kind": "verdict", "object": "uniprot:O96013", "ok": true, "paper": "PPR470811", "sentence": "First, the direct binding of Inka1 or Inka2 with Pak4 was confirmed by co-immunoprecipitation (Co-IP) using HEK293T cells expressing Flag-Pak4 and EGFP-Inka1 or EGFP-Inka2 ( Fig 2A ).", "subject": "uniprot:Q9NTI7", "t": "2026-11-30T22:19:11Z", "trail": [["cheap", "PAK4", true], ["cheap", "ALB", false], ["cheap", "LEP", false], ["mid", "PAK4", true], ["mid", "ALB", false], ["strong", "PAK4", true], ["strong", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NTI7", "ok": true, "paper": "PPR470811", "sentence": "S6A and S6B Fig show the association of Inka2 mRNA with FMR1 and TDP-43.", "subject": "uniprot:Q06787", "t": "2026-11-30T22:19:16Z", "trail": [["cheap", "Inka2 mRNA (INKA2)", true], ["cheap", "TTR", false], ["cheap", "MB", false], ["mid", "Inka2 mRNA (INKA2)", true], ["mid", "TTR", false], ["strong", "Inka2 mRNA (INKA2)", true], ["strong", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NTI7", "ok": true, "paper": "PPR470811", "sentence": "In contrast, TDP-43 robustly interacted with RNAs F3, F5, and F6, indicating that TDP-43 specifically binds (GU) 19-24 repeats in Inka2 3\u2032-UTR ( S6C Fig ).", "subject": "uniprot:Q13148", "t": "2026-11-30T22:19:22Z", "trail": [["cheap", "Inka2 mRNA (INKA2)", true], ["cheap", "LEP", false], ["cheap", "GAPDH", false], ["mid", "Inka2 mRNA (INKA2)", true], ["mid", "LEP", false], ["strong", "Inka2 mRNA (INKA2)", true], ["strong", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:P16220", "ok": false, "paper": "PPR108023", "sentence": "LMO4 directly binds to this region, but not to the isolated bZIP domain of CREB (Fig 3D\u2013F , Appendix Fig S1B and G ), which binds Jacob.", "subject": "uniprot:P61968", "t": "2026-11-30T22:19:25Z", "trail": [["cheap", "CREB (CREB1)", true], ["cheap", "GAPDH", false], ["cheap", "ALB", false], ["mid", "CREB (CREB1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q96N16", "ok": false, "paper": "PPR108023", "sentence": "Subsequent competition pull\u2010down experiments confirmed competitive binding between the N\u2010terminus of Jacob and CREB with LMO4, as shown when GST\u2010LMO4 was coupled to the beads and increasing amounts of the N\u2010terminal fragment of Jacob were added in the presence of CREB (Fig 3N\u2013P ).", "subject": "uniprot:P61968", "t": "2026-11-30T22:19:30Z", "trail": [["cheap", "Jacob (JAKMIP1)", true], ["cheap", "GAPDH", false], ["cheap", "ACTB", false], ["mid", "Jacob (JAKMIP1)", true], ["mid", "GAPDH", false], ["strong", "Jacob (JAKMIP1)", false]]}
+{"kind": "verdict", "object": "chebi:62629", "ok": true, "paper": "PPR108023", "sentence": "Isothermal titration calorimetry (ITC) revealed a single binding site in LMO4 and a K D of 0.77 \u03bcM (Fig 5E ), which is roughly matching the K D of 0.37 \u03bcM for binding of Jacob to LMO4 (Fig 5F ).", "subject": "uniprot:P61968", "t": "2026-11-30T22:19:38Z", "trail": [["cheap", "p\u2010nitrophenylarsonic acid (Nitarsone) (Nitarsone)", true], ["cheap", "dopamine", false], ["cheap", "ATP", false], ["mid", "p\u2010nitrophenylarsonic acid (Nitarsone) (Nitarsone)", true], ["mid", "dopamine", false], ["strong", "p\u2010nitrophenylarsonic acid (Nitarsone) (Nitarsone)", true], ["strong", "serotonin", false]]}
+{"kind": "verdict", "object": "uniprot:P36873", "ok": false, "paper": "PPR108023", "sentence": "Since Jacob directly interacts with PP1\u03b3 (Fig 4A ), we performed a pull\u2010down assay where we observed that the association between both proteins was much stronger in the presence of LMO4 (Fig 4M and N , Appendix Fig S2E and F ).", "subject": "uniprot:Q96N16", "t": "2026-11-30T22:19:41Z", "trail": [["cheap", "PP1\u03b3 (PPP1CC)", true], ["cheap", "APOA1", false], ["cheap", "TTR", false], ["mid", "PP1\u03b3 (PPP1CC)", false]]}
+{"kind": "verdict", "object": "uniprot:P0DP23", "ok": false, "paper": "PPR1019277", "sentence": "The nonphosphorylatable Ng-S36A mutant retains CaM binding, as this interaction is not regulated by PKC.", "subject": "uniprot:Q92859", "t": "2026-11-30T22:19:46Z", "trail": [["cheap", "CaM (CALM1)", true], ["cheap", "ACTB", false], ["cheap", "HBB", false], ["mid", "CaM (CALM1)", true], ["mid", "ACTB", false], ["strong", "CaM (CALM1)", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:36594364\"}", "kind": "refused", "page": "pmid:36594364", "status": 503, "t": "2026-11-30T22:20:24Z"}
+{"candidates": 12, "kind": "turn", "papers": 30, "released": 4, "sealed": 6, "spent": 2.4677, "t": "2026-11-30T22:20:26Z"}

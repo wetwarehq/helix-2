@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36594364",
+  "root": "d466dbd047d3e779237e5a3e2a86ff332e00c47ea73404cfc95f9b441c4a4436",
+  "receipt": {
+    "success": true,
+    "transaction": "d466dbd047d3e779237e5a3e2a86ff332e00c47ea73404cfc95f9b441c4a4436",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b4913b6408b7e4c065b1defbff2c6d4e61b6dfb932ccd316a460156b11427666",
+            "id": "pmid:36594364",
+            "root": "d466dbd047d3e779237e5a3e2a86ff332e00c47ea73404cfc95f9b441c4a4436",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:20:26.542Z"
+          },
+          "sig": "E1RNnGyzZSmBrb26irftSkHZZY_mGKxqU4E1OsHxPDm_CF_niVNAtw_VIovyo1Ng1zPE2lJU7n0gHg8kd_tfCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Jacob-induced transcriptional inactivation of CREB promotes A\u03b2-induced synapse loss in Alzheimer's disease."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36594364%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5f340dcffd705e9ed5a16d1fcf96f422fbe8fdba132f8222b3424513a134e358"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36594364"
+    }
+  ]
+}

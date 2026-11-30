@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q13148",
+  "root": "bb6ccdd40f4974ce5efe27f167e052e5dbe105c2cbf1638cbee3e88b1272fe6f",
+  "receipt": {
+    "success": true,
+    "transaction": "bb6ccdd40f4974ce5efe27f167e052e5dbe105c2cbf1638cbee3e88b1272fe6f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ff02bb7aa371cc78e364f46e82a9914d2962d0358c8db0c8cefe93353aa26d50",
+            "id": "uniprot:Q13148",
+            "root": "bb6ccdd40f4974ce5efe27f167e052e5dbe105c2cbf1638cbee3e88b1272fe6f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:19:55.845Z"
+          },
+          "sig": "YYr5uaEYpK78PgtGXAWaSgTdbviFMUQ-bm-qoSm-lwuOD7fNPt8_LMY2xvq7rKhyEWrH9iypZc8F4TMf7wCADA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TAR DNA-binding protein 43"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q13148.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:64574ae913afdfc9a9a48bae4517c94d988a7ab7d653a99edf6cad44fd9ac08e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q13148"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "414"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q13148.json",
+        "field": "/sequence/length",
+        "digest": "sha256:8111eb1556229541d7d2720a51203037e78ee57fb2e407e0da4a805473dab7af"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q13148"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9NTI7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36301793%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1c9151361d17e20647fa29d62d0adf68c89b71cc8d2b762b0194fc48d1655d53"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q13148",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "khA4NnrrfGgdEf6zUboHxRR7fBo-FkzvPFykEAlHUUuD4719eLyRSz60hW-KEF-szeGbXFQKMah7wgnzEcP8Aw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36301793"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36301793%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1c9151361d17e20647fa29d62d0adf68c89b71cc8d2b762b0194fc48d1655d53"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q13148",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "0WYiE6rGuT16k-DNDgEEuPOeiZxJZblix93D1gy81g4Z8-XAXh_W25WNcvw1E1YoGGxibQ3t61UpXj3ZKdGhAA"
+        }
+      ]
+    }
+  ]
+}

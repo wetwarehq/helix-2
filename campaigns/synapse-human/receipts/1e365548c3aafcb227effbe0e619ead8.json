@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36301793",
+  "root": "84a6c0722e6a77872d42be599f22f228ff46c73a21c139fdf0cad620d7cf1758",
+  "receipt": {
+    "success": true,
+    "transaction": "84a6c0722e6a77872d42be599f22f228ff46c73a21c139fdf0cad620d7cf1758",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c82c502fc688ad200a4b922c8842837cf3241d84dc497036b1252f6ce8c76875",
+            "id": "pmid:36301793",
+            "root": "84a6c0722e6a77872d42be599f22f228ff46c73a21c139fdf0cad620d7cf1758",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:20:13.318Z"
+          },
+          "sig": "K1684EfKGuEF0foNCWk9AMOWi_fokRnaH4ydc0PoywK9M9scpjOS40n6Jy52AG9qFg9ZJzVI9jIZMbw9Uj3MBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Inka2, a novel Pak4 inhibitor, regulates actin dynamics in neuronal development."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36301793%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6a652f663bdd8c044bee7192fdc99bcdb2709f1b8d408b7560a2f3ddb797e7cf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36301793"
+    }
+  ]
+}
