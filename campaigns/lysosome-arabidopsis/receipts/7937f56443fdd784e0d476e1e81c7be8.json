@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37619984",
+  "root": "add8d07d3e2a3cab841aee8c7c12157868f48962ac176e28c24f38d48a7db7b3",
+  "receipt": {
+    "success": true,
+    "transaction": "add8d07d3e2a3cab841aee8c7c12157868f48962ac176e28c24f38d48a7db7b3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "baf5d7c2817d63bc35d852f6ee07a47ddf3ef40ad18890a5a74ac6968d8ea2bf",
+            "id": "pmid:37619984",
+            "root": "add8d07d3e2a3cab841aee8c7c12157868f48962ac176e28c24f38d48a7db7b3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:05:54.045Z"
+          },
+          "sig": "pH0nrD1O8kaEhijDrQ4ByS7wVaVPJSe4acjFC81sqAXXFEyX3Mp0_ciWR6gGlI6RuKhni7OxloLGdhmI7j47CQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CALEOSIN 1 interaction with AUTOPHAGY-RELATED PROTEIN 8 facilitates lipid droplet microautophagy in seedlings."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37619984%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:34dda6d6dba6579e76be3e63346a18ec511698ffb196ecced674cefdd01ab60c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37619984"
+    }
+  ]
+}

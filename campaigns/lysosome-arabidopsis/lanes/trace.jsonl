@@ -1,0 +1,50 @@
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.1667, "t": "2026-11-30T20:52:53Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 0.2256, "t": "2026-11-30T21:06:09Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 2.3395, "t": "2026-11-30T22:16:27Z"}
+{"chars": 622, "kind": "distil", "n": 0, "paper": "PPR741692", "t": "2026-11-30T22:49:53Z"}
+{"chars": 1686, "kind": "distil", "n": 0, "paper": "PPR609154", "t": "2026-11-30T22:49:54Z"}
+{"chars": 2037, "kind": "distil", "n": 0, "paper": "PPR285093", "t": "2026-11-30T22:49:55Z"}
+{"chars": 4246, "kind": "distil", "n": 4, "paper": "PPR167707", "t": "2026-11-30T22:49:57Z"}
+{"kind": "verdict", "object": "uniprot:P38182", "ok": false, "paper": "PPR167707", "sentence": "The mutations disrupted the Ede1-Atg8 interaction, supporting the idea that Ede1 is an AIM-dependent receptor for Atg8 ( Figure 2 A).", "subject": "uniprot:P34216", "t": "2026-11-30T22:50:00Z", "trail": [["cheap", "ATG8", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["mid", "ATG8", false]]}
+{"candidates": 1, "kind": "turn", "papers": 4, "released": 0, "sealed": 0, "spent": 3.3359, "t": "2026-11-30T22:50:00Z"}
+{"chars": 812, "kind": "distil", "n": 1, "paper": "PPR954131", "t": "2026-11-30T23:04:41Z"}
+{"code": "unresolved", "gene": "WIPI2", "kind": "refuse", "paper": "PPR954131", "partner": "PI4P", "t": "2026-11-30T23:04:41Z"}
+{"kind": "skip", "paper": "PPR782900", "t": "2026-11-30T23:04:41Z", "why": "no cue window"}
+{"chars": 2411, "kind": "distil", "n": 1, "paper": "PPR905179", "t": "2026-11-30T23:04:42Z"}
+{"chars": 690, "kind": "distil", "n": 4, "paper": "PPR640401", "t": "2026-11-30T23:04:47Z"}
+{"code": "unresolved", "gene": "ATG8B", "kind": "refuse", "paper": "PPR640401", "partner": "OLE1", "t": "2026-11-30T23:04:49Z"}
+{"kind": "skip", "paper": "PPR419397", "t": "2026-11-30T23:04:49Z", "why": "no cue window"}
+{"chars": 2678, "kind": "distil", "n": 0, "paper": "PPR510301", "t": "2026-11-30T23:04:50Z"}
+{"kind": "skip", "paper": "PPR627964", "t": "2026-11-30T23:04:50Z", "why": "no cue window"}
+{"chars": 2235, "kind": "distil", "n": 2, "paper": "PPR610022", "t": "2026-11-30T23:04:52Z"}
+{"code": "unresolved", "gene": "HAP43", "kind": "refuse", "paper": "PPR610022", "partner": "ubiquitin", "t": "2026-11-30T23:04:54Z"}
+{"code": "unresolved", "gene": "HAP43", "kind": "refuse", "paper": "PPR610022", "partner": "CAT1", "t": "2026-11-30T23:04:55Z"}
+{"chars": 410, "kind": "distil", "n": 1, "paper": "PPR391120", "t": "2026-11-30T23:04:56Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR391120", "partner": "ATP", "t": "2026-11-30T23:04:56Z"}
+{"chars": 773, "kind": "distil", "n": 0, "paper": "PPR484083", "t": "2026-11-30T23:04:57Z"}
+{"kind": "skip", "paper": "PPR502517", "t": "2026-11-30T23:04:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR79636", "t": "2026-11-30T23:04:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR74095", "t": "2026-11-30T23:04:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR416484", "t": "2026-11-30T23:04:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR537735", "t": "2026-11-30T23:04:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR109102", "t": "2026-11-30T23:04:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR65131", "t": "2026-11-30T23:04:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR256150", "t": "2026-11-30T23:04:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR161922", "t": "2026-11-30T23:04:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR374948", "t": "2026-11-30T23:04:57Z", "why": "no cue window"}
+{"chars": 781, "kind": "distil", "n": 1, "paper": "PPR105346", "t": "2026-11-30T23:04:59Z"}
+{"kind": "skip", "paper": "PPR80948", "t": "2026-11-30T23:04:59Z", "why": "no cue window"}
+{"chars": 1068, "kind": "distil", "n": 1, "paper": "PPR30669", "t": "2026-11-30T23:05:00Z"}
+{"code": "unresolved", "gene": "EIPR-1", "kind": "refuse", "paper": "PPR30669", "partner": "EARP complex", "t": "2026-11-30T23:05:01Z"}
+{"chars": 528, "kind": "distil", "n": 0, "paper": "PPR91781", "t": "2026-11-30T23:05:02Z"}
+{"kind": "skip", "paper": "PPR30687", "t": "2026-11-30T23:05:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR295692", "t": "2026-11-30T23:05:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR65040", "t": "2026-11-30T23:05:02Z", "why": "no cue window"}
+{"chars": 583, "kind": "distil", "n": 0, "paper": "PPR110545", "t": "2026-11-30T23:05:03Z"}
+{"kind": "skip", "paper": "PPR19508", "t": "2026-11-30T23:05:03Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR104999", "t": "2026-11-30T23:05:03Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P17661", "ok": false, "paper": "PPR905179", "sentence": "Phosphorylation of CRYAB at serine 59 increases its interaction with desmin, resulting in its mislocalization to protein aggregates.", "subject": "uniprot:P02511", "t": "2026-11-30T23:05:09Z", "trail": [["cheap", "desmin (DES)", true], ["cheap", "HBB", false], ["cheap", "MB", false], ["mid", "desmin (DES)", true], ["mid", "HBB", false], ["strong", "desmin (DES)", false]]}
+{"kind": "verdict", "object": "uniprot:O81270", "ok": true, "paper": "PPR640401", "sentence": "As shown in Fig. 8, A and B , all tested proteins interacted with ATG8b.", "subject": "uniprot:Q9XEB5", "t": "2026-11-30T23:05:15Z", "trail": [["cheap", "CLO1", true], ["cheap", "LEP", false], ["cheap", "MB", false], ["mid", "CLO1", true], ["mid", "LEP", false], ["strong", "CLO1", true], ["strong", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:O22788", "ok": false, "paper": "PPR640401", "sentence": "A quantitative \u03b2-galactosidase assay also revealed that the interaction with ATG8b was comparable for CLO1, CLO3, and OLE1, whereas 2-fold weaker \u03b2-galactosidase activity was found for CLO2 (Fig. 8C ).", "subject": "uniprot:Q9XEB5", "t": "2026-11-30T23:05:18Z", "trail": [["cheap", "CLO3", true], ["cheap", "APOA1", false], ["cheap", "MB", false], ["mid", "CLO3", false]]}
+{"kind": "verdict", "object": "uniprot:P04386", "ok": false, "paper": "PPR105346", "sentence": "At permissive temperatures (18 \u00b0C\u201320 \u00b0C), Gal80ts binds to Gal4 and inhibits Gal4 activity, while at restrictive temperatures (28\u201330 \u00b0C), it no longer binds to Gal4, allowing Gal4-dependent transgene expression.", "subject": "uniprot:P04387", "t": "2026-11-30T23:05:23Z", "trail": [["cheap", "GAL4", true], ["cheap", "INS", false], ["cheap", "HBB", false], ["mid", "GAL4", true], ["mid", "INS", false], ["strong", "GAL4", false]]}
+{"candidates": 4, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.7532, "t": "2026-11-30T23:05:54Z"}
