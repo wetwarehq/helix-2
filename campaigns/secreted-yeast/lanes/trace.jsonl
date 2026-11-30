@@ -167,3 +167,50 @@
 {"kind": "verdict", "object": "uniprot:P12866", "ok": true, "paper": "PPR357575", "sentence": "In all cases, binding of membrane substrates to Dfm1 was clear.", "subject": "uniprot:Q12743", "t": "2026-11-30T21:32:06Z", "trail": [["cheap", "Ste6* (STE6)", true], ["cheap", "APOA1", false], ["cheap", "TTR", false], ["strong", "Ste6* (STE6)", true], ["strong", "GAPDH", false]]}
 {"kind": "verdict", "object": "chebi:16933", "ok": false, "paper": "PPR790135", "sentence": "We had also noted that sac1 mutants were more sensitive than WT cells to amphotericin B, which binds ergosterol ( Fig. 4B ).", "subject": "uniprot:P11308", "t": "2026-11-30T21:32:07Z", "trail": [["cheap", "ergosterol", false]]}
 {"candidates": 5, "kind": "turn", "papers": 30, "released": 2, "sealed": 2, "spent": 0.75, "t": "2026-11-30T21:32:29Z"}
+{"chars": 4862, "kind": "distil", "n": 4, "paper": "PPR425572", "t": "2026-11-30T21:38:23Z"}
+{"code": "unresolved", "gene": "NUP192", "kind": "refuse", "paper": "PPR425572", "partner": "CNT-A-1", "t": "2026-11-30T21:38:27Z"}
+{"chars": 2866, "kind": "distil", "n": 1, "paper": "PPR489933", "t": "2026-11-30T21:38:29Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR489933", "t": "2026-11-30T21:38:29Z"}
+{"kind": "skip", "paper": "PPR910234", "t": "2026-11-30T21:38:29Z", "why": "no cue window"}
+{"chars": 2484, "kind": "distil", "n": 3, "paper": "PPR467711", "t": "2026-11-30T21:38:31Z"}
+{"chars": 2149, "kind": "distil", "n": 1, "paper": "PPR381023", "t": "2026-11-30T21:38:52Z"}
+{"kind": "skip", "paper": "PPR565265", "t": "2026-11-30T21:38:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR375501", "t": "2026-11-30T21:38:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR700001", "t": "2026-11-30T21:38:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR861211", "t": "2026-11-30T21:38:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR823052", "t": "2026-11-30T21:38:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR880174", "t": "2026-11-30T21:38:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR948707", "t": "2026-11-30T21:38:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR496844", "t": "2026-11-30T21:38:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR508052", "t": "2026-11-30T21:38:57Z", "why": "no cue window"}
+{"chars": 1087, "kind": "distil", "n": 2, "paper": "PPR99581", "t": "2026-11-30T21:38:59Z"}
+{"code": "unresolved", "gene": "FKBP12", "kind": "refuse", "paper": "PPR99581", "partner": "rapamycin", "t": "2026-11-30T21:39:01Z"}
+{"code": "unresolved", "gene": "FRB", "kind": "refuse", "paper": "PPR99581", "partner": "rapamycin", "t": "2026-11-30T21:39:02Z"}
+{"kind": "skip", "paper": "PPR618056", "t": "2026-11-30T21:39:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR546481", "t": "2026-11-30T21:39:02Z", "why": "no cue window"}
+{"chars": 6604, "kind": "distil", "n": 0, "paper": "PPR557053", "t": "2026-11-30T21:39:05Z"}
+{"kind": "skip", "paper": "PPR525749", "t": "2026-11-30T21:39:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR452085", "t": "2026-11-30T21:39:05Z", "why": "no cue window"}
+{"chars": 567, "kind": "distil", "n": 1, "paper": "PPR198504", "t": "2026-11-30T21:39:07Z"}
+{"code": "unresolved", "gene": "Pry1", "kind": "refuse", "paper": "PPR198504", "partner": "palmitic acid", "t": "2026-11-30T21:39:08Z"}
+{"chars": 1241, "kind": "distil", "n": 1, "paper": "PPR510828", "t": "2026-11-30T21:39:10Z"}
+{"code": "unresolved", "gene": "STE2", "kind": "refuse", "paper": "PPR510828", "partner": "\u03b1-factor", "t": "2026-11-30T21:39:11Z"}
+{"chars": 1046, "kind": "distil", "n": 1, "paper": "PPR572451", "t": "2026-11-30T21:39:13Z"}
+{"kind": "skip", "paper": "PPR362584", "t": "2026-11-30T21:39:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR787891", "t": "2026-11-30T21:39:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR679250", "t": "2026-11-30T21:39:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR901209", "t": "2026-11-30T21:39:14Z", "why": "no cue window"}
+{"chars": 616, "kind": "distil", "n": 0, "paper": "PPR507812", "t": "2026-11-30T21:39:15Z"}
+{"chars": 723, "kind": "distil", "n": 2, "paper": "PPR404309", "t": "2026-11-30T21:39:17Z"}
+{"code": "unresolved", "gene": "GRASP55", "kind": "refuse", "paper": "PPR404309", "partner": "HTT", "t": "2026-11-30T21:39:18Z"}
+{"code": "unresolved", "gene": "GRASP55", "kind": "refuse", "paper": "PPR404309", "partner": "TMED10", "t": "2026-11-30T21:39:19Z"}
+{"chars": 1102, "kind": "distil", "n": 2, "paper": "PPR296681", "t": "2026-11-30T21:39:21Z"}
+{"code": "unresolved", "gene": "MVP1", "kind": "refuse", "paper": "PPR296681", "partner": "PI3P", "t": "2026-11-30T21:39:22Z"}
+{"kind": "verdict", "object": "uniprot:P47054", "ok": true, "paper": "PPR425572", "sentence": "For the middle layer, benefiting from the full-length structure of Nup188 and the improved resolution of IR monomer map, we found an extensive compact interface between Nup188 and Nup192, with ~2157 \u00c5 2 buried surface area (Fig. 3b, c ), proving a direct interaction between the two large subunits, which is distinct from the in vitro results.", "subject": "uniprot:P52593", "t": "2026-11-30T21:39:27Z", "trail": [["cheap", "NUP192", true], ["cheap", "ALB", false], ["cheap", "LEP", false], ["strong", "NUP192", true], ["strong", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:P52593", "ok": true, "paper": "PPR425572", "sentence": "It binds Nup188 by association of its \u03b1-helices \u03b139, \u03b141 and \u03b143 with the \u03b1-helices \u03b127, \u03b129, \u03b132 and two long loops L26\u2013L27 and L29\u2013L30 from the N-terminal region of Nup188 (Fig. 4d ).", "subject": "uniprot:P38181", "t": "2026-11-30T21:39:31Z", "trail": [["cheap", "NUP188", true], ["cheap", "GAPDH", false], ["cheap", "GCG", false], ["strong", "NUP188", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:P47054", "ok": true, "paper": "PPR425572", "sentence": "It also interacts with Nup192 through the binding of its \u03b1-helices \u03b138\u2013\u03b143 and loops L38\u2013L39, L40\u2013L41, L42\u2013L43 and the C-terminal loop with \u03b1-helices \u03b158, \u03b159, \u03b161, as well as loops L56\u2013L57, L58\u2013L59, and L60\u2013L61 from Nup192 (Fig. 4e ).", "subject": "uniprot:P38181", "t": "2026-11-30T21:39:35Z", "trail": [["cheap", "NUP192", true], ["cheap", "GAPDH", false], ["cheap", "GCG", false], ["strong", "NUP192", true], ["strong", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:P39926", "ok": true, "paper": "PPR467711", "sentence": "These NPY motifs bind individually to Sec3 in the two structural copies ( Figure 2B and E ).", "subject": "uniprot:P33332", "t": "2026-11-30T21:39:39Z", "trail": [["cheap", "SSO2", true], ["cheap", "ACTB", false], ["cheap", "APOA1", false], ["strong", "SSO2", true], ["strong", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:P25567", "ok": false, "paper": "PPR381023", "sentence": "Sro9 is reported to interact with several translation factors, including Pab1, which emerged as a common interaction partner for many activators (Fig. 4d,e ) 35 .", "subject": "uniprot:P04147", "t": "2026-11-30T21:39:42Z", "trail": [["cheap", "SRO9", true], ["cheap", "ALB", false], ["cheap", "MB", false], ["strong", "SRO9", false]]}
+{"kind": "verdict", "object": "uniprot:Q9CR27", "ok": false, "paper": "PPR572451", "sentence": "This Wash \u0394Pav/Tum mutation reduced binding of both Pav and Tum to Wash in GST pulldown assays, whereas the SHRC component CCDC53 binds to Wash \u0394Pav/Tum and Wash WT ( Fig. 3, G\u2013I ).", "subject": "uniprot:Q8VDD8", "t": "2026-11-30T21:39:46Z", "trail": [["cheap", "the SHRC component CCDC53 (CCDC53)", true], ["cheap", "CRP", false], ["cheap", "GCG", false], ["strong", "the SHRC component CCDC53 (CCDC53)", false]]}
+{"kind": "verdict", "object": "uniprot:P21576", "ok": true, "paper": "PPR296681", "sentence": "Mvp1 coprecipitated with Vps1-GFP, but not with GFP, suggesting that Mvp1 directly binds to Vps1 ( Figure 4M ).", "subject": "uniprot:P40959", "t": "2026-11-30T21:39:50Z", "trail": [["cheap", "Vps1-GFP (VPS1)", true], ["cheap", "LEP", false], ["cheap", "APOA1", false], ["strong", "Vps1-GFP (VPS1)", true], ["strong", "INS", false]]}
+{"candidates": 7, "kind": "turn", "papers": 30, "released": 5, "sealed": 7, "spent": 1.2706, "t": "2026-11-30T21:40:24Z"}

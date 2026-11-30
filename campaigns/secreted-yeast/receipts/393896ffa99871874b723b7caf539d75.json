@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34524084",
+  "root": "3b2560b2991329726e9cbf6dc2e38da81c1974582e47a43e985c07d2292de771",
+  "receipt": {
+    "success": true,
+    "transaction": "3b2560b2991329726e9cbf6dc2e38da81c1974582e47a43e985c07d2292de771",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a0f0b2c11c9aa8c3643fbc0bafc3065808ab71ab6d8d823f006dd374039aba34",
+            "id": "pmid:34524084",
+            "root": "3b2560b2991329726e9cbf6dc2e38da81c1974582e47a43e985c07d2292de771",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:17.656Z"
+          },
+          "sig": "35z_KMMGvk3qSZm0aEQwrkQel5UeaKOD_71vImrLuOLkKy7Ao2Z96uDGYYjEEM6y5nH6BzeC8kRYgICJu5A-Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A PX-BAR protein Mvp1/SNX8 and a dynamin-like GTPase Vps1 drive endosomal recycling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34524084%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1ee0682d585d59b2ccc133896948ec487fbad446b2c55b35712d34f96fa92fd8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34524084"
+    }
+  ]
+}

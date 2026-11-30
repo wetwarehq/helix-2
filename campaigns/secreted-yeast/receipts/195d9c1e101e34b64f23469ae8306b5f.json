@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35301440",
+  "root": "c3e210b04dbcacccd2cd38b2adcd0daa49be355d91bf2bd900260b2ce495f3f4",
+  "receipt": {
+    "success": true,
+    "transaction": "c3e210b04dbcacccd2cd38b2adcd0daa49be355d91bf2bd900260b2ce495f3f4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e999182e8914e1f4e443d02b595b6c2f97267f95097b1b57386eea74c2c273d0",
+            "id": "pmid:35301440",
+            "root": "c3e210b04dbcacccd2cd38b2adcd0daa49be355d91bf2bd900260b2ce495f3f4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:19.460Z"
+          },
+          "sig": "lLfApmgUkScpm9s5b6fGy_YWzU0riOxHJLBFebhBOvXDUcQdvwj8Q4S8FtuYUKA9MHPksPwo3b39THC9X9DTBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Near-atomic structure of the inner ring of the Saccharomyces cerevisiae nuclear pore complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35301440%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:029345eee1a3c188459f24a2306f98f43d704265fde73dfe9c4623e160fdbe9d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35301440"
+    }
+  ]
+}

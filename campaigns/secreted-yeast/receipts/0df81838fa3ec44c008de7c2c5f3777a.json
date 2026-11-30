@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35979953",
+  "root": "4f5ee87651282b06831ad523a475f899a90bf4f0acd3d3dcbe92b1353dc0698c",
+  "receipt": {
+    "success": true,
+    "transaction": "4f5ee87651282b06831ad523a475f899a90bf4f0acd3d3dcbe92b1353dc0698c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a29252bf23fd8e061782d369f89394337583a9ae80532ea104fd44be8dc9f718",
+            "id": "pmid:35979953",
+            "root": "4f5ee87651282b06831ad523a475f899a90bf4f0acd3d3dcbe92b1353dc0698c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:23.913Z"
+          },
+          "sig": "5zmLbInIiEYbAjk4MKvaVkYJLwljaJJxs-8Bi8DiRSf9vtA1l1cir09kze802MIal83qLPw9aE0x6GpMmO_cCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Double NPY motifs at the N-terminus of the yeast t-SNARE Sso2 synergistically bind Sec3 to promote membrane fusion."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35979953%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0017119eb239ae625151f4589a9e79065540f2d30723f2631416f315f938aba9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35979953"
+    }
+  ]
+}
