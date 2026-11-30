@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42764949",
+  "root": "ffd433e9afdd0df476fb3281a2ab69ca00d5a60eb0e71ec8bd0e936067682fb0",
+  "receipt": {
+    "success": true,
+    "transaction": "ffd433e9afdd0df476fb3281a2ab69ca00d5a60eb0e71ec8bd0e936067682fb0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "20fbec46454a41d0cd1b5b3dd170f012e4dd0c411a2a460cddb6baa3edd9e82a",
+            "id": "pmid:42764949",
+            "root": "ffd433e9afdd0df476fb3281a2ab69ca00d5a60eb0e71ec8bd0e936067682fb0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:45:37.264Z"
+          },
+          "sig": "cyk9Dig0X3h3LbDku8UOFfguSKWrsmqbarq3HYP44NE76loZ0--MjMZy_zaFfiloTMnAKWF7wZvW2QUyjy0CBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Engineered flavonoid disrupts mitochondrial AIF/CHCHD4 complex for targeted cancer therapy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42764949%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d24d2c3b5af7fcefcd14940f56f61e15dd24a18e50c05d6604ae95411f518574"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42764949"
+    }
+  ]
+}
