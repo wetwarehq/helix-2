@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31976859",
+  "root": "0e02a1648c7c1e09de0e6900b4f2498d9293e2fb1934fe177e7d44ea89c3156b",
+  "receipt": {
+    "success": true,
+    "transaction": "0e02a1648c7c1e09de0e6900b4f2498d9293e2fb1934fe177e7d44ea89c3156b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aaa8a1a01fe114128d7b1eedaad1c5420ea13d5eddbaa1c11c1a1d8b22259455",
+            "id": "pmid:31976859",
+            "root": "0e02a1648c7c1e09de0e6900b4f2498d9293e2fb1934fe177e7d44ea89c3156b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:22:15.954Z"
+          },
+          "sig": "sLPFDNuiRrDXsd4-Yh0_TrRc-0LJdIs6C7-Gsymqa84oa16Tw0i4mW1oEtiw4GLb_j75lf_3EYZbBS7_lsRKCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The carboxyl-terminal sequence of bim enables bax activation and killing of unprimed cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31976859%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f751996640bc1ab239b533b2e6245bdb2e8d1a8ac7110cfb0a84479fb7d9e280"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31976859"
+    }
+  ]
+}

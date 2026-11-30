@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38081810",
+  "root": "f7050325cd9c8c79031e68dd55c8f0fdc914525de66856c16fd1566ebf256bd5",
+  "receipt": {
+    "success": true,
+    "transaction": "f7050325cd9c8c79031e68dd55c8f0fdc914525de66856c16fd1566ebf256bd5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "88f3684f48a3a514549361478eb0ab17372cfe70265ba6aa1883a627c87b44d9",
+            "id": "pmid:38081810",
+            "root": "f7050325cd9c8c79031e68dd55c8f0fdc914525de66856c16fd1566ebf256bd5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:22:27.720Z"
+          },
+          "sig": "S6ilj0q5yWx7M1oeRjigFNk6gdFF8cGC5zhcSZNyy3OpS7u0zaaxjvbNQIf37SIe1Mv5W7MrZLwOiPsAbDTuCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Immunoproximity biotinylation reveals the axon initial segment proteome."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38081810%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8e035b4e38d18edb1d986783367ebb43ac039805181c0c7e3d58cf5795846485"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38081810"
+    }
+  ]
+}
