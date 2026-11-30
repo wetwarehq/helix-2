@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38167468",
+  "root": "641d61d42b3ec5e9f731c53a4c79f15ed725587533c4ffbe92ce148d0b85517d",
+  "receipt": {
+    "success": true,
+    "transaction": "641d61d42b3ec5e9f731c53a4c79f15ed725587533c4ffbe92ce148d0b85517d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "336e9ba767ba4757e6a2e72b0aa42fd6b6bef189b9c46ed9231d83d9beaea2ba",
+            "id": "pmid:38167468",
+            "root": "641d61d42b3ec5e9f731c53a4c79f15ed725587533c4ffbe92ce148d0b85517d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:53:22.497Z"
+          },
+          "sig": "kKvPQ6I5eDMOoduRSrQqbLo2cTUuw07FfIt6Kiq2zo3fMi01Dt0p2ZPGYUGHieBEJzUC3hJk35vc_JRSkDXHAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Loss of G9a does not phenocopy the requirement for Prdm12 in the development of the nociceptive neuron lineage."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38167468%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4998d5acda5f1409abb7ff81c621eafed3963562130ac641b581527ebef6e970"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38167468"
+    }
+  ]
+}

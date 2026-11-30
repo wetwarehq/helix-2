@@ -150,3 +150,53 @@
 {"kind": "verdict", "object": "uniprot:P24941", "ok": false, "paper": "PPR844578", "sentence": "The co-IP assay revealed an interaction between CDK2 and TBK1, yet not between CDK2 and MAVS ( Figure 4F ).", "subject": "uniprot:Q9UHD2", "t": "2026-11-30T22:12:50Z", "trail": [["cheap", "CDK2", true], ["cheap", "GCG", false], ["cheap", "TTR", false], ["mid", "CDK2", false]]}
 {"kind": "verdict", "object": "uniprot:Q9Y2E6", "ok": true, "paper": "PPR844578", "sentence": "Dtx4 exhibited a significant interaction with CDK2 but not with Trim11, indicating that Dtx4 interacts with both TBK1 and CDK2 ( Figure 6C ).", "subject": "uniprot:Q9UHD2", "t": "2026-11-30T22:12:56Z", "trail": [["cheap", "DTX4", true], ["cheap", "HBB", false], ["cheap", "ACTB", false], ["mid", "DTX4", true], ["mid", "HBB", false], ["strong", "DTX4", true], ["strong", "GAPDH", false]]}
 {"candidates": 4, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 2.231, "t": "2026-11-30T22:13:09Z"}
+{"chars": 5074, "kind": "distil", "n": 4, "paper": "PPR627934", "t": "2026-11-30T23:52:06Z"}
+{"code": "unresolved", "gene": "P2RX4", "kind": "refuse", "paper": "PPR627934", "partner": "BAY-1797", "t": "2026-11-30T23:52:06Z"}
+{"code": "unresolved", "gene": "P2RX4", "kind": "refuse", "paper": "PPR627934", "partner": "BX430", "t": "2026-11-30T23:52:08Z"}
+{"code": "unresolved", "gene": "P2RX4", "kind": "refuse", "paper": "PPR627934", "partner": "BX430", "t": "2026-11-30T23:52:08Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR627934", "t": "2026-11-30T23:52:08Z"}
+{"chars": 732, "kind": "distil", "n": 0, "paper": "PPR1090535", "t": "2026-11-30T23:52:11Z"}
+{"kind": "skip", "paper": "PPR898305", "t": "2026-11-30T23:52:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1221922", "t": "2026-11-30T23:52:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR923806", "t": "2026-11-30T23:52:11Z", "why": "no cue window"}
+{"chars": 499, "kind": "distil", "n": 1, "paper": "PPR445801", "t": "2026-11-30T23:52:13Z"}
+{"code": "unresolved", "gene": "NONE", "kind": "refuse", "paper": "PPR445801", "partner": "sialic acid", "t": "2026-11-30T23:52:14Z"}
+{"kind": "skip", "paper": "PPR851280", "t": "2026-11-30T23:52:14Z", "why": "no cue window"}
+{"chars": 466, "kind": "distil", "n": 4, "paper": "PPR758163", "t": "2026-11-30T23:52:16Z"}
+{"chars": 4743, "kind": "distil", "n": 2, "paper": "PPR987762", "t": "2026-11-30T23:52:21Z"}
+{"code": "unresolved", "gene": "SPF30", "kind": "refuse", "paper": "PPR987762", "partner": "SPF30", "t": "2026-11-30T23:52:21Z"}
+{"code": "unresolved", "gene": "SPF30", "kind": "refuse", "paper": "PPR987762", "partner": "SPF30", "t": "2026-11-30T23:52:21Z"}
+{"chars": 1725, "kind": "distil", "n": 2, "paper": "PPR981459", "t": "2026-11-30T23:52:24Z"}
+{"code": "unresolved", "gene": "tyr", "kind": "refuse", "paper": "PPR981459", "partner": "ML233", "t": "2026-11-30T23:52:26Z"}
+{"code": "unresolved", "gene": "tyr", "kind": "refuse", "paper": "PPR981459", "partner": "L-DOPA", "t": "2026-11-30T23:52:27Z"}
+{"kind": "skip", "paper": "PPR843711", "t": "2026-11-30T23:52:27Z", "why": "no cue window"}
+{"chars": 1054, "kind": "distil", "n": 0, "paper": "PPR692546", "t": "2026-11-30T23:52:28Z"}
+{"chars": 1488, "kind": "distil", "n": 1, "paper": "PPR860556", "t": "2026-11-30T23:52:29Z"}
+{"kind": "skip", "paper": "PPR679583", "t": "2026-11-30T23:52:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR978035", "t": "2026-11-30T23:52:29Z", "why": "no cue window"}
+{"chars": 373, "kind": "distil", "n": 0, "paper": "PPR662923", "t": "2026-11-30T23:52:30Z"}
+{"chars": 748, "kind": "distil", "n": 1, "paper": "PPR726199", "t": "2026-11-30T23:52:31Z"}
+{"chars": 745, "kind": "distil", "n": 2, "paper": "PPR810619", "t": "2026-11-30T23:52:34Z"}
+{"code": "unresolved", "gene": "H3R", "kind": "refuse", "paper": "PPR810619", "partner": "DIVERSet compounds", "t": "2026-11-30T23:52:35Z"}
+{"code": "unresolved", "gene": "H4R", "kind": "refuse", "paper": "PPR810619", "partner": "DIVERSet compounds", "t": "2026-11-30T23:52:36Z"}
+{"kind": "skip", "paper": "PPR817334", "t": "2026-11-30T23:52:36Z", "why": "no cue window"}
+{"chars": 635, "kind": "distil", "n": 0, "paper": "PPR790478", "t": "2026-11-30T23:52:37Z"}
+{"chars": 503, "kind": "distil", "n": 1, "paper": "PPR990558", "t": "2026-11-30T23:52:38Z"}
+{"kind": "skip", "paper": "PPR858286", "t": "2026-11-30T23:52:38Z", "why": "no cue window"}
+{"chars": 1512, "kind": "distil", "n": 3, "paper": "PPR725348", "t": "2026-11-30T23:52:40Z"}
+{"kind": "skip", "paper": "PPR609512", "t": "2026-11-30T23:52:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR922446", "t": "2026-11-30T23:52:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1027543", "t": "2026-11-30T23:52:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR717739", "t": "2026-11-30T23:52:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR790530", "t": "2026-11-30T23:52:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1085936", "t": "2026-11-30T23:52:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR844291", "t": "2026-11-30T23:52:41Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q15311", "ok": false, "paper": "PPR758163", "sentence": "RALBP1, a protein recently shown to bind REPS1 and regulate GLUT4 exocytosis in fibroblast, co-precipitated with REPS1 in our screen.", "subject": "uniprot:Q96D71", "t": "2026-11-30T23:52:46Z", "trail": [["cheap", "ralbp1", true], ["cheap", "MB", false], ["cheap", "APOA1", false], ["mid", "ralbp1", true], ["mid", "MB", false], ["strong", "ralbp1", false]]}
+{"kind": "verdict", "object": "uniprot:O95782", "ok": false, "paper": "PPR758163", "sentence": "Furthermore, all five subunits of the endocytotic adaptor protein 2 (AP-2) complex (Ap2a1, Ap2a2, Ap2b1, Ap2m1, and Ap2s1) and associated kinases, Aak1 and Bmp2k, were bound to REPS1.", "subject": "uniprot:Q96D71", "t": "2026-11-30T23:52:51Z", "trail": [["cheap", "ap2a1", true], ["cheap", "MB", false], ["cheap", "ACTB", false], ["mid", "ap2a1", true], ["mid", "MB", false], ["strong", "ap2a1", false]]}
+{"kind": "verdict", "object": "uniprot:Q2M2I8", "ok": false, "paper": "PPR758163", "sentence": "Furthermore, all five subunits of the endocytotic adaptor protein 2 (AP-2) complex (Ap2a1, Ap2a2, Ap2b1, Ap2m1, and Ap2s1) and associated kinases, Aak1 and Bmp2k, were bound to REPS1.", "subject": "uniprot:Q96D71", "t": "2026-11-30T23:52:54Z", "trail": [["cheap", "aak1", true], ["cheap", "GAPDH", false], ["cheap", "GCG", false], ["mid", "aak1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NSY1", "ok": false, "paper": "PPR758163", "sentence": "Furthermore, all five subunits of the endocytotic adaptor protein 2 (AP-2) complex (Ap2a1, Ap2a2, Ap2b1, Ap2m1, and Ap2s1) and associated kinases, Aak1 and Bmp2k, were bound to REPS1.", "subject": "uniprot:Q96D71", "t": "2026-11-30T23:52:59Z", "trail": [["cheap", "bmp2k", true], ["cheap", "MB", false], ["cheap", "CRP", false], ["mid", "bmp2k", true], ["mid", "MB", false], ["strong", "bmp2k", false]]}
+{"kind": "verdict", "object": "uniprot:O60341", "ok": true, "paper": "PPR860556", "sentence": "As shown in Fig. 7B , we confirmed the interaction between endogenous RCOR1 and LSD1 indicating that the LSD1-RCOR1 complex is present in C2C12 myoblasts during early stages of differentiation.", "subject": "uniprot:Q9UKL0", "t": "2026-11-30T23:53:04Z", "trail": [["cheap", "LSD1", true], ["cheap", "GCG", false], ["cheap", "ACTB", false], ["mid", "LSD1", true], ["mid", "GCG", false], ["strong", "LSD1", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:P50570", "ok": false, "paper": "PPR726199", "sentence": "BIN1 and Dyn2 Comprise a Minimal Two-Component MTCF Module.", "subject": "uniprot:O00499", "t": "2026-11-30T23:53:05Z", "trail": [["cheap", "Dyn2 (DNM2)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NRR6", "ok": false, "paper": "PPR990558", "sentence": "The GTPase domain is essential for the interaction with INPP5E and can act as a guanine nucleotide exchange factor for ARL3 8 , 9 , 12 \u2013 14 .", "subject": "uniprot:Q3SXY8", "t": "2026-11-30T23:53:05Z", "trail": [["cheap", "inpp5e", false]]}
+{"kind": "verdict", "object": "uniprot:Q96KQ7", "ok": true, "paper": "PPR725348", "sentence": "In co-immunoprecipitation (Co-IP) assays, we found that while the MYC-G9a \u0394ANK and MYC-G9a SET proteins bind to Flag-Prdm12, MYC-G9a \u0394SET was unable to do so (Fig. 1 A).", "subject": "uniprot:Q9H4Q4", "t": "2026-11-30T23:53:11Z", "trail": [["cheap", "MYC-G9a (G9a)", true], ["cheap", "APOA1", false], ["cheap", "HBB", false], ["mid", "MYC-G9a (G9a)", true], ["mid", "APOA1", false], ["strong", "MYC-G9a (G9a)", true], ["strong", "GAPDH", false]]}
+{"candidates": 8, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 5.1006, "t": "2026-11-30T23:53:24Z"}

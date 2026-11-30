@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40595461",
+  "root": "31d6fc97de3b16d6c7fa1aa4049e72d05d76cc5da0d550fc9cf9db34d1fee47b",
+  "receipt": {
+    "success": true,
+    "transaction": "31d6fc97de3b16d6c7fa1aa4049e72d05d76cc5da0d550fc9cf9db34d1fee47b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4d7d85294f99ef5bda6985b560a51f1a3a5ae89f467b72d8c4dd6ef066c140de",
+            "id": "pmid:40595461",
+            "root": "31d6fc97de3b16d6c7fa1aa4049e72d05d76cc5da0d550fc9cf9db34d1fee47b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:53:24.134Z"
+          },
+          "sig": "UroEHj4iOGPz2izl4JAFWYWTm9XO6E6ZF2Z3eR1VgNR9-UfsVRJ03l0l6pRhuQkna3avdS8pCFObtNDFXuR8Aw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RCOR1 promotes myoblast differentiation and muscle regeneration."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40595461%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d5bc049c89a751df01a96c195e68da293fc2920f9ad7d0f2b73a170626f8c067"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40595461"
+    }
+  ]
+}
