@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36929751",
+  "root": "e68093596da958eb4e2d34166bb86f9e9f4c8536f2d193cc814b62d2cabaca9f",
+  "receipt": {
+    "success": true,
+    "transaction": "e68093596da958eb4e2d34166bb86f9e9f4c8536f2d193cc814b62d2cabaca9f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2a0f6af5c96ae9662239e1aad9635e5737b6cceed87fa21787452a49e5c45aba",
+            "id": "pmid:36929751",
+            "root": "e68093596da958eb4e2d34166bb86f9e9f4c8536f2d193cc814b62d2cabaca9f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:34:51.670Z"
+          },
+          "sig": "i7GeZBwd44YpETrSXS0PWMPixR1TaUJ_KKfDMjt2nP0OaAiivhVmEHVkj8YGwgqBEr5lkoa3Bd-w2TKaqcsuCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Concurrent remodelling of nucleolar 60S subunit precursors by the Rea1 ATPase and Spb4 RNA helicase."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36929751%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4e5b626719c885638739db534c579690408d03d4843929e57d1033f2f1cd1da7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36929751"
+    }
+  ]
+}

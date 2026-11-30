@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37013443",
+  "root": "40a20950e1ae6978842886d7287293115b6ac9be6f95df13556a4b998b17daf9",
+  "receipt": {
+    "success": true,
+    "transaction": "40a20950e1ae6978842886d7287293115b6ac9be6f95df13556a4b998b17daf9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ce9547fdafc99441edb21e170d89c5855cbff3ef0b0acceff25ae95d2aa8a241",
+            "id": "pmid:37013443",
+            "root": "40a20950e1ae6978842886d7287293115b6ac9be6f95df13556a4b998b17daf9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:34:58.498Z"
+          },
+          "sig": "hAvQ3-dLyLcQ7jTWC7EcMTWERm405_vXhc23DYVPK68xGOWpCejEUDfLJEzWXpEcFD29Ql1WmKwusOlRxBw5CQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Calcineurin associates with centrosomes and regulates cilia length maintenance."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37013443%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e8c80785090cae46bec030b180495fdd325a36b2a752a11b89bacdb88a68e337"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37013443"
+    }
+  ]
+}

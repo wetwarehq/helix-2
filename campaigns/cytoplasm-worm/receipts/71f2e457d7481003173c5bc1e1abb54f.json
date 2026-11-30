@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8NA72",
+  "root": "a358a204fc941132276bd2a731eb7d2215e490f7e9992949644908ca7716ea5c",
+  "receipt": {
+    "success": true,
+    "transaction": "a358a204fc941132276bd2a731eb7d2215e490f7e9992949644908ca7716ea5c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d7359b2298a800e508b39a420f5b09476fa8fc6e7c2e17b3ea451e23f3cebed6",
+            "id": "uniprot:Q8NA72",
+            "root": "a358a204fc941132276bd2a731eb7d2215e490f7e9992949644908ca7716ea5c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:34:47.283Z"
+          },
+          "sig": "-Yw6rsYm17Vt6WLpZPGPk4pMahEqNny0oGjeGGUsq-vLEDyLHIfPnSUNc0dS1O5rYW1Ww6nbPtilB6nlDNRlDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Centrosomal protein POC5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8NA72.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a6a564cedd1a9aa877b5a8c77748b9720cccba9383ec040411168ec723551177"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8NA72"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "575"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8NA72.json",
+        "field": "/sequence/length",
+        "digest": "sha256:fb84a9739699e1a2c6c56b5baa0a16047a4d845a5c6615ab9e18bafe688f45d6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8NA72"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q08209"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37013443%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:714bda93b1a6340ae7a5383ecdc018e720f1f31f4a3d9107d6f48509c402ac0d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8NA72",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "YAwva7SjLbnrOGzG2lX8oLfH5GceXqfTeu-X1LPgRF1crAPtrJVhw-4OlOvwjcfhXEvSweSUyzifo9BtE-SICg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37013443"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37013443%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:714bda93b1a6340ae7a5383ecdc018e720f1f31f4a3d9107d6f48509c402ac0d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8NA72",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "wKTfT6zgs5sV_7jlBgSrDvFlNt8I6YdAb_Y-VO_wX3HWUGcOV5WCeWDElIMUqpcLI6wfyFcBFn4lA84KoSfaCQ"
+        }
+      ]
+    }
+  ]
+}

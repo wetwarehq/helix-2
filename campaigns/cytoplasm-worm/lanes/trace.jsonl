@@ -61,3 +61,63 @@
 {"kind": "verdict", "object": "uniprot:Q9HBI5", "ok": true, "paper": "PPR593827", "sentence": "An in vitro binding assay using in vitro translated proteins revealed that HA-tagged CEP89 directly binds to MYC-tagged CEP15 and NCS1 ( Figure 1E ), whereas HA-CEP15 did not bind to NCS1 ( Figure 1F ).", "subject": "uniprot:Q96ST8", "t": "2026-11-30T22:03:21Z", "trail": [["cheap", "MYC-tagged CEP15 (CEP15)", true], ["cheap", "ACTB", false], ["cheap", "ALB", false], ["mid", "MYC-tagged CEP15 (CEP15)", true], ["mid", "ACTB", false], ["strong", "MYC-tagged CEP15 (CEP15)", true], ["strong", "CRP", false]]}
 {"kind": "verdict", "object": "uniprot:P62166", "ok": true, "paper": "PPR593827", "sentence": "An in vitro binding assay using in vitro translated proteins revealed that HA-tagged CEP89 directly binds to MYC-tagged CEP15 and NCS1 ( Figure 1E ), whereas HA-CEP15 did not bind to NCS1 ( Figure 1F ).", "subject": "uniprot:Q96ST8", "t": "2026-11-30T22:03:27Z", "trail": [["cheap", "NCS1", true], ["cheap", "MB", false], ["cheap", "ALB", false], ["mid", "NCS1", true], ["mid", "MB", false], ["strong", "NCS1", true], ["strong", "ACTB", false]]}
 {"candidates": 8, "kind": "turn", "papers": 30, "released": 4, "sealed": 5, "spent": 2.0577, "t": "2026-11-30T22:04:16Z"}
+{"kind": "skip", "paper": "PPR195379", "t": "2026-11-30T22:08:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR103469", "t": "2026-11-30T22:08:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR391260", "t": "2026-11-30T22:08:01Z", "why": "no cue window"}
+{"chars": 863, "kind": "distil", "n": 1, "paper": "PPR178231", "t": "2026-11-30T22:08:02Z"}
+{"code": "unresolved", "gene": "lin-28", "kind": "refuse", "paper": "PPR178231", "partner": "let-7", "t": "2026-11-30T22:08:04Z"}
+{"chars": 414, "kind": "distil", "n": 0, "paper": "PPR47632", "t": "2026-11-30T22:08:05Z"}
+{"candidates": 0, "kind": "turn", "papers": 5, "released": 0, "sealed": 0, "spent": 2.0904, "t": "2026-11-30T22:08:05Z"}
+{"kind": "skip", "paper": "PPR619221", "t": "2026-11-30T22:32:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR883755", "t": "2026-11-30T22:32:46Z", "why": "no cue window"}
+{"chars": 4171, "kind": "distil", "n": 3, "paper": "PPR343561", "t": "2026-11-30T22:32:48Z"}
+{"kind": "skip", "paper": "PPR822835", "t": "2026-11-30T22:32:48Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR851781", "t": "2026-11-30T22:32:48Z", "why": "no cue window"}
+{"chars": 315, "kind": "distil", "n": 0, "paper": "PPR622678", "t": "2026-11-30T22:32:49Z"}
+{"kind": "skip", "paper": "PPR555743", "t": "2026-11-30T22:32:49Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR496859", "t": "2026-11-30T22:32:49Z", "why": "no cue window"}
+{"chars": 5349, "kind": "distil", "n": 4, "paper": "PPR464696", "t": "2026-11-30T22:32:52Z"}
+{"code": "unresolved", "gene": "unc-18", "kind": "refuse", "paper": "PPR464696", "partner": "stx-1", "t": "2026-11-30T22:32:56Z"}
+{"code": "unresolved", "gene": "snb-1", "kind": "refuse", "paper": "PPR464696", "partner": "stx-1", "t": "2026-11-30T22:32:56Z"}
+{"kind": "skip", "paper": "PPR538199", "t": "2026-11-30T22:32:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR682146", "t": "2026-11-30T22:32:56Z", "why": "no cue window"}
+{"chars": 332, "kind": "distil", "n": 1, "paper": "PPR524776", "t": "2026-11-30T22:32:57Z"}
+{"chars": 4416, "kind": "distil", "n": 4, "paper": "PPR571062", "t": "2026-11-30T22:33:01Z"}
+{"chars": 2795, "kind": "distil", "n": 0, "paper": "PPR582454", "t": "2026-11-30T22:33:06Z"}
+{"kind": "skip", "paper": "PPR695776", "t": "2026-11-30T22:33:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR444235", "t": "2026-11-30T22:33:06Z", "why": "no full text"}
+{"chars": 613, "kind": "distil", "n": 2, "paper": "PPR311722", "t": "2026-11-30T22:33:07Z"}
+{"kind": "skip", "paper": "PPR1226259", "t": "2026-11-30T22:33:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR850184", "t": "2026-11-30T22:33:08Z", "why": "no cue window"}
+{"chars": 1164, "kind": "distil", "n": 1, "paper": "PPR474278", "t": "2026-11-30T22:33:09Z"}
+{"chars": 684, "kind": "distil", "n": 1, "paper": "PPR779481", "t": "2026-11-30T22:33:11Z"}
+{"kind": "skip", "paper": "PPR834576", "t": "2026-11-30T22:33:13Z", "why": "no cue window"}
+{"chars": 1352, "kind": "distil", "n": 1, "paper": "PPR449535", "t": "2026-11-30T22:33:14Z"}
+{"chars": 804, "kind": "distil", "n": 0, "paper": "PPR467091", "t": "2026-11-30T22:33:15Z"}
+{"chars": 3252, "kind": "distil", "n": 2, "paper": "PPR558288", "t": "2026-11-30T22:33:17Z"}
+{"code": "unresolved", "gene": "DNMT1", "kind": "refuse", "paper": "PPR558288", "partner": "(GU)20", "t": "2026-11-30T22:33:20Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR558288", "t": "2026-11-30T22:33:20Z"}
+{"kind": "skip", "paper": "PPR1071721", "t": "2026-11-30T22:33:20Z", "why": "no cue window"}
+{"chars": 449, "kind": "distil", "n": 1, "paper": "PPR914992", "t": "2026-11-30T22:33:22Z"}
+{"code": "unresolved", "gene": "CLCC1", "kind": "refuse", "paper": "PPR914992", "partner": "PIP2", "t": "2026-11-30T22:33:23Z"}
+{"chars": 985, "kind": "distil", "n": 1, "paper": "PPR617466", "t": "2026-11-30T22:33:24Z"}
+{"chars": 1079, "kind": "distil", "n": 0, "paper": "PPR762410", "t": "2026-11-30T22:33:27Z"}
+{"chars": 2233, "kind": "distil", "n": 1, "paper": "PPR507043", "t": "2026-11-30T22:33:28Z"}
+{"kind": "verdict", "object": "uniprot:O76616", "ok": false, "paper": "PPR343561", "sentence": "Both MBP and GST pull-downs revealed that the RRM domains of PID-3 and TOFU-6 mediate the interaction between the two proteins and that neither the eTudor domain of TOFU-6 (TOFU-6 eTUDOR ) nor the PID-3 MID are required ( Supplemental Fig. S2A ).", "subject": "uniprot:Q09293", "t": "2026-11-30T22:33:31Z", "trail": [["cheap", "pid-3", true], ["cheap", "CRP", false], ["cheap", "ACTB", false], ["mid", "pid-3", false]]}
+{"kind": "verdict", "object": "uniprot:Q20057", "ok": false, "paper": "PPR343561", "sentence": "While PID-3 RRM-N pulled down ERH-2, PID-3 RRM failed to bind ERH-2 ( Fig. 3 A).", "subject": "uniprot:O76616", "t": "2026-11-30T22:33:35Z", "trail": [["cheap", "erh-2", true], ["cheap", "APOA1", false], ["cheap", "ALB", false], ["mid", "erh-2", false]]}
+{"kind": "verdict", "object": "uniprot:O76616", "ok": true, "paper": "PPR343561", "sentence": "PID-3 pep is unfolded in solution ( Supplemental Fig. S4C ) but forms an amphipathic \u03b1 helix when bound to ERH-2 \u0394C ( Fig. 3 B; Supplemental Fig. S4D ).", "subject": "uniprot:Q20057", "t": "2026-11-30T22:33:41Z", "trail": [["cheap", "PID-3 pep (pid-3)", true], ["cheap", "CRP", false], ["cheap", "GCG", false], ["mid", "PID-3 pep (pid-3)", true], ["mid", "CRP", false], ["strong", "PID-3 pep (pid-3)", true], ["strong", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:O02495", "ok": false, "paper": "PPR464696", "sentence": "The C-terminal half of the synaptobrevin SNARE motif binds to a groove formed by helices H11 and H12 of Munc18-1 ( Figs. 1, E and F , and 2, B and C ), in an analogous position to that observed for Nyv1 bound to Vps33 (fig. S5, A to C) ( 30 ).", "subject": "uniprot:P34815", "t": "2026-11-30T22:33:46Z", "trail": [["cheap", "synaptobrevin (snb-1)", true], ["cheap", "CRP", false], ["cheap", "APOA1", false], ["mid", "synaptobrevin (snb-1)", false]]}
+{"kind": "verdict", "object": "uniprot:P78325", "ok": false, "paper": "PPR524776", "sentence": "When coexpressed in cells, one MS2 interacts with two MCP-24xSuntag molecules, further recruiting 2 \u00d7 24 GFP molecules ( Figure 1A ).", "subject": "uniprot:P15529", "t": "2026-11-30T22:33:50Z", "trail": [["cheap", "MS2", true], ["cheap", "TTR", false], ["cheap", "CALM1", false], ["mid", "MS2", true], ["mid", "TTR", false], ["strong", "MS2", false]]}
+{"kind": "verdict", "object": "uniprot:Q9ZPV5", "ok": true, "paper": "PPR571062", "sentence": "Next to Loc1, Noc3 interacts with the C-terminal part of its heat-repeat domain with its binding partner Noc2 ( Figure 3B , Figure 3\u2014figure supplement 3C ).", "subject": "uniprot:F4IDJ0", "t": "2026-11-30T22:33:56Z", "trail": [["cheap", "NOC2", true], ["cheap", "TTR", false], ["cheap", "LEP", false], ["mid", "NOC2", true], ["mid", "TTR", false], ["strong", "NOC2", true], ["strong", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:P25808", "ok": false, "paper": "PPR571062", "sentence": "Moreover, a yeast two-hybrid interaction between Spb4 and Rrp17 was observed, mediated by the central part of Rrp17 (aa 106\u2013177) that includes amino acids 154\u2013160 ( Figure 3\u2014figure supplement 5C ).", "subject": "uniprot:Q04031", "t": "2026-11-30T22:33:58Z", "trail": [["cheap", "SPB4", true], ["cheap", "ALB", false], ["cheap", "CALM1", false], ["mid", "SPB4", false]]}
+{"kind": "verdict", "object": "uniprot:Q04031", "ok": false, "paper": "PPR571062", "sentence": "Moreover, a yeast two-hybrid interaction between Spb4 and Rrp17 was observed, mediated by the central part of Rrp17 (aa 106\u2013177) that includes amino acids 154\u2013160 ( Figure 3\u2014figure supplement 5C ).", "subject": "uniprot:P25808", "t": "2026-11-30T22:34:01Z", "trail": [["cheap", "RRP17", true], ["cheap", "GAPDH", false], ["cheap", "INS", false], ["mid", "RRP17", false]]}
+{"kind": "verdict", "object": "uniprot:Q92900", "ok": false, "paper": "PPR311722", "sentence": "By these criteria, Pf UPF2-HA co-IPed with both Pf UPF1 and Pf UPF3b, indicating that the core NMD proteins interact with one another in P. falciparum.", "subject": "uniprot:Q9HAU5", "t": "2026-11-30T22:34:02Z", "trail": [["cheap", "Pf UPF1 (UPF1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9BZI7", "ok": false, "paper": "PPR311722", "sentence": "By these criteria, Pf UPF2-HA co-IPed with both Pf UPF1 and Pf UPF3b, indicating that the core NMD proteins interact with one another in P. falciparum.", "subject": "uniprot:Q9HAU5", "t": "2026-11-30T22:34:03Z", "trail": [["cheap", "Pf UPF3b (UPF3B)", false]]}
+{"kind": "verdict", "object": "uniprot:Q07866", "ok": false, "paper": "PPR474278", "sentence": "We show here KIF5A(\u2206exon27) binds to the cargo\u2010binding adaptor KLC1 (Figure 3c ).", "subject": "uniprot:Q12840", "t": "2026-11-30T22:34:06Z", "trail": [["cheap", "KLC1", true], ["cheap", "CALM1", false], ["cheap", "TTR", false], ["mid", "KLC1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y2W6", "ok": false, "paper": "PPR779481", "sentence": "Strikingly, PNLDC1 E30A mutation completely disrupted the PNLDC1 trimming activity without affecting its interaction with TDRKH ( Fig 1C ).", "subject": "uniprot:Q8NA58", "t": "2026-11-30T22:34:09Z", "trail": [["cheap", "Tdrkh", true], ["cheap", "CRP", false], ["cheap", "GAPDH", false], ["mid", "Tdrkh", false]]}
+{"kind": "verdict", "object": "uniprot:A6ND01", "ok": false, "paper": "PPR449535", "sentence": "Thus, our results support the existence of two functional domains in IZUMO1, with binding to JUNO mediated through W148 on the hinge region and cell fusion dependent on three exposed aromatic residues on the four-helix bundle of the Izumo domain.", "subject": "uniprot:Q8IYV9", "t": "2026-11-30T22:34:14Z", "trail": [["cheap", "JUNO", true], ["cheap", "APOA1", false], ["cheap", "ACTB", false], ["mid", "JUNO", true], ["mid", "APOA1", false], ["strong", "JUNO", false]]}
+{"kind": "verdict", "object": "uniprot:P91820", "ok": false, "paper": "PPR617466", "sentence": "We conclude that LST-1 associates with FBF-1 independently of both DNA and RNA and suggest that this is likely true for other LST-1\u2013PUF partnerships.", "subject": "uniprot:Q9N5M6", "t": "2026-11-30T22:34:15Z", "trail": [["cheap", "lst-1", false]]}
+{"kind": "verdict", "object": "uniprot:Q08209", "ok": true, "paper": "PPR507043", "sentence": "GFP\u2013CNA\u03b1 WT (but not GFP\u2013FLAG) co-immunoprecipitated with POC5 WT and showed reduced interaction with POC5 ADARAA ( Fig. 3 D,E), indicating that full-length POC5 binds directly to CN through the PxIxIT motif.", "subject": "uniprot:Q8NA72", "t": "2026-11-30T22:34:21Z", "trail": [["cheap", "CN (PPP3CA)", true], ["cheap", "CRP", false], ["cheap", "GCG", false], ["mid", "CN (PPP3CA)", true], ["mid", "CRP", false], ["strong", "CN (PPP3CA)", true], ["strong", "HBB", false]]}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:34413138\"}", "kind": "refused", "page": "pmid:34413138", "status": 400, "t": "2026-11-30T22:34:48Z"}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:34413138\"}", "kind": "refused", "page": "pmid:34413138", "status": 400, "t": "2026-11-30T22:34:49Z"}
+{"candidates": 15, "kind": "turn", "papers": 30, "released": 3, "sealed": 4, "spent": 2.968, "t": "2026-11-30T22:34:58Z"}
