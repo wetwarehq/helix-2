@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40295503",
+  "root": "20c15d57551a47a54f105b7d3dcae7de9867745e8adbeacdd45640a7de96ddd5",
+  "receipt": {
+    "success": true,
+    "transaction": "20c15d57551a47a54f105b7d3dcae7de9867745e8adbeacdd45640a7de96ddd5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5f82c045ad350cb82457c236fd0ee0af1717fe778ff9fc820962b4f96501aa4b",
+            "id": "pmid:40295503",
+            "root": "20c15d57551a47a54f105b7d3dcae7de9867745e8adbeacdd45640a7de96ddd5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:11.914Z"
+          },
+          "sig": "kwkYXCg-wCzyyCFRaLkWfR9lR4S84ejS5gHntp7Pd7-y5WSID-l3PqVuXDvyA9m590cP-NabQstxwGKRKKGWBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "O-Fucosyltransferase SPINDLY attenuates auxin-induced fruit growth by inhibiting ARF6/8-coactivator mediator complex interaction in Arabidopsis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40295503%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7ae0adab3e19937967bde36c9edd5e4cae958da89e8f2e64a58a0deafa9069b8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40295503"
+    }
+  ]
+}

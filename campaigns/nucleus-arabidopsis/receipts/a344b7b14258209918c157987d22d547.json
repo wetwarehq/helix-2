@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38302462",
+  "root": "df23154517b1efbaa5432ae4017b9980a962df352d22ac0c6cab5b554ba1e313",
+  "receipt": {
+    "success": true,
+    "transaction": "df23154517b1efbaa5432ae4017b9980a962df352d22ac0c6cab5b554ba1e313",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b6345976ba7ebdee066789378294ca2c90d2a21995623a63208e6cae5d166b3b",
+            "id": "pmid:38302462",
+            "root": "df23154517b1efbaa5432ae4017b9980a962df352d22ac0c6cab5b554ba1e313",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:40:08.843Z"
+          },
+          "sig": "bR3RP2tFmUcKm9q984fWEtnRgClK9ULKMKQz6PyvG9BPZgeFSE4D52xPqwDVkFUllZ2GtDpChetpSZiwMGAaBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "HRDE-2 drives small RNA specificity for the nuclear Argonaute protein HRDE-1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38302462%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2c5f6b51bf201f3b6fa3e153eaca141c7b2cffb59d644b1ea542dd01ac393ad2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38302462"
+    }
+  ]
+}
