@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9NR45",
+  "root": "ea96499ca457cc988a8f5d83489b320c9d5aeb88928197e95c518b23be0dfb32",
+  "receipt": {
+    "success": true,
+    "transaction": "ea96499ca457cc988a8f5d83489b320c9d5aeb88928197e95c518b23be0dfb32",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d8950bc01246ce6d55d73d8dcbca9d037d9806ff5da50b44bce9f8610538794c",
+            "id": "uniprot:Q9NR45",
+            "root": "ea96499ca457cc988a8f5d83489b320c9d5aeb88928197e95c518b23be0dfb32",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T22:33:34.950Z"
+          },
+          "sig": "KyqLR6mzJa0LQ4iJcyei1JZp3k6p9n-R-5YMTYQHHsx4a_V2mokUEiZpc7QVvvN1B_38dQ_w6Bxst-jFA2YJBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "N-acetylneuraminate-9-phosphate synthase"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NR45.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:95e522a1c1fc91f8c8f36d47e73eaad9f4b55f7cc458d16384250ec10379c59e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NR45"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "359"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NR45.json",
+        "field": "/sequence/length",
+        "digest": "sha256:9197e4844abed2fea3569a2acf7b0d584c979c333ab7ae10ba6c339898776f5a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NR45"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O60936"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37326306%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d23bca0f5434fe9549d22f1ee92056458315fe6d4f1b3f770cf5e596be57e38e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NR45",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "UanmQf77l7dxQfeZlT7jI2PpfARGru_vFkELW-7JlkQzelEW-PYXYX04guV5sq0LB6xLETxD1U73NA2XuH2YCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37326306"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37326306%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d23bca0f5434fe9549d22f1ee92056458315fe6d4f1b3f770cf5e596be57e38e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NR45",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "UQyOvUYKe85g05EMwclxiIq6gJDvohLW53oSb7gN2Zt6ngP0V1Kr501dhrYwWZO1N1Z-sx-BPLklhvgTdKWkCQ"
+        }
+      ]
+    }
+  ]
+}
