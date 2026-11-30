@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42218098",
+  "root": "2d902f59b6362660a290fd98b3d3af01202f1301cf58a56284abdb235e7a72e3",
+  "receipt": {
+    "success": true,
+    "transaction": "2d902f59b6362660a290fd98b3d3af01202f1301cf58a56284abdb235e7a72e3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1f5a257ad15cbf48512cce0d237191e05871ba46d0a828afad91497821a26101",
+            "id": "pmid:42218098",
+            "root": "2d902f59b6362660a290fd98b3d3af01202f1301cf58a56284abdb235e7a72e3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:56:35.816Z"
+          },
+          "sig": "LGRiJZzz9_Wul_AvCBfcldBq5aSkg5MVb9iCfxgJdBrO0Ysuer8u6h-V3d-VO9vt8XeVhCJYnpVaNLMRWmfpCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The CaMKII D135N mutation blocks kinase activity and reduces GluN2B binding."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42218098%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:608791f3ba126b55604611696405ab3fc13070db9823641d02ea27ebf75b9190"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42218098"
+    }
+  ]
+}

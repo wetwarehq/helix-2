@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9UQM7",
+  "root": "49feecf1cee5a42d6d4fef3ef1a8db833ec88eaf8c4dca2382d151b9fb04d999",
+  "receipt": {
+    "success": true,
+    "transaction": "49feecf1cee5a42d6d4fef3ef1a8db833ec88eaf8c4dca2382d151b9fb04d999",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d98f196b1100ed9586c94e4b5c8a02b871317759c06a8653e1c9aa31c2c662f8",
+            "id": "uniprot:Q9UQM7",
+            "root": "49feecf1cee5a42d6d4fef3ef1a8db833ec88eaf8c4dca2382d151b9fb04d999",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T21:56:33.593Z"
+          },
+          "sig": "R1b6MQTnmplV9ssmztE478uhk9o-J4WmQQIMLisJ5h_et61DRs_tVU7Q5NJOmCxlhCeoAMnqrMr68QzEccdzBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Calcium/calmodulin-dependent protein kinase type II subunit alpha"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UQM7.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e3c167b2b56be7cd1be8183c0f6d757f512087c7e782d8aa7fd2fc3f737bfecd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UQM7"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "478"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UQM7.json",
+        "field": "/sequence/length",
+        "digest": "sha256:200dd69b70a88134b3a939de5f0b10c44a1675344329b9d9a5ad6b7342f978b2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UQM7"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q13224"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42218098%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b5642ec3f31cf44b6658afcc614c76047eb59d7cd5983a34f2d457d24c2ec0e7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UQM7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "07GfsJD5doDzvjjH1FGk_Z6by89IaVST58t1ET3pg6u0lXXKm2S386WdFwG-e_mjQ6rhHxb_ziy2faTKVZdAAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42218098"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42218098%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b5642ec3f31cf44b6658afcc614c76047eb59d7cd5983a34f2d457d24c2ec0e7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UQM7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "-8NZAYREJeuEUsV-1MaldisrzvoF_0WLYYn7IdE5o4mHCid5jzFC75knvPJpirdzLsaiW9568nqn1VdjRHrECw"
+        }
+      ]
+    }
+  ]
+}
