@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37739959",
+  "root": "5fe2e264430bb5813440de9bebdf1ca4d11f63c2577a9ed45a91d6eaa9aa1e0d",
+  "receipt": {
+    "success": true,
+    "transaction": "5fe2e264430bb5813440de9bebdf1ca4d11f63c2577a9ed45a91d6eaa9aa1e0d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9b058623b8a827a25782f5ace5c2b6a304da12e98e340d54bcc012386700dad3",
+            "id": "pmid:37739959",
+            "root": "5fe2e264430bb5813440de9bebdf1ca4d11f63c2577a9ed45a91d6eaa9aa1e0d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:53:28.297Z"
+          },
+          "sig": "6KgASaLEJHD5sBZZfNOlZVu4_gH2w5HF-Idi5Z5X7dwLAqO8RsUiUmOWnDJWmC50tcrjn_U-jcygNPJxNzb2Cg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Conformational dynamics of cohesin/Scc2 loading complex are regulated by Smc3 acetylation and ATP binding."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37739959%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2ada6ab178c6736594877be82656718dbd789e564aaab30540bdc5685a745ae9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37739959"
+    }
+  ]
+}

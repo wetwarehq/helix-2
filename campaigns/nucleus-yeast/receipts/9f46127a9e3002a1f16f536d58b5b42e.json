@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P38989",
+  "root": "be52a5a320a209fa0e4a2303ccbe3d61a61466f89e08c9f8a56092f6fde6e6c2",
+  "receipt": {
+    "success": true,
+    "transaction": "be52a5a320a209fa0e4a2303ccbe3d61a61466f89e08c9f8a56092f6fde6e6c2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "157bc69e5d6d20cdd02d4c80c0466da71dac227a04af90633f941f9bf2f5e382",
+            "id": "uniprot:P38989",
+            "root": "be52a5a320a209fa0e4a2303ccbe3d61a61466f89e08c9f8a56092f6fde6e6c2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:53:19.091Z"
+          },
+          "sig": "CHZIKCRpBKQLB4DLdMeNFpsfPjcsuK6suHAGQR2Ko1ZnxpawUYwbZnOldKxBmuE9n4HPVn7z2a4_XQ44-YBqCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural maintenance of chromosomes protein 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P38989.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a00189c22eb0b1eeb58495a550c956888977f81e34d4a62f23c14e65cfe72282"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38989"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1170"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P38989.json",
+        "field": "/sequence/length",
+        "digest": "sha256:19d0b0d4077454bdec0d553cc96ce822959a5707d28de909cd32395eb0b6f645"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38989"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q08490"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32810145%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7efe9cf887ae551b469ada0a1b6f6979870062fb9c28b6360d275dc0463bc4c7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38989",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HdQ7cT1vljaI4w2Zx6Vr0j9vOToe2mNvVcvGqpc45UUDRd2QKRQS-waGfOQlKPFQGtHiVEmGKNeUnLmo-HuxCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32810145"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32810145%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7efe9cf887ae551b469ada0a1b6f6979870062fb9c28b6360d275dc0463bc4c7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38989",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Bcr8iRTa30sQ9wjB7MKOVGjwSQAmUtk4JxVhHHC_U3S_NG_a4914xIMvi6SLvo3lW1D7eGnbbmK9XxD6rGkVAQ"
+        }
+      ]
+    }
+  ]
+}

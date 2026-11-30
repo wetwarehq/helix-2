@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32810145",
+  "root": "a4ca3d121d45f77e583a2b16cf402511bbb5091ddc78068e2c99448aaaa3e834",
+  "receipt": {
+    "success": true,
+    "transaction": "a4ca3d121d45f77e583a2b16cf402511bbb5091ddc78068e2c99448aaaa3e834",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ed88f15402b84be5b5f290931970f44d320f0f0485b15aeb769348564913c523",
+            "id": "pmid:32810145",
+            "root": "a4ca3d121d45f77e583a2b16cf402511bbb5091ddc78068e2c99448aaaa3e834",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:53:23.875Z"
+          },
+          "sig": "iqimX_RXqBgwcIBuf85Ff-wu95rPBfmgL8Gg8n_HJmzym1S-BUAwWi1dPdj22uAo-bbj4x6MRDMHMgKMLFIxCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Phospho-regulation of the Shugoshin - Condensin interaction at the centromere in budding yeast."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32810145%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:65692b64567f936deedf4bf7665a22c3688dc6a33f193ce9d7ec53a124e556b1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32810145"
+    }
+  ]
+}

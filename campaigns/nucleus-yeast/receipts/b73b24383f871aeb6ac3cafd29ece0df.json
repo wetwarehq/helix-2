@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34369377",
+  "root": "a1a9302db34ed9b4ae386c8e50b98c0814da20ada3366d0367a2e034d7848956",
+  "receipt": {
+    "success": true,
+    "transaction": "a1a9302db34ed9b4ae386c8e50b98c0814da20ada3366d0367a2e034d7848956",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d55a1f60988fde2526eb1c755a8579510f8661f3b666c2b22103e5cf55713c00",
+            "id": "pmid:34369377",
+            "root": "a1a9302db34ed9b4ae386c8e50b98c0814da20ada3366d0367a2e034d7848956",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-30T23:53:26.410Z"
+          },
+          "sig": "J9_Knmo14roSupv9Kn_dZd8lZ0MyNUFBRBEc5GF8neo2KJoyWyNnlKavfjmMLRffuIoHE77DVd6nUJ3udlhgBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Hsp40s play complementary roles in the prevention of tau amyloid formation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34369377%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2433b10079fbd48f3836a2f46d3d0362cc3e6e16a6cde6580422927a6d4d7bc6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34369377"
+    }
+  ]
+}
