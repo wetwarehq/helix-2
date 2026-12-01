@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P63162",
+  "root": "59fbe33a6aea03e1c56fd5330e99001592d47a0e4602ae295e964f985265a58e",
+  "receipt": {
+    "success": true,
+    "transaction": "59fbe33a6aea03e1c56fd5330e99001592d47a0e4602ae295e964f985265a58e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "87112d2479ba1ac26f8a00b833f3d2faa9c7c6d302230588eec94a91ecfbdc90",
+            "id": "uniprot:P63162",
+            "root": "59fbe33a6aea03e1c56fd5330e99001592d47a0e4602ae295e964f985265a58e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:08:32.654Z"
+          },
+          "sig": "m4KeqihGdhukd4HiuqgdC1dXrjWpxDVNIkw41R-JWuNle0a8WkJz74UIj_gixYrXOUT7xMMrx1JraINQtl67Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Small nuclear ribonucleoprotein-associated protein N"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P63162.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:49cbc22404083978fec390b9dfb564912c6b466d8c8ffc1b92dfd738f72ca479"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63162"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "240"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P63162.json",
+        "field": "/sequence/length",
+        "digest": "sha256:6af1f692e9496c6d0b668316eccb93276ae6b6774fa728aac31ff40a38318760"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63162"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9UBB6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29507115%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2844ca688ac999dc93edc3bc5f926eb69b4207e5b000e7ffd13def02c2b45ca5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63162",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "RusUCciWl1reiHoCgyO2q8_-vHf6RegTCq9Pt__vhg81M7JRLFiDyi9cbOdTPt3oEi-dv5pD1QESYfrh9zKzCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:29507115"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29507115%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2844ca688ac999dc93edc3bc5f926eb69b4207e5b000e7ffd13def02c2b45ca5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63162",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "pj8KcLCbiRjcH8zS739vcJLkfKdp9YYclRWS2YEcX1vMyHACq7dDbkKp0A83WiTbskbonVDvyQlajSdTbw3DAg"
+        }
+      ]
+    }
+  ]
+}
