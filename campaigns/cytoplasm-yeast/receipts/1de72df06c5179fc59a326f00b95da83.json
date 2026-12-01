@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P40028",
+  "root": "53974a8251bada604cd4c368ea0db6b7b4da35b18de96e25be127ebce0900869",
+  "receipt": {
+    "success": true,
+    "transaction": "53974a8251bada604cd4c368ea0db6b7b4da35b18de96e25be127ebce0900869",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "529cfc5aedf3fc73aefaa2fa0fbafcf0629eb4ef3e44c21928c17924604a74b6",
+            "id": "uniprot:P40028",
+            "root": "53974a8251bada604cd4c368ea0db6b7b4da35b18de96e25be127ebce0900869",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:58:35.575Z"
+          },
+          "sig": "KWguEgi7kzhdaLoNA73p7abT9q07c2kWZ7HPOPkvyhMyY4HbZYWwnOx37-txxM1NdHGsF7oq8st-AaTTIzzmBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Holliday junction resolvase YEN1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40028.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f92828f603ee57612c45d544c327547a104bbb09dac4a42abe24da595ec8e3ba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40028"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "759"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40028.json",
+        "field": "/sequence/length",
+        "digest": "sha256:b967fb22d506bda1b4d8a878f46c85862f5d71bb7669ecc6b0fe65f5ad19f844"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40028"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q12306"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35333860%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:35cd3f0338019e00fff0f45d745cec1cbd027eb760fd2fdc467b29d7c88a4a41"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40028",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "wdSVANQfSLi5WZoo1fViue92aP07IJ1mymqAqhbLmQOixlkVCNryKEGN6pPfID74iQzw752zxkNTJ9KP4QzsAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35333860"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35333860%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:35cd3f0338019e00fff0f45d745cec1cbd027eb760fd2fdc467b29d7c88a4a41"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40028",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "skGdwXccouRU9PIwpGQvPw8ZUdUOtgnRnkSUCPBfjCLbRXU41S-3fgEO7TkwLPzG-EWlLonjnrXwKnXUqHhBAQ"
+        }
+      ]
+    }
+  ]
+}
