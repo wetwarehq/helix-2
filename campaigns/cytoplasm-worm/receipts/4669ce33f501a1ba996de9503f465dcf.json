@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31815936",
+  "root": "020605ef43d81e770a7519257250e715f4f937711bfb2b9ce6400897cb965eaa",
+  "receipt": {
+    "success": true,
+    "transaction": "020605ef43d81e770a7519257250e715f4f937711bfb2b9ce6400897cb965eaa",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e9366c73ec3dda80b7f226976e2e72bf6ac385910c085b6cb85cf5c4b5144bcc",
+            "id": "pmid:31815936",
+            "root": "020605ef43d81e770a7519257250e715f4f937711bfb2b9ce6400897cb965eaa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T00:45:18.705Z"
+          },
+          "sig": "LCMxIUEY2lF7rKtGVwg9T1S6KlBaR0EmGTgwHlYzz88RSl9ECiRe5pp7GwBukvP-meg6pXVE8g-fq16-u4r8CA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mediator subunit MDT-15/MED15 and Nuclear Receptor HIZR-1/HNF4 cooperate to regulate toxic metal stress responses in Caenorhabditis elegans."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31815936%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f6532b7a3511ba1487daa27a403667182326c7acfd86a3faa1db036a318b1292"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31815936"
+    }
+  ]
+}

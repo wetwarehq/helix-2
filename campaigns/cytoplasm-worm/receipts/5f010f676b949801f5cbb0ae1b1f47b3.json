@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:G5ED47",
+  "root": "4e77434a4ef5d0b56b988f6cc31d5809b03aad3ffc2d138109a8ad22600a4f43",
+  "receipt": {
+    "success": true,
+    "transaction": "4e77434a4ef5d0b56b988f6cc31d5809b03aad3ffc2d138109a8ad22600a4f43",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "076f8ec2c8dc6fe4fd2c1725279d1d7a7599b11b67fc1533ec373da788c52668",
+            "id": "uniprot:G5ED47",
+            "root": "4e77434a4ef5d0b56b988f6cc31d5809b03aad3ffc2d138109a8ad22600a4f43",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T00:45:05.036Z"
+          },
+          "sig": "-BWw0N5fZtSTZbirwKO74-E4YX05qE1JQ7D3wl6H8hovcPDT1b0SnAkQZE0wiZKofkf1lj9K9vZUy3O3R_AgCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "High zinc activated nuclear receptor protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/G5ED47.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:27703896cf3d13f3521cc7f7af500b51f51a147004359848f227da87c24f195c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:G5ED47"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "413"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/G5ED47.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1c49f22f6de9bd15e5e566fa8983be4cfa4709abf0f95edf96dcd3d6249c2649"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:G5ED47"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q21955"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31815936%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:59d123a576f09c8df0565252c13119a9bc157f2fd9c4ce3d3fe91e248c5a1b34"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:G5ED47",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Cy1vs_LOEdgp6b1tSbJAiCX6mgjMyannjGQVcDKRpDkSpRiPjrrB-krjFIEEXYYN6-3XVP1yD-CKKU_2j-2PDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31815936"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31815936%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:59d123a576f09c8df0565252c13119a9bc157f2fd9c4ce3d3fe91e248c5a1b34"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:G5ED47",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "S3P6zGxdmWNrUqu8DqBcKPfiL9knCJxsw-LBvZKfDUIq2yVdANYfIOKyIGVaTQw_BnQIHy-ex8WWThIOqSxdCA"
+        }
+      ]
+    }
+  ]
+}

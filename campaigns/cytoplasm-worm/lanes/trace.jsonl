@@ -185,3 +185,29 @@
 {"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:34223818\"}", "kind": "refused", "page": "pmid:34223818", "status": 400, "t": "2026-11-30T23:27:23Z"}
 {"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:34223818\"}", "kind": "refused", "page": "pmid:34223818", "status": 400, "t": "2026-11-30T23:27:24Z"}
 {"candidates": 5, "kind": "turn", "papers": 30, "released": 2, "sealed": 3, "spent": 4.379, "t": "2026-11-30T23:27:31Z"}
+{"chars": 516, "kind": "distil", "n": 0, "paper": "PPR528730", "t": "2026-12-01T00:44:38Z"}
+{"kind": "skip", "paper": "PPR470419", "t": "2026-12-01T00:44:38Z", "why": "no cue window"}
+{"chars": 2064, "kind": "distil", "n": 2, "paper": "PPR318948", "t": "2026-12-01T00:44:40Z"}
+{"code": "unresolved", "gene": "XKR9", "kind": "refuse", "paper": "PPR318948", "partner": "XKR9", "t": "2026-12-01T00:44:41Z"}
+{"code": "unresolved", "gene": "XKR9", "kind": "refuse", "paper": "PPR318948", "partner": "XKR9", "t": "2026-12-01T00:44:41Z"}
+{"chars": 4948, "kind": "distil", "n": 4, "paper": "PPR72862", "t": "2026-12-01T00:44:44Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR72862", "t": "2026-12-01T00:44:45Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR72862", "t": "2026-12-01T00:44:45Z"}
+{"kind": "skip", "paper": "PPR163513", "t": "2026-12-01T00:44:45Z", "why": "no cue window"}
+{"chars": 1037, "kind": "distil", "n": 0, "paper": "PPR105079", "t": "2026-12-01T00:44:45Z"}
+{"kind": "skip", "paper": "PPR283125", "t": "2026-12-01T00:44:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR82346", "t": "2026-12-01T00:44:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR372001", "t": "2026-12-01T00:44:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR229811", "t": "2026-12-01T00:44:45Z", "why": "no cue window"}
+{"chars": 1592, "kind": "distil", "n": 0, "paper": "PPR82869", "t": "2026-12-01T00:44:46Z"}
+{"kind": "skip", "paper": "PPR244973", "t": "2026-12-01T00:44:46Z", "why": "no cue window"}
+{"chars": 395, "kind": "distil", "n": 0, "paper": "PPR355542", "t": "2026-12-01T00:44:47Z"}
+{"kind": "skip", "paper": "PPR78111", "t": "2026-12-01T00:44:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR9918", "t": "2026-12-01T00:44:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR30272", "t": "2026-12-01T00:44:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR344148", "t": "2026-12-01T00:44:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR69001", "t": "2026-12-01T00:44:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR505593", "t": "2026-12-01T00:44:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR185442", "t": "2026-12-01T00:44:47Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q21955", "ok": true, "paper": "PPR72862", "sentence": "We hypothesized that the addition of zinc might enhance the interaction of HIZR-1 with MDT-15, as shown for other ligand-stimulated NHR-coregulator interactions.", "subject": "uniprot:G5ED47", "t": "2026-12-01T00:44:53Z", "trail": [["cheap", "mdt-15", true], ["cheap", "LEP", false], ["cheap", "APOA1", false], ["mid", "mdt-15", true], ["mid", "LEP", false], ["strong", "mdt-15", true], ["strong", "MB", false]]}
+{"candidates": 1, "kind": "turn", "papers": 20, "released": 1, "sealed": 2, "spent": 5.3376, "t": "2026-12-01T00:45:18Z"}
