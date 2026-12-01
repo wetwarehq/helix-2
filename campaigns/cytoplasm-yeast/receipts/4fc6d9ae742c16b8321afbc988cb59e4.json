@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P53941",
+  "root": "ea5a947765146d16718b4cc302189c2c84d2cd0502b4d92cd45376c376eb937b",
+  "receipt": {
+    "success": true,
+    "transaction": "ea5a947765146d16718b4cc302189c2c84d2cd0502b4d92cd45376c376eb937b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6f04dc3e42545bf6135ba74e21e5fc10da4e75438117d1a5232ea7fbdb58aeb0",
+            "id": "uniprot:P53941",
+            "root": "ea5a947765146d16718b4cc302189c2c84d2cd0502b4d92cd45376c376eb937b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:00:45.471Z"
+          },
+          "sig": "psIcuiEZ9PLO3-gBQlMPmhfnFldZiFxHYBYfHe9j62Vk_SwWczcb7rpsOEvoHmNW4LGS4f6Sl3w_mDObqWwTBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "U3 small nucleolar ribonucleoprotein protein IMP4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P53941.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:17691184e5c7f6d2210ead5eb6ac0814d3c99b448bef3d0b86dbb511ce38c056"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53941"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "290"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P53941.json",
+        "field": "/sequence/length",
+        "digest": "sha256:09895de0407bcb0386733daa14bdb5dfa544505530c634334a05a60f161b71fc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53941"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q99207"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33306676%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:34052805f977df0d5a8659bbf4db9026e5b2f844bfb8bd72cb3b02a597dd2a11"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53941",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "XyuU7QbtkP4XkcVYqOaZ3UUxy7jGIhKafIsRYQo_hCoLrIuaKza5eVzbZ9YMbKShjV6udMSaycy-qDsElDQWCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33306676"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33306676%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:34052805f977df0d5a8659bbf4db9026e5b2f844bfb8bd72cb3b02a597dd2a11"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53941",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "p7ymoIkLYkjnAG94gH8ytEYzBMEFep6wlG06zHmPLbY6ZTZdQHr61YrfmvZU4KDSlE8E3lBqaekkdVwlf4r4DA"
+        }
+      ]
+    }
+  ]
+}
