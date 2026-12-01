@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P56399",
+  "root": "dee969fe84ca5a842f134da23a2324562539a3095167b6ad7b28962e80c36971",
+  "receipt": {
+    "success": true,
+    "transaction": "dee969fe84ca5a842f134da23a2324562539a3095167b6ad7b28962e80c36971",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "039b1496586c83faf446843bfa1b677da4560676762cdb94d7736242426fa86b",
+            "id": "uniprot:P56399",
+            "root": "dee969fe84ca5a842f134da23a2324562539a3095167b6ad7b28962e80c36971",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:53:14.629Z"
+          },
+          "sig": "_8Lrtmjw3pklrOK-WB7OX-zLS55GC_8iLRxhDLgkQEafP8dHoFo_m5tr778G7YzmG4XkDR3Zs7MPyWbnjDFjDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ubiquitin carboxyl-terminal hydrolase 5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P56399.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:cfd4e0953a51dea2752bd3de146aace75db746ba0fe56f36f4e833badd069638"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P56399"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "858"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P56399.json",
+        "field": "/sequence/length",
+        "digest": "sha256:8e46760943785a93c7bbfd1b0e733299b05f4d9fe575cf23087da310db486f7a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P56399"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8K1J5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1026036%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:dc205ab41e7ac001fd6063af4223c1eab6ab37d3352fe221f30ffc26b24f3ffe"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P56399",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Oxm4RxH9u2aFwluRNdf-J0Q6EzTpVp_1rcCWI990RiSeT_v8vBT_kP76xcd9RL5chGy5dXSmECMTgvN31-cTBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1026036"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1026036%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:dc205ab41e7ac001fd6063af4223c1eab6ab37d3352fe221f30ffc26b24f3ffe"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P56399",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ZUEUFH-vVf0x74HUpoRr2TqMz6WUh7sNrNCwaHKDtROTSe0jGKeh3bEn9KhAXIl3KTyfSqsUMuvDkmOr2TkBAg"
+        }
+      ]
+    }
+  ]
+}
