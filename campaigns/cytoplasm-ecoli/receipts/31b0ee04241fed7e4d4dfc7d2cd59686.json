@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36694274",
+  "root": "a8287b8b57b00d45849ec2c19011a76e2bef51ecf433abb94029ffa1b74416bf",
+  "receipt": {
+    "success": true,
+    "transaction": "a8287b8b57b00d45849ec2c19011a76e2bef51ecf433abb94029ffa1b74416bf",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e59fa982ce64078ce61a41487e4673d0d027f763b20df119c6d264d1fd79b925",
+            "id": "pmid:36694274",
+            "root": "a8287b8b57b00d45849ec2c19011a76e2bef51ecf433abb94029ffa1b74416bf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:35:34.785Z"
+          },
+          "sig": "eDs4X8A11Jc_OxY1hjNKxl9e-AGlioyqhgSqGo3ZabRC4zErRBODaMOnBAg03UiPSID3NOabJEAC7Lrv9tO9AQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The crosstalk between microbial sensors ELMO1 and NOD2 shape intestinal immune responses."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36694274%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:53ae3e688514b96d6bb520e42f04850e913a3ff49d488628d003926e1318f22b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36694274"
+    }
+  ]
+}
