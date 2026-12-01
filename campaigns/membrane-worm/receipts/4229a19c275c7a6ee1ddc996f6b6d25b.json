@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35193953",
+  "root": "55243c10dcbbb079d1fde7ae5a18f260877cfd3f208796024fededa1ae9fa587",
+  "receipt": {
+    "success": true,
+    "transaction": "55243c10dcbbb079d1fde7ae5a18f260877cfd3f208796024fededa1ae9fa587",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ff1b3bc0fe819cb62e0b27dc26bd9fb7976b9d9ff799593f11a6e8864d9ab9be",
+            "id": "pmid:35193953",
+            "root": "55243c10dcbbb079d1fde7ae5a18f260877cfd3f208796024fededa1ae9fa587",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:29:13.149Z"
+          },
+          "sig": "JYqevHFdctkmu6b7SHLy-7p6iCqH16iKUc8PxAZ28PV0BgCKwr_XyLnMOVRwJdwIMfrcfsAQaVIwnPH_tK_QAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Stress-induced tyrosine phosphorylation of RtcB modulates IRE1 activity and signaling outputs."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35193953%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:29ea0fd3720583fdaab42f95e0a03feacd54d906e6679542d42cb51e60724764"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35193953"
+    }
+  ]
+}
