@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q9TZC4",
+  "root": "32ad8f8666eaaed2f7a16988f85577d4c5c1f1741f52abb834ad7a464e1f2bcf",
+  "receipt": {
+    "success": true,
+    "transaction": "32ad8f8666eaaed2f7a16988f85577d4c5c1f1741f52abb834ad7a464e1f2bcf",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "10302e00083031c4e828dcd292be84e6d35c0e84544f06ce0cc3307513e366e3",
+            "id": "uniprot:Q9TZC4",
+            "root": "32ad8f8666eaaed2f7a16988f85577d4c5c1f1741f52abb834ad7a464e1f2bcf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:01:27.536Z"
+          },
+          "sig": "EwzbknsKppVSjFsHj2RGyyIm9fZBuZ79dxzjH8HewtQcWYv9p9-kYkcCcgdjkxkD0h8taTJtTwZP5N7lE7TBBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Integrin-linked protein kinase homolog pat-4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9TZC4.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:b61e74678432e4a0dbd93a78eb769b587b2c93db52887a42f13a90e6feaa5f0e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9TZC4"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "466"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9TZC4.json",
+        "field": "/sequence/length",
+        "digest": "sha256:826e27285307a923759de350de081d6218a04f4cff82b20c5ddaa8c60138c066"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9TZC4"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q18685"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35536217%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:58e3b4d04709b60198e518ce8aa28b12db80f20224a87c594e1010a06ff5ae4d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9TZC4",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5mG6H4NU-uVeUK_EaItn0PbyAX7HGgLK1pS6PQyWxJQeLemF3A7R30I6E4zjKBSgTnog_tx6uQlp1fBWTwriCw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O16785"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35536217%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:58e3b4d04709b60198e518ce8aa28b12db80f20224a87c594e1010a06ff5ae4d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9TZC4",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "WXH9zb_m34Y9Gl6b1sacwCVZwRChFtBEw__RzM0arxP6-w9V8cfdTj8TAgJC70NoRDfVOVEsa0N6dFAN0hnfBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35536217"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35536217%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:58e3b4d04709b60198e518ce8aa28b12db80f20224a87c594e1010a06ff5ae4d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9TZC4",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "v9bribG31Gw5uO6nhzisoHoyAzll-1QPrxfe9zMHeEefHZBZqH21Kg88b39qpngdfCk8qRhHlaML1QWxT7dxCg"
+        }
+      ]
+    }
+  ]
+}
