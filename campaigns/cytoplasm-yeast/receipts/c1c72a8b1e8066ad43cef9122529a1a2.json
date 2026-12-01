@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q99207",
+  "root": "9c56124c1b8b245db7080416259dcd388eb505fc879f48a1f67815c41117ba9e",
+  "receipt": {
+    "success": true,
+    "transaction": "9c56124c1b8b245db7080416259dcd388eb505fc879f48a1f67815c41117ba9e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bae9bdb5fef3511d4dc067c9c1bf94ae56dd83c5a391390992d61b9648c5c37c",
+            "id": "uniprot:Q99207",
+            "root": "9c56124c1b8b245db7080416259dcd388eb505fc879f48a1f67815c41117ba9e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:01:38.703Z"
+          },
+          "sig": "GdP-R_xbUBkN3bUFIH-3RQww5t2GhSxduQ4fAZ_GaNDaF_KddI4A9hJFLfK4aDFEr-5bNmmJOG2Y6HF7uVQzDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nucleolar complex protein 14"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99207.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:49c4520a335a8ba50c6138d381452c7aaf63a96ed2d5de124e52dea1657308db"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99207"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "810"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99207.json",
+        "field": "/sequence/length",
+        "digest": "sha256:5d85be4cc5af40a7cf2c4f0818d92689c185fdea6566745ef26305d80413f483"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99207"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P53941"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33306676%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:34052805f977df0d5a8659bbf4db9026e5b2f844bfb8bd72cb3b02a597dd2a11"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99207",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "RsrHqHMMlcWF6D2iZTVwGOtrPrl1xWOZbHUxtyJFOrIi1Ci0FaLYeYTKvlwfut9wxVQ95tGiyhnHQD2p0bHmDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33306676"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33306676%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:34052805f977df0d5a8659bbf4db9026e5b2f844bfb8bd72cb3b02a597dd2a11"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99207",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Fa3tr1qkaYdpLSZ5dvmOgGQw4-TMjLHQWTZVc_D4YzDz1u6XsIdPZeyF2DsKhB7padhqGkXQzEMmsB_1HcAgDQ"
+        }
+      ]
+    }
+  ]
+}
