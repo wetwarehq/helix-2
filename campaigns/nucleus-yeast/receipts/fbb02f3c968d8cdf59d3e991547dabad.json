@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31943017",
+  "root": "9d30c1f5333ef79e8faeaa27f5a88ea26a6a1587bd7e72b41ba00bfc491595de",
+  "receipt": {
+    "success": true,
+    "transaction": "9d30c1f5333ef79e8faeaa27f5a88ea26a6a1587bd7e72b41ba00bfc491595de",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "946e6fbeb8618e4d6500266c87422c39e3304b9b62ca7e30d60cad1fab408aa7",
+            "id": "pmid:31943017",
+            "root": "9d30c1f5333ef79e8faeaa27f5a88ea26a6a1587bd7e72b41ba00bfc491595de",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:10:36.849Z"
+          },
+          "sig": "6CvVCx4PMU9iOpw5MABP7Zn60f8GI6TEqTMLiBYd9JVd32rOpUgbnKMcfaJoJQ7LsRlKv8K3V7IuqQhxN5fhDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A VPS13D spastic ataxia mutation disrupts the conserved adaptor-binding site in yeast Vps13."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31943017%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:676f086788a54c19cadda24d7c318b49d31f5e871d3912e348f6f1e439966943"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31943017"
+    }
+  ]
+}
