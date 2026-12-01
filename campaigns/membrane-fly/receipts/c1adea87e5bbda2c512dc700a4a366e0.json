@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36123402",
+  "root": "d48728a6103b5745b3213eeb0ea769ce4cec2c0e560e46a9d48e66c043f77ed3",
+  "receipt": {
+    "success": true,
+    "transaction": "d48728a6103b5745b3213eeb0ea769ce4cec2c0e560e46a9d48e66c043f77ed3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "af135693a2a9b9d0d47184175297b8f5e71888ddd376de6cc85e99bfb7727b98",
+            "id": "pmid:36123402",
+            "root": "d48728a6103b5745b3213eeb0ea769ce4cec2c0e560e46a9d48e66c043f77ed3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:48:43.101Z"
+          },
+          "sig": "a8z4z6DGM4YZbxR47m9XHvS2bLOjhk_csWKiLfgRv1_StwGV5GR7-IaRxmf4NGcjzmRLRp7dpJ0VKC1s_B-dDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The inner nuclear membrane protein Lem2 coordinates RNA degradation at the nuclear periphery."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36123402%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4118cc6ae9653eedf35cffdcb78d606cb9c93b4b8f183d91c600d12d9a5e5f42"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36123402"
+    }
+  ]
+}
