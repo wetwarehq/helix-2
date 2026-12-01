@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34132490",
+  "root": "4fbdb041b402b4af297fe1b46cee2e177ec017c7531d911882a520f4a8d59cbe",
+  "receipt": {
+    "success": true,
+    "transaction": "4fbdb041b402b4af297fe1b46cee2e177ec017c7531d911882a520f4a8d59cbe",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "90e64c93e0d2487e9e1657844bb734ee7cd9e7a5067dafa88529dd2dcd18f9fc",
+            "id": "pmid:34132490",
+            "root": "4fbdb041b402b4af297fe1b46cee2e177ec017c7531d911882a520f4a8d59cbe",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:01:19.051Z"
+          },
+          "sig": "gOg5GM_gLWsEl9K_1ke9-EiacPVrv-2gIm8BEqOHlm85dVEQI-wmZof7eEczwmHncVkOW5KHpDnUhKaJ7vKzDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Precise transcriptional control of cellular quiescence by BRAVO/WOX5 complex in Arabidopsis roots."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34132490%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:63bcbd3e1753326691b327f9ed7b7bb3b03089762a4d93ea735edac31ddc51b5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34132490"
+    }
+  ]
+}
