@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31804178",
+  "root": "3d20e448d45dcd7aee7b15f39ae4b973d6fa232fb9a7774624bea5c80ead7ccd",
+  "receipt": {
+    "success": true,
+    "transaction": "3d20e448d45dcd7aee7b15f39ae4b973d6fa232fb9a7774624bea5c80ead7ccd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "deed66fe738d2b502134ddb6d037729cf1430437a2fbd1fc0fb4900362890cda",
+            "id": "pmid:31804178",
+            "root": "3d20e448d45dcd7aee7b15f39ae4b973d6fa232fb9a7774624bea5c80ead7ccd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T09:39:36.158Z"
+          },
+          "sig": "DBmh0qxxMcrWrErl1GeFQsGNC4BIsRFWBo5yjaX_Lc32OdFEx_VoIMH02ZrMyyKTZO0eVRz1b2frJRDWruTzCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular determinants of the Ska-Ndc80 interaction and their influence on microtubule tracking and force-coupling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31804178%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4f2cd4f9f41ccd59bf7409e7a21d6270421c42742371dde72653cb4369ec8dbb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31804178"
+    }
+  ]
+}
