@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39405305",
+  "root": "906363e8d69294dabb21d05e160075616387375168eab383336c744a4255e25f",
+  "receipt": {
+    "success": true,
+    "transaction": "906363e8d69294dabb21d05e160075616387375168eab383336c744a4255e25f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7a16ad2537b95b5ccfeca195b89c7e5096e9e92d99a80f6b87977375ced51711",
+            "id": "pmid:39405305",
+            "root": "906363e8d69294dabb21d05e160075616387375168eab383336c744a4255e25f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:48:56.105Z"
+          },
+          "sig": "4zZ0LBGda6hKrBB7Uno_Kydu22WPPfbRhTWh5IQ7g34Ybp_fBhH9cgjpEAiu51pjdMncg4nRmyo5VNuOZcFdCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "INO80 regulates chromatin accessibility to facilitate suppression of sex-linked gene expression during mouse spermatogenesis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39405305%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0444a8ce262c60390639cedb3fd8eea2282971cefd7a307a8b2c7ed1470b5b35"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39405305"
+    }
+  ]
+}
