@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32553117",
+  "root": "ccf32af5e0fdca10f0513549e8425fd0491f6e6d9c7c0133730ae6e1233ad301",
+  "receipt": {
+    "success": true,
+    "transaction": "ccf32af5e0fdca10f0513549e8425fd0491f6e6d9c7c0133730ae6e1233ad301",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c68243a73ee9f65710959baaf941d7bffaeb8fa904490e654a9e81089ab79798",
+            "id": "pmid:32553117",
+            "root": "ccf32af5e0fdca10f0513549e8425fd0491f6e6d9c7c0133730ae6e1233ad301",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:49:15.853Z"
+          },
+          "sig": "kxVasdDMX4pjcIWuzEh3ayi4cmCt5Q3W84VJ27UI8qUBQA1AxDFH0H1BWEMfReEw8Q4Y-sr_5mOy8roMWDP3Cw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A quantitative inventory of yeast P body proteins reveals principles of composition and specificity."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32553117%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2db48e31a2d955c0aeb029e753e8d5357278f92d82ac8b67bbe7116edfed6bc9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32553117"
+    }
+  ]
+}
