@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P23198",
+  "root": "ed12844e73678d2813ce53560b300068f7c525f04db81ec3b4bc4a43917bfab8",
+  "receipt": {
+    "success": true,
+    "transaction": "ed12844e73678d2813ce53560b300068f7c525f04db81ec3b4bc4a43917bfab8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "20be75fc0527417a465eede8a5389345ba6a2fdbd8148508e7a088e200f065f6",
+            "id": "uniprot:P23198",
+            "root": "ed12844e73678d2813ce53560b300068f7c525f04db81ec3b4bc4a43917bfab8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:31:50.646Z"
+          },
+          "sig": "xr0Ekh0Pi_qeuy-AOrczccAhNi3qgOvhMuECt9rH2wujaTin5Su3dIqZ680Qbs8Bt_EN3i2IKH7wWJF_92f4BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Chromobox protein homolog 3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P23198.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:63fca2c556331f8ca7505024f3c924707ae8b66cef81cd631326f2df74dd3f48"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P23198"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "183"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P23198.json",
+        "field": "/sequence/length",
+        "digest": "sha256:b8aed072d29403ece56ae9641638ddd50d420f950bde0eefc092ee8879554141"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P23198"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q6Q783"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40781223%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9fd45f3e6f748784a5a1cc810366a7293b7ce90f93ca261c36a03a2232aeddf4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P23198",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "VSdDz0-S41DzJoCXhTd2O9mZf6pSZEdbp_xHUKvKPaJXf_AIsj_QRX9hcHuLM-uOEzp_fj-BRf_2o8rPOT_aAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40781223"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40781223%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9fd45f3e6f748784a5a1cc810366a7293b7ce90f93ca261c36a03a2232aeddf4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P23198",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5Uc-Fl8ukaXfKvWX-K6EILNzzW1ijXuep4OumDVv0X-b_DmJANWMiU2izJvJYoKjgZl60eoSnT9X6pE0UR7RDQ"
+        }
+      ]
+    }
+  ]
+}
