@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:G5EGU9",
+  "root": "85d80438859d80cf736d57ac5452fcce0404576677cffb36dca2333599af8d56",
+  "receipt": {
+    "success": true,
+    "transaction": "85d80438859d80cf736d57ac5452fcce0404576677cffb36dca2333599af8d56",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "59805c269360096b682d7bba9ba0f9d807ccf82362624ff089a1912e4c5f4cd9",
+            "id": "uniprot:G5EGU9",
+            "root": "85d80438859d80cf736d57ac5452fcce0404576677cffb36dca2333599af8d56",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:46:47.505Z"
+          },
+          "sig": "pkPNIBmZOmmLMdrot8L56ZAxDf-ZZJHONOhiJ20ePVxaSQiN1B3dVEBXah96ImQPda2kDayDowMrv6JGlEKkAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Suppressor of zyg-1 protein 20"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/G5EGU9.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:49434af561f8b2d939ecbcc154c7d18280370595329d24b91149d6ab83fd7ee9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:G5EGU9"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "558"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/G5EGU9.json",
+        "field": "/sequence/length",
+        "digest": "sha256:dd8e8c8c9dae8978f122d7bcf3d0d49f6a0e86b9fc35528f55e78f7408927bb1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:G5EGU9"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:G5ED29"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:27689799%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7f2a7a7ff203698f19f9d37aab3e6620e63f083f2f0d818e0ee83d8503b91ffc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:G5EGU9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "s0YHLDMo-8WRkS9I1jUEXOCEYlXZbj8UO_vptd4H5mYeZJZzbLmxvZ_jOZ2XoEI63Htgd8dCnizx9kBXY5UFDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:27689799"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:27689799%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7f2a7a7ff203698f19f9d37aab3e6620e63f083f2f0d818e0ee83d8503b91ffc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:G5EGU9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ZIlwlM4A35Kxn43KO7Y7uqA_cMpQIg1PkzrkWSmhivbs2_KpnzB_qzreaqIOYk-zUe6CfQBAlEjwNwv0H2P9Cw"
+        }
+      ]
+    }
+  ]
+}
