@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P50406",
+  "root": "b4af70eca93cf945c246c21547e6482e9aa3896e8ea0f769bf346445b214b09e",
+  "receipt": {
+    "success": true,
+    "transaction": "b4af70eca93cf945c246c21547e6482e9aa3896e8ea0f769bf346445b214b09e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "34ce2c7c80e07d4e9678a2a6a01b6960d48793eb166edd1d59956ca43cce5f01",
+            "id": "uniprot:P50406",
+            "root": "b4af70eca93cf945c246c21547e6482e9aa3896e8ea0f769bf346445b214b09e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:38:58.309Z"
+          },
+          "sig": "3HL5DBDVj1rWaHvRBKLYo9vT0ZGOGGeh5bo7hqUGnvxf9l-CwRzeF6xH7PZNq7AAFisCadU9J2TU_nM6yC0cBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "5-hydroxytryptamine receptor 6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P50406.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1bf61557afbec92e138d23ea3658cdf12f2262e6dfeeedcab42cc95a8ff08a10"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P50406"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "440"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P50406.json",
+        "field": "/sequence/length",
+        "digest": "sha256:e3f6959781c353c201d378e02d9da532601673e08a1706fa15a5ebbd9ea1bd36"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P50406"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9UNT1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33372037%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e74571870b3ec1be12eac044fbd7bff589cb7edf32c952f7f7605286e9377371"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P50406",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "8X4j2uD8-dxTh8IC03PS5P5s5koA7KITJkm8iPBBSRrlo_4NDHowX73KYf7a7_i9iD77wjCDt0arCGEGda-3AQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33372037"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33372037%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e74571870b3ec1be12eac044fbd7bff589cb7edf32c952f7f7605286e9377371"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P50406",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "sQwKXh2j1uJQD_SQooSj5oDGc1sb8mYCtCkfgj2fUNjM6q68KUF66ytnKF0R6vpa8Bfa0po3RCNGmnl3IdyWDA"
+        }
+      ]
+    }
+  ]
+}
