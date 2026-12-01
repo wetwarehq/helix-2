@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36604605",
+  "root": "b944b2f651f16a8894d610418d264ff8ff1135828fa9e181dd266bf6b61f14e6",
+  "receipt": {
+    "success": true,
+    "transaction": "b944b2f651f16a8894d610418d264ff8ff1135828fa9e181dd266bf6b61f14e6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dbdd53b421012526f37a2d39c5225859137dfcf3d54fcbc00407d1c40f5ecf52",
+            "id": "pmid:36604605",
+            "root": "b944b2f651f16a8894d610418d264ff8ff1135828fa9e181dd266bf6b61f14e6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:48:47.999Z"
+          },
+          "sig": "-O2o3RHtjqCpc2tC7xa97GJBs2UXxiB8zQwsbihoWySaECdmuPAvhxJfbVT0L0r_s7-oiwb1Rx637-2pT9CMAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Impaired OTUD7A-dependent Ankyrin regulation mediates neuronal dysfunction in mouse and human models of the 15q13.3 microdeletion syndrome."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36604605%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6e308e6f5547b7a26dd39f355c675dca1f51524d16aa0b92d25a126205db5360"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36604605"
+    }
+  ]
+}
