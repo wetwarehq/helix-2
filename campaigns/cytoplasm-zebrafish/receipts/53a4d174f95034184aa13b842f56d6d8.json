@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36197978",
+  "root": "64b2be2a5716feb29ff0465927034181bb97a87903a4a395b8bf00795af5ad51",
+  "receipt": {
+    "success": true,
+    "transaction": "64b2be2a5716feb29ff0465927034181bb97a87903a4a395b8bf00795af5ad51",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "960ed6f8c79fd6e6c759e80774ea4d4d79ac2d75b43a40983074ba47a563da4a",
+            "id": "pmid:36197978",
+            "root": "64b2be2a5716feb29ff0465927034181bb97a87903a4a395b8bf00795af5ad51",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:20:20.417Z"
+          },
+          "sig": "YJcOvaCO8XCTzC8hyWmowV9ERwKFoPCKuPDUU3O29Yv6ykwZo3QR8R3ZFJY1Rsf83IKCycWMDF4tezx6wjd1Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "POU2AF2/C11orf53 functions as a coactivator of POU2F3 by maintaining chromatin accessibility and enhancer activity."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36197978%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d1863712c10fa3d5f4ef3e4c0c392b880c36121ea3b1b56bf19088a5ab30fd21"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36197978"
+    }
+  ]
+}
