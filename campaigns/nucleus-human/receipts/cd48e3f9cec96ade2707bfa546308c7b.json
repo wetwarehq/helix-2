@@ -1,0 +1,74 @@
+{
+  "page": "uniprot:P04150",
+  "root": "dfae3d03d33ff4c4b20b6637ac8c58dbbc2277c4d4f7217d1eb472ac26d6e699",
+  "receipt": {
+    "success": true,
+    "transaction": "dfae3d03d33ff4c4b20b6637ac8c58dbbc2277c4d4f7217d1eb472ac26d6e699",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3d3aaf6e8eefccecfc8a1d8e5a9dd42a929867691bf1a5219e77afd89620c765",
+            "id": "uniprot:P04150",
+            "root": "dfae3d03d33ff4c4b20b6637ac8c58dbbc2277c4d4f7217d1eb472ac26d6e699",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:29:36.298Z"
+          },
+          "sig": "fcWvegi_PdNsxb_oedB7eSn_hX9PmWt813oQPYI8ME24HQVqYxXUNcO7ShPSt_BQdg2apjVkZD123fWTY29vCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q13761"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1015579%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:ab984c26a7567793d7b72e23e5fe3b6353a2ea8338672718318c745c8087d8f7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04150",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Min33v_6VEzHdGkJwbudOD1r6kl1QWzbQW56aC0Z-DodnZxoRDeVgOhnNG9Qmt2-t-J7UuyeIgq9YF3rTUCzAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1015579"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1015579%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:ab984c26a7567793d7b72e23e5fe3b6353a2ea8338672718318c745c8087d8f7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04150",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1hIY4yOb9X7ciURPj-nPikSe8i2qJTEwwjtz-DK7rDkFWf8Of5i_zzoPm2oZhi8AQ7n4JT-J9EmPltJ2MbnECw"
+        }
+      ]
+    }
+  ]
+}
