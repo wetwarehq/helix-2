@@ -926,3 +926,47 @@
 {"body": "{\"code\":\"unavailable\",\"id\":\"pmid:42192422\"}", "kind": "refused", "page": "pmid:42192422", "status": 503, "t": "2026-12-01T06:47:39Z"}
 {"body": "{\"code\":\"unavailable\",\"id\":\"pmid:42192422\"}", "kind": "refused", "page": "pmid:42192422", "status": 503, "t": "2026-12-01T06:47:53Z"}
 {"candidates": 10, "kind": "turn", "papers": 30, "released": 3, "sealed": 4, "spent": 6.2041, "t": "2026-12-01T06:48:41Z"}
+{"chars": 3988, "kind": "distil", "n": 1, "paper": "PPR961629", "t": "2026-12-01T07:47:36Z"}
+{"code": "unresolved", "gene": "Dtx2", "kind": "refuse", "paper": "PPR961629", "partner": "ADP-ribosyl-Cys", "t": "2026-12-01T07:47:39Z"}
+{"kind": "skip", "paper": "PPR1074247", "t": "2026-12-01T07:47:39Z", "why": "no cue window"}
+{"chars": 484, "kind": "distil", "n": 0, "paper": "PPR1215827", "t": "2026-12-01T07:47:40Z"}
+{"chars": 570, "kind": "distil", "n": 0, "paper": "PPR905809", "t": "2026-12-01T07:47:41Z"}
+{"chars": 1994, "kind": "distil", "n": 2, "paper": "PPR733771", "t": "2026-12-01T07:47:43Z"}
+{"kind": "skip", "paper": "PPR1226025", "t": "2026-12-01T07:47:45Z", "why": "no cue window"}
+{"chars": 756, "kind": "distil", "n": 0, "paper": "PPR945259", "t": "2026-12-01T07:47:45Z"}
+{"kind": "skip", "paper": "PPR1081116", "t": "2026-12-01T07:47:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1220178", "t": "2026-12-01T07:47:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR962479", "t": "2026-12-01T07:47:45Z", "why": "no cue window"}
+{"chars": 676, "kind": "distil", "n": 0, "paper": "PPR811053", "t": "2026-12-01T07:47:46Z"}
+{"chars": 490, "kind": "distil", "n": 0, "paper": "PPR615087", "t": "2026-12-01T07:47:47Z"}
+{"kind": "skip", "paper": "PPR1229129", "t": "2026-12-01T07:47:47Z", "why": "no cue window"}
+{"chars": 3374, "kind": "distil", "n": 0, "paper": "PPR609248", "t": "2026-12-01T07:47:48Z"}
+{"kind": "skip", "paper": "PPR840149", "t": "2026-12-01T07:47:48Z", "why": "no cue window"}
+{"chars": 1461, "kind": "distil", "n": 1, "paper": "PPR970592", "t": "2026-12-01T07:47:49Z"}
+{"kind": "skip", "paper": "PPR780242", "t": "2026-12-01T07:47:50Z", "why": "no cue window"}
+{"chars": 1756, "kind": "distil", "n": 2, "paper": "PPR754207", "t": "2026-12-01T07:47:52Z"}
+{"code": "unresolved", "gene": "Ar", "kind": "refuse", "paper": "PPR754207", "partner": "Ewsr1-Wt1", "t": "2026-12-01T07:47:53Z"}
+{"chars": 773, "kind": "distil", "n": 0, "paper": "PPR1062958", "t": "2026-12-01T07:47:55Z"}
+{"chars": 1306, "kind": "distil", "n": 1, "paper": "PPR973398", "t": "2026-12-01T07:47:56Z"}
+{"kind": "skip", "paper": "PPR1047462", "t": "2026-12-01T07:47:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR927245", "t": "2026-12-01T07:47:57Z", "why": "no cue window"}
+{"chars": 947, "kind": "distil", "n": 2, "paper": "PPR819438", "t": "2026-12-01T07:47:59Z"}
+{"kind": "skip", "paper": "PPR758310", "t": "2026-12-01T07:48:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1006220", "t": "2026-12-01T07:48:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR567040", "t": "2026-12-01T07:48:02Z", "why": "no cue window"}
+{"chars": 414, "kind": "distil", "n": 0, "paper": "PPR645733", "t": "2026-12-01T07:48:03Z"}
+{"kind": "skip", "paper": "PPR675160", "t": "2026-12-01T07:48:03Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1224563", "t": "2026-12-01T07:48:03Z", "why": "no cue window"}
+{"chars": 532, "kind": "distil", "n": 1, "paper": "PPR1006236", "t": "2026-12-01T07:48:04Z"}
+{"kind": "verdict", "object": "uniprot:A6PWY4", "ok": true, "paper": "PPR733771", "sentence": "We then hypothesized that circSMAD3 functions as a scaffold, enhancing hnRNPA1's binding to the E3 ligase WDR76, thereby mediating the degradation of hnRNPA1.", "subject": "uniprot:P49312", "t": "2026-12-01T07:48:09Z", "trail": [["cheap", "E3 ligase WDR76 (Wdr76)", true], ["cheap", "TTR", false], ["cheap", "CALM1", false], ["panel_a", "E3 ligase WDR76 (Wdr76)", false], ["panel_b", "E3 ligase WDR76 (Wdr76)", true], ["strong", "E3 ligase WDR76 (Wdr76)", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:O35129", "ok": false, "paper": "PPR733771", "sentence": "Further truncation experiments confirmed that the RGG\u2010M9 domain in hnRNPA1 was mainly bound to circSMAD3, consistent with PHB2, a direct hnRNPA1 repressor.", "subject": "uniprot:P49312", "t": "2026-12-01T07:48:10Z", "trail": [["cheap", "Phb2", false]]}
+{"kind": "verdict", "object": "uniprot:P01580", "ok": false, "paper": "PPR970592", "sentence": "IFN\u03b3 binding to IFNGR induces phosphorylation of the transcription factor STAT1, which forms a homodimer that translocates to the nucleus and binds to IFN\u03b3 activated sites in DNA.", "subject": "uniprot:P15261", "t": "2026-12-01T07:48:11Z", "trail": [["cheap", "IFN\u03b3 (Ifng)", false]]}
+{"kind": "verdict", "object": "uniprot:Q61545", "ok": true, "paper": "PPR754207", "sentence": "We observed a complex formation between AR and EWSR1 but not with WT1, providing further evidence that EWSR1 domains but not WT1 domains are involved in the interaction between AR and EWSR1::WT1 (Fig. 3D ).", "subject": "uniprot:P19091", "t": "2026-12-01T07:48:14Z", "trail": [["cheap", "Ewsr1", true], ["cheap", "ACTB", false], ["cheap", "APOA1", false], ["panel_a", "Ewsr1", true], ["panel_b", "Ewsr1", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:P56959", "ok": false, "paper": "PPR973398", "sentence": "The m6A reader YTHDC1 was strongly enriched in FUS RNA condensates according to HyPro-MS (in the top five enriched proteins versus ACTB probe; FC = 2.41, P adj = 0.011) and immunofluorescence validation ( Fig. 5H ).", "subject": "uniprot:E9Q5K9", "t": "2026-12-01T07:48:15Z", "trail": [["cheap", "Fus", false]]}
+{"kind": "verdict", "object": "uniprot:O08665", "ok": false, "paper": "PPR819438", "sentence": "By inferring a signal strength at each spatial position, CytoSignal can identify continuous spatial gradients of signal strength.", "subject": "uniprot:P97333", "t": "2026-12-01T07:48:16Z", "trail": [["cheap", "Sema3a", false]]}
+{"kind": "verdict", "object": "uniprot:Q03137", "ok": false, "paper": "PPR819438", "sentence": "We then performed a similar analysis in the Slide-tags data by plotting the LRscore of the interaction between ephrin-B1 and ephrin type-A receptor 4, encoded by the genes Efnb1 and Epha4, respectively, in each nucleus against its distance from the tissue centroid (Fig. 2p ).", "subject": "uniprot:P52795", "t": "2026-12-01T07:48:17Z", "trail": [["cheap", "ephrin type-A receptor 4, encoded by the genes Efnb1 and Epha4, respectively (Epha4)", false]]}
+{"kind": "verdict", "object": "chebi:137113", "ok": false, "paper": "PPR1006236", "sentence": "Based principally on the JQ1 compound 27 , a number of different BET PROTACs have been developed, including the VHL-recruiting ARV-771 28 and MZ1 29 tools, and the CRBN-recruiting dBET6 30 compound.", "subject": "uniprot:Q9ESU6", "t": "2026-12-01T07:48:18Z", "trail": [["cheap", "JQ1 compound (JQ1)", false]]}
+{"kind": "post_error", "page": "uniprot:P49312", "stderr": "transcribe timed out", "t": "2026-12-01T08:34:36Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P49312\"}", "kind": "refused", "page": "uniprot:P49312", "status": 503, "t": "2026-12-01T08:35:23Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P49312\"}", "kind": "refused", "page": "uniprot:P49312", "status": 503, "t": "2026-12-01T08:37:06Z"}
+{"candidates": 8, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 6.289, "t": "2026-12-01T08:38:47Z"}
