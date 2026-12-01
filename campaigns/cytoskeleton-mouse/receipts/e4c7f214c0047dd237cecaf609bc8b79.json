@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40025044",
+  "root": "36d590b595f34f5c91caa41b6ce4194a6105f5dade510d43eae6531e7fb774b2",
+  "receipt": {
+    "success": true,
+    "transaction": "36d590b595f34f5c91caa41b6ce4194a6105f5dade510d43eae6531e7fb774b2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aa92497f040ee6d83d8343041c279f9a2d1fc71d6c66435f50a81ce5c7929c62",
+            "id": "pmid:40025044",
+            "root": "36d590b595f34f5c91caa41b6ce4194a6105f5dade510d43eae6531e7fb774b2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:17:32.515Z"
+          },
+          "sig": "2V1Sw9ZrRgfFA0RcazDZdfZQejbvubpoZ8MQBPV7eiFBunxanBkqoCq8FSv05yodFo_7Ub3w41oe36Aa299gBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Screening the human druggable genome identifies ABHD17B as an anti-fibrotic target in hepatic stellate cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40025044%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1c87ac8e20827c9dbb05b4188d05afbea68fb21ff4921319ef1a71362a4f8f19"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40025044"
+    }
+  ]
+}
