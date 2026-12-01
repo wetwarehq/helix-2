@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36229487",
+  "root": "49971c9f57c4294beb25b4011d883264a6c808d06d6319e44e5f300452a129fd",
+  "receipt": {
+    "success": true,
+    "transaction": "49971c9f57c4294beb25b4011d883264a6c808d06d6319e44e5f300452a129fd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b92497242337342a886a37452276f2f372bac36b381dda3e10393d4ccc145b75",
+            "id": "pmid:36229487",
+            "root": "49971c9f57c4294beb25b4011d883264a6c808d06d6319e44e5f300452a129fd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:51:17.138Z"
+          },
+          "sig": "1XB_O58Ryk4vIiYnGqR76NBQC8c-Cf7vDeIJP8LyrXm4OX2W2-UQLaHgJrs0DUN7ZxSYF-hjqOs7OiSx4RQfCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Optineurin links Hace1-dependent Rac ubiquitylation to integrin-mediated mechanotransduction to control bacterial invasion and cell division."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36229487%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:89eda6b3228b90c63c6b97caad234e8b2969bf0e094f293baa708f084db0ea65"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36229487"
+    }
+  ]
+}
