@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9VK34",
+  "root": "1a845a94f704205f02527c486046e1cea08855c384be32975554b5bc7023bd32",
+  "receipt": {
+    "success": true,
+    "transaction": "1a845a94f704205f02527c486046e1cea08855c384be32975554b5bc7023bd32",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ef9695db6958ce95b3b3791b71ceb7ab2e4d9efd9bb9096d1661f5348f078514",
+            "id": "uniprot:Q9VK34",
+            "root": "1a845a94f704205f02527c486046e1cea08855c384be32975554b5bc7023bd32",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:49:22.014Z"
+          },
+          "sig": "yPPOU7_C32yxJbO6jbKtrKXDWmct6QHdC4UoT9aSZpqPW_rKgmTNCdVwNUfbQTzf4amelhxBJYpeSJpoqlMXAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "NAD-dependent histone deacetylase sirtuin-1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9VK34.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2458201f9b540b9e5b5fc67537f65ce6edbb68ae68c0d0211b61e7fefba3194f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9VK34"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "823"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9VK34.json",
+        "field": "/sequence/length",
+        "digest": "sha256:7a84ae249fa744b8c1acb6c5247c2cf443e31870aa7217f4a9cd9b157dbd54ef"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9VK34"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P08570"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37309898%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3128ebd6e4d1ad140ddca2f456d6a9ec1490b30d053b6bb8c507336d7cf262df"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9VK34",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "h9Kj5eQLTh0ZGGixqW0AqPx5EBWMJjbyGuKVSUDOL-8vfIdx3mitfhapUB8xOtCvO8sEqvBiXzn5qVtOr29-Ag"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37309898"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37309898%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3128ebd6e4d1ad140ddca2f456d6a9ec1490b30d053b6bb8c507336d7cf262df"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9VK34",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "DG5uVFQEtKe43w8aDQDB2XhZegoC8mKCORItDB_9U-YvVziblqtPcTyWWZALYwVMZ3au98AO6TtQwPcHRe9XDg"
+        }
+      ]
+    }
+  ]
+}
