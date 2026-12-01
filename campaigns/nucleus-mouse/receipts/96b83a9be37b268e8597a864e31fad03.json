@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:A2AH22",
+  "root": "f039599c7160dabcd3c1d5e5d216c162186e97ac319e5605dbb84c31a1e864ed",
+  "receipt": {
+    "success": true,
+    "transaction": "f039599c7160dabcd3c1d5e5d216c162186e97ac319e5605dbb84c31a1e864ed",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9ec54759768d5b8ccb9661a8e1370c123be5426417e80fc9974f90e329c9502c",
+            "id": "uniprot:A2AH22",
+            "root": "f039599c7160dabcd3c1d5e5d216c162186e97ac319e5605dbb84c31a1e864ed",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:32:26.322Z"
+          },
+          "sig": "Lw5EA7D_o2MWBs69YH1I8saTYI2vXcXHBjGksW2MnMRg_GHFMHUeKHa2pGRM5uZOnV40hzj8_gf6vyl0UOgDBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Activating molecule in BECN1-regulated autophagy protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/A2AH22.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:5a0a46f75ed476cacb7a31369d55f22fa28a91ad092c67af14e168277e5ae843"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:A2AH22"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1300"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/A2AH22.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a037a7dfaf26abe1265bd5d51447be3bb1fdaef7c4c7a14bcf0d819818fb80b0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:A2AH22"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8VHQ4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40110710%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:bfe7ecb816b622e89e15ca724c1cbd91108f32053bccd71c09462195c51ebd54"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:A2AH22",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "iCz9rkdMxhC--mxYgPapn0C0zGd7G4GIYMtDduSswtob2nqdYwlimkKi6MxGPc59Qv_z_xVSwAYNsXs4NJ6mDA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q3TCH7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40110710%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:bfe7ecb816b622e89e15ca724c1cbd91108f32053bccd71c09462195c51ebd54"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:A2AH22",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Og1-S5rMSdBqFz_h5vOWM0ff4IGResqtoSBFmXiWOPqFXdUbkPM3DFYMQzDyNXo6v0ZEnwRjyErKHVhY7F0OBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40110710"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40110710%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:bfe7ecb816b622e89e15ca724c1cbd91108f32053bccd71c09462195c51ebd54"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:A2AH22",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "W3sV2We-QqpfbrZH6Won9uLnzhZGjcJEO5gxOUBonACLpMRIVpGmfAkKdSDVfJzkAkhKMFV627C2UHJ5qVvFCQ"
+        }
+      ]
+    }
+  ]
+}
