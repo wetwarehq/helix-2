@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q7JXF5",
+  "root": "49f11530f77ab9d57dee1cb00c24e591d4062cf2202e1b3284f0aa7c311e7fcb",
+  "receipt": {
+    "success": true,
+    "transaction": "49f11530f77ab9d57dee1cb00c24e591d4062cf2202e1b3284f0aa7c311e7fcb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "392db4ff3ac1af49e0145e8cd62e1fb56c00b23c40f90ddc9cc7180cd131990b",
+            "id": "uniprot:Q7JXF5",
+            "root": "49f11530f77ab9d57dee1cb00c24e591d4062cf2202e1b3284f0aa7c311e7fcb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:47:29.913Z"
+          },
+          "sig": "SMtDnNk5bCGpUaJ-3NOZoteDzHGPY85t_8PPx1D5Wb3wMpWMln3DTWzmp6KcFr1jUYNGEAFsVXtQ-u09ySDNBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nuclear pore glycoprotein p62"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q7JXF5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:4a247609b6bbd31c6186ef898f9c1a66c169772a2d22d3d00676f38f09496ab7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7JXF5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "394"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q7JXF5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:04d19fde0a08b17aca69491e714bea43565384d12a63626e08477662cc03780e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7JXF5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9GYU8"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36845732%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b3a3e4cafd00847239353c8966758c751f93b81e3c4918ea8c2d8e3e2cfaf170"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7JXF5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "QTN9w6nMT_inaZpQmdomZSI5ychXwG3JumGiIPu7TrIxaaxXoplC8OCm9P2zJkoeaBZ7rXDNTZlu4lUKOiTNAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36845732"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36845732%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b3a3e4cafd00847239353c8966758c751f93b81e3c4918ea8c2d8e3e2cfaf170"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7JXF5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "85ucKMJDEUMcbE1cdetTaCOgwBFGeKpNAY_mHR9x5mCozp_iPEAA68B8L378p8l4zCNU4xP587VP1g87-n4VCw"
+        }
+      ]
+    }
+  ]
+}
