@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34694685",
+  "root": "777ce6ba371885590f92f8ca3461523a12562cab505bda672f23e02ca7bb2a75",
+  "receipt": {
+    "success": true,
+    "transaction": "777ce6ba371885590f92f8ca3461523a12562cab505bda672f23e02ca7bb2a75",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1dcd976b4ff2d3e759b903b3db653f4b57e4276bd3501a0d2f87a1e759c52923",
+            "id": "pmid:34694685",
+            "root": "777ce6ba371885590f92f8ca3461523a12562cab505bda672f23e02ca7bb2a75",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T08:35:24.405Z"
+          },
+          "sig": "5oC7SnUebtVX6x76ckRL9KATgm-Pclx1WN2y8hCmKFJpf4SRxIroBk_M3YlGbXdHYWqy1SQXKZAK40wg3MnPDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cytosolic localization and in\u2009vitro assembly of human de\u2009novo thymidylate synthesis complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34694685%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:eb342224d20e7c548c48b3d11397d3db5cf0944008ccd39e9249cd7115db0683"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34694685"
+    }
+  ]
+}
