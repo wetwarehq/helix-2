@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40794434",
+  "root": "7af6f0eaadfd96dbda1628f3a5b157893b0c62758b77c9f6b9c7d304f9794667",
+  "receipt": {
+    "success": true,
+    "transaction": "7af6f0eaadfd96dbda1628f3a5b157893b0c62758b77c9f6b9c7d304f9794667",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "affd39c5ba92429683847c54c022b56615590c9f02a65e0d284c40f43bb668e0",
+            "id": "pmid:40794434",
+            "root": "7af6f0eaadfd96dbda1628f3a5b157893b0c62758b77c9f6b9c7d304f9794667",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:47:41.808Z"
+          },
+          "sig": "5CMLSpFit2b_-7xHF59vo9BLorY0ayAryKfh5ah4K9wZr2SqqHy7fE4tf94E3ELigouslvv7m4RUP_vQKW4dDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The NaV1.5 auxiliary subunit FGF13 modulates channels by regulating membrane cholesterol independent of channel binding."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40794434%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c6a53844a78d0c4458237732b66f58f2d846397501aae55385fa69253df5f126"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40794434"
+    }
+  ]
+}
