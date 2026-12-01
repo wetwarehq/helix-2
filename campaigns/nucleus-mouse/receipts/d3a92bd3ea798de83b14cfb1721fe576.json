@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42192422",
+  "root": "87233a92d7f2b7d15c97a9edf6345b0b66d291e8d0ac66883366d37745def79e",
+  "receipt": {
+    "success": true,
+    "transaction": "87233a92d7f2b7d15c97a9edf6345b0b66d291e8d0ac66883366d37745def79e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "511ac8dd390b12403706b5e052b250dc71a6e95fabd4de186d5843b6b200fd8b",
+            "id": "pmid:42192422",
+            "root": "87233a92d7f2b7d15c97a9edf6345b0b66d291e8d0ac66883366d37745def79e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:48:41.360Z"
+          },
+          "sig": "HUQ-m4N6Tfl9bdUQbrMTQhNgjd4n6hAHMhxlGAIbn0Egvpdbk1ahVabew5irxjfp3OuyJND7eWtghaI2MMh1Bw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "An in situ generated CAR-M with IFN-\u03b3 and negative dominance Sirp\u03b1 isoform augments hepatocellular carcinoma immunotherapy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42192422%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d6e97d7f05f1306083504351ff2f0292632a0fb9a2ad6ff3448216a388356c5a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42192422"
+    }
+  ]
+}
