@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39655955",
+  "root": "7461b549e1be40dcbc82954586fdd9809e752710919c65f66dfa3f670785f469",
+  "receipt": {
+    "success": true,
+    "transaction": "7461b549e1be40dcbc82954586fdd9809e752710919c65f66dfa3f670785f469",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "730256a7fc3049d6cf2e38f1e56f9512df6721177165602bf5c2da01884cb1df",
+            "id": "pmid:39655955",
+            "root": "7461b549e1be40dcbc82954586fdd9809e752710919c65f66dfa3f670785f469",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T03:31:24.738Z"
+          },
+          "sig": "GTD4Kj2P3PvtegnMHHQL_E_wboxjlKXq1IUHF3rs6F6YNRi8omVxF6VXcy_jivIQoVtJFShB1cyoQ88onqWQAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The segmented flavivirus Alongshan virus reduces mitochondrial mass by degrading STAT2 to suppress the innate immune response."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39655955%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0e6a1485e90cef4046e9e07b2f247479ed55be1a6ea8dda31d34bdbc43cd354f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39655955"
+    }
+  ]
+}
