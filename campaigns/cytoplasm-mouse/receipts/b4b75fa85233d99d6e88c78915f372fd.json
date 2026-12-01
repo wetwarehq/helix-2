@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41188225",
+  "root": "24448787f723e6fa413735223da28f427ec1363fdbded84ad6c393efe6e54fd9",
+  "receipt": {
+    "success": true,
+    "transaction": "24448787f723e6fa413735223da28f427ec1363fdbded84ad6c393efe6e54fd9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f5428385e69c98b5027476ee9e8c9f02429b9a98e46a1eeb9aff14fab49d35a5",
+            "id": "pmid:41188225",
+            "root": "24448787f723e6fa413735223da28f427ec1363fdbded84ad6c393efe6e54fd9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:47:46.649Z"
+          },
+          "sig": "gSxcxN6xtN4Eyh5QV9VZJMrEBaH4GwJfFow4Y4Wo4c-qF3rb4yu7e5pLtbNE6c4JXMueQ9MHwugxT4o5wRCgDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Effective in vivo RNA base editing via engineered cytidine deaminase APOBECs fused with PUF proteins."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41188225%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:114b31a3ad0dbe470d35c8abdc0dd6e754b21e042fb63fef7e72fed8e7a9fe24"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41188225"
+    }
+  ]
+}
