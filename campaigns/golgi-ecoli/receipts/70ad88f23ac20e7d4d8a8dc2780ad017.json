@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36346745",
+  "root": "ef036862753d95cacf530d7c70543b3ec423962c72bd6822d411e92a97089b8f",
+  "receipt": {
+    "success": true,
+    "transaction": "ef036862753d95cacf530d7c70543b3ec423962c72bd6822d411e92a97089b8f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6237c5b2c3e05f8171e29ca00810ab5d35a42cc5a3810a6a61de4a42f93e8443",
+            "id": "pmid:36346745",
+            "root": "ef036862753d95cacf530d7c70543b3ec423962c72bd6822d411e92a97089b8f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:25:06.837Z"
+          },
+          "sig": "ULUp2q3dyV0BEM8mddmAZXtQRNaoqd9uXxdKFUTYaKN1aE6-WbWWwdF2VBqjp2y8M62hQCNLtZChb5lGpCOFBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Connexin 43 hemichannels regulate mitochondrial ATP generation, mobilization, and mitochondrial homeostasis against oxidative stress."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36346745%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:871cf73b34f34bd2f9a793aad738d0e11729a1b61e7dedfa4c476febfbab0aa6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36346745"
+    }
+  ]
+}
