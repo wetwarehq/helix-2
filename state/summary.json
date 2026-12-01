@@ -1,18 +1,27 @@
 {
-  "commits": 2,
-  "spentUSD": 0.0609,
-  "perCommitUSD": 0.03043,
+  "commits": 6,
+  "spentUSD": 5.4798,
+  "perCommitUSD": 0.9133,
   "reads": {
-    "cheap": 32,
-    "strong": 13
+    "cheap": 7443,
+    "mid": 2767,
+    "strong": 2140,
+    "panel_a": 68,
+    "panel_b": 68
   },
   "calls": {
-    "anthropic/claude-haiku-5.5": 127,
-    "anthropic/claude-sonnet-5.5": 13
+    "anthropic/claude-haiku-5.5": 13419,
+    "anthropic/claude-sonnet-5.5": 2140,
+    "google/gemini-3.1-flash-lite": 2767,
+    "deepseek/deepseek-v4-flash": 68,
+    "google/gemma-4-31b-it": 68
   },
   "tokens": {
-    "anthropic/claude-haiku-5.5": 254668,
-    "anthropic/claude-sonnet-5.5": 9548
+    "anthropic/claude-haiku-5.5": 13083745,
+    "anthropic/claude-sonnet-5.5": 1495292,
+    "google/gemini-3.1-flash-lite": 1189827,
+    "deepseek/deepseek-v4-flash": 34913,
+    "google/gemma-4-31b-it": 35297
   },
-  "hours": 0.03
+  "hours": 0.45
 }
