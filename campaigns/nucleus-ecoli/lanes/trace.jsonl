@@ -451,3 +451,59 @@
 {"kind": "verdict", "object": "uniprot:Q94BV2", "ok": false, "paper": "PPR13744", "sentence": "Similar MBP assays showed that DET1 and SGF11 are also associated, although with a lower efficiency ( Figure 3D ).", "subject": "uniprot:P48732", "t": "2026-11-30T23:46:51Z", "trail": [["cheap", "SGF11", false]]}
 {"candidates": 3, "kind": "turn", "papers": 1, "released": 1, "sealed": 2, "spent": 4.848, "t": "2026-11-30T23:47:01Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.1039, "t": "2026-11-30T23:53:31Z"}
+{"chars": 3764, "kind": "distil", "n": 3, "paper": "PPR1279105", "t": "2026-12-01T01:09:21Z"}
+{"code": "unresolved", "gene": "SIGLEC7", "kind": "refuse", "paper": "PPR1279105", "partner": "GD3", "t": "2026-12-01T01:09:22Z"}
+{"code": "unresolved", "gene": "LGALS3", "kind": "refuse", "paper": "PPR1279105", "partner": "GM1", "t": "2026-12-01T01:09:24Z"}
+{"code": "unresolved", "gene": "NFASC", "kind": "refuse", "paper": "PPR1279105", "partner": "sulfatide", "t": "2026-12-01T01:09:25Z"}
+{"kind": "skip", "paper": "PPR1236194", "t": "2026-12-01T01:09:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1120243", "t": "2026-12-01T01:09:25Z", "why": "no full text"}
+{"chars": 3578, "kind": "distil", "n": 4, "paper": "PPR1281067", "t": "2026-12-01T01:09:28Z"}
+{"code": "unresolved", "gene": "SUPA1", "kind": "refuse", "paper": "PPR1281067", "partner": "RBCL", "t": "2026-12-01T01:09:29Z"}
+{"code": "unresolved", "gene": "SUPA1", "kind": "refuse", "paper": "PPR1281067", "partner": "RBCL", "t": "2026-12-01T01:09:29Z"}
+{"code": "unresolved", "gene": "UM003_0241", "kind": "refuse", "paper": "PPR1281067", "partner": "RBCL", "t": "2026-12-01T01:09:29Z"}
+{"code": "unresolved", "gene": "SUPA1", "kind": "refuse", "paper": "PPR1281067", "partner": "RBCL", "t": "2026-12-01T01:09:29Z"}
+{"kind": "skip", "paper": "PPR1074686", "t": "2026-12-01T01:09:29Z", "why": "no full text"}
+{"chars": 363, "kind": "distil", "n": 4, "paper": "PPR1285325", "t": "2026-12-01T01:09:32Z"}
+{"code": "unresolved", "gene": "RFC1", "kind": "refuse", "paper": "PPR1285325", "partner": "IR-GFP replicon", "t": "2026-12-01T01:09:34Z"}
+{"code": "unresolved", "gene": "POLD1", "kind": "refuse", "paper": "PPR1285325", "partner": "IR-GFP replicon", "t": "2026-12-01T01:09:34Z"}
+{"code": "unresolved", "gene": "POLD3", "kind": "refuse", "paper": "PPR1285325", "partner": "IR-GFP replicon", "t": "2026-12-01T01:09:35Z"}
+{"code": "unresolved", "gene": "PCNA", "kind": "refuse", "paper": "PPR1285325", "partner": "IR-GFP replicon", "t": "2026-12-01T01:09:36Z"}
+{"chars": 484, "kind": "distil", "n": 0, "paper": "PPR1255261", "t": "2026-12-01T01:09:37Z"}
+{"chars": 608, "kind": "distil", "n": 3, "paper": "PPR1080904", "t": "2026-12-01T01:09:39Z"}
+{"code": "unresolved", "gene": "tipA", "kind": "refuse", "paper": "PPR1080904", "partner": "cardiolipin", "t": "2026-12-01T01:09:41Z"}
+{"code": "unresolved", "gene": "tipA", "kind": "refuse", "paper": "PPR1080904", "partner": "phosphatidylethanolamine", "t": "2026-12-01T01:09:42Z"}
+{"code": "unresolved", "gene": "tipA", "kind": "refuse", "paper": "PPR1080904", "partner": "phosphatidylglycerol", "t": "2026-12-01T01:09:42Z"}
+{"kind": "skip", "paper": "PPR1249847", "t": "2026-12-01T01:09:42Z", "why": "no cue window"}
+{"chars": 6931, "kind": "distil", "n": 4, "paper": "PPR1019214", "t": "2026-12-01T01:09:45Z"}
+{"code": "unresolved", "gene": "Mp1", "kind": "refuse", "paper": "PPR1019214", "partner": "Mp58", "t": "2026-12-01T01:09:47Z"}
+{"code": "unresolved", "gene": "Mp58", "kind": "refuse", "paper": "PPR1019214", "partner": "AtVPS52", "t": "2026-12-01T01:09:47Z"}
+{"code": "unresolved", "gene": "Mp1", "kind": "refuse", "paper": "PPR1019214", "partner": "AtVPS52", "t": "2026-12-01T01:09:47Z"}
+{"kind": "skip", "paper": "PPR1083747", "t": "2026-12-01T01:09:48Z", "why": "no full text"}
+{"chars": 4915, "kind": "distil", "n": 4, "paper": "PPR1227743", "t": "2026-12-01T01:09:51Z"}
+{"code": "unresolved", "gene": "TNPO1", "kind": "refuse", "paper": "PPR1227743", "partner": "[YRGG]7", "t": "2026-12-01T01:09:55Z"}
+{"code": "unresolved", "gene": "TNPO1", "kind": "refuse", "paper": "PPR1227743", "partner": "[XRGG]7", "t": "2026-12-01T01:09:58Z"}
+{"code": "unresolved", "gene": "TNPO1", "kind": "refuse", "paper": "PPR1227743", "partner": "[RRGG]7", "t": "2026-12-01T01:10:00Z"}
+{"code": "unresolved", "gene": "TNPO1", "kind": "refuse", "paper": "PPR1227743", "partner": "FBRL", "t": "2026-12-01T01:10:01Z"}
+{"kind": "skip", "paper": "PPR989677", "t": "2026-12-01T01:10:01Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR998998", "t": "2026-12-01T01:10:01Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1102015", "t": "2026-12-01T01:10:01Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1209746", "t": "2026-12-01T01:10:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR858031", "t": "2026-12-01T01:10:01Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1096870", "t": "2026-12-01T01:10:01Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR994604", "t": "2026-12-01T01:10:01Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR907611", "t": "2026-12-01T01:10:01Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1020967", "t": "2026-12-01T01:10:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR868122", "t": "2026-12-01T01:10:01Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR976269", "t": "2026-12-01T01:10:01Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1055278", "t": "2026-12-01T01:10:01Z", "why": "no full text"}
+{"chars": 1296, "kind": "distil", "n": 1, "paper": "PPR1007971", "t": "2026-12-01T01:10:02Z"}
+{"code": "unresolved", "gene": "sas-1", "kind": "refuse", "paper": "PPR1007971", "partner": "ssna-1", "t": "2026-12-01T01:10:04Z"}
+{"kind": "skip", "paper": "PPR963879", "t": "2026-12-01T01:10:04Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR706210", "t": "2026-12-01T01:10:04Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1002581", "t": "2026-12-01T01:10:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR826555", "t": "2026-12-01T01:10:04Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR962631", "t": "2026-12-01T01:10:04Z", "why": "no full text"}
+{"kind": "verdict", "object": "uniprot:Q8N1B4", "ok": true, "paper": "PPR1019214", "sentence": "GFP-Mp1 also co-immunoprecipitated with RFP-HvVPS52 At1-170 , but not with RFP-AtVPS52 Hv1-165 ( Fig. 4C ).", "subject": "uniprot:Q5JRX3", "t": "2026-12-01T01:10:09Z", "trail": [["cheap", "RFP-HvVPS52 At1-170 (VPS52)", true], ["cheap", "CRP", false], ["cheap", "ALB", false], ["panel_a", "RFP-HvVPS52 At1-170 (VPS52)", true], ["panel_b", "RFP-HvVPS52 At1-170 (VPS52)", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "post_error", "page": "ppr:PPR1019214", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:10:27Z"}
+{"kind": "post_error", "page": "ppr:PPR1019214", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:10:27Z"}
+{"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 5.4037, "t": "2026-12-01T01:10:27Z"}

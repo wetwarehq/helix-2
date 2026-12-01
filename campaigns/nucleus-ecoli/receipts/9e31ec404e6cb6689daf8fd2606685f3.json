@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q5JRX3",
+  "root": "88099b9e9e160bb681eec5de505b7731ba99d93a58e94b6ece161d4d8ddf9b77",
+  "receipt": {
+    "success": true,
+    "transaction": "88099b9e9e160bb681eec5de505b7731ba99d93a58e94b6ece161d4d8ddf9b77",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "41744c79905bb3211deb18fafb9bc14e655dde1ef428ad766cbaeddfda519cf3",
+            "id": "uniprot:Q5JRX3",
+            "root": "88099b9e9e160bb681eec5de505b7731ba99d93a58e94b6ece161d4d8ddf9b77",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:10:27.510Z"
+          },
+          "sig": "0h99M25zPmdp_ukQTGJJLn72yy0yPM5b7u6iIISHFySr15TEBRO1c93LGj03vE0-fGaZtSZZMdVtl8Ye0dajAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Presequence protease, mitochondrial"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q5JRX3.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e39567875acf568267354b994b6f5978aaaa014596b6c15902505a74ebcbd41e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5JRX3"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1037"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q5JRX3.json",
+        "field": "/sequence/length",
+        "digest": "sha256:920c37d6464a8f20e8930c1980560dfd8ab7183334a20fa9447ecd5edb7a83b8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5JRX3"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8N1B4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1019214%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:75472eff9a5dda84354c38069c8f82e39935984bb5997f82f5511eed54ca14f5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5JRX3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Sb3imCKG1_0xpGcOqa0z9AfU516aYDHHUkt67QPdrbcQdHoBUnSbJRwfklGciJX-2EDMvRgh_WvPJ0l6vPtbCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1019214"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1019214%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:75472eff9a5dda84354c38069c8f82e39935984bb5997f82f5511eed54ca14f5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5JRX3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "525Ma1KqjcJOF6A-VAobrzeds7Nn_sft2lVtfFf2bxA6oAcitJoHZy4Q6aDtHBq9Nx-ymWoBbTc7niYycoACBg"
+        }
+      ]
+    }
+  ]
+}
