@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q99NC0",
+  "root": "cd48b8f889e90d352b82a3014e2cee9ae33d050612b58dc42a15afa953a48c7e",
+  "receipt": {
+    "success": true,
+    "transaction": "cd48b8f889e90d352b82a3014e2cee9ae33d050612b58dc42a15afa953a48c7e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "55b28180f9c11b717c88466a793f4b66c4534a2bb0699b6e4a1890de14905a59",
+            "id": "uniprot:Q99NC0",
+            "root": "cd48b8f889e90d352b82a3014e2cee9ae33d050612b58dc42a15afa953a48c7e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:47:03.419Z"
+          },
+          "sig": "JZMHYRnttvhghRbHjhbh9B8YrK5mov8zbI9PEVS8_GvNm7D-q6hG_oumD8mfNhAq0ZGg1AYH5SB1yjO0bkHeBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Transcription cofactor vestigial-like protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99NC0.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:288edece89ef13fc261f9491b806ecd55c159f4eac849a86198859e5b5107750"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99NC0"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "307"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99NC0.json",
+        "field": "/sequence/length",
+        "digest": "sha256:6d976934be74941fba578b143ba964eded443d10384e3f3d62a1ba7b4d339df8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99NC0"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q62296"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41284866%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b4f9b53f2cd1a63669c89f887d145b21b598ce0f8004ec4423892a2104b5e8f8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99NC0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "KmBX46kDFBVb6feG8PXfaV0myfnB-1rpafagTu7xwJNpzJ9Gb2SjXHIMjfoVuQ8557pHn5LS_34Ftk10MnCJDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41284866"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41284866%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b4f9b53f2cd1a63669c89f887d145b21b598ce0f8004ec4423892a2104b5e8f8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99NC0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "nz6QbOim_SfrEXTmMPpA5B1gDGyvg4M8ufheYJ2rYsobnY3hOeSa1MlXwOzflPEAvHuNIpkPZCGQmASXn_KaAQ"
+        }
+      ]
+    }
+  ]
+}
