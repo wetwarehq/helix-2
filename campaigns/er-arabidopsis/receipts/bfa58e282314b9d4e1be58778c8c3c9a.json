@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32169207",
+  "root": "00c0dd2c54138f974c756becf75abd8b5695258cfec1257d34e9eac34d31581f",
+  "receipt": {
+    "success": true,
+    "transaction": "00c0dd2c54138f974c756becf75abd8b5695258cfec1257d34e9eac34d31581f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "603786f2f37b6f9c600c5b3af0d53a88ecefeddb92896dca084c3ff73e556f0a",
+            "id": "pmid:32169207",
+            "root": "00c0dd2c54138f974c756becf75abd8b5695258cfec1257d34e9eac34d31581f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:39:04.539Z"
+          },
+          "sig": "59SbgLwIvKJMvPa9DK7kqCUcTl-DSzVqElpx9LeA59fMMMQYQza4eqoU228EJyFzYdnspFZqs4wTrzpAtrb8Dg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "PIN-LIKES Coordinate Brassinosteroid Signaling with Nuclear Auxin Input in Arabidopsis thaliana."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32169207%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:16ea23ed7bd19f15e65edec76aa751f91b382b09414168ed6c26525f62dd8ad7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32169207"
+    }
+  ]
+}
