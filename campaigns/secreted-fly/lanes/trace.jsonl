@@ -374,3 +374,39 @@
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5562, "t": "2026-12-01T03:28:23Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5562, "t": "2026-12-01T03:28:44Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.7809, "t": "2026-12-01T04:11:31Z"}
+{"kind": "skip", "paper": "PPR288580", "t": "2026-12-01T07:49:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR422776", "t": "2026-12-01T07:49:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR476269", "t": "2026-12-01T07:49:10Z", "why": "no cue window"}
+{"chars": 2715, "kind": "distil", "n": 1, "paper": "PPR154972", "t": "2026-12-01T07:49:11Z"}
+{"kind": "skip", "paper": "PPR373404", "t": "2026-12-01T07:49:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR750607", "t": "2026-12-01T07:49:13Z", "why": "no cue window"}
+{"chars": 674, "kind": "distil", "n": 1, "paper": "PPR190832", "t": "2026-12-01T07:49:14Z"}
+{"code": "unresolved", "gene": "cglB", "kind": "refuse", "paper": "PPR190832", "partner": "GltABCHK", "t": "2026-12-01T07:49:16Z"}
+{"kind": "skip", "paper": "PPR481499", "t": "2026-12-01T07:49:16Z", "why": "no cue window"}
+{"chars": 596, "kind": "distil", "n": 0, "paper": "PPR520750", "t": "2026-12-01T07:49:16Z"}
+{"chars": 357, "kind": "distil", "n": 0, "paper": "PPR93583", "t": "2026-12-01T07:49:18Z"}
+{"kind": "skip", "paper": "PPR593815", "t": "2026-12-01T07:49:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR63387", "t": "2026-12-01T07:49:18Z", "why": "no cue window"}
+{"chars": 530, "kind": "distil", "n": 0, "paper": "PPR371192", "t": "2026-12-01T07:49:19Z"}
+{"kind": "skip", "paper": "PPR505065", "t": "2026-12-01T07:49:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR393640", "t": "2026-12-01T07:49:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR494890", "t": "2026-12-01T07:49:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR278033", "t": "2026-12-01T07:49:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR370337", "t": "2026-12-01T07:49:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR433476", "t": "2026-12-01T07:49:19Z", "why": "no cue window"}
+{"chars": 423, "kind": "distil", "n": 1, "paper": "PPR86328", "t": "2026-12-01T07:49:21Z"}
+{"code": "unresolved", "gene": "SALSA", "kind": "refuse", "paper": "PPR86328", "partner": "SALSA", "t": "2026-12-01T07:49:21Z"}
+{"kind": "skip", "paper": "PPR427716", "t": "2026-12-01T07:49:21Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR445739", "t": "2026-12-01T07:49:21Z", "why": "no cue window"}
+{"chars": 575, "kind": "distil", "n": 1, "paper": "PPR583666", "t": "2026-12-01T07:49:23Z"}
+{"kind": "skip", "paper": "PPR444618", "t": "2026-12-01T07:49:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR799403", "t": "2026-12-01T07:49:25Z", "why": "no cue window"}
+{"chars": 436, "kind": "distil", "n": 1, "paper": "PPR340539", "t": "2026-12-01T07:49:26Z"}
+{"kind": "skip", "paper": "PPR944798", "t": "2026-12-01T08:34:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR212328", "t": "2026-12-01T08:34:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR273535", "t": "2026-12-01T08:34:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR289474", "t": "2026-12-01T08:34:39Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q8SWR3", "ok": false, "paper": "PPR154972", "sentence": "In females, many of SP\u2019s activities in modulating the female PMR are mediated by the SPR ( 26 ).", "subject": "uniprot:P05623", "t": "2026-12-01T08:34:40Z", "trail": [["cheap", "SPR", false]]}
+{"kind": "verdict", "object": "uniprot:Q9UIF7", "ok": false, "paper": "PPR583666", "sentence": "Phosphorylated myosin light chain-2 (pMLC2), which binds to the myosin-II heavy chain and generates contractile force, was higher along the apical domain than at the basal surface in both placodes and epidermal cells at E14.5, and also particularly enriched in the suprabasal cells (Fig. 2e\u2013g ).", "subject": "uniprot:P24844", "t": "2026-12-01T08:34:41Z", "trail": [["cheap", "myosin-II heavy chain (Myh)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9VNM1", "ok": true, "paper": "PPR340539", "sentence": "Taken together, our findings suggest that midgut-derived, but not neuronal NPF, binds NPFR in the CC and IPCs, suppressing AKH production and enhancing DILP secretion, respectively.", "subject": "uniprot:Q9VET0", "t": "2026-12-01T08:34:45Z", "trail": [["cheap", "NPFR", true], ["cheap", "GCG", false], ["cheap", "LEP", false], ["panel_a", "NPFR", true], ["panel_b", "NPFR", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"candidates": 3, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 6.2838, "t": "2026-12-01T08:35:34Z"}
