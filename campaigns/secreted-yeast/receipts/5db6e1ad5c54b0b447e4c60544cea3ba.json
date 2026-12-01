@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33243234",
+  "root": "8ca348e88295080cb37eba12b4daf73d1cedc615c87e28f4313ef25cebd82559",
+  "receipt": {
+    "success": true,
+    "transaction": "8ca348e88295080cb37eba12b4daf73d1cedc615c87e28f4313ef25cebd82559",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6e6ee90eab0369ee4f76036cad5a1a1ff39e0f896ba52f10b60557b07bcd456b",
+            "id": "pmid:33243234",
+            "root": "8ca348e88295080cb37eba12b4daf73d1cedc615c87e28f4313ef25cebd82559",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:43:45.783Z"
+          },
+          "sig": "ZrkKeyXz9WWMsbp5WArEEK-mUtp0ypKwKq4q1LEn8g4Cg92dGZI8SPI23ymDwyxuVsWWycoOLeT0uCJ0yXAECg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Paxillin mediates ATP-induced activation of P2X7 receptor and NLRP3 inflammasome."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33243234%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8ec185dbe80797b963b768e6bb34a58436edb004b0d0651836bd499b69ea8c2d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33243234"
+    }
+  ]
+}
