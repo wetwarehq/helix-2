@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35703493",
+  "root": "464aa6755e88f32631cf1cb8517ae78c7586c164b4897f25ae89f0e44bc49c46",
+  "receipt": {
+    "success": true,
+    "transaction": "464aa6755e88f32631cf1cb8517ae78c7586c164b4897f25ae89f0e44bc49c46",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a8004c4f7912f3afd0fd7722340bb2bb2e6458a3e72fa89246331f6ad600d94f",
+            "id": "pmid:35703493",
+            "root": "464aa6755e88f32631cf1cb8517ae78c7586c164b4897f25ae89f0e44bc49c46",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:45:27.254Z"
+          },
+          "sig": "yESS8zrMCdGy94OswJwAe5UYSvmw6uvXHl1Leo1HcEIU7jl1fTM-j9lUdjB7SQQd50NvS4jVYQpLQW93MjlfBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The KASH5 protein involved in meiotic chromosomal movements is a novel dynein activating adaptor."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35703493%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cc328a6daa4c1c918e701006f05551caf21ff1cccf2cc0be5655a2a50d624528"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35703493"
+    }
+  ]
+}
