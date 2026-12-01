@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P42932",
+  "root": "839bda2de1c2a0f73944cfe53a32ce3e7652eb0375c90ac23b925b5d5aba2864",
+  "receipt": {
+    "success": true,
+    "transaction": "839bda2de1c2a0f73944cfe53a32ce3e7652eb0375c90ac23b925b5d5aba2864",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "26fd4aa8bf4ad44d26cadd1208f1f8320b688cd13a5d40cd45f4f598302d1b97",
+            "id": "uniprot:P42932",
+            "root": "839bda2de1c2a0f73944cfe53a32ce3e7652eb0375c90ac23b925b5d5aba2864",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:29:03.198Z"
+          },
+          "sig": "26cubRIRFlAkg9B67RIZtKLvUjOPn-in69saX8los2xOVWx2pL56QpT6rYTue6U0r8gw_3KJbI8gXfbztTj8Bw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "T-complex protein 1 subunit theta"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P42932.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0fcb81e976f2f203e1d72be0225a288863bc00b39ef60122dedf71a63825f9a6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42932"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "548"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P42932.json",
+        "field": "/sequence/length",
+        "digest": "sha256:6e2d4d3a3d4c4bb21b095657230061140c63b1ff4d89d85e32fb9a312319b35f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42932"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:F8VQB6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1232581%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:da951a1a87e0c4497d5cd6f92ed52ba8ec381069f21181facf610914bdf775f2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42932",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "6jjF5SOBbVx1SBzZFTN3dxpJkOsTRwgzw4JSyb2WYXTXlU3b_5enL82SY6Z0qht5ZXsarg7FOnnd2L9CSdUEBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1232581"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1232581%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:da951a1a87e0c4497d5cd6f92ed52ba8ec381069f21181facf610914bdf775f2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42932",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "3LHMFZ4oIkN7cKhl031p8ILxT0Ye1CqRVGXXKuESRaSU5_Vwr9VVuhuxeBhVGCeAxdlLKyAC4gt5yzqN2a1bBw"
+        }
+      ]
+    }
+  ]
+}
