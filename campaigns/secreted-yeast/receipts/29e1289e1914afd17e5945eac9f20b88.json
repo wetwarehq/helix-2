@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31557268",
+  "root": "2974caca1c2ca543358c729dd0572fa925e50c771fdb6360c5b3c99eae57669c",
+  "receipt": {
+    "success": true,
+    "transaction": "2974caca1c2ca543358c729dd0572fa925e50c771fdb6360c5b3c99eae57669c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8e5a0450443e3ed8eace73413c09eb0d6456b25614e2d778840f01e841cafec5",
+            "id": "pmid:31557268",
+            "root": "2974caca1c2ca543358c729dd0572fa925e50c771fdb6360c5b3c99eae57669c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:48:43.435Z"
+          },
+          "sig": "iVlshvNDCEhtDgubN0S48K3v9ShKXzLHuCulSmUgPI4aXHw0o-C9r65ry16qq74JTai69cktxv3KZs0uDEB6BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Phytoplasma SAP11 effector destabilization of TCP transcription factors differentially impact development and defence of Arabidopsis versus maize."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31557268%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d39b42149a2d7e53618f25dc8cb45aedfb8cdfd3164d92cc4fd1199d6f38242d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31557268"
+    }
+  ]
+}
