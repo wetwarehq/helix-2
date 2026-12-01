@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q5JTW2",
+  "root": "d45531b0c2c7ad453c56965a14eb6d3c8c59d59a66964099657e315753d2e9df",
+  "receipt": {
+    "success": true,
+    "transaction": "d45531b0c2c7ad453c56965a14eb6d3c8c59d59a66964099657e315753d2e9df",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6a96a4f78dcf83ec9e801fc4d4b0a91496341c2406a9148934018d872c3159c2",
+            "id": "uniprot:Q5JTW2",
+            "root": "d45531b0c2c7ad453c56965a14eb6d3c8c59d59a66964099657e315753d2e9df",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:45:52.244Z"
+          },
+          "sig": "L--4exTseOHHY0JqG3tk_aLM5qitPs1DYK18n6dtsk8KciPmfp_xC-OstE0koXlriaR3GFApQt7AzcCYPr43AA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Centrosomal protein of 78 kDa"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q5JTW2.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2ff0c6bd55664c85557baa562fb07a8c0bd52ab54eb12df7e58057b7c425c320"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5JTW2"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "689"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q5JTW2.json",
+        "field": "/sequence/length",
+        "digest": "sha256:fc4fb94d36f45aa9d13358022455e55db4b6f0eb536a1b2897c90dfd3df9eb9b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5JTW2"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9Y4B6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34259627%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:87b373692bf28d8681a3dbf06b995571e054e4ae4339ef276fd67bc8974f0941"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5JTW2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "stm5ZNvyAPtVVECgOIUhKN4pEoRNcP8fd17Nhn0RTleMz5C1SaYHXyj_DFgq5b-hQQvAYhNY4rmFcgHGBrASDA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q5VT06"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34259627%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:87b373692bf28d8681a3dbf06b995571e054e4ae4339ef276fd67bc8974f0941"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5JTW2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "WsKyUSAYVPmGOw6LxPFXduL2MOVuMFSw7MdzSsC26Vw6fQ6yWOwc-2bBaTryzJuzgL0Uv-4XelVjC80Zt0oiCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34259627"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34259627%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:87b373692bf28d8681a3dbf06b995571e054e4ae4339ef276fd67bc8974f0941"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5JTW2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "QP-pwpQUSCO9rWPsPFlNzd3PPxrIOZGgVn9ZjS0dFSUGtFoppuvEfXuAxVvxVzfDSyVOQEdcIAzOhkAStBchDg"
+        }
+      ]
+    }
+  ]
+}
