@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35939393",
+  "root": "27a8e3c3014587b8bede2ae7693aaff161dec08504aaa8b506d7ab17e5ff55ac",
+  "receipt": {
+    "success": true,
+    "transaction": "27a8e3c3014587b8bede2ae7693aaff161dec08504aaa8b506d7ab17e5ff55ac",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fd834d200e8b5fc2f62b8c1397b8a382323e61b1aec2f84bc16577d52231c3ef",
+            "id": "pmid:35939393",
+            "root": "27a8e3c3014587b8bede2ae7693aaff161dec08504aaa8b506d7ab17e5ff55ac",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:43:37.887Z"
+          },
+          "sig": "gULGeZgUT5nUFv3kSAhM9ivsZ6o_Z63PqpP3eayeLKP0LbPC_QNoZougUGJtDzcLhr1328hHQN7vYWVJFmKaBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Multistep loading of a DNA sliding clamp onto DNA by replication factor C."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35939393%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1226ccd8dd304e6c5b7d94044bae805258f7e3557fdabb0dad970c9946fd85c9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35939393"
+    }
+  ]
+}
