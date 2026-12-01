@@ -454,7 +454,9 @@ class Frontier:
     def seal(self, pid, build):
         """Build against the current page; one replan on stale_parent (P11). Chunks of <= 32 claims."""
         sealed = []
-        for attempt in range(2):
+        for attempt in range(4):
+            if attempt > 1:  # helix answers 503 "unavailable" when a pin source (UniProt, Europe PMC) is throttling it
+                time.sleep(20 * attempt)
             page = self.page(pid)
             claims = build(page)
             if not claims:
@@ -462,13 +464,14 @@ class Frontier:
             ok = True
             for i in range(0, len(claims), 32):
                 res = self.post(pid, claims[i:i + 32])
+                last = res and res["status"]
                 if res and res["status"] == 200:
                     sealed.append({"page": pid, "n": len(res["rna"]["append"]), "root": res["root"], "key": res["key"],
                                    "useful": any(c["predicate"] == "binds" for c in claims[i:i + 32])})
                 else:
                     ok = False
                     break
-            if ok:
+            if ok or (attempt and last != 503):
                 return sealed
         return sealed
 

@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q969X0",
+  "root": "3162ae42c8757a67c54d7544c1d4c9bd1b4a7237acb1ccdb257c0db89e5b60b9",
+  "receipt": {
+    "success": true,
+    "transaction": "3162ae42c8757a67c54d7544c1d4c9bd1b4a7237acb1ccdb257c0db89e5b60b9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "99c4d50ca8c4b9f79906aca5e9d9bf325bedebb32047185ace3ea446fb27b210",
+            "id": "uniprot:Q969X0",
+            "root": "3162ae42c8757a67c54d7544c1d4c9bd1b4a7237acb1ccdb257c0db89e5b60b9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:22:12.495Z"
+          },
+          "sig": "wuC3iGhhpSiDCXZVpMNAp4qqs5G-KTcc6QDK-26ZP3TKDdbjyhZ_ts2veJF95ex4YcpAAciFLsHl2ua1yw5lCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RILP-like protein 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q969X0.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2acec2dc1f771ec699e6bca26fdca86777c9050849a70e19905df8d47a07252e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q969X0"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "211"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q969X0.json",
+        "field": "/sequence/length",
+        "digest": "sha256:093434a3ee9e0a010bb2c2aae06c2614dd24894062a1caf26718a01e175569b8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q969X0"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P61006"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32017888%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:65405882ae61ab8dbbd61a9ef9181ac94c69671c2ccd8f6b3a3732bca5c01256"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q969X0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "L71ZQq13XEh-FYoiRh0ezxjXp_wtMPL0jNqjfDWFXcBxmjS_VUSCoSquQ2GbUHBHgsLzeG9AsgE4wQ5qFhuuAg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:26020"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32017888%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:65405882ae61ab8dbbd61a9ef9181ac94c69671c2ccd8f6b3a3732bca5c01256"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q969X0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "WdnLvS_JD6O32MrSExMLGoi2yDCwUKwEw9KpXkBiwwi_NXDiQPbXoiayTpJ2Awsrn0KW_t-mAVOSEDl3koOEAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32017888"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32017888%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:65405882ae61ab8dbbd61a9ef9181ac94c69671c2ccd8f6b3a3732bca5c01256"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q969X0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "q6b4hd4XDjS7Pr5nLim2JyqLb2y89Rq2XicPHcJ7n7z-Croolzok7PGnMKn-d1KuHkOX-_ToswY2MtNUnxd6DQ"
+        }
+      ]
+    }
+  ]
+}

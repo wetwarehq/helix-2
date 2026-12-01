@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32567727",
+  "root": "bfb0a1490488080a7faf1a7283e419a500ad06c4ae9a0bf217a751b051930523",
+  "receipt": {
+    "success": true,
+    "transaction": "bfb0a1490488080a7faf1a7283e419a500ad06c4ae9a0bf217a751b051930523",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6cb26546e6aa08952ed51790c29f25d1f7483691577623aa5af3af91d240014c",
+            "id": "pmid:32567727",
+            "root": "bfb0a1490488080a7faf1a7283e419a500ad06c4ae9a0bf217a751b051930523",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:24:03.503Z"
+          },
+          "sig": "QjrPyI-8XjWp2Dplt1f_-OOBjm8G3eE7ieOvht6pBrp1h6B9miYc0ojBq9ddUvmmp2jYvenlY17E768pB2F3DQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural insights into actin filament recognition by commonly used cellular actin markers."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32567727%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f8eb9d7590429b9cf2c9099ef58c6234c5a09e5a63a95679734b2144a743af95"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32567727"
+    }
+  ]
+}

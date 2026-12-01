@@ -184,3 +184,4 @@
 {"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:32876567\"}", "kind": "refused", "page": "pmid:32876567", "status": 400, "t": "2026-12-01T02:18:26Z"}
 {"kind": "post_error", "page": "pmid:32876567", "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\n[DOMException [TimeoutError]: The operation was aborted due to timeout]\n\nNode.js v24.22.2\n", "t": "2026-12-01T02:18:56Z"}
 {"candidates": 9, "kind": "turn", "papers": 30, "released": 7, "sealed": 7, "spent": 5.8164, "t": "2026-12-01T02:19:19Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5208, "t": "2026-12-01T02:21:40Z"}

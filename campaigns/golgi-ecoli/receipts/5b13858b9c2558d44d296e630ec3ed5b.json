@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P17302",
+  "root": "62629fe92165cee86f5903c15347999ce8bae53b0dd48cf3ff30b3e279382dd5",
+  "receipt": {
+    "success": true,
+    "transaction": "62629fe92165cee86f5903c15347999ce8bae53b0dd48cf3ff30b3e279382dd5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a4a08e2189a9b8b2aeeaebbd27dbf90824f792d29c232800143a634587375f58",
+            "id": "uniprot:P17302",
+            "root": "62629fe92165cee86f5903c15347999ce8bae53b0dd48cf3ff30b3e279382dd5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:18:24.813Z"
+          },
+          "sig": "mtVUphQgmRT8Ht5pwHsr348PY8fSt85kEv1XG6X8efLKQYKPEBu7937-MShBA0Z5-0ZAXlj057kBgsbUqLF-Bg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Gap junction alpha-1 protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P17302.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ed45ea17347e82f36800457850811d8bc851edcdb2281d429d75169d7e724625"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P17302"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "382"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P17302.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f65ccfbfec288565c1d414275985547799fde0ed286c85a50bd0ec5faa01d1ac"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P17302"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P56134"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36346745%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:8242c0ba48a9c925e3c684856a82016fc8a8f32daed8ef09cbf122b2861f2697"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P17302",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Xh1wPxsirCijHSvz-3OWrzRfIC7HAVs_VR8UtdCzIsw-XijO-0yOHBl74SD0rw3GhuyN4yynZBR6aMwq6jffAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36346745"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36346745%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:8242c0ba48a9c925e3c684856a82016fc8a8f32daed8ef09cbf122b2861f2697"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P17302",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "U0yZgPXMBcJtd7uSlJdGaFmg8Heg4pAdYfjY0yWeNUa_4AtDj_XZPrNoa5dRsiWBl6GOKGGh7LeaRcFINEThBw"
+        }
+      ]
+    }
+  ]
+}

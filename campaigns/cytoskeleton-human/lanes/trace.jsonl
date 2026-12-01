@@ -702,3 +702,36 @@
 {"kind": "post_error", "page": "ppr:PPR1277218", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:21:07Z"}
 {"kind": "post_error", "page": "ppr:PPR1277218", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:21:07Z"}
 {"candidates": 5, "kind": "turn", "papers": 30, "released": 3, "sealed": 1, "spent": 5.4526, "t": "2026-12-01T01:21:07Z"}
+{"kind": "skip", "paper": "PPR1053859", "t": "2026-12-01T01:41:51Z", "why": "no full text"}
+{"chars": 1339, "kind": "distil", "n": 1, "paper": "PPR1041141", "t": "2026-12-01T01:41:52Z"}
+{"kind": "skip", "paper": "PPR1233038", "t": "2026-12-01T01:41:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1210949", "t": "2026-12-01T01:41:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1040095", "t": "2026-12-01T01:41:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR805238", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1033484", "t": "2026-12-01T01:41:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1091969", "t": "2026-12-01T01:41:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR993129", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR773562", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR366312", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR735305", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR307555", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR613332", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR650172", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR776505", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR776008", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR478966", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR680980", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR540818", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR222660", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR571956", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR562362", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR541978", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR200877", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR468416", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR116947", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR189251", "t": "2026-12-01T01:41:53Z", "why": "no full text"}
+{"chars": 682, "kind": "distil", "n": 0, "paper": "PPR928905", "t": "2026-12-01T01:41:54Z"}
+{"kind": "skip", "paper": "PPR1089743", "t": "2026-12-01T01:41:54Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q06330", "ok": false, "paper": "PPR1041141", "sentence": "following ligand-induced release of the Notch intracellular domain (NICD), MAML2 binds RBP-J and enables transcription of target genes such as HES 1 31 , 32 .", "subject": "uniprot:Q8IZL2", "t": "2026-12-01T01:42:00Z", "trail": [["cheap", "RBP-J (RBPJ)", true], ["cheap", "GAPDH", false], ["cheap", "LEP", false], ["panel_a", "RBP-J (RBPJ)", true], ["panel_b", "RBP-J (RBPJ)", false], ["strong", "RBP-J (RBPJ)", false]]}
+{"candidates": 1, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 5.5425, "t": "2026-12-01T01:42:00Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5173, "t": "2026-12-01T02:07:51Z"}

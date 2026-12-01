@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32017888",
+  "root": "27ac3af2c67634c7e914f7a94342ed1a1dc2324c6047d68e6ea94ce5b9d9fdf0",
+  "receipt": {
+    "success": true,
+    "transaction": "27ac3af2c67634c7e914f7a94342ed1a1dc2324c6047d68e6ea94ce5b9d9fdf0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2bc756e9a7477b50c6a85d0d14e5e46d59c18234cbd1c3a9bade5fe83ea4a6e7",
+            "id": "pmid:32017888",
+            "root": "27ac3af2c67634c7e914f7a94342ed1a1dc2324c6047d68e6ea94ce5b9d9fdf0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:24:01.663Z"
+          },
+          "sig": "BFwRm2k_QXfc5c4AfG_B8bqgIIOqSwxei1jCxOvd0hHwB_-IN40-9GD29iW6swkfxcMyuAFqbRQjFjo2iV6EBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural Basis for Rab8a Recruitment of RILPL2 via LRRK2 Phosphorylation of Switch 2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32017888%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:de49c15aab6178fa0d03d621f9bdd7afe755ede9cbe4014cd91d19e2ac105e62"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32017888"
+    }
+  ]
+}

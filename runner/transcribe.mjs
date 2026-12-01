@@ -65,6 +65,10 @@ const PIN = {
     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:{ref}%20AND%20SRC:MED&format=json&resultType=core",
     "/resultList/result/0/title",
   ],
+  "ppr:label": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:{ref}%20AND%20SRC:PPR&format=json&resultType=core",
+    "/resultList/result/0/title",
+  ],
 };
 
 const pointer = (doc, path) =>

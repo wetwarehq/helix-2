@@ -414,3 +414,38 @@
 {"kind": "verdict", "object": "uniprot:P23819", "ok": true, "paper": "PPR1050097", "sentence": "These data demonstrate that OBCAM and NTM directly interact with GluA2-containing AMPARs.", "subject": "uniprot:Q99PJ0", "t": "2026-12-01T01:54:45Z", "trail": [["cheap", "GluA2 (Gria2)", true], ["cheap", "TTR", false], ["cheap", "ALB", false], ["panel_a", "GluA2 (Gria2)", true], ["panel_b", "GluA2 (Gria2)", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
 {"kind": "verdict", "object": "uniprot:Q0PMG2", "ok": false, "paper": "PPR746326", "sentence": "This suggests that, upon miR-218-5p inhibition, increased Mdga1 engages in an inhibitory interaction with Nlgn2 in the somatic, and to a lesser extent, dendritic compartment, thereby contributing to inhibitory synapse destabilization.", "subject": "uniprot:Q69ZK9", "t": "2026-12-01T01:54:46Z", "trail": [["cheap", "Mdga1", false]]}
 {"candidates": 3, "kind": "turn", "papers": 30, "released": 2, "sealed": 3, "spent": 5.6502, "t": "2026-12-01T01:55:42Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5173, "t": "2026-12-01T02:09:51Z"}
+{"kind": "skip", "paper": "PPR884535", "t": "2026-12-01T02:13:36Z", "why": "no cue window"}
+{"chars": 724, "kind": "distil", "n": 1, "paper": "PPR841866", "t": "2026-12-01T02:13:37Z"}
+{"kind": "skip", "paper": "PPR1055272", "t": "2026-12-01T02:13:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1072112", "t": "2026-12-01T02:13:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1214017", "t": "2026-12-01T02:13:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1096337", "t": "2026-12-01T02:13:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR944030", "t": "2026-12-01T02:13:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR967362", "t": "2026-12-01T02:13:39Z", "why": "no cue window"}
+{"chars": 502, "kind": "distil", "n": 0, "paper": "PPR807502", "t": "2026-12-01T02:13:40Z"}
+{"kind": "skip", "paper": "PPR979839", "t": "2026-12-01T02:13:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1114102", "t": "2026-12-01T02:13:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR975871", "t": "2026-12-01T02:13:40Z", "why": "no cue window"}
+{"chars": 1163, "kind": "distil", "n": 0, "paper": "PPR718616", "t": "2026-12-01T02:13:41Z"}
+{"kind": "skip", "paper": "PPR923617", "t": "2026-12-01T02:13:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1089808", "t": "2026-12-01T02:13:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1209882", "t": "2026-12-01T02:13:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1029193", "t": "2026-12-01T02:13:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1080155", "t": "2026-12-01T02:13:41Z", "why": "no cue window"}
+{"chars": 296, "kind": "distil", "n": 0, "paper": "PPR1090561", "t": "2026-12-01T02:13:42Z"}
+{"kind": "skip", "paper": "PPR436058", "t": "2026-12-01T02:13:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1027443", "t": "2026-12-01T02:13:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR919541", "t": "2026-12-01T02:13:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1104412", "t": "2026-12-01T02:13:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1107372", "t": "2026-12-01T02:13:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR744739", "t": "2026-12-01T02:13:42Z", "why": "no cue window"}
+{"chars": 1014, "kind": "distil", "n": 0, "paper": "PPR690727", "t": "2026-12-01T02:13:43Z"}
+{"kind": "skip", "paper": "PPR790291", "t": "2026-12-01T02:13:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1018257", "t": "2026-12-01T02:13:43Z", "why": "no cue window"}
+{"chars": 419, "kind": "distil", "n": 1, "paper": "PPR1068523", "t": "2026-12-01T02:13:44Z"}
+{"kind": "skip", "paper": "PPR1015597", "t": "2026-12-01T02:13:45Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q9QYE3", "ok": false, "paper": "PPR841866", "sentence": "Continued expression of CTIP1 by Neurog2 -induced neurons further indicates incomplete and unresolved subtype differentiation.", "subject": "uniprot:Q99PV8", "t": "2026-12-01T02:13:45Z", "trail": [["cheap", "CTIP1 (BCL11a) (Bcl11a)", false]]}
+{"kind": "verdict", "object": "uniprot:P12023", "ok": false, "paper": "PPR1068523", "sentence": "Moreover, computational modeling predicts that sAPP\u03b1, which interacts with the 1a isoform of GABA B R, is more effective than the GABA B R agonist baclofen at stabilizing associative memory.", "subject": "uniprot:Q9WV18", "t": "2026-12-01T02:13:46Z", "trail": [["cheap", "sAPP\u03b1 (App)", false]]}
+{"candidates": 2, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 5.7302, "t": "2026-12-01T02:13:46Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5208, "t": "2026-12-01T02:21:50Z"}
