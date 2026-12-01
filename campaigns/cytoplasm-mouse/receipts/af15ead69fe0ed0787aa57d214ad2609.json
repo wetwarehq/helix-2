@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39951495",
+  "root": "1e9fe93a011410bba006778c15c4aa21b78e51766cb611efdb9f48115c713cb4",
+  "receipt": {
+    "success": true,
+    "transaction": "1e9fe93a011410bba006778c15c4aa21b78e51766cb611efdb9f48115c713cb4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b428e0cc09c46b5972e8f3398e18ac16a3e2af80acd6a22c280fb14599f8d815",
+            "id": "pmid:39951495",
+            "root": "1e9fe93a011410bba006778c15c4aa21b78e51766cb611efdb9f48115c713cb4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:50:03.565Z"
+          },
+          "sig": "JmQ4M0kGD56BXq7xBKUzh5kPRhG4VHWsBVAQY9rM8zdVZuD8a4RFuoxA04V7SCePTd_xJ91W-9pjxs4pEfo-Cg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tenascin-C Potentiates Wnt Signaling in Thyroid Cancer."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39951495%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2436b513b1b55027191033a235eff8b2fad15c6617df493a5249ed14ce74a7cc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39951495"
+    }
+  ]
+}
