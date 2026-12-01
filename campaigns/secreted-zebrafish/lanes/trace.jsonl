@@ -234,3 +234,38 @@
 {"candidates": 5, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.9929, "t": "2026-12-01T02:54:44Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5437, "t": "2026-12-01T02:56:44Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5562, "t": "2026-12-01T03:28:23Z"}
+{"chars": 288, "kind": "distil", "n": 0, "paper": "PPR212308", "t": "2026-12-01T07:45:43Z"}
+{"chars": 804, "kind": "distil", "n": 0, "paper": "PPR263394", "t": "2026-12-01T07:45:44Z"}
+{"kind": "skip", "paper": "PPR251094", "t": "2026-12-01T07:45:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR311783", "t": "2026-12-01T07:45:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR448155", "t": "2026-12-01T07:45:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR264283", "t": "2026-12-01T07:45:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR341243", "t": "2026-12-01T07:45:44Z", "why": "no cue window"}
+{"chars": 367, "kind": "distil", "n": 0, "paper": "PPR90027", "t": "2026-12-01T07:45:44Z"}
+{"kind": "skip", "paper": "PPR47088", "t": "2026-12-01T07:45:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR257944", "t": "2026-12-01T07:45:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR773086", "t": "2026-12-01T07:45:44Z", "why": "no cue window"}
+{"chars": 1765, "kind": "distil", "n": 2, "paper": "PPR45300", "t": "2026-12-01T07:45:46Z"}
+{"code": "unresolved", "gene": "crp5", "kind": "refuse", "paper": "PPR45300", "partner": "25-hydroxycholesterol", "t": "2026-12-01T07:45:48Z"}
+{"chars": 1637, "kind": "distil", "n": 0, "paper": "PPR76261", "t": "2026-12-01T07:45:49Z"}
+{"kind": "skip", "paper": "PPR634867", "t": "2026-12-01T07:45:49Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR90143", "t": "2026-12-01T07:45:49Z", "why": "no cue window"}
+{"chars": 267, "kind": "distil", "n": 1, "paper": "PPR180483", "t": "2026-12-01T07:45:50Z"}
+{"code": "unresolved", "gene": "esxA", "kind": "refuse", "paper": "PPR180483", "partner": "SC-GFP", "t": "2026-12-01T07:45:53Z"}
+{"kind": "skip", "paper": "PPR487165", "t": "2026-12-01T07:45:53Z", "why": "no cue window"}
+{"chars": 397, "kind": "distil", "n": 0, "paper": "PPR84872", "t": "2026-12-01T07:45:54Z"}
+{"kind": "skip", "paper": "PPR504117", "t": "2026-12-01T07:45:54Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR166392", "t": "2026-12-01T07:45:54Z", "why": "no cue window"}
+{"chars": 877, "kind": "distil", "n": 0, "paper": "PPR173463", "t": "2026-12-01T07:45:54Z"}
+{"chars": 3916, "kind": "distil", "n": 0, "paper": "PPR244951", "t": "2026-12-01T07:45:55Z"}
+{"kind": "skip", "paper": "PPR73147", "t": "2026-12-01T07:45:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR523203", "t": "2026-12-01T07:45:55Z", "why": "no cue window"}
+{"chars": 418, "kind": "distil", "n": 0, "paper": "PPR232795", "t": "2026-12-01T07:45:56Z"}
+{"kind": "skip", "paper": "PPR340555", "t": "2026-12-01T07:45:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR9971", "t": "2026-12-01T07:45:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR115076", "t": "2026-12-01T07:45:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR73054", "t": "2026-12-01T07:45:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR75908", "t": "2026-12-01T07:45:56Z", "why": "no cue window"}
+{"kind": "verdict", "object": "chebi:42977", "ok": true, "paper": "PPR45300", "sentence": "The results of these experiments showed different concentration-dependent profiles for different CRP1-7, with CRP1 being the most active at the lower 25HOCh concentrations assayed (<10 \u03bcM) ( Fig 3B and S4 Table ) confirming the docking predictions.", "subject": "uniprot:P50238", "t": "2026-12-01T07:46:00Z", "trail": [["cheap", "25HOCh (25-hydroxycholesterol)", true], ["cheap", "histamine", false], ["cheap", "biotin", false], ["panel_a", "25HOCh (25-hydroxycholesterol)", true], ["panel_b", "25HOCh (25-hydroxycholesterol)", true], ["panel_a", "cholesterol", false], ["panel_b", "cholesterol", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:30653529\"}", "kind": "refused", "page": "pmid:30653529", "status": 503, "t": "2026-12-01T07:47:39Z"}
+{"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 6.2787, "t": "2026-12-01T07:48:05Z"}

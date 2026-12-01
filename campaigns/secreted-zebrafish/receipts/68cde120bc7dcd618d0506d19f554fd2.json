@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P50238",
+  "root": "6a3d92b7b49f63a6f4c0a979ba8d2e534ba9375f161ed67966a17900f0c345fc",
+  "receipt": {
+    "success": true,
+    "transaction": "6a3d92b7b49f63a6f4c0a979ba8d2e534ba9375f161ed67966a17900f0c345fc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "11c625460aefe1cf6364474eb7c7291c100791833ec24cc84999b6655de87f52",
+            "id": "uniprot:P50238",
+            "root": "6a3d92b7b49f63a6f4c0a979ba8d2e534ba9375f161ed67966a17900f0c345fc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T07:46:47.307Z"
+          },
+          "sig": "PaN3LrGhq9XItuxp0IB8pY4OM5n3KVuxB2xNgZWE4TUTM88eEyqsaJomYA79CWdF-k_xK9iFYiV8mJC5SKT8DQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cysteine-rich protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P50238.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:dba35cdb0864915212362dbbc28996344b1fb75772c6d94cc88006ff683e8ac4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P50238"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "77"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P50238.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a88a7902cb4ef697ba0b6759c50e8c10297ff58f942243de19b984841bfe1f73"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P50238"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:42977"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30653529%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:280791ab082c12739772acc18d94eb0d1125b81fac98fc20d4db348ed2bdce69"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P50238",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "3o7lIYTPHUPHmJENHdAilxucwDVdXoaKAkS8_jXEqpCYk2V_w8y7XSSNjgGCPJ8BzkWyJGQshifTRz9OvkvbDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:30653529"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30653529%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:280791ab082c12739772acc18d94eb0d1125b81fac98fc20d4db348ed2bdce69"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P50238",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "3zmz4KwkfqHGFx7ch8wSt1HV8jqzV5iL6lfM5ln8LQN-UU8KJf-kiZJUKP6faqnGsKKM9eyurH2y8PhNcfVkBQ"
+        }
+      ]
+    }
+  ]
+}
