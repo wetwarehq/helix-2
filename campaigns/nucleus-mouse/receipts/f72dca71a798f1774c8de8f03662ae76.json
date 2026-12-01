@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q5NC05",
+  "root": "da2c495962f5deba19148c33e0e0cded24e3da29fcdbf4dc12ac2e168651cb56",
+  "receipt": {
+    "success": true,
+    "transaction": "da2c495962f5deba19148c33e0e0cded24e3da29fcdbf4dc12ac2e168651cb56",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "15785ab09c12164d12e9304070ba74b099dd4b7bade345e75791caf3fd0b3bac",
+            "id": "uniprot:Q5NC05",
+            "root": "da2c495962f5deba19148c33e0e0cded24e3da29fcdbf4dc12ac2e168651cb56",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:22:35.085Z"
+          },
+          "sig": "E_KEq9xjJf1xrtpDD4urvESzoUmzShWJfw-o9wr5yhMrGf29_VTjMSV-4Fuqoibun9ox_5VPojn8czp8AenUAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Transcription termination factor 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q5NC05.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:28de1973aefb1b5a475939b822d5eaeff310dd1f8905c3ddbeb5d4b7e2dfdfc1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5NC05"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1138"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q5NC05.json",
+        "field": "/sequence/length",
+        "digest": "sha256:41966e55400c17d811391ad507c6af707e42e5528f54cb9734571def64c0e97c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5NC05"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8CG79"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR948104%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:5c8e9af61ede959f51b81d74aa9e62f1b8349a7632e4e2009595abc4f09d8fe5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5NC05",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "d0eHVEUyq56JyL9nk_TuM1UPBfjeh2FWAXgZugVlz-vNuP_pbJkJ64cn-pGVzU-664nkY_6eTNVOPmsXz7aIBg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O54956"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR948104%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:5c8e9af61ede959f51b81d74aa9e62f1b8349a7632e4e2009595abc4f09d8fe5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5NC05",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "pkI4aozmQvIWGGejCN8rD9VSf_0hU9DGrhfA0UziLlvV7OGJDHzi-bE0XlvV6MIufnMLnTC30NDeLAUWytwlAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR948104"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR948104%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:5c8e9af61ede959f51b81d74aa9e62f1b8349a7632e4e2009595abc4f09d8fe5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5NC05",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "SYmW_7Aj699Hh7PDZ5elJSkJWwSHKxpL2WYUF-eQRJo7A1tJjvIelnrxZswEjlO35BM41ltlsog3XftAHdYLBg"
+        }
+      ]
+    }
+  ]
+}
