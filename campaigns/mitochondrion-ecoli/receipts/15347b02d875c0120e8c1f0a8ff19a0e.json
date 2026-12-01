@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37395010",
+  "root": "1a647f722aca508e0d9f047b3f1ee474aa0370b1e19a650e713b894204d280fd",
+  "receipt": {
+    "success": true,
+    "transaction": "1a647f722aca508e0d9f047b3f1ee474aa0370b1e19a650e713b894204d280fd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d2a0da24229617ba6d6b3b82a8344d4d004f351b821490ca6e2a33ddf8f0cf44",
+            "id": "pmid:37395010",
+            "root": "1a647f722aca508e0d9f047b3f1ee474aa0370b1e19a650e713b894204d280fd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:31:34.652Z"
+          },
+          "sig": "DXOE6T4fT5sUIjCA2GkhyHcps_4buwO79t5LMtZmjUq0RhpPBFtQnFKxXWVgZn3rg5YJBBwqSWKI4pwHroDkCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tissue-specific differences in the assembly of mitochondrial Complex I are revealed by a novel ENU mutation in ECSIT."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37395010%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:01afd7ddb96c5cac70a001610269de57540af2d26e35b35f3878f6da0a112e91"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37395010"
+    }
+  ]
+}
