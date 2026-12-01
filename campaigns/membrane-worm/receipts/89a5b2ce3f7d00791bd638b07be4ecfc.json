@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31863588",
+  "root": "fd9b7d57790e2650453bb865c696c73e40f6b93a6774020a18f832143aee2303",
+  "receipt": {
+    "success": true,
+    "transaction": "fd9b7d57790e2650453bb865c696c73e40f6b93a6774020a18f832143aee2303",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e72eb7c592334b1582233f77daab1b00b59827172386bfd72f25845b390ce63c",
+            "id": "pmid:31863588",
+            "root": "fd9b7d57790e2650453bb865c696c73e40f6b93a6774020a18f832143aee2303",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:47:15.396Z"
+          },
+          "sig": "KQH34YRrNvEqJBJ4coni0xuqRVVx6LLf1sbO2FtIZLjAM_YxPMNb0dcJGK_aXxoyGfD0VaeviQ_MZoaa48z4Bg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Unique repression domains of Pumilio utilize deadenylation and decapping factors to accelerate destruction of target mRNAs."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31863588%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9490c34de8f898bf580e2a9844fe86d1cf20811223efc3e015ef4cddce933999"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31863588"
+    }
+  ]
+}
