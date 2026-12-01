@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32574548",
+  "root": "95bab72ab28eb13e02bff8427e4e9607b5fb47a48d69d59dc495568b26a32949",
+  "receipt": {
+    "success": true,
+    "transaction": "95bab72ab28eb13e02bff8427e4e9607b5fb47a48d69d59dc495568b26a32949",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3c98190fb13edc777e1f3307fea65f4fbc3e90a57a8675eaa54167f9f469ac4f",
+            "id": "pmid:32574548",
+            "root": "95bab72ab28eb13e02bff8427e4e9607b5fb47a48d69d59dc495568b26a32949",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:54:44.613Z"
+          },
+          "sig": "PyhS3gRBR9Fw8NMth3lBZMgbI8Tc05D_GRvB0w6Y-h6Bkf6aLFOkBwX33BPOlMEE_3xlrMaSGj9EvacNmTjqAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Identification of a PGXPP degron motif in dishevelled and structural basis for its binding to the E3 ligase KLHL12."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32574548%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6177572eed37b7a252a3626491c2abf830f4da8c37e6b4784d2d36752c45c85b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32574548"
+    }
+  ]
+}
