@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39183237",
+  "root": "a6cab47e21fae284184d777786676e90ede487ffea01848d0c2abda74f9cc261",
+  "receipt": {
+    "success": true,
+    "transaction": "a6cab47e21fae284184d777786676e90ede487ffea01848d0c2abda74f9cc261",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b88e43d40cbeaee015c5d2978eccc17c7770278deeadd1c3088dfb270816c203",
+            "id": "pmid:39183237",
+            "root": "a6cab47e21fae284184d777786676e90ede487ffea01848d0c2abda74f9cc261",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:31:59.385Z"
+          },
+          "sig": "2g85OGWeimTbNq5VbRGTK1_3tQ5e8IPtgtFCQ-yMUP50hjMje1X2w-a-kW6aXZJFcvWQxfdWytG3XNXtiOWUBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis for allosteric regulation of human phosphofructokinase-1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39183237%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:05d2cc200f6e5b5b097e95f9fefb6f959651c95174c1ca38bdcec7997efbc9bb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39183237"
+    }
+  ]
+}
