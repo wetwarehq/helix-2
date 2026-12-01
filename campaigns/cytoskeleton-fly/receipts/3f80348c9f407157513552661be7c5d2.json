@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P70315",
+  "root": "4f0f2d2ecdb00768923cd8843c769a96d76595fd9f443799d046ef7d7f79847c",
+  "receipt": {
+    "success": true,
+    "transaction": "4f0f2d2ecdb00768923cd8843c769a96d76595fd9f443799d046ef7d7f79847c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "edb80b63bacbda6dc6f3bfcb021f710582399f572a34d3bee0c29c21dd35f36d",
+            "id": "uniprot:P70315",
+            "root": "4f0f2d2ecdb00768923cd8843c769a96d76595fd9f443799d046ef7d7f79847c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:49:27.028Z"
+          },
+          "sig": "lbFTVaAH9_MB2Tf58CvEJIIo53T5U4iwP2aGpDoTgxRtrvNpOnoQqsOGh1M3jduFp0aDsHnPc98LQ1aU-6KDDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Actin nucleation-promoting factor WAS"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P70315.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:45fd5310cbb1ea61dac8ccd7f9cf3e3c6e8469b12b10d69ea39c7488726f5266"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P70315"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "520"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P70315.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0b35b06a22779418f775a804f36485f7bc978071d1709ad263a68f4f18117b11"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P70315"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P63001"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31786060%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a02b12d8ea6fce8cf87a0794e78d0fa3c3f5f87ac43ddee94c21f44055be5c9a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P70315",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "wWHXyG9fDnDZRslbgFj7VX46x0sVOEXfn4zHjZME8yHrbrl9MOIPH4cUiBMWUpgOF2SbTKiNUeSwrwwFt7ihAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31786060"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31786060%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a02b12d8ea6fce8cf87a0794e78d0fa3c3f5f87ac43ddee94c21f44055be5c9a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P70315",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1_pDUjI3XWwEUt9QFdIhxbGxZbpiFykc0bLvA6SKNnEsgOlzVD-K6L7Y0a_3gaJ0T-J6QiRzI2fCalH4X4VzBg"
+        }
+      ]
+    }
+  ]
+}
