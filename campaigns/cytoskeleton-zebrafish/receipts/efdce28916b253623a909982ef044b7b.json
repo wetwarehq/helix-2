@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33938021",
+  "root": "0a31a2e4817d9f4b3adda74107951972e903f57ddc2a08ded1dc9bcb92c98922",
+  "receipt": {
+    "success": true,
+    "transaction": "0a31a2e4817d9f4b3adda74107951972e903f57ddc2a08ded1dc9bcb92c98922",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cf26ccc871f1984accd542fc4561bb66065ee024aacc90a796ca5c3c4868fe00",
+            "id": "pmid:33938021",
+            "root": "0a31a2e4817d9f4b3adda74107951972e903f57ddc2a08ded1dc9bcb92c98922",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T07:41:36.777Z"
+          },
+          "sig": "RMG4lCcjWniabY7p8Z4O2c5-I8R3VGt5Yqe2WOdAvORNnB_TrO3hYk3f3AXrygdcFnupGnLah17kq9haDw8hCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Genomewide Association Studies of LRRK2 Modifiers of Parkinson's Disease."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33938021%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8b008cfbc618777438fc4f6d0a9fbf6cd6983ffa8220bf44dc6fb9a19ed383ae"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33938021"
+    }
+  ]
+}
