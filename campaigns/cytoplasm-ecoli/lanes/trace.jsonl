@@ -745,3 +745,53 @@
 {"kind": "verdict", "object": "uniprot:P02921", "ok": false, "paper": "PPR727211", "sentence": "This conclusion was further supported by the Na + or EIIA Glc binding to the MelB St /Nb complexes ( Table 2 , Figure 1\u2014figure supplement 3c and d ), which showed no inhibition for Na + affinity and even slightly better binding for EIIA Glc .", "subject": "uniprot:P69783", "t": "2026-11-30T23:44:29Z", "trail": [["cheap", "MelB St (melB)", true], ["cheap", "CRP", false], ["cheap", "HBB", false], ["mid", "MelB St (melB)", true], ["mid", "CRP", false], ["strong", "MelB St (melB)", false]]}
 {"kind": "verdict", "object": "uniprot:P50570", "ok": false, "paper": "PPR617079", "sentence": "The holdup assay revealed that the variants Y531S, D537V, and F584S do not detectably bind to the PRR of DNM2, while the other variants display affinities similar to the WT BIN1.", "subject": "uniprot:O00499", "t": "2026-11-30T23:44:35Z", "trail": [["cheap", "PRR of DNM2 (DNM2)", true], ["cheap", "ALB", false], ["cheap", "GCG", false], ["mid", "PRR of DNM2 (DNM2)", true], ["mid", "ALB", false], ["strong", "PRR of DNM2 (DNM2)", false]]}
 {"candidates": 11, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 4.802, "t": "2026-11-30T23:44:49Z"}
+{"chars": 1579, "kind": "distil", "n": 2, "paper": "PPR1283522", "t": "2026-12-01T01:20:12Z"}
+{"code": "unresolved", "gene": "mutH", "kind": "refuse", "paper": "PPR1283522", "partner": "GATC", "t": "2026-12-01T01:20:17Z"}
+{"chars": 437, "kind": "distil", "n": 0, "paper": "PPR1250441", "t": "2026-12-01T01:20:18Z"}
+{"chars": 5056, "kind": "distil", "n": 2, "paper": "PPR1210163", "t": "2026-12-01T01:20:20Z"}
+{"code": "unresolved", "gene": "chlG", "kind": "refuse", "paper": "PPR1210163", "partner": "geranylgeranyl diphosphate", "t": "2026-12-01T01:20:22Z"}
+{"code": "unresolved", "gene": "chlG", "kind": "refuse", "paper": "PPR1210163", "partner": "Chlide", "t": "2026-12-01T01:20:28Z"}
+{"kind": "skip", "paper": "PPR1286687", "t": "2026-12-01T01:20:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1264671", "t": "2026-12-01T01:20:28Z", "why": "no cue window"}
+{"chars": 1814, "kind": "distil", "n": 4, "paper": "PPR1030949", "t": "2026-12-01T01:20:31Z"}
+{"code": "unresolved", "gene": "mtrH", "kind": "refuse", "paper": "PPR1030949", "partner": "Tetrahydrosarcinapterin", "t": "2026-12-01T01:20:33Z"}
+{"code": "unresolved", "gene": "mtrI", "kind": "refuse", "paper": "PPR1030949", "partner": "mtrE", "t": "2026-12-01T01:20:34Z"}
+{"code": "unresolved", "gene": "mtrI", "kind": "refuse", "paper": "PPR1030949", "partner": "mtrC", "t": "2026-12-01T01:20:35Z"}
+{"code": "unresolved", "gene": "mtrI", "kind": "refuse", "paper": "PPR1030949", "partner": "Factor III", "t": "2026-12-01T01:20:35Z"}
+{"chars": 1049, "kind": "distil", "n": 3, "paper": "PPR1044591", "t": "2026-12-01T01:20:38Z"}
+{"code": "unresolved", "gene": "btuJ1", "kind": "refuse", "paper": "PPR1044591", "partner": "cyanocobalamin", "t": "2026-12-01T01:20:39Z"}
+{"code": "unresolved", "gene": "btuJ1", "kind": "refuse", "paper": "PPR1044591", "partner": "cobinamide", "t": "2026-12-01T01:20:40Z"}
+{"code": "unresolved", "gene": "btuJ1", "kind": "refuse", "paper": "PPR1044591", "partner": "cyanocobalamin", "t": "2026-12-01T01:20:40Z"}
+{"chars": 430, "kind": "distil", "n": 1, "paper": "PPR1219811", "t": "2026-12-01T01:20:41Z"}
+{"kind": "skip", "paper": "PPR1224383", "t": "2026-12-01T01:20:42Z", "why": "no cue window"}
+{"chars": 780, "kind": "distil", "n": 0, "paper": "PPR1279217", "t": "2026-12-01T01:20:44Z"}
+{"kind": "skip", "paper": "PPR1121317", "t": "2026-12-01T01:20:44Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1225180", "t": "2026-12-01T01:20:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1218746", "t": "2026-12-01T01:20:44Z", "why": "no cue window"}
+{"chars": 3982, "kind": "distil", "n": 2, "paper": "PPR1047859", "t": "2026-12-01T01:20:46Z"}
+{"code": "unresolved", "gene": "TOL9a", "kind": "refuse", "paper": "PPR1047859", "partner": "AVRcap1b", "t": "2026-12-01T01:20:49Z"}
+{"code": "unresolved", "gene": "NRC2", "kind": "refuse", "paper": "PPR1047859", "partner": "AVRcap1b", "t": "2026-12-01T01:20:50Z"}
+{"kind": "skip", "paper": "PPR1266729", "t": "2026-12-01T01:20:50Z", "why": "no cue window"}
+{"chars": 2984, "kind": "distil", "n": 1, "paper": "PPR1013400", "t": "2026-12-01T01:20:51Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR1013400", "partner": "", "t": "2026-12-01T01:20:51Z"}
+{"kind": "skip", "paper": "PPR958457", "t": "2026-12-01T01:20:51Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1028659", "t": "2026-12-01T01:20:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1247555", "t": "2026-12-01T01:20:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR963502", "t": "2026-12-01T01:20:51Z", "why": "no full text"}
+{"chars": 564, "kind": "distil", "n": 0, "paper": "PPR1221546", "t": "2026-12-01T01:20:52Z"}
+{"kind": "skip", "paper": "PPR990814", "t": "2026-12-01T01:20:52Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1251502", "t": "2026-12-01T01:20:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1283534", "t": "2026-12-01T01:20:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1219462", "t": "2026-12-01T01:20:52Z", "why": "no cue window"}
+{"chars": 2894, "kind": "distil", "n": 2, "paper": "PPR1053157", "t": "2026-12-01T01:20:53Z"}
+{"code": "unresolved", "gene": "2A", "kind": "refuse", "paper": "PPR1053157", "partner": "2A", "t": "2026-12-01T01:20:54Z"}
+{"code": "unresolved", "gene": "2A", "kind": "refuse", "paper": "PPR1053157", "partner": "2A", "t": "2026-12-01T01:20:54Z"}
+{"kind": "skip", "paper": "PPR1013797", "t": "2026-12-01T01:20:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR864731", "t": "2026-12-01T01:20:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1107801", "t": "2026-12-01T01:20:54Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR999062", "t": "2026-12-01T01:20:54Z", "why": "no full text"}
+{"kind": "verdict", "object": "uniprot:P0A988", "ok": false, "paper": "PPR1283522", "sentence": "In addition to co-localised binding, we found that transitions of MutH from fast diffusion to the slow-search mode also occurred preferentially near DnaN foci ( Fig 4c-d ), with a mean separation of 0.32 \u03bcm (\u00b1 0.04 \u03bcm s.e.m.), compared to 0.72 \u03bcm (\u00b1 0.13 \u03bcm s.e.m.) for randomly localised transitions.", "subject": "uniprot:P06722", "t": "2026-12-01T01:20:55Z", "trail": [["cheap", "DnaN foci (dnaN)", false]]}
+{"kind": "verdict", "object": "uniprot:P60782", "ok": true, "paper": "PPR1219811", "sentence": "To confirm that the P143F substitution in YejM disrupts its interaction with PlsY, an ALFA-tagged fusion of PlsY (PlsY-ALFA) was produced in wild-type and yejM(P143F) cells.", "subject": "uniprot:P0AD27", "t": "2026-12-01T01:21:01Z", "trail": [["cheap", "plsY", true], ["cheap", "GAPDH", false], ["cheap", "INS", false], ["panel_a", "plsY", true], ["panel_b", "plsY", true], ["panel_a", "MB", false], ["panel_b", "MB", false]]}
+{"kind": "post_error", "page": "ppr:PPR1219811", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:21:18Z"}
+{"kind": "post_error", "page": "ppr:PPR1219811", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:21:18Z"}
+{"candidates": 2, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 5.4626, "t": "2026-12-01T01:21:18Z"}
