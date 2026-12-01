@@ -12,7 +12,7 @@
   },
   "gate": {
     "read": "fulltext-claim-checked",
-    "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
+    "rule": "cheap: 1 cand + 2 decoys; panel (2 strict readers): 1 cand + 1 decoy, any disagreement re-read by strong; all must agree"
   },
   "cursor": {
     "(\"cytoplasm\" AND \"human\" AND (\"binds to\" OR \"interacts with\" OR \"in complex with\" OR \"bound to\")) AND SRC:PPR AND HAS_FT:Y AND OPEN_ACCESS:Y AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\" AND HAS_PUBLISHED_VERSION:Y": "AoIIQGKGUyg1MzgwMjUyNQ==",

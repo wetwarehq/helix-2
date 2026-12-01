@@ -12,13 +12,14 @@
   },
   "gate": {
     "read": "fulltext-claim-checked",
-    "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
+    "rule": "cheap: 1 cand + 2 decoys; panel (2 strict readers): 1 cand + 1 decoy, any disagreement re-read by strong; all must agree"
   },
   "cursor": {
     "(\"mitochondria\" AND \"Arabidopsis\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:PPR AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:\"cc by\" AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\" AND HAS_PUBLISHED_VERSION:Y": "*",
     "(\"mitochondria\" AND \"Arabidopsis\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"ARF6\" OR \"ARF8\" OR \"Akap11\" OR \"Ero1l\" OR \"Glce\" OR \"hrde-2\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "*",
     "(\"mitochondria\" AND \"Arabidopsis\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"GGA1\" OR \"Psen1\" OR \"Surf4\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "*",
     "(\"mitochondria\" AND \"Arabidopsis\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"Ago2\" OR \"CPNE4\" OR \"FMR1\" OR \"GGA1\" OR \"GJD2\" OR \"IHO1\" OR \"NCS1\" OR \"NRXN2\" OR \"NRXN3\" OR \"Psen1\" OR \"RAD52\" OR \"RBR1\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "*",
-    "(\"mitochondria\" AND \"Arabidopsis\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIP78qcyg0NDE1OTIzNg=="
+    "(\"mitochondria\" AND \"Arabidopsis\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIP78qcyg0NDE1OTIzNg==",
+    "(\"mitochondria\" AND \"Arabidopsis\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"Abhd13\" OR \"Abhd16a\" OR \"Gabarapl1\" OR \"SCS2\") AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:\"cc by\" AND SRC:PPR AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\"": "*"
   }
 }

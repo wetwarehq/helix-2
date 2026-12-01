@@ -12,11 +12,12 @@
   },
   "gate": {
     "read": "fulltext-claim-checked",
-    "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
+    "rule": "cheap: 1 cand + 2 decoys; panel (2 strict readers): 1 cand + 1 decoy, any disagreement re-read by strong; all must agree"
   },
   "cursor": {
     "(\"lysosome\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:PPR AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:\"cc by\" AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\" AND HAS_PUBLISHED_VERSION:Y": "*",
     "(\"lysosome\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"ARL13B\" OR \"FHIP1B\" OR \"PTCHD1\" OR \"WIPI4\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "*",
-    "(\"lysosome\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIP/FqwSg1Mjg3ODQ0OA=="
+    "(\"lysosome\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIP/FqwSg1Mjg3ODQ0OA==",
+    "(\"lysosome\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:\"cc by\" AND SRC:PPR AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\"": "*"
   }
 }

@@ -12,7 +12,7 @@
   },
   "gate": {
     "read": "fulltext-claim-checked",
-    "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
+    "rule": "cheap: 1 cand + 2 decoys; panel (2 strict readers): 1 cand + 1 decoy, any disagreement re-read by strong; all must agree"
   },
   "cursor": {
     "(\"nucleus\" AND \"Saccharomyces cerevisiae\" AND (\"binds to\" OR \"interacts with\" OR \"in complex with\" OR \"bound to\")) AND SRC:PPR AND HAS_FT:Y AND OPEN_ACCESS:Y AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\" AND HAS_PUBLISHED_VERSION:Y": "AoIIQHhn0yg0OTE4NjYzNA==",
@@ -21,6 +21,7 @@
     "(\"nucleus\" AND \"Saccharomyces cerevisiae\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"CPNE4\" OR \"GSAP\" OR \"IHO1\" OR \"IRS2\" OR \"Rap1\" OR \"SKP1\" OR \"SWI1\" OR \"TRIP13\" OR \"ZIP2\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIP+bBrygzODE5NjAzMA==",
     "(\"nucleus\" AND \"Saccharomyces cerevisiae\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"ATG11\" OR \"CPNE4\" OR \"GLR1\" OR \"GSAP\" OR \"IHO1\" OR \"IRS2\" OR \"MCR1\" OR \"Rap1\" OR \"SKP1\" OR \"SWI1\" OR \"TOM70\" OR \"TRIP13\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIP6NoSSg0MzM0NzIzOQ==",
     "(\"nucleus\" AND \"Saccharomyces cerevisiae\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIQA3b6Sg0OTc3NTg4Ng==",
-    "(\"nucleus\" AND \"Saccharomyces cerevisiae\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"ATG11\" OR \"CPNE4\" OR \"GLR1\" OR \"GSAP\" OR \"IHO1\" OR \"IRS2\" OR \"LOXHD1\" OR \"MCR1\" OR \"Rap1\" OR \"SKP1\" OR \"SWI1\" OR \"TOM70\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIP27OVSgzODM3MjU2MQ=="
+    "(\"nucleus\" AND \"Saccharomyces cerevisiae\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"ATG11\" OR \"CPNE4\" OR \"GLR1\" OR \"GSAP\" OR \"IHO1\" OR \"IRS2\" OR \"LOXHD1\" OR \"MCR1\" OR \"Rap1\" OR \"SKP1\" OR \"SWI1\" OR \"TOM70\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIP27OVSgzODM3MjU2MQ==",
+    "(\"nucleus\" AND \"Saccharomyces cerevisiae\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"Seh1\") AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:\"cc by\" AND SRC:PPR AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\"": "*"
   }
 }

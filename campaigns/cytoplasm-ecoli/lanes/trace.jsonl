@@ -795,3 +795,29 @@
 {"kind": "post_error", "page": "ppr:PPR1219811", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:21:18Z"}
 {"kind": "post_error", "page": "ppr:PPR1219811", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:21:18Z"}
 {"candidates": 2, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 5.4626, "t": "2026-12-01T01:21:18Z"}
+{"kind": "skip", "paper": "PPR1245964", "t": "2026-12-01T01:38:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1117819", "t": "2026-12-01T01:38:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR938829", "t": "2026-12-01T01:38:07Z", "why": "no full text"}
+{"chars": 1112, "kind": "distil", "n": 0, "paper": "PPR1228812", "t": "2026-12-01T01:38:08Z"}
+{"kind": "skip", "paper": "PPR968220", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR701186", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR770218", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR971367", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR696861", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR771837", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR874416", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR977844", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR684490", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR618674", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR826807", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR778258", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR836677", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR823835", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR669405", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR610020", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR748042", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR674977", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR192089", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR297268", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR152207", "t": "2026-12-01T01:38:08Z", "why": "no full text"}
+{"candidates": 0, "kind": "turn", "papers": 25, "released": 0, "sealed": 0, "spent": 5.4882, "t": "2026-12-01T01:38:08Z"}

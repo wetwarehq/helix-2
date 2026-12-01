@@ -487,3 +487,31 @@
 {"kind": "verdict", "object": "uniprot:O60216", "ok": false, "paper": "PPR763677", "sentence": "Surprisingly, we found that SCC3 only interacts with SCC1 ( Figure 7C ), which was further confirmed by BiFC assays ( Figure 7D ).", "subject": "uniprot:Q8WVM7", "t": "2026-11-30T23:44:40Z", "trail": [["cheap", "SCC1", true], ["cheap", "LEP", false], ["cheap", "APOA1", false], ["mid", "SCC1", false]]}
 {"kind": "verdict", "object": "uniprot:P49597", "ok": false, "paper": "PPR562502", "sentence": "Mutating PYL1 S112 disrupts PYL1 interaction with ABI1 residues E142 and G180 (ref. 24 ), residues that are absent in the ABI1aid truncation of ABACUSs (Fig. 1c ).", "subject": "uniprot:Q8VZS8", "t": "2026-11-30T23:44:45Z", "trail": [["cheap", "ABI1", true], ["cheap", "GAPDH", false], ["cheap", "APOA1", false], ["mid", "ABI1", true], ["mid", "GAPDH", false], ["strong", "ABI1", false]]}
 {"candidates": 6, "kind": "turn", "papers": 30, "released": 4, "sealed": 5, "spent": 4.809, "t": "2026-11-30T23:45:02Z"}
+{"kind": "skip", "paper": "PPR1225355", "t": "2026-12-01T01:19:49Z", "why": "no cue window"}
+{"chars": 2844, "kind": "distil", "n": 0, "paper": "PPR1001173", "t": "2026-12-01T01:19:50Z"}
+{"chars": 886, "kind": "distil", "n": 2, "paper": "PPR1256631", "t": "2026-12-01T01:19:52Z"}
+{"code": "unresolved", "gene": "PSB28", "kind": "refuse", "paper": "PPR1256631", "partner": "PSII", "t": "2026-12-01T01:19:53Z"}
+{"code": "unresolved", "gene": "PSAE", "kind": "refuse", "paper": "PPR1256631", "partner": "PSAA", "t": "2026-12-01T01:19:55Z"}
+{"kind": "skip", "paper": "PPR1224762", "t": "2026-12-01T01:19:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1010740", "t": "2026-12-01T01:19:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1044651", "t": "2026-12-01T01:19:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1017985", "t": "2026-12-01T01:19:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR935919", "t": "2026-12-01T01:19:55Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1118388", "t": "2026-12-01T01:19:55Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR960502", "t": "2026-12-01T01:19:55Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1223496", "t": "2026-12-01T01:19:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR652680", "t": "2026-12-01T01:19:55Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR912387", "t": "2026-12-01T01:19:55Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR923441", "t": "2026-12-01T01:19:55Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR818702", "t": "2026-12-01T01:19:55Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR758694", "t": "2026-12-01T01:19:55Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR696144", "t": "2026-12-01T01:19:55Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR651512", "t": "2026-12-01T01:19:55Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR841159", "t": "2026-12-01T01:19:55Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR668719", "t": "2026-12-01T01:19:55Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR770161", "t": "2026-12-01T01:19:55Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR749206", "t": "2026-12-01T01:19:55Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR833760", "t": "2026-12-01T01:19:55Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR748575", "t": "2026-12-01T01:19:55Z", "why": "no full text"}
+{"candidates": 0, "kind": "turn", "papers": 24, "released": 0, "sealed": 0, "spent": 5.4328, "t": "2026-12-01T01:19:55Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.47, "t": "2026-12-01T01:26:01Z"}

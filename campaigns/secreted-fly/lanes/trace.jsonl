@@ -227,3 +227,20 @@
 {"kind": "verdict", "object": "uniprot:Q68CP9", "ok": false, "paper": "PPR278083", "sentence": "The SMARCA4 interactome analysis demonstrated that besides cBAF, SMARCA4 interacts with specific components of the PBAF complex (ARID2, PBRM1, PHF10, and BRD7) as well as the ncBAF complex (BRD9 and BICRA) ( Fig. 4 E and SI Appendix , Fig. S4 C and D ).", "subject": "uniprot:P51532", "t": "2026-11-30T23:58:58Z", "trail": [["cheap", "ARID2", false]]}
 {"kind": "verdict", "object": "uniprot:P51532", "ok": false, "paper": "PPR278083", "sentence": "In summary, MSX2 interacts with the cBAF complex and cobinds a large proportion of genomic regions and MSX2-dependent genes.", "subject": "uniprot:P35548", "t": "2026-11-30T23:58:59Z", "trail": [["cheap", "cBAF complex (SMARCA4)", false]]}
 {"candidates": 8, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.2618, "t": "2026-11-30T23:59:04Z"}
+{"chars": 6697, "kind": "distil", "n": 3, "paper": "PPR1212834", "t": "2026-12-01T01:24:25Z"}
+{"code": "unresolved", "gene": "TLR8", "kind": "refuse", "paper": "PPR1212834", "partner": "m G d C d C", "t": "2026-12-01T01:24:27Z"}
+{"code": "unresolved", "gene": "TLR7", "kind": "refuse", "paper": "PPR1212834", "partner": "GUC-v16", "t": "2026-12-01T01:24:33Z"}
+{"code": "unresolved", "gene": "TLR8", "kind": "refuse", "paper": "PPR1212834", "partner": "GUC-v16", "t": "2026-12-01T01:24:33Z"}
+{"kind": "skip", "paper": "PPR1020946", "t": "2026-12-01T01:24:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1128329", "t": "2026-12-01T01:24:33Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR919581", "t": "2026-12-01T01:24:33Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1033480", "t": "2026-12-01T01:24:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR909104", "t": "2026-12-01T01:24:33Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR865352", "t": "2026-12-01T01:24:33Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR728768", "t": "2026-12-01T01:24:33Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR706837", "t": "2026-12-01T01:24:33Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR880965", "t": "2026-12-01T01:24:33Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR567704", "t": "2026-12-01T01:24:33Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR730061", "t": "2026-12-01T01:24:33Z", "why": "no full text"}
+{"candidates": 0, "kind": "turn", "papers": 12, "released": 0, "sealed": 0, "spent": 5.4645, "t": "2026-12-01T01:24:33Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.4879, "t": "2026-12-01T01:32:53Z"}

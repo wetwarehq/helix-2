@@ -633,3 +633,35 @@
 {"kind": "post_error", "page": "ppr:PPR948104", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:22:35Z"}
 {"kind": "post_error", "page": "ppr:PPR948104", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:22:35Z"}
 {"candidates": 8, "kind": "turn", "papers": 30, "released": 6, "sealed": 3, "spent": 5.4626, "t": "2026-12-01T01:22:35Z"}
+{"kind": "skip", "paper": "PPR1110715", "t": "2026-12-01T01:38:20Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1222109", "t": "2026-12-01T01:38:20Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1015387", "t": "2026-12-01T01:38:20Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1101404", "t": "2026-12-01T01:38:20Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1072959", "t": "2026-12-01T01:38:20Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1034136", "t": "2026-12-01T01:38:20Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR984837", "t": "2026-12-01T01:38:20Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1227457", "t": "2026-12-01T01:38:20Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1232789", "t": "2026-12-01T01:38:20Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR786313", "t": "2026-12-01T01:38:20Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1107378", "t": "2026-12-01T01:38:20Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1078085", "t": "2026-12-01T01:38:20Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR933451", "t": "2026-12-01T01:38:20Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1009486", "t": "2026-12-01T01:38:20Z", "why": "no full text"}
+{"chars": 411, "kind": "distil", "n": 2, "paper": "PPR1032935", "t": "2026-12-01T01:38:22Z"}
+{"code": "unresolved", "gene": "Hmgb1", "kind": "refuse", "paper": "PPR1032935", "partner": "Inflachromene", "t": "2026-12-01T01:38:26Z"}
+{"code": "unresolved", "gene": "Hmgb2", "kind": "refuse", "paper": "PPR1032935", "partner": "Inflachromene", "t": "2026-12-01T01:38:27Z"}
+{"kind": "skip", "paper": "PPR1095758", "t": "2026-12-01T01:38:27Z", "why": "no full text"}
+{"chars": 318, "kind": "distil", "n": 1, "paper": "PPR898286", "t": "2026-12-01T01:38:28Z"}
+{"kind": "skip", "paper": "PPR1034702", "t": "2026-12-01T01:38:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1230892", "t": "2026-12-01T01:38:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1121309", "t": "2026-12-01T01:38:29Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1019049", "t": "2026-12-01T01:38:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR873714", "t": "2026-12-01T01:38:29Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR929925", "t": "2026-12-01T01:38:29Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1059758", "t": "2026-12-01T01:38:29Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR933912", "t": "2026-12-01T01:38:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1080066", "t": "2026-12-01T01:38:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1101925", "t": "2026-12-01T01:38:29Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR978987", "t": "2026-12-01T01:38:29Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR873758", "t": "2026-12-01T01:38:29Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR675854", "t": "2026-12-01T01:38:29Z", "why": "no full text"}

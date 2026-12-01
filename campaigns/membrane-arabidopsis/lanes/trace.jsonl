@@ -295,3 +295,40 @@
 {"kind": "verdict", "object": "uniprot:P0ADV7", "ok": false, "paper": "PPR503743", "sentence": "We exploited the strong in vivo disulfide crosslinking to trap transient interactions between MlaA Q205C and MlaC V171C and effectively isolated such OmpC-MlaA-MlaC complexes from overexpressing cells, followed by purification on size-exclusion chromatography (SEC) (Supplementary Figure 8A ).", "subject": "uniprot:P76506", "t": "2026-11-30T21:52:09Z", "trail": [["cheap", "MlaC", true], ["cheap", "TTR", false], ["cheap", "HBB", false], ["mid", "MlaC", false]]}
 {"kind": "verdict", "object": "uniprot:P06996", "ok": true, "paper": "PPR503743", "sentence": "While MlaA binds the OmpC trimer at the porin subunit interface in a similar arrangement to that of porin-MlaA complexes 31 , 32 , we did observe a slight downward tilt (~7 degrees) of MlaA pivoted at this contact site ( PDB: 5NUP ) (Fig. 6c ).", "subject": "uniprot:P76506", "t": "2026-11-30T21:52:14Z", "trail": [["cheap", "OmpC", true], ["cheap", "ACTB", false], ["cheap", "CRP", false], ["mid", "OmpC", true], ["mid", "ACTB", false], ["strong", "OmpC", true], ["strong", "CALM1", false]]}
 {"candidates": 7, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 1.6411, "t": "2026-11-30T21:52:28Z"}
+{"chars": 3232, "kind": "distil", "n": 4, "paper": "PPR1280880", "t": "2026-12-01T01:21:01Z"}
+{"code": "unresolved", "gene": "PMTT", "kind": "refuse", "paper": "PPR1280880", "partner": "Cardiolipin", "t": "2026-12-01T01:21:02Z"}
+{"code": "unresolved", "gene": "PMTT", "kind": "refuse", "paper": "PPR1280880", "partner": "3-Sulfogalactosylceramide", "t": "2026-12-01T01:21:03Z"}
+{"code": "unresolved", "gene": "PMTT", "kind": "refuse", "paper": "PPR1280880", "partner": "sulfoquinovosyldiacylglycerol", "t": "2026-12-01T01:21:04Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR1280880", "t": "2026-12-01T01:21:04Z"}
+{"kind": "skip", "paper": "PPR1083756", "t": "2026-12-01T01:21:04Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1225634", "t": "2026-12-01T01:21:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1094975", "t": "2026-12-01T01:21:04Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1247307", "t": "2026-12-01T01:21:04Z", "why": "no cue window"}
+{"chars": 1007, "kind": "distil", "n": 2, "paper": "PPR1235852", "t": "2026-12-01T01:21:06Z"}
+{"code": "unresolved", "gene": "Rx", "kind": "refuse", "paper": "PPR1235852", "partner": "NRC2", "t": "2026-12-01T01:21:06Z"}
+{"code": "unresolved", "gene": "Rx", "kind": "refuse", "paper": "PPR1235852", "partner": "NRC2", "t": "2026-12-01T01:21:06Z"}
+{"kind": "skip", "paper": "PPR1216193", "t": "2026-12-01T01:21:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1055275", "t": "2026-12-01T01:21:06Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1271788", "t": "2026-12-01T01:21:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1233019", "t": "2026-12-01T01:21:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1258364", "t": "2026-12-01T01:21:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR967680", "t": "2026-12-01T01:21:06Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR972690", "t": "2026-12-01T01:21:06Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1280978", "t": "2026-12-01T01:21:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR907787", "t": "2026-12-01T01:21:06Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR978040", "t": "2026-12-01T01:21:06Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR952498", "t": "2026-12-01T01:21:06Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1219565", "t": "2026-12-01T01:21:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1120168", "t": "2026-12-01T01:21:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1011693", "t": "2026-12-01T01:21:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1232629", "t": "2026-12-01T01:21:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR678890", "t": "2026-12-01T01:21:06Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR664519", "t": "2026-12-01T01:21:06Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR702963", "t": "2026-12-01T01:21:06Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR508136", "t": "2026-12-01T01:21:06Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR934160", "t": "2026-12-01T01:21:06Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR903359", "t": "2026-12-01T01:21:06Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR764918", "t": "2026-12-01T01:21:06Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR704551", "t": "2026-12-01T01:21:06Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR615628", "t": "2026-12-01T01:21:06Z", "why": "no full text"}
+{"candidates": 0, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 5.4525, "t": "2026-12-01T01:21:06Z"}

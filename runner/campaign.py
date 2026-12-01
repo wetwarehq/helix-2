@@ -225,18 +225,26 @@ class Frontier:
 
     # ---- crawl: open full-text bioRxiv/medRxiv preprints ---------------------------
     def crawl(self, limit, terms=()):
+        """Unseen papers for this frontier. With ppr: pins live, bioRxiv/medRxiv preprints come first (pinned as ppr:);
+        the open-access published versions of such preprints (pinned by PMID) fill the rest, since Europe PMC
+        serves full text for only ~20% of preprints. Both modes key papers by preprint id, so neither re-reads the other."""
         f = self.m["frontier"]
-        # until ppr: pins are live, search the open-access published versions (their Results carry the cue)
-        # and keep those whose linked preprint is on bioRxiv/medRxiv and not withdrawn
-        q = f"({f['query']})" + (" AND (" + " OR ".join(f'"{t}"' for t in terms) + ")" if terms else "") + " AND " + (
-            PREPRINTS if self.ppr_live else PUBLISHED)
+        base = f"({f['query']})" + (" AND (" + " OR ".join(f'"{t}"' for t in terms) + ")" if terms else "")
+        out = []
+        for direct in ((True, False) if self.ppr_live else (False,)):
+            if len(out) < limit:
+                out += self._crawl(base + " AND " + (PREPRINTS if direct else PUBLISHED), direct, limit - len(out))
+        self.path.write_text(json.dumps(self.m, indent=2) + "\n")
+        return out[:limit]
+
+    def _crawl(self, q, direct, limit):
         cursor, out = self.m.setdefault("cursor", {}).get(q, "*"), []
         while len(out) < limit:
             d = get(f"{EPMC}/search?query={urllib.parse.quote(q)}&format=json&resultType=core&pageSize=25&cursorMark={urllib.parse.quote(cursor)}")
             rows = (d or {}).get("resultList", {}).get("result", [])
             if not rows:
                 break
-            if not self.ppr_live:
+            if not direct:
                 ok = self.server_pprs([x for r in rows for x in [self.preprint(r)] if x])
                 rows = [dict(r, id=self.preprint(r), pin=r.get("pmid"), pmcid=r.get("pmcid")) for r in rows
                         if self.preprint(r) in ok and r.get("pmid") and r.get("pmcid")]
@@ -245,7 +253,7 @@ class Frontier:
                     break
                 if r["id"] in self.L.papers:
                     continue
-                pin = r["id"] if self.ppr_live else r["pin"]
+                pin = r["id"] if direct else r["pin"]
                 if self.L.claim("papers.jsonl", r["id"], frontier=self.m["id"]):
                     out.append({"id": r["id"], "pin": pin, "doi": r.get("doi"), "title": r.get("title", "")[:200],
                                 "text": r.get("pmcid") or r["id"]})
@@ -258,8 +266,7 @@ class Frontier:
                 break
             cursor = nxt
         self.m["cursor"][q] = cursor
-        self.path.write_text(json.dumps(self.m, indent=2) + "\n")
-        return out[:limit]
+        return out
 
     @staticmethod
     def preprint(r):

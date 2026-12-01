@@ -591,3 +591,28 @@
 {"kind": "verdict", "object": "uniprot:P15692", "ok": false, "paper": "PPR347885", "sentence": "NPCs also produced VEGFB and VEGFA, which bind to VEGF receptors (FLT1, ADRB2, NRP1, and NRP2) in both NPCs and immune cells, especially macrophages.", "subject": "uniprot:O14786", "t": "2026-11-30T23:47:01Z", "trail": [["cheap", "VEGFA", false]]}
 {"kind": "verdict", "object": "uniprot:P49765", "ok": false, "paper": "PPR347885", "sentence": "NPCs also produced VEGFB and VEGFA, which bind to VEGF receptors (FLT1, ADRB2, NRP1, and NRP2) in both NPCs and immune cells, especially macrophages.", "subject": "uniprot:P17948", "t": "2026-11-30T23:47:06Z", "trail": [["cheap", "VEGFB", true], ["cheap", "INS", false], ["cheap", "CALM1", false], ["mid", "VEGFB", true], ["mid", "INS", false], ["strong", "VEGFB", false]]}
 {"candidates": 3, "kind": "turn", "papers": 7, "released": 1, "sealed": 2, "spent": 4.8528, "t": "2026-11-30T23:47:18Z"}
+{"kind": "skip", "paper": "PPR1227556", "t": "2026-12-01T01:19:27Z", "why": "no cue window"}
+{"chars": 1187, "kind": "distil", "n": 1, "paper": "PPR1078797", "t": "2026-12-01T01:19:29Z"}
+{"code": "unresolved", "gene": "Notch", "kind": "refuse", "paper": "PPR1078797", "partner": "Notch", "t": "2026-12-01T01:19:29Z"}
+{"chars": 1100, "kind": "distil", "n": 4, "paper": "PPR1020278", "t": "2026-12-01T01:19:32Z"}
+{"code": "unresolved", "gene": "Rga7", "kind": "refuse", "paper": "PPR1020278", "partner": "Ync13", "t": "2026-12-01T01:19:33Z"}
+{"code": "unresolved", "gene": "Rga7", "kind": "refuse", "paper": "PPR1020278", "partner": "Bgs4", "t": "2026-12-01T01:19:34Z"}
+{"code": "unresolved", "gene": "Rga7", "kind": "refuse", "paper": "PPR1020278", "partner": "Smi1", "t": "2026-12-01T01:19:34Z"}
+{"code": "unresolved", "gene": "Rng10", "kind": "refuse", "paper": "PPR1020278", "partner": "Rga7", "t": "2026-12-01T01:19:35Z"}
+{"kind": "skip", "paper": "PPR1068686", "t": "2026-12-01T01:19:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1219457", "t": "2026-12-01T01:19:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1118382", "t": "2026-12-01T01:19:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1094812", "t": "2026-12-01T01:19:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR954140", "t": "2026-12-01T01:19:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR976593", "t": "2026-12-01T01:19:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1090550", "t": "2026-12-01T01:19:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR793190", "t": "2026-12-01T01:19:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR863007", "t": "2026-12-01T01:19:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR993625", "t": "2026-12-01T01:19:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR577267", "t": "2026-12-01T01:19:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR838975", "t": "2026-12-01T01:19:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR531144", "t": "2026-12-01T01:19:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR547637", "t": "2026-12-01T01:19:35Z", "why": "no full text"}
+{"chars": 1124, "kind": "distil", "n": 0, "paper": "PPR467701", "t": "2026-12-01T01:19:36Z"}
+{"candidates": 0, "kind": "turn", "papers": 18, "released": 0, "sealed": 0, "spent": 5.4315, "t": "2026-12-01T01:19:36Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.4879, "t": "2026-12-01T01:32:53Z"}

@@ -12,13 +12,14 @@
   },
   "gate": {
     "read": "fulltext-claim-checked",
-    "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
+    "rule": "cheap: 1 cand + 2 decoys; panel (2 strict readers): 1 cand + 1 decoy, any disagreement re-read by strong; all must agree"
   },
   "cursor": {
     "(\"Golgi\" AND \"Drosophila\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:PPR AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:\"cc by\" AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\" AND HAS_PUBLISHED_VERSION:Y": "*",
     "(\"Golgi\" AND \"Drosophila\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIP6uy8Cg0NDg0NDAwMw==",
     "(\"Golgi\" AND \"Drosophila\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"AAGAB\" OR \"AIPP2\" OR \"ARL15\" OR \"ARL4D\" OR \"ATG14\" OR \"CALM1\" OR \"EGFR\" OR \"ENAH\" OR \"IRF2BP2\" OR \"SEPT9\" OR \"STXBP1\" OR \"TNIP1\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIPyZzdig0MTI2MDIwOA==",
     "(\"Golgi\" AND \"Drosophila\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"AAGAB\" OR \"AIPP2\" OR \"ARL15\" OR \"ARL4D\" OR \"ATG14\" OR \"CALM1\" OR \"EGFR\" OR \"ENAH\" OR \"IRF2BP2\" OR \"KIF13A\" OR \"SEPT9\" OR \"STXBP1\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIPyZzNCg0MTI2MDIwOA==",
-    "(\"Golgi\" AND \"Drosophila\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"AAGAB\" OR \"ACTB\" OR \"AIPP2\" OR \"AP2B1\" OR \"ARL15\" OR \"ARL4D\" OR \"ATG14\" OR \"ATG5\" OR \"CALM1\" OR \"EGFR\" OR \"ENAH\" OR \"FGFR2\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIPyZy1Sg0MTI2MDIwOA=="
+    "(\"Golgi\" AND \"Drosophila\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"AAGAB\" OR \"ACTB\" OR \"AIPP2\" OR \"AP2B1\" OR \"ARL15\" OR \"ARL4D\" OR \"ATG14\" OR \"ATG5\" OR \"CALM1\" OR \"EGFR\" OR \"ENAH\" OR \"FGFR2\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIPyZy1Sg0MTI2MDIwOA==",
+    "(\"Golgi\" AND \"Drosophila\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:\"cc by\" AND SRC:PPR AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\"": "AoIIP6/ywSg0Njc5OTc0OQ=="
   }
 }

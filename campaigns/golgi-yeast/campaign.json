@@ -12,7 +12,7 @@
   },
   "gate": {
     "read": "fulltext-claim-checked",
-    "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
+    "rule": "cheap: 1 cand + 2 decoys; panel (2 strict readers): 1 cand + 1 decoy, any disagreement re-read by strong; all must agree"
   },
   "cursor": {
     "(\"Golgi\" AND \"Saccharomyces cerevisiae\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"CAMK2B\" OR \"CAPN1\" OR \"LOXHD1\" OR \"LTN1\" OR \"POL1\" OR \"PTPRF\" OR \"RAB9A\" OR \"RAC1\" OR \"REC102\" OR \"RFC\" OR \"RNF43\" OR \"RPD3\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "*",
