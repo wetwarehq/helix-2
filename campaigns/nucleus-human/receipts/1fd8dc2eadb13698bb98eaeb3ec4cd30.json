@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P19474",
+  "root": "5c1b0f8d7a94e579fbe47ec0a87fe4c07a3daa6404c45c16ac0d82c0ef293b4b",
+  "receipt": {
+    "success": true,
+    "transaction": "5c1b0f8d7a94e579fbe47ec0a87fe4c07a3daa6404c45c16ac0d82c0ef293b4b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fb1cd3ad443c9de4e678b9c800b2a1fc5dcfc5b033ef374bc35ab7a7f2aad0e4",
+            "id": "uniprot:P19474",
+            "root": "5c1b0f8d7a94e579fbe47ec0a87fe4c07a3daa6404c45c16ac0d82c0ef293b4b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:30:51.969Z"
+          },
+          "sig": "4XZzpMcrQSDRPwcr_YUgw8kUqy_UvpOSeJfd_TE6m1zYlnedTEhzLrp44rAIlxQPjGRDxM2nflrknDaicWGSAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "E3 ubiquitin-protein ligase TRIM21"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P19474.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:d2f1f296f445a5857a5e7c2073a6229deb22f725612f82f63ab0f805a38da5eb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P19474"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "475"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P19474.json",
+        "field": "/sequence/length",
+        "digest": "sha256:b1585fdb272b31401eaac5dd46a936c1c09b4861e53e23f12ac72fc077b3c82c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P19474"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P00491"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1219545%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:a6cf61f156739dc3646f58e25be45fdff17a987aea5f4a6ca0f36795c43c7e8c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P19474",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Ql_wB9GR5xmJ9QtvwQyx_rKQTeudMvhl5XRAN1NZRsYRMTdCUew5D-BP2Aixknr0Yw39afsZt497m6VdPeW3Cw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P78527"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1219545%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:a6cf61f156739dc3646f58e25be45fdff17a987aea5f4a6ca0f36795c43c7e8c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P19474",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "K6W5Xdg6aYth4mI7w3bX7CWb5lzEeGRCI0y8wwAvgvBVXWd5G6vglRcg0jYSuktkFkdchOMwd7a-G8ZhGYi8AA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1219545"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1219545%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:a6cf61f156739dc3646f58e25be45fdff17a987aea5f4a6ca0f36795c43c7e8c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P19474",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "YcqH_ufZZBSOOvAY3Vr5Yv3GxT3gMkkZN4vI4W4Koih07BjB1tMPiONFItdnkeppwlb0cZhYyoNroAg8s7uMCA"
+        }
+      ]
+    }
+  ]
+}
