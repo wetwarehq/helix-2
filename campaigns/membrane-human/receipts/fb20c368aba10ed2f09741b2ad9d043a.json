@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O00338",
+  "root": "b4b0bf5a82857ccc236fc0276b21175200ec6edf32ddc937e8e4d2a71ebd4d79",
+  "receipt": {
+    "success": true,
+    "transaction": "b4b0bf5a82857ccc236fc0276b21175200ec6edf32ddc937e8e4d2a71ebd4d79",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1d24fee2d3966b35dc64693024f98c75ec35b45a3ff255d783ba878db7f5d321",
+            "id": "uniprot:O00338",
+            "root": "b4b0bf5a82857ccc236fc0276b21175200ec6edf32ddc937e8e4d2a71ebd4d79",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:38:09.975Z"
+          },
+          "sig": "g7-yCmKrZ1v9K_B0c14HvyAOCozTC7pHPM7xvyriJxP1OK8HYrY7VCmoLvunAUGitWo-s76cx5pySdR87QyvBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Sulfotransferase 1C2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O00338.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:423eaf863c77995e1bc84a64cb1b68c01549761750e0c2e0cc88a38c5c6c10cb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O00338"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "296"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O00338.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a0f8b2c4cb1ac82abdb37f0fe5203b97be556c4468c83bba18684d620fd8eaf9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O00338"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:17642"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42163392%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:142327adcb13a04ed656152296e6e4c6ad09fb3496eaba05f3ef46896d73b577"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O00338",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "od584O9WGhJf2AIzp92eiuLuXt2tEZOScbaEu2ZaBvK3nUsUPJN7WiPAx_aP9sjt0Isd12kNE-UTehikIypzCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42163392"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42163392%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:142327adcb13a04ed656152296e6e4c6ad09fb3496eaba05f3ef46896d73b577"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O00338",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "uEbJvPW5buEZprMt4bl0zxDp5X4UrbbZfVUo5qYJFu7HDBpDnFDen2XQTT8sSDHNohTLVDKbmLhGqHT2u7G-AQ"
+        }
+      ]
+    }
+  ]
+}
