@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P55089",
+  "root": "89089d8bd4e78ded890040a1d0d3fc7199a71e8052c649b08444d3f44e5a0d62",
+  "receipt": {
+    "success": true,
+    "transaction": "89089d8bd4e78ded890040a1d0d3fc7199a71e8052c649b08444d3f44e5a0d62",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c96dec7bb6029392f55a1e49807437f47ab42b8d52474582f2376ede328eba52",
+            "id": "uniprot:P55089",
+            "root": "89089d8bd4e78ded890040a1d0d3fc7199a71e8052c649b08444d3f44e5a0d62",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:54:17.885Z"
+          },
+          "sig": "4vQkaID-5JnIvtk_SIN5IUP2HgGTJO127reqnRN5qIJA8Xz-BLD5PcYwA7mY_DbrOiA_hE5FPmuAkJISnV7vDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Urocortin"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P55089.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e70e2e62d6d4402a16d555fb7e5bb961206612db18da879e1851e6445201f906"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P55089"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "124"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P55089.json",
+        "field": "/sequence/length",
+        "digest": "sha256:6affdae3b3c1aa6aa7689e9b6a7b3225a636aa1ac0025f490cca1285ceaf1487"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P55089"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q15118"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30742613%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ec22e91000e0674e98372e6e82517339709c63fd9a3fd47f47c2e1185761347d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P55089",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "QeeE3yXmII9koG-5DoO19xsNrJcVFaVRVLfYQUEy6kxmupp9P1-hZ-QfkMrckiEwzo6S2vtJJe1n03XD5j6RBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:30742613"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30742613%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ec22e91000e0674e98372e6e82517339709c63fd9a3fd47f47c2e1185761347d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P55089",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Xe177Oj9CI16Wf7bjxIJzrYoGpXLCuysS1Rq-lOQmpCKmVREuioOjm9_Kb1tgnuxNO_B8tNQO1Ypm_4YulpqCg"
+        }
+      ]
+    }
+  ]
+}
