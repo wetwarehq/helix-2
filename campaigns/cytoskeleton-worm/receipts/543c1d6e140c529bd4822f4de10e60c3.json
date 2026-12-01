@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34911552",
+  "root": "e9fa350d18fbd32914306a739d5f41edb4d24ac7f4c9357433f7de8a94b562fb",
+  "receipt": {
+    "success": true,
+    "transaction": "e9fa350d18fbd32914306a739d5f41edb4d24ac7f4c9357433f7de8a94b562fb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d44d088e135420199fa255ad8803a0427b71d4b688d168a9a7bd08caa70a0013",
+            "id": "pmid:34911552",
+            "root": "e9fa350d18fbd32914306a739d5f41edb4d24ac7f4c9357433f7de8a94b562fb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:55:21.552Z"
+          },
+          "sig": "D3UGGVd7bLscXlSwy38M67ZIeOaeqzZCCFLhkHVDQgMS5Wyxtt_UFVE3wq8wiut43HjwsOBLPCWszBk0cLDOCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "WNT11/ROR2 signaling is associated with tumor invasion and poor survival in breast cancer."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34911552%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3338f36f56974ff29c6cf26f668e70790d069887936dcc83850d2846b7c1f90d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34911552"
+    }
+  ]
+}
