@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42809589",
+  "root": "4c5deb5de39ccd03d38707c4f7586a2fcf887d38f3faa11211cd3de07d9a4c5d",
+  "receipt": {
+    "success": true,
+    "transaction": "4c5deb5de39ccd03d38707c4f7586a2fcf887d38f3faa11211cd3de07d9a4c5d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a20897bce2e0546ede98622f4e049355d53c0776267390c5b97d768abb75abf5",
+            "id": "pmid:42809589",
+            "root": "4c5deb5de39ccd03d38707c4f7586a2fcf887d38f3faa11211cd3de07d9a4c5d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:48:02.925Z"
+          },
+          "sig": "MvjFzrYhMvpSPY0HtXpjj7_tixxnLQTtp7qKLC3YhhcwvtqO5MuqfZUMt4y94Br1sVcHE35fBl2qqG7ctsEtDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Network of interactions between the tumor necrosis factor superfamily members and small S100 proteins."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42809589%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1c25cbc748a3e4386de1d9a53f6cb2939a41eeeb0c3ad7627e9a38f4db9866a1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42809589"
+    }
+  ]
+}
