@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q86XI2",
+  "root": "d1b5a1b92518f88d513bb2370d2bb56039c67f6bfa38a930c66c24b9865a68c4",
+  "receipt": {
+    "success": true,
+    "transaction": "d1b5a1b92518f88d513bb2370d2bb56039c67f6bfa38a930c66c24b9865a68c4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a15e5ec97a5fa2c82385aae6b5cba0efb6aff3fb9a49ca6a8a09b44d1ec4dc1b",
+            "id": "uniprot:Q86XI2",
+            "root": "d1b5a1b92518f88d513bb2370d2bb56039c67f6bfa38a930c66c24b9865a68c4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:32:45.442Z"
+          },
+          "sig": "oMdVIj_I_TAZ-t9mmIVRppq65zyBR7PLvSpHMiYZgpJPvAHFWOx5LeZo1rkiCzmTC7lolOp0-Dn8L3kK33DRDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Condensin-2 complex subunit G2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q86XI2.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0b98a973eb5e6d7bb4a1df0e0f960512ed61ec40a7a5b666ea820e06097ea1ba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q86XI2"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1143"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q86XI2.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a183251a8414fd819da06488541d523365d51a7d0d942e272c2dce108f6dcdae"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q86XI2"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9NTJ3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1223599%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:0fb80d8d749aa89d78c1aa4f53814cafa5c5faa7c883902519247010ead0e1cf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q86XI2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ldHTA-PydnSYbClx-ev_T_TGbIjVmZk-s-yi0QNZe4j6YSL6fRLxxcUg0pyL-31gPVrtvmca5ORfYF1ByC1qBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1223599"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1223599%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:0fb80d8d749aa89d78c1aa4f53814cafa5c5faa7c883902519247010ead0e1cf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q86XI2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "4nNLNq0K5GVaOdKuSCfFH7aUkjWG1x7pcDUgv1HeQ7kJfQDkFEZiBDsr83GPHRFSyYXtNDmZs433HiwhCnteBQ"
+        }
+      ]
+    }
+  ]
+}
