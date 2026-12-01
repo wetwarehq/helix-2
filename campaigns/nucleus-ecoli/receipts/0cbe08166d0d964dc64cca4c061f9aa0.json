@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P40189",
+  "root": "02b30ccc8d6eb3aab11c261319a8aecbc39d6203603b7ab18e4909f2481aa01b",
+  "receipt": {
+    "success": true,
+    "transaction": "02b30ccc8d6eb3aab11c261319a8aecbc39d6203603b7ab18e4909f2481aa01b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a7cd743d75402b53b9155dd72a5e3bbbc420c111072d0c44ec38c4c442dd4cac",
+            "id": "uniprot:P40189",
+            "root": "02b30ccc8d6eb3aab11c261319a8aecbc39d6203603b7ab18e4909f2481aa01b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:38:23.830Z"
+          },
+          "sig": "8hJnF8P8c92OieZ_cn_dZ_v7LIG5iuxlmXDZsCINzIegsngXJ2BYH0C-mnKEN38vLHECcK9OWMmVw5mSzmFmAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Interleukin-6 receptor subunit beta"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40189.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:6669b16552e69f3425d97b8b80960420f026d6380c81dc6fea88158bc0abf08b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40189"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "918"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40189.json",
+        "field": "/sequence/length",
+        "digest": "sha256:4779bc407343d916c5a4f6a996174046419bdd87ce6c609054dc8788b3dfc233"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40189"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P26441"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36930708%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:85ba17840b3058c9332110b9029e184442b12422120646e27d52fbcc887f07c0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40189",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "W5kcNwWbvrhBixX0NcD9bka-2k11gEQaQQhv_JGymYVCpyN6LkWfoc9_LEPJoPWKuZ7DaTwWY8BrX0aAp5cGCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9UBD9"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36930708%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:85ba17840b3058c9332110b9029e184442b12422120646e27d52fbcc887f07c0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40189",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "C6DtZ_Usp6QMCFrPd8EjkbzkZEmu2pZ7QXtO2r5Vr-MMhFBsZPCIb6JzdVXbIDeAf_7sf-dzxy8968Sf4jaDDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36930708"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36930708%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:85ba17840b3058c9332110b9029e184442b12422120646e27d52fbcc887f07c0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40189",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "lIChjJFH8MbvbnJBOHUXcD2V9eTJwZQ_k5rbUb7NkK-GqvG6TdkTllxOL80WHdXl98vonmmLzxsZL_hbfSvyAQ"
+        }
+      ]
+    }
+  ]
+}
