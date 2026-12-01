@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:F4IHY7",
+  "root": "6b83f0ce6664423fd34c882bde5fa83b28dd103efa19549f459a729ceb38aa41",
+  "receipt": {
+    "success": true,
+    "transaction": "6b83f0ce6664423fd34c882bde5fa83b28dd103efa19549f459a729ceb38aa41",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2698059d28f25304c4f9e78d89c5f75710303327f0005c45d149d2d8ddea8202",
+            "id": "uniprot:F4IHY7",
+            "root": "6b83f0ce6664423fd34c882bde5fa83b28dd103efa19549f459a729ceb38aa41",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:57:27.210Z"
+          },
+          "sig": "w4TEh8egntIIer7-yUV6mQ_AEiDFW1exyEBuGSA71zEmit4sLoHcHX53XqRugON3822ZrMC5K2fW5srP8EWKDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein PLASTID TRANSCRIPTIONALLY ACTIVE 12, chloroplastic"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/F4IHY7.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:090e918069482d344f831610fea2a0523e0c0dd0af25fab45b913696c2d8a3fb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:F4IHY7"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "527"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/F4IHY7.json",
+        "field": "/sequence/length",
+        "digest": "sha256:e1bb74a7794720edf4935a8813538e8113491318168b1fa61a0ac3528e7b0440"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:F4IHY7"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P56762"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36077319%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:bb4cc5dfde45fb18879f86b6c46384d1bced4fb478a11de18077b77434ba78ba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:F4IHY7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "CAJR86mYjDM2CXLpny-HJjqJPdsURuSicUJiFMU6F5TeoBwQ60nc05MykPReX1FDxN7JBmJMCYx7ynMkuzhWBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36077319"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36077319%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:bb4cc5dfde45fb18879f86b6c46384d1bced4fb478a11de18077b77434ba78ba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:F4IHY7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "wfAq69S-m-GRXAe-bH6rqKLFr7cBf88VTv8jrys_M-E4DeKOsn0oJf0rJg2SpyMXdnAddnem73-NRzyaeUgrAA"
+        }
+      ]
+    }
+  ]
+}
