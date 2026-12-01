@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31464684",
+  "root": "4a6429a30cd78cd1528ff1c624f06ba2bd91e1dd642ab92670090205fd30931d",
+  "receipt": {
+    "success": true,
+    "transaction": "4a6429a30cd78cd1528ff1c624f06ba2bd91e1dd642ab92670090205fd30931d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4c142960f68443f9bb8e686a692cd8d06d873437929f3463e13211a3834dd628",
+            "id": "pmid:31464684",
+            "root": "4a6429a30cd78cd1528ff1c624f06ba2bd91e1dd642ab92670090205fd30931d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:39:00.145Z"
+          },
+          "sig": "afLPYxYxrxbj8vYmCEcWZE6pdUdQUaqvZEriAnpLE0uHlZE26bUNYZ9oM0hCJGtsdcoE8r3feRsM85B9g3yQDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A structural mechanism for phosphorylation-dependent inactivation of the AP2 complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31464684%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:30d6bcdc751d9c839b8601dda74917548525e5056e43417b285074d6d885ec31"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31464684"
+    }
+  ]
+}
