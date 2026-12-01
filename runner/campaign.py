@@ -35,7 +35,15 @@ PREPRINTS = 'HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:"cc by" AND ' + SERVERS
 PUBLISHED = 'SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y'
 RANK = ["unread", "metadata-only", "abstract-read", "fulltext-claim-checked", "second-read", "human-oracle"]
 LADDER = {"distil": "anthropic/claude-haiku-5.5", "cheap": "anthropic/claude-haiku-5.5",
-          "mid": "google/gemini-3.1-flash-lite", "strong": "anthropic/claude-sonnet-5.5"}
+          "panel_a": "deepseek/deepseek-v4-flash", "panel_b": "google/gemma-4-31b-it",
+          "strong": "anthropic/claude-sonnet-5.5"}
+# Pareto ladder (WET-155): Haiku screens; a DeepSeek+Gemma panel under the strict prompt settles a probe when both
+# agree with the expected answer; any disagreement goes to Sonnet with a real reasoning budget. Against Sonnet on
+# 180 past strong-stage reads: recall 0.93, false accepts 0/25, 29% escalated, 2.5x cheaper per read than Sonnet alone.
+PANEL = ("panel_a", "panel_b")
+# Sonnet ignores json_object and answers in prose, which max_tokens=20 cuts off and the parser fails closed on;
+# a strict schema makes every rung answer in the one-key form
+VERDICT = {"type": "object", "properties": {"stated": {"type": "boolean"}}, "required": ["stated"], "additionalProperties": False}
 HERE = Path(__file__).resolve().parent
 ENTITY = re.compile(r"\b(?:[A-Z][A-Za-z]{0,3}[0-9][A-Za-z0-9-]*|[A-Z]{2,}[0-9A-Za-z-]*|[a-z]+-?[0-9]+[a-z]*)\b")
 HEDGE = re.compile(r"\b(hypothesi[sz]ed?|may|might|could|whether|previous(?:ly)?|earlier (?:stud|work|report)\w*|(?:is|are|was|were) known|known to|established|has been (?:shown|reported)|have been (?:shown|reported)|is known)\b", re.I)
@@ -175,13 +183,17 @@ class Frontier:
         with self.L.lock, open(self.dir / "lanes" / "trace.jsonl", "a") as f:
             f.write(json.dumps(row, sort_keys=True) + "\n")
 
-    def think(self, rung, system, user, max_tokens=600):
+    def think(self, rung, system, user, max_tokens=600, schema=None):
         self.L.check()
         model = LADDER[rung]
         body = {"model": model, "max_tokens": max_tokens, "temperature": 0, "usage": {"include": True},
-                "response_format": {"type": "json_object"},
+                "response_format": {"type": "json_schema", "json_schema": {"name": "out", "strict": True, "schema": schema}}
+                if schema else {"type": "json_object"},
                 "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
-        if LADDER[rung].startswith("anthropic/") and rung != "strong":
+        if rung == "strong":  # Sonnet's reasoning can't be turned off; without a budget it eats max_tokens
+            body["reasoning"] = {"max_tokens": 1024, "exclude": True}
+            body["max_tokens"] = max_tokens + 1024
+        elif model.startswith(("anthropic/", "deepseek/", "google/gemma")):
             body["reasoning"] = {"enabled": False}
         req = urllib.request.Request("https://openrouter.ai/api/v1/chat/completions", data=json.dumps(body).encode(),
                                      headers={"Authorization": "Bearer " + os.environ["OPENROUTER_API_KEY"],
@@ -363,10 +375,17 @@ class Frontier:
     READ = ("You are a reader. Given a passage from a paper and a claim, answer whether the passage itself states "
             "the claim as a finding of the paper (direct physical binding between the two named molecules). Reply "
             "with only {\"stated\": true} or {\"stated\": false}.")
+    STRICT = ("You are a strict reader. Given a passage from a paper and a claim, answer whether the passage itself reports, "
+              "as this paper's own experimental result, direct physical binding between the two named molecules. Answer false "
+              "if the binding is cited or known background, a model, hypothesis or suggestion, only co-precipitation or "
+              "co-localisation within a larger complex or list of interactors, between other molecules (a different subunit, "
+              "family member or fragment named differently), or if either name does not appear. Reply with only "
+              "{\"stated\": true} or {\"stated\": false}.")
 
     def read(self, rung, passage, a, b):
         self.L.count(rung)
-        return self.think(rung, self.READ, f"Passage:\n{passage}\n\nClaim: {a} binds {b}.", max_tokens=20).get("stated") is True
+        return self.think(rung, self.STRICT if rung in PANEL else self.READ, f"Passage:\n{passage}\n\nClaim: {a} binds {b}.", max_tokens=20,
+                          schema=VERDICT).get("stated") is True
 
     @staticmethod
     def named(symbol, written):
@@ -379,13 +398,20 @@ class Frontier:
         receptor = self.named(c["receptor_gene"], c.get("receptor_as_written"))
         partner_name = self.named(c["partner"], c.get("partner_as_written"))
         # cheapest rung first, so most candidates die before the dear ones run (research#10): the strong rung
-        # only ever sees what cheap and mid both passed
-        steps = [("cheap", partner_name, True)] + [("cheap", d, False) for d in decoys[:2]] + \
-                [("mid", partner_name, True), ("mid", decoys[0], False),
-                 ("strong", partner_name, True), ("strong", decoys[2] if len(decoys) > 2 else decoys[0], False)]
-        for rung, partner, want in steps:
-            got = self.read(rung, c["passage"], receptor, partner)
-            trail.append([rung, partner, got])
+        # only reads probes the panel splits on or gets wrong
+        decoy = decoys[2] if len(decoys) > 2 else decoys[0]
+        for partner, want in [(partner_name, True)] + [(d, False) for d in decoys[:2]]:
+            got = self.read("cheap", c["passage"], receptor, partner)
+            trail.append(["cheap", partner, got])
+            if got != want:
+                return False, trail
+        for partner, want in ((partner_name, True), (decoy, False)):
+            votes = [self.read(r, c["passage"], receptor, partner) for r in PANEL]
+            trail += [[r, partner, v] for r, v in zip(PANEL, votes)]
+            if all(v == want for v in votes):
+                continue
+            got = self.read("strong", c["passage"], receptor, partner)
+            trail.append(["strong", partner, got])
             if got != want:
                 return False, trail
         return True, trail

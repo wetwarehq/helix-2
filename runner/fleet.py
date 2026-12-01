@@ -49,7 +49,7 @@ def manifests():
                 "campaign": 2, "id": f"{cs}-{os_}", "steward": "mc", "endpoint": "https://getwetware.xyz",
                 "frontier": {"compartment": cs, "locationTerm": loc, "organism": tax, "organismName": name,
                              "query": f'"{ct}" AND "{ot}" AND {CUE_Q}'},
-                "gate": {"read": "fulltext-claim-checked", "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"},
+                "gate": {"read": "fulltext-claim-checked", "rule": "cheap: 1 cand + 2 decoys; panel (2 strict readers): 1 cand + 1 decoy, any disagreement re-read by strong; all must agree"},
             })
     return out
 
