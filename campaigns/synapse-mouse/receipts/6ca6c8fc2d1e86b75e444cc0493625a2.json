@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q61627",
+  "root": "41eccb38a31c64a5c050e5435bd5d4ab11c1121b75736a2e4e8693172178f281",
+  "receipt": {
+    "success": true,
+    "transaction": "41eccb38a31c64a5c050e5435bd5d4ab11c1121b75736a2e4e8693172178f281",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6ea8cbe30eca6741010376944e08a7921730f2661fd2fbcd779290914a5677c8",
+            "id": "uniprot:Q61627",
+            "root": "41eccb38a31c64a5c050e5435bd5d4ab11c1121b75736a2e4e8693172178f281",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:31:43.240Z"
+          },
+          "sig": "Hjd8f6VCwkOW8Rc8Yt66agVsnrjqksBw70eg0JniSFB6--uOKhKw-uHGb5Yvmib5lATm_Uof8pAj6u-5sDqHAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Glutamate receptor ionotropic, delta-1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q61627.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:6ef54a1a6065e9da52f868d00a8e1e7a2303a0f9bc2008a8d4f152c592169617"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q61627"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1009"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q61627.json",
+        "field": "/sequence/length",
+        "digest": "sha256:6ad4a6b1e5ea5569795e516d71909e0ce4809d9dc983d2c219144f684f816e12"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q61627"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9R171"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38418578%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b72630d6cf7a705a5a3e9d3172d3d1a1333626e8048de14d15d4458b483844ed"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q61627",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "085VAU4kAj-_VBuCdWfylM0bq0tsC6oKfp-MK1X2m5Os10yjpiNkjQd_CkBzfg2Znkdx7LssjUT2Xr4IrIGODg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38418578"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38418578%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b72630d6cf7a705a5a3e9d3172d3d1a1333626e8048de14d15d4458b483844ed"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q61627",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Yqh6wpC3ed7X5gifRFk_DlLt_kOAENwkfsgslp5mURuGy8G1BrlbjD9Bqjb1jPPXtNP3P82YYEZEvOlF1y0oCQ"
+        }
+      ]
+    }
+  ]
+}
