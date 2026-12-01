@@ -1,0 +1,44 @@
+{
+  "page": "pmid:28701345",
+  "root": "91efd8bca6cdfa5794c3f2b36f48a2b61d6e6dd92667ee77af32283cbd339283",
+  "receipt": {
+    "success": true,
+    "transaction": "91efd8bca6cdfa5794c3f2b36f48a2b61d6e6dd92667ee77af32283cbd339283",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2559b18ac4726d7e97d2d2be0bb5a47a4a9535bc013af011b746608de96d8b37",
+            "id": "pmid:28701345",
+            "root": "91efd8bca6cdfa5794c3f2b36f48a2b61d6e6dd92667ee77af32283cbd339283",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T07:46:35.210Z"
+          },
+          "sig": "mRjaLDa4ycTPOrOjUSHMQGy8-5Jyh11HstTwupx9U4Kpa_u5CK1bB62qHfHdtgvYbnicPcqvpeVf7fUnBTCxBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TRIM9-dependent ubiquitination of DCC constrains kinase signaling, exocytosis, and axon branching."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28701345%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cdd4e4829eee4455fccd1d6189f8f9ab727cc5ee76508ea12ff6952d788bd2be"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:28701345"
+    }
+  ]
+}

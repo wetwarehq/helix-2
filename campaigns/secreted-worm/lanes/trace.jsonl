@@ -409,3 +409,42 @@
 {"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:28901288\"}", "kind": "refused", "page": "pmid:28901288", "status": 400, "t": "2026-12-01T06:44:13Z"}
 {"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:28901288\"}", "kind": "refused", "page": "pmid:28901288", "status": 400, "t": "2026-12-01T06:44:24Z"}
 {"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 6.2032, "t": "2026-12-01T06:44:24Z"}
+{"chars": 515, "kind": "distil", "n": 0, "paper": "PPR70958", "t": "2026-12-01T07:40:06Z"}
+{"chars": 475, "kind": "distil", "n": 0, "paper": "PPR111682", "t": "2026-12-01T07:40:07Z"}
+{"kind": "skip", "paper": "PPR118035", "t": "2026-12-01T07:40:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR152161", "t": "2026-12-01T07:40:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR46931", "t": "2026-12-01T07:40:07Z", "why": "no cue window"}
+{"chars": 1914, "kind": "distil", "n": 1, "paper": "PPR46077", "t": "2026-12-01T07:40:08Z"}
+{"chars": 821, "kind": "distil", "n": 0, "paper": "PPR17865", "t": "2026-12-01T07:40:10Z"}
+{"kind": "skip", "paper": "PPR86487", "t": "2026-12-01T07:40:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR67159", "t": "2026-12-01T07:40:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR28654", "t": "2026-12-01T07:40:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR368880", "t": "2026-12-01T07:40:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR107405", "t": "2026-12-01T07:40:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR383461", "t": "2026-12-01T07:40:10Z", "why": "no cue window"}
+{"chars": 2601, "kind": "distil", "n": 1, "paper": "PPR26599", "t": "2026-12-01T07:40:11Z"}
+{"kind": "skip", "paper": "PPR392608", "t": "2026-12-01T07:40:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR22527", "t": "2026-12-01T07:40:13Z", "why": "no cue window"}
+{"chars": 744, "kind": "distil", "n": 0, "paper": "PPR157981", "t": "2026-12-01T07:40:13Z"}
+{"kind": "skip", "paper": "PPR349231", "t": "2026-12-01T07:40:13Z", "why": "no cue window"}
+{"chars": 596, "kind": "distil", "n": 0, "paper": "PPR91034", "t": "2026-12-01T07:40:14Z"}
+{"chars": 1426, "kind": "distil", "n": 1, "paper": "PPR47159", "t": "2026-12-01T07:40:15Z"}
+{"kind": "skip", "paper": "PPR26151", "t": "2026-12-01T07:40:17Z", "why": "no cue window"}
+{"chars": 396, "kind": "distil", "n": 1, "paper": "PPR84303", "t": "2026-12-01T07:40:18Z"}
+{"code": "unresolved", "gene": "GAPDH", "kind": "refuse", "paper": "PPR84303", "partner": "GAs", "t": "2026-12-01T07:40:19Z"}
+{"kind": "skip", "paper": "PPR46517", "t": "2026-12-01T07:40:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR363079", "t": "2026-12-01T07:40:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR296531", "t": "2026-12-01T07:40:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR126782", "t": "2026-12-01T07:40:19Z", "why": "no cue window"}
+{"chars": 555, "kind": "distil", "n": 0, "paper": "PPR160978", "t": "2026-12-01T07:40:19Z"}
+{"kind": "skip", "paper": "PPR101991", "t": "2026-12-01T07:40:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR316816", "t": "2026-12-01T07:40:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR93973", "t": "2026-12-01T07:40:19Z", "why": "no cue window"}
+{"kind": "verdict", "object": "chebi:34839", "ok": false, "paper": "PPR46077", "sentence": "In each case, exogenous treatment of long\u2010lived flies with a JH analog (methoprene) restores survival to the level of wild\u2010type or nondiapause controls.", "subject": "uniprot:P08581", "t": "2026-12-01T07:40:21Z", "trail": [["cheap", "JH analog (methoprene) (methoprene)", false]]}
+{"kind": "verdict", "object": "uniprot:P43146", "ok": true, "paper": "PPR26599", "sentence": "suggesting that the interaction between TRIM9 and DCC and the multimerization of TRIM9 are both critical for TRIM9-dependent DCC clustering.", "subject": "uniprot:Q9C026", "t": "2026-12-01T07:40:32Z", "trail": [["cheap", "DCC", true], ["cheap", "CRP", false], ["cheap", "LEP", false], ["panel_a", "DCC", true], ["panel_b", "DCC", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:O81836", "ok": false, "paper": "PPR47159", "sentence": "This secondary screening confirmed that multiple SPL and TCP TFs bind the second proximal AGO7 promoter fragment tested, despite considerable experimental variability (Supporting Information Figure S4 ).", "subject": "uniprot:Q9C793", "t": "2026-12-01T07:40:33Z", "trail": [["cheap", "SPL and TCP factors (SPL)", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9C026\"}", "kind": "refused", "page": "uniprot:Q9C026", "status": 503, "t": "2026-12-01T07:42:28Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9C026\"}", "kind": "refused", "page": "uniprot:Q9C026", "status": 503, "t": "2026-12-01T07:43:06Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9C026\"}", "kind": "refused", "page": "uniprot:Q9C026", "status": 503, "t": "2026-12-01T07:44:02Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9C026\"}", "kind": "refused", "page": "uniprot:Q9C026", "status": 503, "t": "2026-12-01T07:46:02Z"}
+{"candidates": 3, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 6.2767, "t": "2026-12-01T07:46:35Z"}
