@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35348112",
+  "root": "f4b21c37a4f04bd521bc11e57c9fd7c7304b26144f724c4f3a5af5b069ddb939",
+  "receipt": {
+    "success": true,
+    "transaction": "f4b21c37a4f04bd521bc11e57c9fd7c7304b26144f724c4f3a5af5b069ddb939",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bcd991b952379821605068b184d536780d69309e07a7a779d1bdb988e38415b4",
+            "id": "pmid:35348112",
+            "root": "f4b21c37a4f04bd521bc11e57c9fd7c7304b26144f724c4f3a5af5b069ddb939",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:37:34.084Z"
+          },
+          "sig": "SNcIgU7XfW-xfEqyBk_8j2pC6GbH6P8D_UMhastpNRs-utEQUHEADO_wzQi0Td44cxzXuMqUvxyMkuepBWUxDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Actin-related protein 5 functions as a novel modulator of MyoD and MyoG in skeletal muscle and in rhabdomyosarcoma."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35348112%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:891c329d4f4f37323e02f88a0b6ccf3914ff7d77067b3410d4206285ad5ca626"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35348112"
+    }
+  ]
+}
