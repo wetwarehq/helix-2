@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39219022",
+  "root": "333e228ef8ee11480042494c637a7a611a5389909d54d76fea4ac8bf9d5b3720",
+  "receipt": {
+    "success": true,
+    "transaction": "333e228ef8ee11480042494c637a7a611a5389909d54d76fea4ac8bf9d5b3720",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "11e6a82a941e36bbf6072315d535cfdd4cc118e5bbbfe07c14293dd4b26424cd",
+            "id": "pmid:39219022",
+            "root": "333e228ef8ee11480042494c637a7a611a5389909d54d76fea4ac8bf9d5b3720",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T08:38:47.754Z"
+          },
+          "sig": "htwDDNlENgME1v5E4JmOqEY3WUI0uJ-r5ngjJ-oF6rmX4unkebI0wXgY8iHCOXftwEHFPFsNUmG7NGdhAO96Bw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CircSMAD3 represses VSMC phenotype switching and neointima formation via promoting hnRNPA1 ubiquitination degradation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39219022%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:827013fc0401071c21310c1c386127730af56eb81bb0573a5619f0757970a440"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39219022"
+    }
+  ]
+}
