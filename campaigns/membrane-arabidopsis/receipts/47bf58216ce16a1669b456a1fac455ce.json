@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39192033",
+  "root": "560e45fec2455907d09953dde20eea7549012f8c1719a175fca596a9a1c8d951",
+  "receipt": {
+    "success": true,
+    "transaction": "560e45fec2455907d09953dde20eea7549012f8c1719a175fca596a9a1c8d951",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9b38c89a5e418ea5d52cf5710fd95b288ad86990a94f23f87b99a1e0e00a2793",
+            "id": "pmid:39192033",
+            "root": "560e45fec2455907d09953dde20eea7549012f8c1719a175fca596a9a1c8d951",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:30:24.246Z"
+          },
+          "sig": "hAse0-82w0yLIBEGT0q7bK3q68hf5CHPxOmh9wxr9mtxUq5MlwzImHOipk0C3zJlgA7eUHVwNDYVDGIF1StAAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "STIC2 selectively binds ribosome-nascent chain complexes in the cotranslational sorting of Arabidopsis thylakoid proteins."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39192033%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:866d736fe2279f384e1b74767f850965348b81eebca13a1661c5d3d60dcaedf5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39192033"
+    }
+  ]
+}
