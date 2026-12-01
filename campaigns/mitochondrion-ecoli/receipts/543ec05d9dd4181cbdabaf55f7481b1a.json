@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33355130",
+  "root": "63e45a66782f8e9b96c2d0e7c9d238643dea4ff8a033f429ecea5780d565335a",
+  "receipt": {
+    "success": true,
+    "transaction": "63e45a66782f8e9b96c2d0e7c9d238643dea4ff8a033f429ecea5780d565335a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1245a655b86298565fe4e4ad5f01bfca535006b6e6fd2745c92af5d162ef88d1",
+            "id": "pmid:33355130",
+            "root": "63e45a66782f8e9b96c2d0e7c9d238643dea4ff8a033f429ecea5780d565335a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:31:33.075Z"
+          },
+          "sig": "ti5p4vUK-aXVLosimH4BO6aOHVKNTYSoBrXo0pIqXWkzvyJRrPUPuUd4trkAykGPUEihHIgh9exPlXYKcQNbBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis of client specificity in mitochondrial membrane-protein chaperones."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33355130%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6d50f2d12c7eeca3ce303a714d6053eafdcbe90d26e356272d08b95abef07857"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33355130"
+    }
+  ]
+}
