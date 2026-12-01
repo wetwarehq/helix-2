@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q924T3",
+  "root": "35033df37e8de07631c68a886a3f02fc16f8a9f98ba4e807a6a0c590266d66de",
+  "receipt": {
+    "success": true,
+    "transaction": "35033df37e8de07631c68a886a3f02fc16f8a9f98ba4e807a6a0c590266d66de",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "26ca1f18ecbfd5dc47ce4fd12b527186cb6a32642366066c3a81bdb17dd09332",
+            "id": "uniprot:Q924T3",
+            "root": "35033df37e8de07631c68a886a3f02fc16f8a9f98ba4e807a6a0c590266d66de",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:33:48.994Z"
+          },
+          "sig": "6uJVU8h5jZED7X5E8jzzKKewb_kCEXX8XaXgVOS9V88Am_7l-eYrqoIhhnBkP4JF1XopAvqenP-OH4_FuNVTCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA repair protein XRCC4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q924T3.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:aa83ff5bbee8c8ec2fcff56b08e6d921146a1acf9752c78278da8e10b9dc754e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q924T3"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "326"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q924T3.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a4e987d17584557e2fbed011cddf66dc5185338bc3ef33d4226f86c32b7364dd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q924T3"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P61961"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1038347%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:ceec2078b71a970e29724fe64d6d700ff1a285e513f56e10fe7b9dab2d0c8fcf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q924T3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9SBhrWYJANqbiUuugRQ3DwOoI6i7UTgqO_mpmc3-bWrx09KMuPHfskPvWuFbewgJeF-pB2KkEdyMs_tLjMhMCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1038347"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1038347%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:ceec2078b71a970e29724fe64d6d700ff1a285e513f56e10fe7b9dab2d0c8fcf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q924T3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "TbEdKMB3a97Jzuc5105N3BmmIQcP8USMQh-NPzG5RNI9IenLBqoITyF7ZOOhjCjKD22zBoYapLV5YO-bWAVyBg"
+        }
+      ]
+    }
+  ]
+}

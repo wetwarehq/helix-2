@@ -899,3 +899,46 @@
 {"kind": "post_error", "page": "ppr:PPR1232581", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:30:34Z"}
 {"kind": "post_error", "page": "ppr:PPR1232581", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:30:34Z"}
 {"candidates": 4, "kind": "turn", "papers": 30, "released": 4, "sealed": 1, "spent": 5.4662, "t": "2026-12-01T01:30:34Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.4699, "t": "2026-12-01T01:30:42Z"}
+{"held": true, "kind": "audit", "object": "uniprot:Q8N1B4", "paper": "PPR1019214", "subject": "uniprot:Q5JRX3", "t": "2026-12-01T01:30:44Z"}
+{"chars": 681, "kind": "distil", "n": 0, "paper": "PPR1256118", "t": "2026-12-01T01:33:09Z"}
+{"kind": "skip", "paper": "PPR1107801", "t": "2026-12-01T01:33:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1229031", "t": "2026-12-01T01:33:09Z", "why": "no cue window"}
+{"chars": 2569, "kind": "distil", "n": 1, "paper": "PPR1038347", "t": "2026-12-01T01:33:11Z"}
+{"kind": "skip", "paper": "PPR987637", "t": "2026-12-01T01:33:12Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1218310", "t": "2026-12-01T01:33:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1087779", "t": "2026-12-01T01:33:12Z", "why": "no full text"}
+{"chars": 550, "kind": "distil", "n": 1, "paper": "PPR1224254", "t": "2026-12-01T01:33:14Z"}
+{"code": "unresolved", "gene": "PRKN", "kind": "refuse", "paper": "PPR1224254", "partner": "PRKN", "t": "2026-12-01T01:33:14Z"}
+{"kind": "skip", "paper": "PPR1250690", "t": "2026-12-01T01:33:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR932664", "t": "2026-12-01T01:33:14Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR993640", "t": "2026-12-01T01:33:14Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR972690", "t": "2026-12-01T01:33:14Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR920554", "t": "2026-12-01T01:33:14Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR920574", "t": "2026-12-01T01:33:14Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1232358", "t": "2026-12-01T01:33:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1231415", "t": "2026-12-01T01:33:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1128329", "t": "2026-12-01T01:33:14Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR939827", "t": "2026-12-01T01:33:14Z", "why": "no full text"}
+{"chars": 914, "kind": "distil", "n": 0, "paper": "PPR1243535", "t": "2026-12-01T01:33:15Z"}
+{"kind": "skip", "paper": "PPR907787", "t": "2026-12-01T01:33:15Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1113312", "t": "2026-12-01T01:33:15Z", "why": "no full text"}
+{"chars": 1718, "kind": "distil", "n": 1, "paper": "PPR1013103", "t": "2026-12-01T01:33:16Z"}
+{"code": "unresolved", "gene": "Myo52", "kind": "refuse", "paper": "PPR1013103", "partner": "Fus1", "t": "2026-12-01T01:33:17Z"}
+{"kind": "skip", "paper": "PPR1072959", "t": "2026-12-01T01:33:17Z", "why": "no full text"}
+{"chars": 465, "kind": "distil", "n": 0, "paper": "PPR1222660", "t": "2026-12-01T01:33:18Z"}
+{"kind": "skip", "paper": "PPR984837", "t": "2026-12-01T01:33:18Z", "why": "no full text"}
+{"chars": 713, "kind": "distil", "n": 1, "paper": "PPR981685", "t": "2026-12-01T01:33:20Z"}
+{"kind": "skip", "paper": "PPR1229804", "t": "2026-12-01T01:33:21Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1090550", "t": "2026-12-01T01:33:21Z", "why": "no full text"}
+{"chars": 2216, "kind": "distil", "n": 2, "paper": "PPR994037", "t": "2026-12-01T01:33:23Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR994037", "t": "2026-12-01T01:33:23Z"}
+{"kind": "skip", "paper": "PPR1052418", "t": "2026-12-01T01:33:24Z", "why": "no full text"}
+{"kind": "verdict", "object": "uniprot:P61961", "ok": true, "paper": "PPR1038347", "sentence": "Focusing on XRCC4 and XLF \u2013 two structurally related scaffold proteins that are critical for the assembly of synaptic complexes 61 , 62 to promote the ligation of the broken DNA \u2013 we further confirmed direct interactions of UFM1* with XRCC4 in vitro using recombinant proteins coupled with photo-crosslinking ( Fig.", "subject": "uniprot:Q924T3", "t": "2026-12-01T01:33:30Z", "trail": [["cheap", "UFM1* (UFM1)", true], ["cheap", "CALM1", false], ["cheap", "TTR", false], ["panel_a", "UFM1* (UFM1)", true], ["panel_b", "UFM1* (UFM1)", true], ["panel_a", "HBB", false], ["panel_b", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:Q9WTX5", "ok": false, "paper": "PPR981685", "sentence": "As well as SKP1, we find both CUL1 and RBX1, the other two core components of the SKP1-CUL1-F-box protein (SCF) ubiquitin ligase complex, and UBE2D2, a known E2 of the complex, to be CPL-enriched ( Figure 6B ).", "subject": "uniprot:Q9WTX6", "t": "2026-12-01T01:33:31Z", "trail": [["cheap", "SKP1", false]]}
+{"kind": "verdict", "object": "uniprot:Q6P4T0", "ok": true, "paper": "PPR994037", "sentence": "In contrast, ATG2A and GABARAPL1 cleanly interact in the in vitro CoIP.", "subject": "uniprot:Q8R3R8", "t": "2026-12-01T01:33:37Z", "trail": [["cheap", "Atg2a", true], ["cheap", "GCG", false], ["cheap", "TTR", false], ["panel_a", "Atg2a", true], ["panel_b", "Atg2a", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "post_error", "page": "ppr:PPR1038347", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:33:49Z"}
+{"kind": "post_error", "page": "ppr:PPR1038347", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:33:49Z"}
+{"kind": "post_error", "page": "ppr:PPR994037", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:33:49Z"}
+{"kind": "post_error", "page": "ppr:PPR994037", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:33:49Z"}
+{"candidates": 3, "kind": "turn", "papers": 30, "released": 2, "sealed": 1, "spent": 5.4761, "t": "2026-12-01T01:33:49Z"}
