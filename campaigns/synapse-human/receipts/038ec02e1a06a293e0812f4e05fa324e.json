@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q8N423",
+  "root": "8250795f0f85a3be2151f2a96f5d50bbded4ab629221365f5a9ac758438aa549",
+  "receipt": {
+    "success": true,
+    "transaction": "8250795f0f85a3be2151f2a96f5d50bbded4ab629221365f5a9ac758438aa549",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0d0bfc1d49b4ce202b4d99c2a85a307e6479411c4cdd5db9e2e3f9e1ca5bf998",
+            "id": "uniprot:Q8N423",
+            "root": "8250795f0f85a3be2151f2a96f5d50bbded4ab629221365f5a9ac758438aa549",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T04:42:39.066Z"
+          },
+          "sig": "9Yl3alUrAmnh0XBtTb_x0SVSKFrvVHoEd7k5DXO47w8XnkmYIfIMyImOTdvi129J_bxeplR65iDReKQf75xtBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Leukocyte immunoglobulin-like receptor subfamily B member 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8N423.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ebd78020fdb807c5e6c07aed7823297fa9b09782b21f3a91e56624f8aad0634c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N423"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "597"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8N423.json",
+        "field": "/sequence/length",
+        "digest": "sha256:fcf1e4bf9cc9c1083647b91463e86f49c6961406c37055c7eb8ad13937a519db"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N423"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P04439"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41517835%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:921ab3dff74de0d2668c2e5987f4a746e65fee7889dd97cfb0d48e62b2526c5b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N423",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Sf70lUeF-scR2PgAfCEVEwKqHLZtyRj1P_0qVf8DguC_pz76GlV8iNy9pnPU5pCwn_u5MGkzGtt37zJM1LwOAA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P01889"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41517835%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:921ab3dff74de0d2668c2e5987f4a746e65fee7889dd97cfb0d48e62b2526c5b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N423",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "o88ln7_LLNO9XSZOBJI_KF0uTi6qH0osPpycDnMDHGZLgW3cVvnFsIH2zGI6yd3jN_63eT0qobatZ8vAA7T_CQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41517835"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41517835%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:921ab3dff74de0d2668c2e5987f4a746e65fee7889dd97cfb0d48e62b2526c5b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N423",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "RAtd-RyePQv7RfKema1zQVMbQoTsdzdbA0h4V_XSF6krUL8G-dpXWKTNkyVagFe0Siy9dnep2KUQJDnsb3J4AA"
+        }
+      ]
+    }
+  ]
+}
