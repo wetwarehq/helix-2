@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34979915",
+  "root": "bf742a87f11b6a4db01ba8b784521e0b14e2c2e5ef938bad3ba66d7bb945e881",
+  "receipt": {
+    "success": true,
+    "transaction": "bf742a87f11b6a4db01ba8b784521e0b14e2c2e5ef938bad3ba66d7bb945e881",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7a2568e695680e5773dda9148a881d095630a52d2fae09142ba756d71c87912b",
+            "id": "pmid:34979915",
+            "root": "bf742a87f11b6a4db01ba8b784521e0b14e2c2e5ef938bad3ba66d7bb945e881",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:39:47.413Z"
+          },
+          "sig": "ZEcA_WB5Me86bOg43zjg1Q9JKU7lW4R0R_ANABx3ZgTi8wK7MqREulAZiCY6X5BRprFpyrE1ABPAo1RDXQ13BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Salicylic acid mediated immune response of Citrus sinensis to varying frequencies of herbivory and pathogen inoculation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34979915%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:164d53d5e607277bfa44becf7ad414374cdd9a911562ea45855872cd7c42b7e6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34979915"
+    }
+  ]
+}
