@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36845732",
+  "root": "bba0b1633620d7330a162ae4d91d840698632826ae7330f17e58ad01e0a319b6",
+  "receipt": {
+    "success": true,
+    "transaction": "bba0b1633620d7330a162ae4d91d840698632826ae7330f17e58ad01e0a319b6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a0cc1e2880b2fa7629406e047fd1c34a5f840eee79038547764a2e2faad55ef9",
+            "id": "pmid:36845732",
+            "root": "bba0b1633620d7330a162ae4d91d840698632826ae7330f17e58ad01e0a319b6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:48:12.222Z"
+          },
+          "sig": "ZBecMQL9Gyf5jL1N-aA4DvCyGJ2G7MKWGFgAqgI2pHaJJXI85AZDmm2hzu8B3cOdYBXPNjBHe3XrAm__T4ViCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Overexpressed Nup88 stabilized through interaction with Nup62 promotes NF-\u03baB dependent pathways in cancer."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36845732%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0742e5c2eb188b6f23a8bae7fa575dcd18b373c361104f606de0767ababa4277"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36845732"
+    }
+  ]
+}
