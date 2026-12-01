@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P25205",
+  "root": "2e6edc391b060b01ea18c0097404d2ccee7b3e26fe79f23c6b51bfbfb631c636",
+  "receipt": {
+    "success": true,
+    "transaction": "2e6edc391b060b01ea18c0097404d2ccee7b3e26fe79f23c6b51bfbfb631c636",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d95a28a1a3703acb6b50949d57832a2c8e89fc78b474b68f800a569c8d5551f6",
+            "id": "uniprot:P25205",
+            "root": "2e6edc391b060b01ea18c0097404d2ccee7b3e26fe79f23c6b51bfbfb631c636",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:43:05.846Z"
+          },
+          "sig": "UrhbHbwwsCW_mkWObMXcLZwAmwn9a3pOSFt3BdwEKLyoD42QCobalRv3LIlLEjWqWZj3rNus7qMHP2TVLBkdAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA replication licensing factor MCM3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P25205.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:6fd8aab4a92ea73c979a93eac376d47292cdfed24e59886df213132b70f28ad1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25205"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "808"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P25205.json",
+        "field": "/sequence/length",
+        "digest": "sha256:d72a11d264e746464ed45f73e1ec058e33ad40270c79324be171932d834d11f3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25205"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9BTE3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35438632%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:92b4f57344794fdd9fe3690caf1c5c06b559c47d1567f177175f14338b2d25dc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25205",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "3MB4trA7HEIdxUJdjeRzSoGPGKpjmWkzMJp5cvrYhdCbkwhai0FYpAmufwpM5lG3s_K3Ufr4jHPxP5qvRHypDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35438632"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35438632%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:92b4f57344794fdd9fe3690caf1c5c06b559c47d1567f177175f14338b2d25dc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25205",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rIHv5kWOLFCeeYi-YPsJkoSu5NWLgxH62LIZ0oqb3yFnFT4flx9O89vTunwWaEG0tMryNthF7smaUjeWktj9DQ"
+        }
+      ]
+    }
+  ]
+}
