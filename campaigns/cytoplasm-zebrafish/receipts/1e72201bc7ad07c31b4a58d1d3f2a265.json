@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34400606",
+  "root": "204e76c2cb65ede37c6629aa87cd8d8b6f4c637ccaf132772bdd6878930ca691",
+  "receipt": {
+    "success": true,
+    "transaction": "204e76c2cb65ede37c6629aa87cd8d8b6f4c637ccaf132772bdd6878930ca691",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a81027e57ce31bd0b4284abb5b1c76a23df1db3b3be3f078512375c6e6e81520",
+            "id": "pmid:34400606",
+            "root": "204e76c2cb65ede37c6629aa87cd8d8b6f4c637ccaf132772bdd6878930ca691",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:19:23.376Z"
+          },
+          "sig": "cZ5Lw2E2N5XAthKag0Ki5B2uiu21AQvL9MHefznmkpuC5UEaSyURC5mWELvrjdEjjrSN0wV7Pp5-Mf7phLqhDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Crystal structure of the INTS3/INTS6 complex reveals the functional importance of INTS3 dimerization in DSB repair."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34400606%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cadfb533ff68f0b288c7105142e1b4ee0a768f46bfd020c8fc5047915d013a2b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34400606"
+    }
+  ]
+}
