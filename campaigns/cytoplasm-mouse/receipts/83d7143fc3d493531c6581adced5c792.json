@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q99MR6",
+  "root": "3fdd5a847d11d7c44560ef1a93423f89907350a6d92670829457fcaaa4bbe202",
+  "receipt": {
+    "success": true,
+    "transaction": "3fdd5a847d11d7c44560ef1a93423f89907350a6d92670829457fcaaa4bbe202",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "498d528828453fbd7ecef58f2d5504b7f1a6edbde37d8ae97d38471e31c10bf6",
+            "id": "uniprot:Q99MR6",
+            "root": "3fdd5a847d11d7c44560ef1a93423f89907350a6d92670829457fcaaa4bbe202",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:48:48.373Z"
+          },
+          "sig": "c6qH8BXb6QI86rL_g-n_LiVPwU3r4ne-34qmi5hsJylOb3r-EUyrrR8rYgac8ucRp8h_UPn2RI09RhPFudQiBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Serrate RNA effector molecule homolog"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99MR6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c0cb800648dfa1facc071c05aa67c84c33a114636853d2ff5be1c07808d3dd3b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99MR6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "875"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99MR6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:c63efd61a70d0f6b7e5de2b9e0c36adfae6d760613271650c71c90df16c71344"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99MR6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q91ZS8"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36002457%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5eb1d96687c6b492e3c8e1e93eddb63a09685d1eeb8eabd171d7a4f2fbec3fd6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99MR6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "hneNLdFSbrc-0KZEgSaX17M1gmkm8-D7tlwNSn1aoODVhgrTSrMUOxR28y25Xa_Pw5zOXji1aESsVzCvnN20Bw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36002457"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36002457%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5eb1d96687c6b492e3c8e1e93eddb63a09685d1eeb8eabd171d7a4f2fbec3fd6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99MR6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "vyQnNMPjJGQdCY8HVcrK6ZcAh058l2cg6wMEefhBsqZGDnqQ18zR49h-LpiryW2ZyvFe9BZ90H5Y2cHJ0kMQCw"
+        }
+      ]
+    }
+  ]
+}
