@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38879623",
+  "root": "c95b4b6bbd3bd1b228d7baf2377e1ade95b80808bc5d296f3aae6c940460ff59",
+  "receipt": {
+    "success": true,
+    "transaction": "c95b4b6bbd3bd1b228d7baf2377e1ade95b80808bc5d296f3aae6c940460ff59",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fa15adba3d9b873c1a8c8e9e7fff5950e567a34a32ce9e708df1d3a40e067c21",
+            "id": "pmid:38879623",
+            "root": "c95b4b6bbd3bd1b228d7baf2377e1ade95b80808bc5d296f3aae6c940460ff59",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:17:54.789Z"
+          },
+          "sig": "KOHQOVYacfoKwEEfhcJjYAyVOY3ESMWCkxWJozypnYN6dZrNiss-MsxBnReHjP3obrrReZKka5ig-rFGQL69Cw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Kinetics and mapping of Ca-driven calmodulin conformations on skeletal and cardiac muscle ryanodine receptors."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38879623%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:12e8a61b39ed43a87da5bdda6651eadcad41baca998d3787b8e72605067a8744"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38879623"
+    }
+  ]
+}
