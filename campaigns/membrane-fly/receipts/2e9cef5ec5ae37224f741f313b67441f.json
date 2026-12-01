@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q02078",
+  "root": "e1e31e034f6037ddd6ffb5986fc92b267fb07fb93cc809b750da725511e3eab0",
+  "receipt": {
+    "success": true,
+    "transaction": "e1e31e034f6037ddd6ffb5986fc92b267fb07fb93cc809b750da725511e3eab0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f9c29e7cede16c459ddd71054d77a416f1d0124f4c818baf1c4a71b102d39288",
+            "id": "uniprot:Q02078",
+            "root": "e1e31e034f6037ddd6ffb5986fc92b267fb07fb93cc809b750da725511e3eab0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:52:37.390Z"
+          },
+          "sig": "Fwgi0uKH28uItEaQwQa4afNXU1jtphGehnPlSxwPa-CKXHiGDZ5uLm_sZyFaN7fdepSQvPNymnPjXqB6my_jBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Myocyte-specific enhancer factor 2A"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q02078.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7e8807126e96346d4e77fc6520f8be21752893526759dc603e4add69aec7aac0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q02078"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "507"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q02078.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a435270b90e9b7091c77f478df0b8f78dddd32079b75698b8de902061f74efaf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q02078"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q96EB6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41340476%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f938e2d96f118b8c46b2c4d71ceb842042d57cd90397acd00c9236e9a63ec65c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q02078",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "dD3Ao5OYtqHj7cEaypeXb4qUlDwPi6dhf8QR6dYWaji5gKcdv8kzdQIabb9R1yn_i_iK0OxlQpM-PK9nEMdIBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41340476"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41340476%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f938e2d96f118b8c46b2c4d71ceb842042d57cd90397acd00c9236e9a63ec65c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q02078",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9T9Bm2hvOEDIMDgn0RcQZ8t_WL7NnZC5I82KBqzxEUjlb1vitPVJdA945VazmUJrTNvHqv3i6sAyZh-R9c-MDg"
+        }
+      ]
+    }
+  ]
+}
