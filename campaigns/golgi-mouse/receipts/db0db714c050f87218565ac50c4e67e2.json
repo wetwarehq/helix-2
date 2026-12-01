@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37075112",
+  "root": "bacd7dddd5d4b4698fbb4500508b1970bbe5f48f5733fec48e2f099c5c0a6047",
+  "receipt": {
+    "success": true,
+    "transaction": "bacd7dddd5d4b4698fbb4500508b1970bbe5f48f5733fec48e2f099c5c0a6047",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cecc65eaa58d765896186e0ec8f215f1e8ced8fa6e8e08bfc36ebed2fcd55784",
+            "id": "pmid:37075112",
+            "root": "bacd7dddd5d4b4698fbb4500508b1970bbe5f48f5733fec48e2f099c5c0a6047",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:45:14.134Z"
+          },
+          "sig": "6tzCFKpzyRvBUc-9QdY8FzTKu-lDL3p1LY4TMqtcsgUem5GM0BLv0ON1TcwzgS9Z2jU7EMPog4T_pb2HJAfRDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Subcellular location defines GPCR signal transduction."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37075112%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cf7207f089388f8412df019e23bf69b8d98a3bbe3fe95592c75831fc6b9b6aa5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37075112"
+    }
+  ]
+}
