@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9BVA6",
+  "root": "fafe4eb375905480dc3986af9ed7de24e400f9160d2efe4094d065b02f2b5988",
+  "receipt": {
+    "success": true,
+    "transaction": "fafe4eb375905480dc3986af9ed7de24e400f9160d2efe4094d065b02f2b5988",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "682bbf4141967a49b124b4a157bec9be8f3fcda68f3a91d945aeb354254ac44b",
+            "id": "uniprot:Q9BVA6",
+            "root": "fafe4eb375905480dc3986af9ed7de24e400f9160d2efe4094d065b02f2b5988",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T04:44:15.346Z"
+          },
+          "sig": "w7o4ytVQ73Ux_NiLXAlJlsgH9X2cymm96YMst9vokWlcTPUxS2IP_s8sPSONMeiINP1bxHAfmpFuXiK8k4LhBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein adenylyltransferase FICD"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BVA6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:4d85d8ecb324853782f3ce84c5eff0e9a100d4b96fe9d861e5ce1da08534f3a1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BVA6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "458"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BVA6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ad21a2b810af49a8b9241e10dfce3a016987441cc93aa72feae47dd017ddf0bb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BVA6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P11021"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31980631%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cb2f3f2e0c07c6abf70ddbcb2194fd7ff91d1b8e0e4d81f56d6cfe861f5e45f2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BVA6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "noq4NRdmSblx7d4_N4JxONLYBb7npOVTwxITVxSs-dEfXa67VH-Q8Ex3L9UpFw7SURHiizSbicF6QzUN7enRDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31980631"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31980631%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cb2f3f2e0c07c6abf70ddbcb2194fd7ff91d1b8e0e4d81f56d6cfe861f5e45f2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BVA6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "VI_ii60fmlIimnogrHavQR-Fxxk-tjT89OAgsKIsnVW0OGwwGIWqh5ZKmKM5v2sDANKrTL7QWIzBY-9jjvCvBw"
+        }
+      ]
+    }
+  ]
+}

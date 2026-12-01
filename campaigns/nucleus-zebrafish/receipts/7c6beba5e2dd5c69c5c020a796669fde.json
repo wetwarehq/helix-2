@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P40337",
+  "root": "7acc536679a567b8b080048887c0112dc89290a40ea2a2b913d36085d91658e4",
+  "receipt": {
+    "success": true,
+    "transaction": "7acc536679a567b8b080048887c0112dc89290a40ea2a2b913d36085d91658e4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c495ac60a5ce1033b1afa2e07ee778f82939d2aa77991f88aa0ab71865892ac9",
+            "id": "uniprot:P40337",
+            "root": "7acc536679a567b8b080048887c0112dc89290a40ea2a2b913d36085d91658e4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T04:42:14.483Z"
+          },
+          "sig": "IVVb7et8icIJ00AVd9L2G82PEwkJaXOMd08n86DNJsI8RxX2Jt-SSwx5922oUjHKNkqP2L9aG_1-lC7EYC1_Bw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "von Hippel-Lindau disease tumor suppressor"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40337.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:39f308fe7e4f69dd7594a6673a1d1911ae19f1199ac276047e4f9f267e1bab66"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40337"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "213"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40337.json",
+        "field": "/sequence/length",
+        "digest": "sha256:d48ff4b2f68a10fd7c86f185a6ccede0dc0f2c48538d697cb33b6ada3f1e85db"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40337"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q00987"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32985545%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9208835127d83a8a4c6f3cb35505bfc9769ddefdad77ed65bba4d9d50731766c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40337",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1zp-IulmkNeKe3nTl5FIBhWDw9r6DFnZ40ebqM8aD1wK6t7mYMAUEL--EQxjFjcSjreCPiHvHBS52Yc6HpnMDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32985545"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32985545%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9208835127d83a8a4c6f3cb35505bfc9769ddefdad77ed65bba4d9d50731766c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40337",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Hx8napT41ajCAfh6jUHlZo1QSt14sHXk-fs-ghKR6XzwLLeWA-AuE5jE-Nl7xxgtHzygfPoG-sp8LcJ4fjTFAg"
+        }
+      ]
+    }
+  ]
+}

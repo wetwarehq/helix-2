@@ -825,3 +825,49 @@
 {"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:34078442\"}", "kind": "refused", "page": "pmid:34078442", "status": 400, "t": "2026-12-01T04:42:46Z"}
 {"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:34078442\"}", "kind": "refused", "page": "pmid:34078442", "status": 400, "t": "2026-12-01T04:42:59Z"}
 {"candidates": 6, "kind": "turn", "papers": 30, "released": 5, "sealed": 1, "spent": 6.1057, "t": "2026-12-01T04:42:59Z"}
+{"chars": 882, "kind": "distil", "n": 2, "paper": "PPR197788", "t": "2026-12-01T04:44:08Z"}
+{"kind": "skip", "paper": "PPR215488", "t": "2026-12-01T04:44:10Z", "why": "no cue window"}
+{"chars": 1452, "kind": "distil", "n": 1, "paper": "PPR355157", "t": "2026-12-01T04:44:12Z"}
+{"code": "unresolved", "gene": "AGL62", "kind": "refuse", "paper": "PPR355157", "partner": "M\u03b3 TFs", "t": "2026-12-01T04:44:12Z"}
+{"chars": 725, "kind": "distil", "n": 0, "paper": "PPR194598", "t": "2026-12-01T04:44:13Z"}
+{"kind": "skip", "paper": "PPR309236", "t": "2026-12-01T04:44:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR569408", "t": "2026-12-01T04:44:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR363059", "t": "2026-12-01T04:44:13Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR77579", "t": "2026-12-01T04:44:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR215227", "t": "2026-12-01T04:44:13Z", "why": "no full text"}
+{"chars": 436, "kind": "distil", "n": 1, "paper": "PPR58048", "t": "2026-12-01T04:44:14Z"}
+{"code": "unresolved", "gene": "MYC2", "kind": "refuse", "paper": "PPR58048", "partner": "SmTAT1", "t": "2026-12-01T04:44:17Z"}
+{"kind": "skip", "paper": "PPR101952", "t": "2026-12-01T04:44:17Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR137990", "t": "2026-12-01T04:44:17Z", "why": "no full text"}
+{"chars": 151, "kind": "distil", "n": 0, "paper": "PPR563300", "t": "2026-12-01T04:44:19Z"}
+{"kind": "skip", "paper": "PPR416649", "t": "2026-12-01T04:44:19Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR282392", "t": "2026-12-01T04:44:19Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR222103", "t": "2026-12-01T04:44:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR114592", "t": "2026-12-01T04:44:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR220718", "t": "2026-12-01T04:44:19Z", "why": "no cue window"}
+{"chars": 1223, "kind": "distil", "n": 0, "paper": "PPR85110", "t": "2026-12-01T04:44:20Z"}
+{"kind": "skip", "paper": "PPR189229", "t": "2026-12-01T04:44:20Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR553859", "t": "2026-12-01T04:44:20Z", "why": "no full text"}
+{"chars": 592, "kind": "distil", "n": 0, "paper": "PPR113172", "t": "2026-12-01T04:44:21Z"}
+{"chars": 1126, "kind": "distil", "n": 0, "paper": "PPR301101", "t": "2026-12-01T04:44:22Z"}
+{"chars": 1699, "kind": "distil", "n": 2, "paper": "PPR238125", "t": "2026-12-01T04:44:23Z"}
+{"code": "unresolved", "gene": "RBM39", "kind": "refuse", "paper": "PPR238125", "partner": "PRRSV RNA", "t": "2026-12-01T04:44:25Z"}
+{"chars": 3718, "kind": "distil", "n": 1, "paper": "PPR438119", "t": "2026-12-01T04:44:27Z"}
+{"chars": 663, "kind": "distil", "n": 1, "paper": "PPR416378", "t": "2026-12-01T04:44:29Z"}
+{"kind": "skip", "paper": "PPR281997", "t": "2026-12-01T04:44:31Z", "why": "no cue window"}
+{"chars": 557, "kind": "distil", "n": 0, "paper": "PPR11041", "t": "2026-12-01T04:44:31Z"}
+{"chars": 3679, "kind": "distil", "n": 1, "paper": "PPR266893", "t": "2026-12-01T04:44:32Z"}
+{"kind": "skip", "paper": "PPR212975", "t": "2026-12-01T04:44:34Z", "why": "no full text"}
+{"kind": "verdict", "object": "uniprot:O23530", "ok": true, "paper": "PPR197788", "sentence": "Pull down of GST-TPR2 with GST beads co-precipitated T7-SNC1-TIR, whereas pull down of GST alone failed to co-precipitate T7-SNC1-TIR ( Fig 8C ), indicative of a direct protein-protein interaction between TPR2 and SNC1.", "subject": "uniprot:Q9LRZ0", "t": "2026-12-01T04:44:39Z", "trail": [["cheap", "T7-tagged SNC1-TIR domain (SNC1)", true], ["cheap", "ALB", false], ["cheap", "CRP", false], ["panel_a", "T7-tagged SNC1-TIR domain (SNC1)", true], ["panel_b", "T7-tagged SNC1-TIR domain (SNC1)", true], ["panel_a", "INS", false], ["panel_b", "INS", false]]}
+{"kind": "verdict", "object": "uniprot:Q0WV90", "ok": true, "paper": "PPR197788", "sentence": "Interestingly, we discovered that TPR1 and TPR2 also interact with each other ( Fig 9B ).", "subject": "uniprot:Q9LRZ0", "t": "2026-12-01T04:44:44Z", "trail": [["cheap", "TPR1", true], ["cheap", "CRP", false], ["cheap", "ALB", false], ["panel_a", "TPR1", true], ["panel_b", "TPR1", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:P05412", "ok": true, "paper": "PPR238125", "sentence": "The results showed that c-Jun can interact with full-length RBM39, RRM2, RRM3 and \u0394RRM1 but not \u0394RRM and empty vector ( Figure 5C ).", "subject": "uniprot:Q14498", "t": "2026-12-01T04:44:48Z", "trail": [["cheap", "c-Jun (JUN)", true], ["cheap", "GCG", false], ["cheap", "TTR", false], ["panel_a", "c-Jun (JUN)", true], ["panel_b", "c-Jun (JUN)", true], ["panel_a", "GAPDH", false], ["panel_b", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:P12270", "ok": true, "paper": "PPR438119", "sentence": "ZC3HC1 first bound to the NPC-anchored TPR pool 1 in vitro allows for subsequent attraction and appendage of additional TPR pool 2 polypeptides", "subject": "uniprot:Q86WB0", "t": "2026-12-01T04:44:56Z", "trail": [["cheap", "ZC3HC1", true], ["cheap", "LEP", false], ["cheap", "ACTB", false], ["panel_a", "ZC3HC1", true], ["panel_b", "ZC3HC1", false], ["strong", "ZC3HC1", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:Q9FHH2", "ok": false, "paper": "PPR416378", "sentence": "SMAX1 is a negative regulator of karrikin signaling and needs to be removed through proteasomal degradation after binding to a complex of the karrikin receptor KAI2 and the SCF MAX2 - complex to enable AM in rice 24 , 25 .", "subject": "uniprot:Q9SZU7", "t": "2026-12-01T04:44:56Z", "trail": [["cheap", "SMAX1", false]]}
+{"kind": "verdict", "object": "uniprot:P32499", "ok": false, "paper": "PPR266893", "sentence": "Loss of the NPC protein Nup2 disrupts DNA zip code-mediated localization to the nuclear periphery and resulted in MSD similar to URA3 under all conditions ( Figure 3C,D ).", "subject": "uniprot:P03962", "t": "2026-12-01T04:44:57Z", "trail": [["cheap", "the NPC protein Nup2 (NUP2)", false]]}
+{"kind": "post_error", "page": "uniprot:Q14498", "stderr": "transcribe timed out", "t": "2026-12-01T05:34:30Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q14498\"}", "kind": "refused", "page": "uniprot:Q14498", "status": 503, "t": "2026-12-01T05:35:12Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q14498\"}", "kind": "refused", "page": "uniprot:Q14498", "status": 503, "t": "2026-12-01T05:38:00Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q86WB0\"}", "kind": "refused", "page": "uniprot:Q86WB0", "status": 503, "t": "2026-12-01T05:40:16Z"}
+{"kind": "post_error", "page": "uniprot:Q9LRZ0", "stderr": "transcribe timed out", "t": "2026-12-01T06:34:36Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9LRZ0\"}", "kind": "refused", "page": "uniprot:Q9LRZ0", "status": 503, "t": "2026-12-01T06:35:21Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9LRZ0\"}", "kind": "refused", "page": "uniprot:Q9LRZ0", "status": 503, "t": "2026-12-01T06:36:17Z"}

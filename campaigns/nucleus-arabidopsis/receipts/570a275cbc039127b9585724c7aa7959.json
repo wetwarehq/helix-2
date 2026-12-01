@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q14498",
+  "root": "12292d6a2a405a12bcce2978de7a5099a577e42e739f4d9c240247f4d06cc166",
+  "receipt": {
+    "success": true,
+    "transaction": "12292d6a2a405a12bcce2978de7a5099a577e42e739f4d9c240247f4d06cc166",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f4c866edd3e220397ed4dd77b3df1cfd1657125fe5e838512a232a471302a495",
+            "id": "uniprot:Q14498",
+            "root": "12292d6a2a405a12bcce2978de7a5099a577e42e739f4d9c240247f4d06cc166",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T05:39:25.298Z"
+          },
+          "sig": "twaWnqbGhP9EIXv5Fv6KgcKFao0Y2qVyORLJD2YS4mcIfnzf_dGxzjPc_wUgUUNOTDb_f76eOxM80VPstqsoAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RNA-binding protein 39"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14498.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:238a08c8a34890e78df82aa393dc1416d3f45c175a3c88a2f72df94e264f30ed"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14498"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "530"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14498.json",
+        "field": "/sequence/length",
+        "digest": "sha256:87e29676d583c04a1682dbd5bc0d989f8311c888655ca66bc486b6f7f76d4702"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14498"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P05412"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34079549%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e9ca35a9a3c5a68f399b02bf230c1aca15acac49de4d3630655aef1afcfb2954"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14498",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9KvEyoDQUwhvvgQFo3FdOrWVJk0LWR0ywVO9WrpTQN9qHBslsMFSD48NCGOr503KqosUew8-BWsDjsrLq_B3Ag"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34079549"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34079549%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e9ca35a9a3c5a68f399b02bf230c1aca15acac49de4d3630655aef1afcfb2954"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14498",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "S02bFtruwK5whIesvch9000icUtM68lPKaCvKH7mLLknB3KeOZFVPK9ZQoiIy7Fa4uJmfHPAq791DbCR68bWDA"
+        }
+      ]
+    }
+  ]
+}

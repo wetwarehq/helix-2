@@ -797,3 +797,79 @@
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5562, "t": "2026-12-01T03:30:17Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5562, "t": "2026-12-01T03:32:43Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5562, "t": "2026-12-01T03:34:28Z"}
+{"kind": "skip", "paper": "PPR1078075", "t": "2026-12-01T04:44:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1217775", "t": "2026-12-01T04:44:32Z", "why": "no cue window"}
+{"chars": 1171, "kind": "distil", "n": 0, "paper": "PPR749163", "t": "2026-12-01T04:44:33Z"}
+{"kind": "skip", "paper": "PPR1232001", "t": "2026-12-01T04:44:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR923917", "t": "2026-12-01T04:44:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR967394", "t": "2026-12-01T04:44:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1235940", "t": "2026-12-01T04:44:33Z", "why": "no cue window"}
+{"chars": 867, "kind": "distil", "n": 0, "paper": "PPR940403", "t": "2026-12-01T04:44:34Z"}
+{"chars": 2328, "kind": "distil", "n": 0, "paper": "PPR938770", "t": "2026-12-01T04:44:35Z"}
+{"kind": "skip", "paper": "PPR1121063", "t": "2026-12-01T04:44:35Z", "why": "no cue window"}
+{"chars": 4968, "kind": "distil", "n": 3, "paper": "PPR936507", "t": "2026-12-01T04:44:36Z"}
+{"kind": "skip", "paper": "PPR1064357", "t": "2026-12-01T04:44:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR521306", "t": "2026-12-01T04:44:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1096222", "t": "2026-12-01T04:44:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1041812", "t": "2026-12-01T04:44:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1092981", "t": "2026-12-01T04:44:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1230108", "t": "2026-12-01T04:44:38Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1118304", "t": "2026-12-01T04:44:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1106204", "t": "2026-12-01T04:44:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR957579", "t": "2026-12-01T04:44:38Z", "why": "no cue window"}
+{"chars": 4403, "kind": "distil", "n": 1, "paper": "PPR811145", "t": "2026-12-01T04:44:40Z"}
+{"code": "unresolved", "gene": "Alb", "kind": "refuse", "paper": "PPR811145", "partner": "Alb", "t": "2026-12-01T04:44:40Z"}
+{"kind": "skip", "paper": "PPR1010577", "t": "2026-12-01T04:44:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR992912", "t": "2026-12-01T04:44:40Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1224760", "t": "2026-12-01T04:44:40Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR968061", "t": "2026-12-01T04:44:40Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1043369", "t": "2026-12-01T04:44:40Z", "why": "no full text"}
+{"chars": 3559, "kind": "distil", "n": 2, "paper": "PPR926382", "t": "2026-12-01T04:44:42Z"}
+{"code": "unresolved", "gene": "N/A", "kind": "refuse", "paper": "PPR926382", "partner": "N/A", "t": "2026-12-01T04:44:42Z"}
+{"code": "unresolved", "gene": "N/A", "kind": "refuse", "paper": "PPR926382", "partner": "N/A", "t": "2026-12-01T04:44:42Z"}
+{"chars": 646, "kind": "distil", "n": 0, "paper": "PPR884520", "t": "2026-12-01T04:44:44Z"}
+{"chars": 701, "kind": "distil", "n": 0, "paper": "PPR1002999", "t": "2026-12-01T04:44:45Z"}
+{"kind": "skip", "paper": "PPR1230446", "t": "2026-12-01T04:44:45Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q8VHQ4", "ok": true, "paper": "PPR936507", "sentence": "To confirm that AMBRA1 binds to Rab40c, we immunoprecipitated endogenous Rab40c from MDA-MB-231 cells and found that endogenous AMBRA1 co-immunoprecipitated with Rab40c ( Fig. 1B ).", "subject": "uniprot:A2AH22", "t": "2026-12-01T04:44:50Z", "trail": [["cheap", "Rab40c", true], ["cheap", "LEP", false], ["cheap", "TTR", false], ["panel_a", "Rab40c", true], ["panel_b", "Rab40c", true], ["panel_a", "APOA1", false], ["panel_b", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:Q3TCH7", "ok": false, "paper": "PPR936507", "sentence": "As AMBRA1 binds to cullin-4 and acts as a substrate receptor for the AMBRA1\u2013CRL4 complex ( Fig. 2A ), we next examined whether AMBRA1\u2013CRL4 can regulate Rab40c polyubiquitylation.", "subject": "uniprot:A2AH22", "t": "2026-12-01T04:44:50Z", "trail": [["cheap", "cullin-4 (Cul4a)", false]]}
+{"candidates": 2, "kind": "turn", "papers": 30, "released": 1, "sealed": 0, "spent": 6.108, "t": "2026-12-01T04:44:51Z"}
+{"chars": 646, "kind": "distil", "n": 1, "paper": "PPR884520", "t": "2026-12-01T06:36:31Z"}
+{"chars": 701, "kind": "distil", "n": 0, "paper": "PPR1002999", "t": "2026-12-01T06:36:35Z"}
+{"kind": "skip", "paper": "PPR1082538", "t": "2026-12-01T06:36:35Z", "why": "no cue window"}
+{"chars": 592, "kind": "distil", "n": 1, "paper": "PPR757419", "t": "2026-12-01T06:36:36Z"}
+{"kind": "skip", "paper": "PPR1119024", "t": "2026-12-01T06:36:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1062953", "t": "2026-12-01T06:36:37Z", "why": "no cue window"}
+{"chars": 4772, "kind": "distil", "n": 0, "paper": "PPR928906", "t": "2026-12-01T06:36:38Z"}
+{"chars": 692, "kind": "distil", "n": 1, "paper": "PPR1229360", "t": "2026-12-01T06:36:39Z"}
+{"chars": 1074, "kind": "distil", "n": 1, "paper": "PPR899567", "t": "2026-12-01T06:36:42Z"}
+{"chars": 1368, "kind": "distil", "n": 1, "paper": "PPR729571", "t": "2026-12-01T06:36:45Z"}
+{"chars": 2977, "kind": "distil", "n": 2, "paper": "PPR761016", "t": "2026-12-01T06:36:48Z"}
+{"code": "unresolved", "gene": "PKM2", "kind": "refuse", "paper": "PPR761016", "partner": "TIPE", "t": "2026-12-01T06:36:49Z"}
+{"kind": "skip", "paper": "PPR773596", "t": "2026-12-01T06:36:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1245822", "t": "2026-12-01T06:36:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1078961", "t": "2026-12-01T06:36:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR997934", "t": "2026-12-01T06:36:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR982411", "t": "2026-12-01T06:36:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR772518", "t": "2026-12-01T06:36:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR982041", "t": "2026-12-01T06:36:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR866285", "t": "2026-12-01T06:36:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1051956", "t": "2026-12-01T06:36:50Z", "why": "no cue window"}
+{"chars": 1400, "kind": "distil", "n": 2, "paper": "PPR1019135", "t": "2026-12-01T06:36:52Z"}
+{"chars": 631, "kind": "distil", "n": 0, "paper": "PPR858097", "t": "2026-12-01T06:36:54Z"}
+{"kind": "skip", "paper": "PPR1077486", "t": "2026-12-01T06:36:54Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR975780", "t": "2026-12-01T06:36:54Z", "why": "no cue window"}
+{"chars": 3451, "kind": "distil", "n": 1, "paper": "PPR768091", "t": "2026-12-01T06:36:55Z"}
+{"chars": 3236, "kind": "distil", "n": 1, "paper": "PPR897972", "t": "2026-12-01T06:36:58Z"}
+{"code": "unresolved", "gene": "Cbp", "kind": "refuse", "paper": "PPR897972", "partner": "Dcas9", "t": "2026-12-01T06:36:59Z"}
+{"kind": "skip", "paper": "PPR929937", "t": "2026-12-01T06:36:59Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR947174", "t": "2026-12-01T06:36:59Z", "why": "no full text"}
+{"chars": 1312, "kind": "distil", "n": 0, "paper": "PPR966472", "t": "2026-12-01T06:37:00Z"}
+{"kind": "skip", "paper": "PPR1290471", "t": "2026-12-01T06:37:00Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P17156", "ok": true, "paper": "PPR884520", "sentence": "HSPA2 interacts with CARM1 and alters H3R26me2 levels", "subject": "uniprot:Q9WVG6", "t": "2026-12-01T06:37:08Z", "trail": [["cheap", "HSPA2", true], ["cheap", "CRP", false], ["cheap", "HBB", false], ["panel_a", "HSPA2", false], ["panel_b", "HSPA2", false], ["strong", "HSPA2", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:P08775", "ok": true, "paper": "PPR757419", "sentence": "We quantified the protein interaction frequencies of SOX2 with RNAPII molecules engaged in the elongation of primary transcripts that are spatially resolved within single nuclei using an antibody targeting the phosphorylated serine 5 residue on the RNAPII CTD ( Komarnitsky et al . 2000 ).", "subject": "uniprot:P48432", "t": "2026-12-01T06:37:15Z", "trail": [["cheap", "RNAPII (Polr2a)", true], ["cheap", "HBB", false], ["cheap", "ACTB", false], ["panel_a", "RNAPII (Polr2a)", true], ["panel_b", "RNAPII (Polr2a)", true], ["panel_a", "INS", false], ["panel_b", "INS", false]]}
+{"kind": "verdict", "object": "uniprot:P11247", "ok": true, "paper": "PPR1229360", "sentence": "Consistent with mass spectrometry findings, MPO was detectable in anti-Smad7 pulldown samples only from Tat-PYC-Smad7/PMA-treated dHL60 cell lysates, supporting a potential interaction between Tat-PYC-Smad7 and MPO (Fig. 6e ).", "subject": "uniprot:O35253", "t": "2026-12-01T06:37:25Z", "trail": [["cheap", "Mpo", true], ["cheap", "CRP", false], ["cheap", "GCG", false], ["panel_a", "Mpo", false], ["panel_b", "Mpo", true], ["strong", "Mpo", true], ["panel_a", "APOA1", false], ["panel_b", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:O35144", "ok": false, "paper": "PPR899567", "sentence": "In FANCM-depleted ALT cells, PC4 formed large and discrete foci clearly co-localizing with TRF2, while FANCM depletion in telomerase-positive cells did not alter the co-localization frequencies (Fig. 3B,C ).", "subject": "uniprot:P11031", "t": "2026-12-01T06:37:26Z", "trail": [["cheap", "Trf2", false]]}
+{"kind": "verdict", "object": "uniprot:Q9D8M7", "ok": true, "paper": "PPR729571", "sentence": "To further confirm PHF10-2xFkbp-V5 interactions with pBAF-specific subunits, we performed a pulldown with ARID2.", "subject": "uniprot:E9Q7E2", "t": "2026-12-01T06:37:31Z", "trail": [["cheap", "PHF10-2xFkbp-V5 (Phf10)", true], ["cheap", "CALM1", false], ["cheap", "GAPDH", false], ["panel_a", "PHF10-2xFkbp-V5 (Phf10)", true], ["panel_b", "PHF10-2xFkbp-V5 (Phf10)", true], ["panel_a", "APOA1", false], ["panel_b", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:Q61221", "ok": false, "paper": "PPR761016", "sentence": "The results showed that the interaction between HIF-1\u03b1 and PKM2 was decreased by TIPE interference, whereas the interaction was increased when TIPE was overexpressed ( Figure 3F, G ).", "subject": "uniprot:P52480", "t": "2026-12-01T06:37:31Z", "trail": [["cheap", "HIF-1\u03b1 (HIF1A)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9JHD1", "ok": false, "paper": "PPR1019135", "sentence": "BRCA2 comprises a transactivation domain in its N-terminus 51 whose activity requires its interaction with the acetyl-transferase PCAF 12 .", "subject": "uniprot:P97929", "t": "2026-12-01T06:37:32Z", "trail": [["cheap", "PCAF (Kat2b)", false]]}
+{"kind": "verdict", "object": "uniprot:P83917", "ok": true, "paper": "PPR768091", "sentence": "However, the detailed mechanism of how the SUV420H2 HTM binds to HP1 remains elusive.", "subject": "uniprot:Q6Q783", "t": "2026-12-01T06:37:36Z", "trail": [["cheap", "HP1 (Cbx1)", true], ["cheap", "GCG", false], ["cheap", "CALM1", false], ["panel_a", "HP1 (Cbx1)", true], ["panel_b", "HP1 (Cbx1)", true], ["panel_a", "GAPDH", false], ["panel_b", "GAPDH", false]]}

@@ -28,6 +28,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+NCBI = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 SERVERS = ('SRC:PPR AND (PUBLISHER:"bioRxiv" OR PUBLISHER:"medRxiv") '
            'NOT PUB_TYPE:"Preprint-withdrawal" NOT PUB_TYPE:"Preprint-removal"')
@@ -95,6 +96,23 @@ def get(url, accept="application/json", tries=3):
         except Exception:
             time.sleep(2 * (i + 1))
     return None
+
+
+_NCBI = threading.Lock()
+_ncbi_last = [0.0]
+
+
+def ncbi_pmc(ref):
+    """PMC full-text JATS from NCBI E-utilities (same XML Europe PMC mirrors), at <= 3 requests/s fleet-wide.
+    "" when NCBI has the record but no body (not open access); None when NCBI could not be reached."""
+    with _NCBI:
+        time.sleep(max(0.0, _ncbi_last[0] + 0.35 - time.monotonic()))
+        _ncbi_last[0] = time.monotonic()
+    xml = get(f"{NCBI}?db=pmc&id={ref[3:]}&rettype=xml&tool=helix-2&email=hellowetware@gmail.com",
+              accept="application/xml", tries=2)
+    if xml is None:
+        return None
+    return xml if "<body" in xml else ""
 
 
 class Budget(RuntimeError):
@@ -291,10 +309,12 @@ class Frontier:
     @staticmethod
     def fulltext(ref):
         """Plain text of the Results sections (whole body if none are marked); None if Europe PMC has no XML."""
-        xml = get(f"{EPMC}/{ref}/fullTextXML", accept="application/xml", tries=2)
+        xml = ncbi_pmc(ref) if ref.startswith("PMC") else None
+        if xml is None:
+            xml = get(f"{EPMC}/{ref}/fullTextXML", accept="application/xml", tries=2)
         if not xml:
             return None
-        xml = re.sub(r"<(ref-list|table-wrap|fig|supplementary-material|back)[\s\S]*?</\1>", " ", xml)
+        xml = re.sub(r"<(ref-list|table-wrap|fig|supplementary-material|back)(?=[\s>])[\s\S]*?</\1>", " ", xml)
         body = xml.split("<body", 1)[-1]
         m = re.search(r'<sec\b[^>]*(sec-type="results"[^>]*>|>\s*<title>\s*(\d+\.?\s*)?Results\b)', body, re.I)
         pick = body

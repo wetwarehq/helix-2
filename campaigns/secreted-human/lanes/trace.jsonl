@@ -304,3 +304,44 @@
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5562, "t": "2026-12-01T03:29:56Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5562, "t": "2026-12-01T03:30:44Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5562, "t": "2026-12-01T03:31:20Z"}
+{"kind": "skip", "paper": "PPR1092336", "t": "2026-12-01T04:44:59Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1226087", "t": "2026-12-01T04:44:59Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR869625", "t": "2026-12-01T04:44:59Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR924147", "t": "2026-12-01T04:44:59Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1232668", "t": "2026-12-01T04:44:59Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR962237", "t": "2026-12-01T04:44:59Z", "why": "no full text"}
+{"chars": 682, "kind": "distil", "n": 0, "paper": "PPR1118296", "t": "2026-12-01T04:45:00Z"}
+{"chars": 2774, "kind": "distil", "n": 4, "paper": "PPR996509", "t": "2026-12-01T04:45:03Z"}
+{"kind": "skip", "paper": "PPR1230832", "t": "2026-12-01T04:45:04Z", "why": "no cue window"}
+{"chars": 5801, "kind": "distil", "n": 4, "paper": "PPR907606", "t": "2026-12-01T04:45:06Z"}
+{"code": "unresolved", "gene": "TREM2", "kind": "refuse", "paper": "PPR907606", "partner": "PL", "t": "2026-12-01T04:45:07Z"}
+{"code": "unresolved", "gene": "TREM2", "kind": "refuse", "paper": "PPR907606", "partner": "TREM2", "t": "2026-12-01T04:45:07Z"}
+{"code": "unresolved", "gene": "TREM2", "kind": "refuse", "paper": "PPR907606", "partner": "TREM2", "t": "2026-12-01T04:45:07Z"}
+{"code": "unresolved", "gene": "TREM2", "kind": "refuse", "paper": "PPR907606", "partner": "PL", "t": "2026-12-01T04:45:07Z"}
+{"chars": 646, "kind": "distil", "n": 0, "paper": "PPR1228032", "t": "2026-12-01T04:45:08Z"}
+{"chars": 2839, "kind": "distil", "n": 1, "paper": "PPR763647", "t": "2026-12-01T04:45:09Z"}
+{"code": "unresolved", "gene": "TLR2", "kind": "refuse", "paper": "PPR763647", "partner": "HIV-1 Env", "t": "2026-12-01T04:45:10Z"}
+{"kind": "skip", "paper": "PPR1091282", "t": "2026-12-01T04:45:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1219539", "t": "2026-12-01T04:45:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1093640", "t": "2026-12-01T04:45:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1226115", "t": "2026-12-01T04:45:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1232461", "t": "2026-12-01T04:45:10Z", "why": "no cue window"}
+{"chars": 865, "kind": "distil", "n": 2, "paper": "PPR722575", "t": "2026-12-01T04:45:12Z"}
+{"kind": "skip", "paper": "PPR860720", "t": "2026-12-01T04:45:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1068021", "t": "2026-12-01T04:45:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1228570", "t": "2026-12-01T04:45:14Z", "why": "no full text"}
+{"chars": 1223, "kind": "distil", "n": 1, "paper": "PPR940903", "t": "2026-12-01T04:45:15Z"}
+{"code": "unresolved", "gene": "MEG-8.2", "kind": "refuse", "paper": "PPR940903", "partner": "SLC3A2", "t": "2026-12-01T04:45:16Z"}
+{"kind": "skip", "paper": "PPR900193", "t": "2026-12-01T04:45:16Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR999174", "t": "2026-12-01T04:45:16Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1212020", "t": "2026-12-01T04:45:16Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR951047", "t": "2026-12-01T04:45:16Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1093046", "t": "2026-12-01T04:45:16Z", "why": "no full text"}
+{"chars": 591, "kind": "distil", "n": 0, "paper": "PPR998056", "t": "2026-12-01T04:45:17Z"}
+{"chars": 2022, "kind": "distil", "n": 0, "paper": "PPR947131", "t": "2026-12-01T04:45:18Z"}
+{"chars": 4083, "kind": "distil", "n": 0, "paper": "PPR919576", "t": "2026-12-01T04:45:19Z"}
+{"kind": "verdict", "object": "uniprot:Q96SB8", "ok": false, "paper": "PPR996509", "sentence": "Wild-type SLF2 CTD interacted with both SIMC1 and SMC6 (Lane 1), whereas both mut 1 and mut 2 disrupted SMC6 binding while preserving the interaction with SIMC1 (Lanes 2 and 3).", "subject": "uniprot:Q8NDZ2", "t": "2026-12-01T04:45:21Z", "trail": [["cheap", "SMC6", false]]}
+{"kind": "verdict", "object": "uniprot:Q8IX21", "ok": true, "paper": "PPR996509", "sentence": "This SIMC1 mutant bound to SLF2 but more weakly than WT SIMC1 ( Figure 1\u2014figure supplement 1A ).", "subject": "uniprot:Q8NDZ2", "t": "2026-12-01T04:45:32Z", "trail": [["cheap", "SLF2", true], ["cheap", "HBB", false], ["cheap", "LEP", false], ["panel_a", "SLF2", true], ["panel_b", "SLF2", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:Q96SB8", "ok": true, "paper": "PPR996509", "sentence": "We conclude that SIMC1\u2013SLF2 associates with the neck region of SMC6, opposite the ATPase active site used for heterodimerization with SMC5 ( Figure 2D ; Figure 2\u2014figure supplement 1A ).", "subject": "uniprot:Q8IX21", "t": "2026-12-01T04:45:37Z", "trail": [["cheap", "SMC6", true], ["cheap", "APOA1", false], ["cheap", "LEP", false], ["panel_a", "SMC6", true], ["panel_b", "SMC6", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:Q14766", "ok": false, "paper": "PPR722575", "sentence": "We saw that SNO-defective mutants showed significantly reduced binding to LTBP1 but increased binding to TGFBRI (both the total and phosphorylated proteins) ( Fig. 5 A ).", "subject": "uniprot:P01137", "t": "2026-12-01T04:45:37Z", "trail": [["cheap", "LTBP1", false]]}
+{"kind": "verdict", "object": "uniprot:P36897", "ok": true, "paper": "PPR722575", "sentence": "We saw that SNO-defective mutants showed significantly reduced binding to LTBP1 but increased binding to TGFBRI (both the total and phosphorylated proteins) ( Fig. 5 A ).", "subject": "uniprot:P01137", "t": "2026-12-01T04:45:42Z", "trail": [["cheap", "TGFBRI (TGFBR1)", true], ["cheap", "GCG", false], ["cheap", "APOA1", false], ["panel_a", "TGFBRI (TGFBR1)", true], ["panel_b", "TGFBRI (TGFBR1)", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
