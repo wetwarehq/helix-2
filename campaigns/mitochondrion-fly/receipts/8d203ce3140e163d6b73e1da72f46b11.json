@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33404503",
+  "root": "5baea5c936d674dd0d6f2bfddbf1f8eeeb749782449174dc07c44f1575f21b2a",
+  "receipt": {
+    "success": true,
+    "transaction": "5baea5c936d674dd0d6f2bfddbf1f8eeeb749782449174dc07c44f1575f21b2a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0dcdc0cec54207cb4e7052cd2d1c31df48ca69c599b7edc28ed0c078fc652636",
+            "id": "pmid:33404503",
+            "root": "5baea5c936d674dd0d6f2bfddbf1f8eeeb749782449174dc07c44f1575f21b2a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:46:55.469Z"
+          },
+          "sig": "_y6d1zPKwCgqoDdiZ1xQ9-vHiUgDbJhUVwo3MqBhooOoud6e8A7pTYpfqgOL-Vw2GRmXz1AMTx-iQ20COtwFCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The Hippo pathway controls myofibril assembly and muscle fiber growth by regulating sarcomeric gene expression."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33404503%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b01667636e2c61400dceeeb6190d9817843a1541bd3047c08e0a6e57cc5543d4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33404503"
+    }
+  ]
+}
