@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31687929",
+  "root": "4b305097487b006808fef08ed5f2303b73b91a0b4c6640f2b2d76ab32323f11d",
+  "receipt": {
+    "success": true,
+    "transaction": "4b305097487b006808fef08ed5f2303b73b91a0b4c6640f2b2d76ab32323f11d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1ce87ea494a4719e846cc8c3dc3f4da915e290c552deffa636c50c9d0750685c",
+            "id": "pmid:31687929",
+            "root": "4b305097487b006808fef08ed5f2303b73b91a0b4c6640f2b2d76ab32323f11d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:26:26.316Z"
+          },
+          "sig": "df538qn14A_DIRtH0eJFATNjhf4m2kTcFEyk6RdGOeoD3f-7IugQmXFQS0E0jgtc21HteJTZTVd_ZHn54ivoCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cyclin-dependent kinase 5 (CDK5) regulates the circadian clock."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31687929%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:261c3c7307dd1214aa5fe850dd14dcabea6d9d8a3510828b687da922d1f291a7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31687929"
+    }
+  ]
+}
