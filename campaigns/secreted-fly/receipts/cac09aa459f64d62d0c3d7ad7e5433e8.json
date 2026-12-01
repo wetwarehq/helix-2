@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31555730",
+  "root": "50361012c41db574f810722e5de136ba79887479b7bee03acda4bde1d36b18af",
+  "receipt": {
+    "success": true,
+    "transaction": "50361012c41db574f810722e5de136ba79887479b7bee03acda4bde1d36b18af",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "52263b8a986d412b291a7ac63a94d476145a8095fa5c507546a203b756d4d05e",
+            "id": "pmid:31555730",
+            "root": "50361012c41db574f810722e5de136ba79887479b7bee03acda4bde1d36b18af",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:08:04.345Z"
+          },
+          "sig": "LH9io-mHEnsikEbB_DKkMCZyStinVCvPQonbwsI7tj_ClvlLtfuvHSHmUQnh0dPK1DOeLOJL9OrynS0VaEA6CA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis of sterol recognition by human hedgehog receptor PTCH1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31555730%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e0c07b8c79832e72b5b358669dffc7ffcfdb2aa6075227e7641c829dc3974a93"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31555730"
+    }
+  ]
+}

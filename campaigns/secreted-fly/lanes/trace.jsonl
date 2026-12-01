@@ -289,3 +289,41 @@
 {"body": "{\"code\":\"unavailable\",\"id\":\"pmid:36803984\"}", "kind": "refused", "page": "pmid:36803984", "status": 503, "t": "2026-12-01T01:49:30Z"}
 {"body": "{\"code\":\"unavailable\",\"id\":\"pmid:36803984\"}", "kind": "refused", "page": "pmid:36803984", "status": 503, "t": "2026-12-01T01:49:42Z"}
 {"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 5.6009, "t": "2026-12-01T01:49:42Z"}
+{"kind": "skip", "paper": "PPR940386", "t": "2026-12-01T02:07:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1004220", "t": "2026-12-01T02:07:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR286344", "t": "2026-12-01T02:07:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR901236", "t": "2026-12-01T02:07:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR871481", "t": "2026-12-01T02:07:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR398911", "t": "2026-12-01T02:07:06Z", "why": "no cue window"}
+{"chars": 4836, "kind": "distil", "n": 0, "paper": "PPR358131", "t": "2026-12-01T02:07:07Z"}
+{"kind": "skip", "paper": "PPR393635", "t": "2026-12-01T02:07:07Z", "why": "no cue window"}
+{"chars": 1234, "kind": "distil", "n": 4, "paper": "PPR451145", "t": "2026-12-01T02:07:09Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR451145", "partner": null, "t": "2026-12-01T02:07:09Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR451145", "partner": null, "t": "2026-12-01T02:07:09Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR451145", "partner": null, "t": "2026-12-01T02:07:09Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR451145", "partner": null, "t": "2026-12-01T02:07:09Z"}
+{"kind": "skip", "paper": "PPR886344", "t": "2026-12-01T02:07:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR446087", "t": "2026-12-01T02:07:09Z", "why": "no cue window"}
+{"chars": 740, "kind": "distil", "n": 1, "paper": "PPR394706", "t": "2026-12-01T02:07:11Z"}
+{"code": "unresolved", "gene": "ISARL", "kind": "refuse", "paper": "PPR394706", "partner": "C1QL3", "t": "2026-12-01T02:07:12Z"}
+{"kind": "skip", "paper": "PPR625941", "t": "2026-12-01T02:07:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR549562", "t": "2026-12-01T02:07:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR612688", "t": "2026-12-01T02:07:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR886886", "t": "2026-12-01T02:07:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR960878", "t": "2026-12-01T02:07:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR741148", "t": "2026-12-01T02:07:12Z", "why": "no cue window"}
+{"chars": 827, "kind": "distil", "n": 1, "paper": "PPR66125", "t": "2026-12-01T02:07:14Z"}
+{"chars": 2492, "kind": "distil", "n": 0, "paper": "PPR520765", "t": "2026-12-01T02:07:16Z"}
+{"kind": "skip", "paper": "PPR338620", "t": "2026-12-01T02:07:16Z", "why": "no cue window"}
+{"chars": 579, "kind": "distil", "n": 0, "paper": "PPR525173", "t": "2026-12-01T02:07:17Z"}
+{"kind": "skip", "paper": "PPR488098", "t": "2026-12-01T02:07:17Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR382528", "t": "2026-12-01T02:07:17Z", "why": "no cue window"}
+{"chars": 587, "kind": "distil", "n": 0, "paper": "PPR297227", "t": "2026-12-01T02:07:18Z"}
+{"kind": "skip", "paper": "PPR455007", "t": "2026-12-01T02:07:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR523001", "t": "2026-12-01T02:07:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1001718", "t": "2026-12-01T02:07:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR407620", "t": "2026-12-01T02:07:18Z", "why": "no cue window"}
+{"chars": 4436, "kind": "distil", "n": 0, "paper": "PPR194522", "t": "2026-12-01T02:07:19Z"}
+{"kind": "verdict", "object": "uniprot:Q15465", "ok": true, "paper": "PPR66125", "sentence": "The N terminus of ShhN C24II , similar to that of ShhN, projects outside of the PTCH1 tunnel ( Fig. 1E ); the divalent metal-binding site of the hedgehog ligand is close to the PTCH1 binding interface.", "subject": "uniprot:Q13635", "t": "2026-12-01T02:07:24Z", "trail": [["cheap", "ShhN C24II (Shh)", true], ["cheap", "ACTB", false], ["cheap", "CRP", false], ["panel_a", "ShhN C24II (Shh)", true], ["panel_b", "ShhN C24II (Shh)", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:31555730\"}", "kind": "refused", "page": "pmid:31555730", "status": 503, "t": "2026-12-01T02:07:48Z"}
+{"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 5.7285, "t": "2026-12-01T02:08:04Z"}
