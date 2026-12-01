@@ -289,3 +289,42 @@
 {"kind": "verdict", "object": "uniprot:Q6PHU5", "ok": false, "paper": "PPR524451", "sentence": "SorCS1-Fc interacted with NRX1\u03b2 and 2\u03b2 regardless of S4 insertion but not with NRX1\u03b1, 2\u03b1, 3\u03b1, or NRX3\u03b2.", "subject": "uniprot:Q9CS84", "t": "2026-11-30T23:14:49Z", "trail": [["cheap", "SorCS1-Fc (Sort1)", true], ["cheap", "GCG", false], ["cheap", "CALM1", false], ["mid", "SorCS1-Fc (Sort1)", true], ["mid", "GCG", false], ["strong", "SorCS1-Fc (Sort1)", false]]}
 {"kind": "post_error", "page": "uniprot:P55066", "stderr": "',\n        syscall: 'connect',\n        address: '172.67.185.129',\n        port: 443\n      },\n      Error: connect ENETUNREACH 2606:4700:3030::6815:33c8:443 - Local (:::0)\n          at internalConnectMultiple (node:net:1564:16)\n          at Timeout.internalConnectMultipleTimeout (node:net:2188:5)\n          at listOnTimeout (node:internal/timers:687:11)\n          at process.processTimers (node:internal/timers:618:7) {\n        errno: -101,\n        code: 'ENETUNREACH',\n        syscall: 'connect',\n        address: '2606:4700:3030::6815:33c8',\n        port: 443\n      }\n    ]\n  }\n}\n\nNode.js v24.22.2\n", "t": "2026-11-30T23:14:58Z"}
 {"candidates": 8, "kind": "turn", "papers": 30, "released": 2, "sealed": 3, "spent": 4.0087, "t": "2026-11-30T23:15:52Z"}
+{"chars": 4849, "kind": "distil", "n": 2, "paper": "PPR1214489", "t": "2026-12-01T01:28:17Z"}
+{"code": "unresolved", "gene": "Lilrb1", "kind": "refuse", "paper": "PPR1214489", "partner": "Pf3D7_1373400", "t": "2026-12-01T01:28:18Z"}
+{"code": "unresolved", "gene": "Lilrb1", "kind": "refuse", "paper": "PPR1214489", "partner": "H2-K1", "t": "2026-12-01T01:28:18Z"}
+{"chars": 1007, "kind": "distil", "n": 1, "paper": "PPR1219071", "t": "2026-12-01T01:28:20Z"}
+{"kind": "skip", "paper": "PPR1236062", "t": "2026-12-01T01:28:21Z", "why": "no cue window"}
+{"chars": 5048, "kind": "distil", "n": 3, "paper": "PPR1326192", "t": "2026-12-01T01:28:23Z"}
+{"kind": "skip", "paper": "PPR1236131", "t": "2026-12-01T01:28:26Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1212024", "t": "2026-12-01T01:28:26Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1212566", "t": "2026-12-01T01:28:26Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1223253", "t": "2026-12-01T01:28:26Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1279015", "t": "2026-12-01T01:28:26Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1219430", "t": "2026-12-01T01:28:26Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1281744", "t": "2026-12-01T01:28:26Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1210708", "t": "2026-12-01T01:28:26Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1129107", "t": "2026-12-01T01:28:26Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1220899", "t": "2026-12-01T01:28:26Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1271442", "t": "2026-12-01T01:28:26Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1085093", "t": "2026-12-01T01:28:26Z", "why": "no full text"}
+{"chars": 379, "kind": "distil", "n": 0, "paper": "PPR1216142", "t": "2026-12-01T01:28:27Z"}
+{"kind": "skip", "paper": "PPR1072939", "t": "2026-12-01T01:28:27Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR966331", "t": "2026-12-01T01:28:27Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1078077", "t": "2026-12-01T01:28:27Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1019223", "t": "2026-12-01T01:28:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1128018", "t": "2026-12-01T01:28:27Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1211803", "t": "2026-12-01T01:28:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1008747", "t": "2026-12-01T01:28:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1029655", "t": "2026-12-01T01:28:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1268916", "t": "2026-12-01T01:28:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1095411", "t": "2026-12-01T01:28:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR900189", "t": "2026-12-01T01:28:27Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1129097", "t": "2026-12-01T01:28:27Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR923900", "t": "2026-12-01T01:28:27Z", "why": "no full text"}
+{"kind": "verdict", "object": "uniprot:Q61006", "ok": true, "paper": "PPR1219071", "sentence": "To assess how much Dok7 interacts with MuSK upon MuSK antibody-binding, endogenously expressed MuSK was immunoprecipitated and assessed for co-immunoprecipitation of Dok7.", "subject": "uniprot:Q18PE0", "t": "2026-12-01T01:28:32Z", "trail": [["cheap", "Musk", true], ["cheap", "TTR", false], ["cheap", "CALM1", false], ["panel_a", "Musk", true], ["panel_b", "Musk", true], ["panel_a", "MB", false], ["panel_b", "MB", false]]}
+{"kind": "verdict", "object": "uniprot:P10637", "ok": false, "paper": "PPR1326192", "sentence": "Mechanistically, across pre-clinical models, tau enters mitochondria in neurons and interacts with NDUFS3, which is part of complex I and ranked 38 in our neuronal analysis, leading to reverse electron transport.", "subject": "uniprot:Q9DCT2", "t": "2026-12-01T01:28:33Z", "trail": [["cheap", "tau (MAPT)", false]]}
+{"kind": "verdict", "object": "uniprot:O88572", "ok": false, "paper": "PPR1326192", "sentence": "Mechanistically, this pathology is caused by an altered Wnt7a-mediated interaction between LRP6 and FZD5.", "subject": "uniprot:Q9EQD0", "t": "2026-12-01T01:28:34Z", "trail": [["cheap", "LRP6", false]]}
+{"kind": "verdict", "object": "uniprot:P34884", "ok": false, "paper": "PPR1326192", "sentence": "CD74 encodes a membrane protein that chaperones MHCII molecules and acts as a receptor for macrophage migration inhibitory factor (MIF).", "subject": "uniprot:P04441", "t": "2026-12-01T01:28:35Z", "trail": [["cheap", "macrophage migration inhibitory factor (MIF) (MIF)", false]]}
+{"kind": "post_error", "page": "ppr:PPR1219071", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:29:01Z"}
+{"kind": "post_error", "page": "ppr:PPR1219071", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:29:01Z"}
+{"candidates": 4, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 5.4861, "t": "2026-12-01T01:29:01Z"}
