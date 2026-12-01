@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34584076",
+  "root": "25cfd4039a777af01366b79f206a82f866192b26bb2fb73d076de758c4f434e7",
+  "receipt": {
+    "success": true,
+    "transaction": "25cfd4039a777af01366b79f206a82f866192b26bb2fb73d076de758c4f434e7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d3bfdae1ec35701aa9c2be89aa5f8b8e3b44eb0be6bcedeff758c27cfd0c95bf",
+            "id": "pmid:34584076",
+            "root": "25cfd4039a777af01366b79f206a82f866192b26bb2fb73d076de758c4f434e7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:18:07.114Z"
+          },
+          "sig": "693uYajJmD7SV5hT15a_yVX6oOiETqa4JaRKLX1Sow6oCP33THLLjo2TkRqb106KHeGSBtbgHbrL9KlqDJY8Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nance-Horan Syndrome-like 1 protein negatively regulates Scar/WAVE-Arp2/3 activity and inhibits lamellipodia stability and cell migration."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34584076%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:398e000a55114e93d217f70d85d5916ddf349a8be471c5a50a55c5f3ad00bdcb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34584076"
+    }
+  ]
+}
