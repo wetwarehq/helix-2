@@ -1,0 +1,44 @@
+{
+  "page": "pmid:27689799",
+  "root": "e4a0c30ace85ec803325bfa74f52f1e60c4c7b321cb2c41055d44c75f0bcb452",
+  "receipt": {
+    "success": true,
+    "transaction": "e4a0c30ace85ec803325bfa74f52f1e60c4c7b321cb2c41055d44c75f0bcb452",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d0335d7553403788ca99b06eaa7c0f81e79335a2f129701c273d8b8ac21f5a21",
+            "id": "pmid:27689799",
+            "root": "e4a0c30ace85ec803325bfa74f52f1e60c4c7b321cb2c41055d44c75f0bcb452",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:47:04.816Z"
+          },
+          "sig": "78UKIfb9ZGUnvm9x64gmK47G7Q0fsGOlXKuPLdgpsvZePaGkzzfoKNyAol-PQWDqBPUVSfBpDi-dUoqKuADRAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ATX-2, the C. elegans Ortholog of Human Ataxin-2, Regulates Centrosome Size and Microtubule Dynamics."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:27689799%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d8fa1a1ba89f03367dc56fd6889d28f9cc27c85d8101f2f7b5352fd7db145539"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:27689799"
+    }
+  ]
+}
