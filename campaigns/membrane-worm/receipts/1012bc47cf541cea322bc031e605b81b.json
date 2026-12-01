@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38027957",
+  "root": "f7e06779f7a4da267ad4cda6ca17f038a452b9ec8912f6b19d9c0132a5dd0836",
+  "receipt": {
+    "success": true,
+    "transaction": "f7e06779f7a4da267ad4cda6ca17f038a452b9ec8912f6b19d9c0132a5dd0836",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "33361e5548df2fec73d3305811bfc9a1020d8fc9e96214b661ccc4f689f0ab5a",
+            "id": "pmid:38027957",
+            "root": "f7e06779f7a4da267ad4cda6ca17f038a452b9ec8912f6b19d9c0132a5dd0836",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:01:47.792Z"
+          },
+          "sig": "km2lQYA-CbuBzDf3sFHXTZcQDOAI6-6jfi54QD_Cc10H_JozpZ8Db30dtb5XTHMGVIqOiZp8Iafdhd3Ii2tqDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nanobead-based single-molecule pulldown for single cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38027957%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6ec2cbf4bdd98c8d79fd6fcd4f7f5e96ae674cdfd7f16ac436ab8a0392647a59"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38027957"
+    }
+  ]
+}
