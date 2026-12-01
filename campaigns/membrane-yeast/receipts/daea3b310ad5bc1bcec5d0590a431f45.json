@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36627279",
+  "root": "2dfa793423af2e7445c193dfe5580c3311fe4a83334c3498f0473f92acfcdfe3",
+  "receipt": {
+    "success": true,
+    "transaction": "2dfa793423af2e7445c193dfe5580c3311fe4a83334c3498f0473f92acfcdfe3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "37b979eec1f55a26b841654a19f01cb63bae50f4a018bf273a5c166e0c89af7f",
+            "id": "pmid:36627279",
+            "root": "2dfa793423af2e7445c193dfe5580c3311fe4a83334c3498f0473f92acfcdfe3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:43:44.171Z"
+          },
+          "sig": "_k7MfO1RfAVyxnlXFRQQhCHjISSRdfGgFkjaR-ENOa_bZJY1bdk7icpY2oCCDAtxodgk2WP-EK_PGDTYZE-qBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Decoding of the ubiquitin code for clearance of colliding ribosomes by the RQT complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36627279%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0d06ee712ae72f39aa743bdbc94c61dd02ebf6ce5d0a7a1dd05f5a464184eba0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36627279"
+    }
+  ]
+}
