@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30217220",
+  "root": "9070062fe4b87d0ee082bdd9e7bc177a017d953951dbb5d253eb80ad838e0be7",
+  "receipt": {
+    "success": true,
+    "transaction": "9070062fe4b87d0ee082bdd9e7bc177a017d953951dbb5d253eb80ad838e0be7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c6139b61d5ce93f54cf64af60d0c6b470bec08d77c25fc0de3ac2a3300f1f065",
+            "id": "pmid:30217220",
+            "root": "9070062fe4b87d0ee082bdd9e7bc177a017d953951dbb5d253eb80ad838e0be7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T07:47:57.144Z"
+          },
+          "sig": "5jcrk71CNkC9--uqIlSZSyeYqJAiFgo47GXI8Q2zEF6WLVY_rZsKCrJGlxGFD3SJblTK92XkyB9suubDXXJGCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Alternative splicing links histone modifications to stem cell fate decision."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30217220%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d21edd1839b46e49ebbb1ccacb64553ebf226b5ec55f04fa0d721386b7ed1376"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30217220"
+    }
+  ]
+}
