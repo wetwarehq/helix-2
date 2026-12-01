@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O15315",
+  "root": "69886919a39ee5ff1f0c109c527deee536c33a0e3397fa47a0f446b10555db1a",
+  "receipt": {
+    "success": true,
+    "transaction": "69886919a39ee5ff1f0c109c527deee536c33a0e3397fa47a0f446b10555db1a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7b607cb3efd97f53e1ed4edd4a22b0582efe27999a70fc5632faa46f8288fcf2",
+            "id": "uniprot:O15315",
+            "root": "69886919a39ee5ff1f0c109c527deee536c33a0e3397fa47a0f446b10555db1a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:46:05.294Z"
+          },
+          "sig": "debHrf1_1yq0n4Z33rOk7LoOd2yj-nciS-J_fJspNJ_4f7aNiy2yffEx0OnbT6CS1DP7kjZds8_0a3cZCzUqBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA repair protein RAD51 homolog 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O15315.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:8dcbfbb8f9f8b96f7ba91ede4fe4faf389be5f965a756ca0550e86f5b3a78e9b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O15315"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "384"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O15315.json",
+        "field": "/sequence/length",
+        "digest": "sha256:37b73510175057c633ebe4beb0a34917fa2a0696432db43a4eeb2c3ff83a4c3b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O15315"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O43502"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31584931%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6a8abec4d2c15b2be006e850cbb2cb611784024143945b89efc5eec02be5d9a9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O15315",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5SiP-nG2_Q8rAQseBu4IXUahEdkUATisr0sdwtot9FONLxjoFEgnuTTt_8FyWNJxdE0OLe0yJxCx2TXKOJezAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31584931"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31584931%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6a8abec4d2c15b2be006e850cbb2cb611784024143945b89efc5eec02be5d9a9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O15315",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "clZHJrXYZxL8AvGtMWjpD-JyJsfuyfA5Tu3IBYBud1UBtpn-Az7mFihBVlqe3iQdAV9zgKI75eGxE6C2CT-_DA"
+        }
+      ]
+    }
+  ]
+}

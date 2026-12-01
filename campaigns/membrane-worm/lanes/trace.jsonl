@@ -927,3 +927,52 @@
 {"candidates": 5, "kind": "turn", "papers": 30, "released": 4, "sealed": 5, "spent": 5.8955, "t": "2026-12-01T02:39:14Z"}
 {"body": "{\"code\":\"unavailable\",\"id\":\"pmid:35416773\"}", "kind": "refused", "page": "pmid:35416773", "status": 503, "t": "2026-12-01T02:39:17Z"}
 {"candidates": 5, "kind": "turn", "papers": 30, "released": 4, "sealed": 4, "spent": 5.623, "t": "2026-12-01T02:39:17Z"}
+{"kind": "skip", "paper": "PPR704291", "t": "2026-12-01T02:44:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR848225", "t": "2026-12-01T02:44:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR363915", "t": "2026-12-01T02:44:13Z", "why": "no cue window"}
+{"chars": 2344, "kind": "distil", "n": 4, "paper": "PPR342556", "t": "2026-12-01T02:44:16Z"}
+{"code": "unresolved", "gene": "RAD52", "kind": "refuse", "paper": "PPR342556", "partner": "RPA", "t": "2026-12-01T02:44:18Z"}
+{"kind": "skip", "paper": "PPR560738", "t": "2026-12-01T02:44:18Z", "why": "no cue window"}
+{"chars": 1844, "kind": "distil", "n": 1, "paper": "PPR22726", "t": "2026-12-01T02:44:20Z"}
+{"code": "unresolved", "gene": "hrde-1", "kind": "refuse", "paper": "PPR22726", "partner": "emb-4", "t": "2026-12-01T02:44:21Z"}
+{"chars": 1030, "kind": "distil", "n": 1, "paper": "PPR85501", "t": "2026-12-01T02:44:22Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR85501", "partner": "G4s", "t": "2026-12-01T02:44:23Z"}
+{"kind": "skip", "paper": "PPR270561", "t": "2026-12-01T02:44:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR540002", "t": "2026-12-01T02:44:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR173901", "t": "2026-12-01T02:44:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR15221", "t": "2026-12-01T02:44:23Z", "why": "no full text"}
+{"chars": 1048, "kind": "distil", "n": 1, "paper": "PPR263103", "t": "2026-12-01T02:44:24Z"}
+{"code": "unresolved", "gene": "PCNA", "kind": "refuse", "paper": "PPR263103", "partner": "PCNA", "t": "2026-12-01T02:44:25Z"}
+{"chars": 2506, "kind": "distil", "n": 3, "paper": "PPR97814", "t": "2026-12-01T02:44:27Z"}
+{"kind": "skip", "paper": "PPR117761", "t": "2026-12-01T02:44:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR108032", "t": "2026-12-01T02:44:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR82326", "t": "2026-12-01T02:44:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR157674", "t": "2026-12-01T02:44:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR26220", "t": "2026-12-01T02:44:28Z", "why": "no cue window"}
+{"chars": 246, "kind": "distil", "n": 0, "paper": "PPR45078", "t": "2026-12-01T02:44:30Z"}
+{"chars": 2863, "kind": "distil", "n": 4, "paper": "PPR90384", "t": "2026-12-01T02:44:32Z"}
+{"chars": 1210, "kind": "distil", "n": 0, "paper": "PPR359046", "t": "2026-12-01T02:44:36Z"}
+{"chars": 501, "kind": "distil", "n": 1, "paper": "PPR55940", "t": "2026-12-01T02:44:39Z"}
+{"code": "unresolved", "gene": "rho-1", "kind": "refuse", "paper": "PPR55940", "partner": "X34", "t": "2026-12-01T02:44:48Z"}
+{"chars": 863, "kind": "distil", "n": 0, "paper": "PPR16516", "t": "2026-12-01T02:44:49Z"}
+{"chars": 1681, "kind": "distil", "n": 1, "paper": "PPR60488", "t": "2026-12-01T02:44:51Z"}
+{"code": "unresolved", "gene": "PUM", "kind": "refuse", "paper": "PPR60488", "partner": "NORAD", "t": "2026-12-01T02:44:51Z"}
+{"chars": 752, "kind": "distil", "n": 1, "paper": "PPR23010", "t": "2026-12-01T02:44:52Z"}
+{"kind": "skip", "paper": "PPR7348", "t": "2026-12-01T02:44:54Z", "why": "no cue window"}
+{"chars": 1121, "kind": "distil", "n": 3, "paper": "PPR76278", "t": "2026-12-01T02:44:56Z"}
+{"chars": 607, "kind": "distil", "n": 0, "paper": "PPR92956", "t": "2026-12-01T02:45:01Z"}
+{"kind": "skip", "paper": "PPR59875", "t": "2026-12-01T02:45:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR83976", "t": "2026-12-01T02:45:01Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q12223", "ok": true, "paper": "PPR342556", "sentence": "However, such instability was not strong enough to influence SSA.", "subject": "uniprot:P06778", "t": "2026-12-01T02:45:05Z", "trail": [["cheap", "RAD59", true], ["cheap", "MB", false], ["cheap", "ACTB", false], ["panel_a", "RAD59", true], ["panel_b", "RAD59", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:Q06609", "ok": false, "paper": "PPR342556", "sentence": "As the rad52-V95I mutation and Rad52 mutations in which interaction with Rad51 is impaired can suppress Srs2-deficient cell phenotypes, we also quantified co-immunoprecipitation of Rad51 with Rad52-V95I-FLAG and WT Rad52-FLAG and we did not detect any difference ( Figure 7 B).", "subject": "uniprot:P43351", "t": "2026-12-01T02:45:06Z", "trail": [["cheap", "RAD51", false]]}
+{"kind": "verdict", "object": "uniprot:P12954", "ok": true, "paper": "PPR342556", "sentence": "Finally, we used an Y2H assay adapted from [ 62 ] to test the interaction between Rad52 and a peptide covering the 998\u20131174 C-terminal part of Srs2 ( Figure 7 D).", "subject": "uniprot:P06778", "t": "2026-12-01T02:45:09Z", "trail": [["cheap", "a peptide covering the 998\u20131174 C-terminal part of Srs2 (SRS2)", true], ["cheap", "APOA1", false], ["cheap", "GCG", false], ["panel_a", "a peptide covering the 998\u20131174 C-terminal part of Srs2 (SRS2)", true], ["panel_b", "a peptide covering the 998\u20131174 C-terminal part of Srs2 (SRS2)", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:A5YKK6", "ok": true, "paper": "PPR97814", "sentence": "The observation that the repressive activity of Pum N-terminal RDs requires CNOT components suggested a model wherein they act to recruit the CNOT complex to target mRNAs.", "subject": "uniprot:P15941", "t": "2026-12-01T02:45:15Z", "trail": [["cheap", "CNOT complex (CNOT1)", true], ["cheap", "MB", false], ["cheap", "HBB", false], ["panel_a", "CNOT complex (CNOT1)", true], ["panel_b", "CNOT complex (CNOT1)", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:P24941", "ok": true, "paper": "PPR90384", "sentence": "The full-length mouse CNTD1 interacts with CDK2 and CDK4 in yeast two-hybrid assays ( Figure 1 G, top half).", "subject": "uniprot:Q8N815", "t": "2026-12-01T02:45:21Z", "trail": [["cheap", "Cdk2", true], ["cheap", "CRP", false], ["cheap", "MB", false], ["panel_a", "Cdk2", false], ["panel_b", "Cdk2", true], ["strong", "Cdk2", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:P11802", "ok": true, "paper": "PPR90384", "sentence": "The full-length mouse CNTD1 interacts with CDK2 and CDK4 in yeast two-hybrid assays ( Figure 1 G, top half).", "subject": "uniprot:Q8N815", "t": "2026-12-01T02:45:28Z", "trail": [["cheap", "Cdk4", true], ["cheap", "GCG", false], ["cheap", "MB", false], ["panel_a", "Cdk4", false], ["panel_b", "Cdk4", true], ["strong", "Cdk4", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:P40938", "ok": true, "paper": "PPR90384", "sentence": "Our MS data revealed CNTD1 interaction with RFC3 and RFC4 ( Table S1 ), which was confirmed by anti-HA-IP followed by WB using anti-RFC3 and RFC4 antibodies ( Figure 4 A).", "subject": "uniprot:Q8N815", "t": "2026-12-01T02:45:33Z", "trail": [["cheap", "Rfc3", true], ["cheap", "GCG", false], ["cheap", "CALM1", false], ["panel_a", "Rfc3", true], ["panel_b", "Rfc3", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:P35249", "ok": true, "paper": "PPR90384", "sentence": "Our MS data revealed CNTD1 interaction with RFC3 and RFC4 ( Table S1 ), which was confirmed by anti-HA-IP followed by WB using anti-RFC3 and RFC4 antibodies ( Figure 4 A).", "subject": "uniprot:Q8N815", "t": "2026-12-01T02:45:37Z", "trail": [["cheap", "Rfc4", true], ["cheap", "ALB", false], ["cheap", "GCG", false], ["panel_a", "Rfc4", true], ["panel_b", "Rfc4", true], ["panel_a", "APOA1", false], ["panel_b", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:P25339", "ok": false, "paper": "PPR23010", "sentence": "Our findings suggest that Puf4p and Puf5p directly compete to bind the same pool of RNAs in vivo.", "subject": "uniprot:P39016", "t": "2026-12-01T02:45:40Z", "trail": [["cheap", "Puf4p (PUF4)", false]]}
+{"kind": "verdict", "object": "uniprot:O43542", "ok": false, "paper": "PPR76278", "sentence": "The most dramatic effect was observed with XRCC3 in RAD51C mutant cells in that XRCC3 levels were reduced to almost undetectable levels.", "subject": "uniprot:O43502", "t": "2026-12-01T02:45:41Z", "trail": [["cheap", "XRCC3", false]]}
+{"kind": "verdict", "object": "uniprot:O43543", "ok": false, "paper": "PPR76278", "sentence": "The other interaction that was observed to be important, although less so, was between RAD51D and XRCC2: in this case the relationship was reciprocal, such that loss of either one led to a substantial (but not complete) reduction of the other.", "subject": "uniprot:O75771", "t": "2026-12-01T02:45:42Z", "trail": [["cheap", "XRCC2", false]]}
+{"kind": "verdict", "object": "uniprot:O43502", "ok": true, "paper": "PPR76278", "sentence": "RAD51B G108D had the strongest defect, whereas RAD51B V207A and G341V showed impaired interaction with RAD51C under more stringent conditions ( Fig 7C ).", "subject": "uniprot:O15315", "t": "2026-12-01T02:45:47Z", "trail": [["cheap", "RAD51C", true], ["cheap", "ACTB", false], ["cheap", "ALB", false], ["panel_a", "RAD51C", true], ["panel_b", "RAD51C", true], ["panel_a", "MB", false], ["panel_b", "MB", false]]}
+{"candidates": 12, "kind": "turn", "papers": 30, "released": 8, "sealed": 8, "spent": 5.6885, "t": "2026-12-01T02:47:29Z"}
