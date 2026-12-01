@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33306676",
+  "root": "33ba3771f4f3809fbfcf2a971581257908e7c0abb7177ce82d7bb203c10956e7",
+  "receipt": {
+    "success": true,
+    "transaction": "33ba3771f4f3809fbfcf2a971581257908e7c0abb7177ce82d7bb203c10956e7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "85d649e49db308c286d22988e92910ea3a04c2bf84d5c5cab46355f67fe5b337",
+            "id": "pmid:33306676",
+            "root": "33ba3771f4f3809fbfcf2a971581257908e7c0abb7177ce82d7bb203c10956e7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:03:01.346Z"
+          },
+          "sig": "pUAJ2T8ii0Tjh_f10qIvDILnTh3fjaOauCsAeqJAXYGnTDWULetk4RRi_8l8iM7Std7vALF_c41Xw585Pq7KAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Bud23 promotes the final disassembly of the small subunit Processome in Saccharomyces cerevisiae."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33306676%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:189c8e2eacece798dd7a25a5467bb000661de5863957afef4285c42843bd9024"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33306676"
+    }
+  ]
+}
