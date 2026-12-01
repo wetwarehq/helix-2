@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31584931",
+  "root": "48ed7aa7b692f6bf6b950b9c4b8c1721cc6be2a88fb4419a2c03a4153ae153c0",
+  "receipt": {
+    "success": true,
+    "transaction": "48ed7aa7b692f6bf6b950b9c4b8c1721cc6be2a88fb4419a2c03a4153ae153c0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b0a3f2c83aef33d0fcae9942a841cbe72f52a4ca478c55188e417a3046e026d1",
+            "id": "pmid:31584931",
+            "root": "48ed7aa7b692f6bf6b950b9c4b8c1721cc6be2a88fb4419a2c03a4153ae153c0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:47:08.400Z"
+          },
+          "sig": "SFv7VVH0fEltUUgfbUmWBQ08oPDS9vg8UKT_ET0oG2KoauDLDAKTtmDz2ZWwXA8LN5GP0Np_mYN2lOR8KuWCCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Differential Requirements for the RAD51 Paralogs in Genome Repair and Maintenance in Human Cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31584931%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:66e46fd255b426fa9453336defd32ff5560064de38217d7f66bec074ccdb5436"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31584931"
+    }
+  ]
+}
