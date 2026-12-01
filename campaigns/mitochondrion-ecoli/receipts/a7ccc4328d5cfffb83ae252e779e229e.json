@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q15648",
+  "root": "3102c3b650d2e4bc7c78116a44a69b5b6dc704d7c60aaa0a832d3cbb2d3c7fb3",
+  "receipt": {
+    "success": true,
+    "transaction": "3102c3b650d2e4bc7c78116a44a69b5b6dc704d7c60aaa0a832d3cbb2d3c7fb3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7e9abed20f5a3293da7aeca6eee6c370b1f7a6eed9a95fba19597dd96dae361c",
+            "id": "uniprot:Q15648",
+            "root": "3102c3b650d2e4bc7c78116a44a69b5b6dc704d7c60aaa0a832d3cbb2d3c7fb3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:46:21.208Z"
+          },
+          "sig": "BR-vQiFVNTPGw4B8vyO15Y6VJZarX1eLHXdb-HHwoBbP-ZcgvW9KzHW4anAmyaGKxN4ZiPsbXiK5OORuxL4KAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mediator of RNA polymerase II transcription subunit 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q15648.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:39e12e405a78163dd09689ebc6e7b76b45ca8356d8934ccd474d7b75e93baa3d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15648"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1581"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q15648.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3ef4ba73834a4409affdc4f09899d57af3f9c201946d624705e5753bd88d3e89"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15648"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:28971"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32797079%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:68bb17e7de6f70fe15a9fe22e3cf961bb85579659be5f76680db1bdb72e2d037"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15648",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "wTHz5zhujs1D3AVsmnLJ9kT_3UfZ_tHOF9frqEBceTgRhUpBEgP-7R4GAD0n3IaLAcpKKXKuC4mDUgieJSzACw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32797079"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32797079%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:68bb17e7de6f70fe15a9fe22e3cf961bb85579659be5f76680db1bdb72e2d037"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15648",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "4gkwWpIHg5gJED_FpKYV1WkNUKE6lxKIu9NhW5-E22IOmCNarHBidR0q5snqsWeG-CXLQqk1fpMLno6gq1NHAw"
+        }
+      ]
+    }
+  ]
+}

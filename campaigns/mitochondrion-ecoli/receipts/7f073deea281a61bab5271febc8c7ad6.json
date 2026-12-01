@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q96C03",
+  "root": "e66d33401c409ca493b2d557557687bab023106ede00bad03a8ae2ca019aa43e",
+  "receipt": {
+    "success": true,
+    "transaction": "e66d33401c409ca493b2d557557687bab023106ede00bad03a8ae2ca019aa43e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2cf3e4e096a1af815f58c5fb486b3172eba5906437618557f362f8899e13cade",
+            "id": "uniprot:Q96C03",
+            "root": "e66d33401c409ca493b2d557557687bab023106ede00bad03a8ae2ca019aa43e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:50:23.691Z"
+          },
+          "sig": "RmgJn_HQY1lzbi4FkCfPin-9lnco9PS4CWXTC-f5_ILupR5xd5jq8AFWZ4GqyumjMg-5c0X2fmc4Yihp5B3oDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mitochondrial dynamics protein MID49"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96C03.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:d8032d059750ffc83cdc45883f94cdbb76f781e2c6320e99a9a0bc7a5f80b111"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96C03"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "454"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96C03.json",
+        "field": "/sequence/length",
+        "digest": "sha256:48f89b630677c2cbb70e2ba05bf7a3633294e368a45bdc2c7df9d832f9e0c941"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96C03"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O00429"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30703167%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a826f9eecbc280709378ce270b4de43182c2715115381da6e6e49db85c73e6ad"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96C03",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "cQfub2CiC6oIxASdXXfuPuB_lq2D3aUiv5EWKoKFnW5tUrSVcMdgxC6NqPa9VldReEgvhyaMIHAoTsEWbW-NBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:30703167"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30703167%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a826f9eecbc280709378ce270b4de43182c2715115381da6e6e49db85c73e6ad"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96C03",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "RhFgyYhB5M_SWoCc24yVZMn4OhFMSEJah18gUDhTTLnW5zmh2g8d5ZyoIfzGCyRKyXgrU6cy5dBC6feZq0KSAA"
+        }
+      ]
+    }
+  ]
+}

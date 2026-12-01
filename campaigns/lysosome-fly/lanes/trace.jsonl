@@ -243,3 +243,10 @@
 {"kind": "verdict", "object": "uniprot:P16234", "ok": true, "paper": "PPR90408", "sentence": "PLA was also used to analyze the interaction between CBL and the RTK PDGFR\u03b1 after 3 days of XEN cell differentiation.", "subject": "uniprot:P22681", "t": "2026-12-01T02:54:29Z", "trail": [["cheap", "PDGFR\u03b1 (Pdgfra)", true], ["cheap", "GAPDH", false], ["cheap", "APOA1", false], ["panel_a", "PDGFR\u03b1 (Pdgfra)", true], ["panel_b", "PDGFR\u03b1 (Pdgfra)", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
 {"kind": "verdict", "object": "uniprot:Q9H3S7", "ok": false, "paper": "PPR46793", "sentence": "HD-PTP and EphB2 can form a molecular complex Although HD-PTP can interact with receptor tyrosine kinases 22 , its association with Eph receptors has not been assayed.", "subject": "uniprot:P29323", "t": "2026-12-01T02:54:34Z", "trail": [["cheap", "HD-PTP (PTPN23)", true], ["cheap", "GCG", false], ["cheap", "CRP", false], ["panel_a", "HD-PTP (PTPN23)", true], ["panel_b", "HD-PTP (PTPN23)", false], ["strong", "HD-PTP (PTPN23)", false]]}
 {"candidates": 4, "kind": "turn", "papers": 30, "released": 3, "sealed": 2, "spent": 5.9941, "t": "2026-12-01T02:54:51Z"}
+{"kind": "skip", "paper": "PPR22621", "t": "2026-12-01T07:35:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR102190", "t": "2026-12-01T07:35:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR23844", "t": "2026-12-01T07:35:12Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR34854", "t": "2026-12-01T07:35:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR11233", "t": "2026-12-01T07:35:12Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR78456", "t": "2026-12-01T07:35:12Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 6, "released": 0, "sealed": 0, "spent": 6.1476, "t": "2026-12-01T07:35:12Z"}

@@ -632,3 +632,64 @@
 {"kind": "post_error", "page": "pmid:32762847", "stderr": "transcribe timed out", "t": "2026-12-01T06:34:36Z"}
 {"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:32762847\"}", "kind": "refused", "page": "pmid:32762847", "status": 400, "t": "2026-12-01T06:35:37Z"}
 {"candidates": 6, "kind": "turn", "papers": 30, "released": 3, "sealed": 4, "spent": 6.1152, "t": "2026-12-01T06:36:02Z"}
+{"chars": 843, "kind": "distil", "n": 4, "paper": "PPR313244", "t": "2026-12-01T06:39:08Z"}
+{"code": "unresolved", "gene": "ND1", "kind": "refuse", "paper": "PPR313244", "partner": "H2O", "t": "2026-12-01T06:39:09Z"}
+{"code": "unresolved", "gene": "ND3", "kind": "refuse", "paper": "PPR313244", "partner": "H2O", "t": "2026-12-01T06:39:10Z"}
+{"code": "unresolved", "gene": "ND1", "kind": "refuse", "paper": "PPR313244", "partner": "ND1", "t": "2026-12-01T06:39:11Z"}
+{"kind": "skip", "paper": "PPR452439", "t": "2026-12-01T06:39:11Z", "why": "no cue window"}
+{"chars": 1270, "kind": "distil", "n": 3, "paper": "PPR97916", "t": "2026-12-01T06:39:13Z"}
+{"kind": "skip", "paper": "PPR217202", "t": "2026-12-01T06:39:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR91137", "t": "2026-12-01T06:39:15Z", "why": "no cue window"}
+{"chars": 4680, "kind": "distil", "n": 4, "paper": "PPR79019", "t": "2026-12-01T06:39:17Z"}
+{"code": "unresolved", "gene": "clpP2", "kind": "refuse", "paper": "PPR79019", "partner": "clpX", "t": "2026-12-01T06:39:19Z"}
+{"code": "unresolved", "gene": "clpP2", "kind": "refuse", "paper": "PPR79019", "partner": "clpX", "t": "2026-12-01T06:39:19Z"}
+{"code": "unresolved", "gene": "clpX", "kind": "refuse", "paper": "PPR79019", "partner": "clpP2", "t": "2026-12-01T06:39:19Z"}
+{"code": "unresolved", "gene": "clpX", "kind": "refuse", "paper": "PPR79019", "partner": "clpX", "t": "2026-12-01T06:39:19Z"}
+{"kind": "skip", "paper": "PPR639663", "t": "2026-12-01T06:39:19Z", "why": "no cue window"}
+{"chars": 3726, "kind": "distil", "n": 4, "paper": "PPR12589", "t": "2026-12-01T06:39:21Z"}
+{"kind": "skip", "paper": "PPR635764", "t": "2026-12-01T06:39:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR609488", "t": "2026-12-01T06:39:23Z", "why": "no cue window"}
+{"chars": 757, "kind": "distil", "n": 1, "paper": "PPR590869", "t": "2026-12-01T06:39:24Z"}
+{"kind": "skip", "paper": "PPR905036", "t": "2026-12-01T06:39:26Z", "why": "no cue window"}
+{"chars": 826, "kind": "distil", "n": 1, "paper": "PPR449563", "t": "2026-12-01T06:39:27Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR449563", "partner": "NAD+", "t": "2026-12-01T06:39:28Z"}
+{"chars": 416, "kind": "distil", "n": 0, "paper": "PPR114455", "t": "2026-12-01T06:39:29Z"}
+{"chars": 373, "kind": "distil", "n": 0, "paper": "PPR184950", "t": "2026-12-01T06:39:30Z"}
+{"kind": "skip", "paper": "PPR511049", "t": "2026-12-01T06:39:30Z", "why": "no cue window"}
+{"chars": 1516, "kind": "distil", "n": 0, "paper": "PPR723169", "t": "2026-12-01T06:39:31Z"}
+{"chars": 4615, "kind": "distil", "n": 3, "paper": "PPR256103", "t": "2026-12-01T06:39:33Z"}
+{"code": "unresolved", "gene": "PARP1", "kind": "refuse", "paper": "PPR256103", "partner": "DNA", "t": "2026-12-01T06:39:35Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR256103", "t": "2026-12-01T06:39:35Z"}
+{"chars": 793, "kind": "distil", "n": 0, "paper": "PPR469017", "t": "2026-12-01T06:39:36Z"}
+{"chars": 4205, "kind": "distil", "n": 3, "paper": "PPR57274", "t": "2026-12-01T06:39:39Z"}
+{"code": "unresolved", "gene": "YWHAQ", "kind": "refuse", "paper": "PPR57274", "partner": "IRSp53", "t": "2026-12-01T06:39:40Z"}
+{"code": "unresolved", "gene": "YWHAQ", "kind": "refuse", "paper": "PPR57274", "partner": "IRSp53", "t": "2026-12-01T06:39:40Z"}
+{"code": "unresolved", "gene": "YWHAQ", "kind": "refuse", "paper": "PPR57274", "partner": "IRSp53", "t": "2026-12-01T06:39:40Z"}
+{"kind": "skip", "paper": "PPR100248", "t": "2026-12-01T06:39:40Z", "why": "no cue window"}
+{"chars": 471, "kind": "distil", "n": 1, "paper": "PPR45227", "t": "2026-12-01T06:39:41Z"}
+{"kind": "skip", "paper": "PPR115268", "t": "2026-12-01T06:39:43Z", "why": "no cue window"}
+{"chars": 883, "kind": "distil", "n": 1, "paper": "PPR496457", "t": "2026-12-01T06:39:45Z"}
+{"code": "unresolved", "gene": "TGME49_313410", "kind": "refuse", "paper": "PPR496457", "partner": "TgPFKII", "t": "2026-12-01T06:39:46Z"}
+{"kind": "skip", "paper": "PPR826239", "t": "2026-12-01T06:39:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR481226", "t": "2026-12-01T06:39:46Z", "why": "no cue window"}
+{"chars": 746, "kind": "distil", "n": 0, "paper": "PPR308265", "t": "2026-12-01T06:39:46Z"}
+{"kind": "skip", "paper": "PPR300111", "t": "2026-12-01T06:39:46Z", "why": "no cue window"}
+{"chars": 1296, "kind": "distil", "n": 1, "paper": "PPR73288", "t": "2026-12-01T06:39:48Z"}
+{"chars": 490, "kind": "distil", "n": 0, "paper": "PPR440475", "t": "2026-12-01T06:39:50Z"}
+{"kind": "verdict", "object": "uniprot:O75306", "ok": true, "paper": "PPR313244", "sentence": "Under turnover conditions, the C-terminal part of TMH4 bends, and the salt bridge between the strictly conserved Arg138 ND1 at the helix kink and Glu107 FS2 in subunit NDUFS2 opens ( Fig. 4D ).", "subject": "uniprot:P03886", "t": "2026-12-01T06:39:54Z", "trail": [["cheap", "Glu107 FS2 in subunit NDUFS2 (NDUFS2)", true], ["cheap", "APOA1", false], ["cheap", "GCG", false], ["panel_a", "Glu107 FS2 in subunit NDUFS2 (NDUFS2)", true], ["panel_b", "Glu107 FS2 in subunit NDUFS2 (NDUFS2)", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:P42574", "ok": true, "paper": "PPR97916", "sentence": "This process is inhibited by the actions of X-linked Inhibitor of Apoptosis Protein (XIAP), which binds, inhibits and promotes ubiquitin-mediated degradation of the active form of C3 and C9 35 \u2013 38 .", "subject": "uniprot:P98170", "t": "2026-12-01T06:40:01Z", "trail": [["cheap", "the active form of C3 (CASP3)", true], ["cheap", "CALM1", false], ["cheap", "TTR", false], ["panel_a", "the active form of C3 (CASP3)", true], ["panel_b", "the active form of C3 (CASP3)", false], ["strong", "the active form of C3 (CASP3)", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:P55211", "ok": true, "paper": "PPR97916", "sentence": "This process is inhibited by the actions of X-linked Inhibitor of Apoptosis Protein (XIAP), which binds, inhibits and promotes ubiquitin-mediated degradation of the active form of C3 and C9 35 \u2013 38 .", "subject": "uniprot:P98170", "t": "2026-12-01T06:40:09Z", "trail": [["cheap", "C9 (CASP9)", true], ["cheap", "HBB", false], ["cheap", "ALB", false], ["panel_a", "C9 (CASP9)", true], ["panel_b", "C9 (CASP9)", false], ["strong", "C9 (CASP9)", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:O00429", "ok": true, "paper": "PPR12589", "sentence": "Based on these results we conclude that the interaction between MiD51 and Drp1 undergoes changes during the process of GTP hydrolysis.", "subject": "uniprot:Q96C03", "t": "2026-12-01T06:40:14Z", "trail": [["cheap", "Drp1 (DNM1L)", true], ["cheap", "CALM1", false], ["cheap", "CRP", false], ["panel_a", "Drp1 (DNM1L)", true], ["panel_b", "Drp1 (DNM1L)", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
+{"kind": "verdict", "object": "chebi:30413", "ok": true, "paper": "PPR590869", "sentence": "We conclude that the cell heme allocation into apo-IDO1 and apo-TDO that was driven by 5 \u03bcM NOC-18 and their consequent gain in activity is dependent on the cell GAPDH expression level and on the ability of GAPDH to bind intracellular heme.", "subject": "uniprot:P04406", "t": "2026-12-01T06:40:20Z", "trail": [["cheap", "intracellular heme (heme)", true], ["cheap", "dopamine", false], ["cheap", "zinc", false], ["panel_a", "intracellular heme (heme)", true], ["panel_b", "intracellular heme (heme)", true], ["panel_a", "cholesterol", false], ["panel_b", "cholesterol", false]]}
+{"kind": "verdict", "object": "uniprot:P09874", "ok": true, "paper": "PPR256103", "sentence": "Interestingly, the E284A mutant bound significantly tighter (p<0.0001) to the PARP1\u2013Nuc165 complex than wild-type HPF1 (135 vs. 790 nM; Figure 4D , Table 2 ), validating its structural integrity and ability to recognize the PARP1\u2013Nuc165 complex despite not promoting transPARylation activity.", "subject": "uniprot:Q9NWY4", "t": "2026-12-01T06:40:26Z", "trail": [["cheap", "PARP1\u2013Nuc165 complex (PARP1)", true], ["cheap", "TTR", false], ["cheap", "MB", false], ["panel_a", "PARP1\u2013Nuc165 complex (PARP1)", true], ["panel_b", "PARP1\u2013Nuc165 complex (PARP1)", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "chebi:28971", "ok": true, "paper": "PPR45227", "sentence": "Most of the biochemical parameters for ampicillin binding to its target, penicillin-binding proteins (PBPs), have been determined experimentally ( S1 Table ).", "subject": "uniprot:Q15648", "t": "2026-12-01T06:40:32Z", "trail": [["cheap", "ampicillin", true], ["cheap", "serotonin", false], ["cheap", "glucose", false], ["panel_a", "ampicillin", true], ["panel_b", "ampicillin", false], ["strong", "ampicillin", true], ["panel_a", "dopamine", false], ["panel_b", "dopamine", false]]}
+{"kind": "verdict", "object": "chebi:52717", "ok": true, "paper": "PPR73288", "sentence": "The absence of any substantial CSP in the S97A mutant demonstrates that all spectral changes are a result of the direct binding of bortezomib to the active site and its associated conformational changes\u2014not from nonspecific binding to other parts of the protein.", "subject": "uniprot:P0A6G7", "t": "2026-12-01T06:40:36Z", "trail": [["cheap", "bortezomib", true], ["cheap", "zinc", false], ["cheap", "histamine", false], ["panel_a", "bortezomib", true], ["panel_b", "bortezomib", true], ["panel_a", "heparin", false], ["panel_b", "heparin", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P04406\"}", "kind": "refused", "page": "uniprot:P04406", "status": 503, "t": "2026-12-01T06:41:48Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P04406\"}", "kind": "refused", "page": "uniprot:P04406", "status": 503, "t": "2026-12-01T06:42:36Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P04406\"}", "kind": "refused", "page": "uniprot:P04406", "status": 503, "t": "2026-12-01T06:43:29Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P04406\"}", "kind": "refused", "page": "uniprot:P04406", "status": 503, "t": "2026-12-01T06:45:13Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q96C03\"}", "kind": "refused", "page": "uniprot:Q96C03", "status": 503, "t": "2026-12-01T06:47:02Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q96C03\"}", "kind": "refused", "page": "uniprot:Q96C03", "status": 503, "t": "2026-12-01T06:48:03Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q96C03\"}", "kind": "refused", "page": "uniprot:Q96C03", "status": 503, "t": "2026-12-01T06:49:20Z"}
+{"kind": "post_error", "page": "uniprot:Q9NWY4", "stderr": "transcribe timed out", "t": "2026-12-01T07:34:35Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9NWY4\"}", "kind": "refused", "page": "uniprot:Q9NWY4", "status": 503, "t": "2026-12-01T07:35:27Z"}

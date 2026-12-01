@@ -155,42 +155,55 @@ def main():
     released_by = {i: [] for i in range(n)}
     rng = random.Random(7)
     t0, commits, dry = time.time(), 0, {i: 0 for i in range(n)}
-    for cyc in range(a.cycles):
-        live = [i for i in range(n) if dry[i] < a.dry]
-        if not live:
-            break
-        batch = rng.sample(live, min(a.workers, len(live)))
-        stop = False
-        with ThreadPoolExecutor(a.workers) as pool:
-            def job(i):
-                terms = sorted({g for j in adj[i] for g in genes[j]})[:12] if cyc % 2 and any(genes[j] for j in adj[i]) else ()
-                return i, turn(frs[i], a.papers, 4, terms)
-            futs = [pool.submit(job, i) for i in batch]
-            for f in as_completed(futs):
-                try:
-                    i, (sealed, rel) = f.result()
-                except Budget:
-                    stop = True
-                    continue
-                except Exception as e:
-                    print("turn error:", type(e).__name__, e, flush=True)
-                    continue
+    # Rolling pool: a worker that finishes starts the next frontier at once, so one slow turn (a stalled pin source)
+    # no longer idles the other workers. A "cycle" is now every a.workers finished turns.
+    turns, running, finished, cyc, stop = {i: 0 for i in range(n)}, {}, 0, 0, False
+
+    def job(i):
+        terms = sorted({g for j in adj[i] for g in genes[j]})[:12] if turns[i] % 2 and any(genes[j] for j in adj[i]) else ()
+        return turn(frs[i], a.papers, 4, terms)
+
+    with ThreadPoolExecutor(a.workers) as pool:
+        def fill():
+            busy = set(running.values())
+            live = [i for i in range(n) if dry[i] < a.dry and i not in busy]
+            for i in rng.sample(live, min(a.workers - len(running), len(live))):
+                running[pool.submit(job, i)] = i
+
+        fill()
+        while running:
+            f = next(as_completed(list(running)))
+            i = running.pop(f)
+            turns[i] += 1
+            try:
+                sealed, rel = f.result()
+            except Budget:
+                stop = True
+            except Exception as e:
+                print("turn error:", type(e).__name__, e, flush=True)
+            else:
                 dry[i] = 0 if rel else dry[i] + 1
                 genes[i] = sorted({c["receptor_gene"] for c in rel} | set(genes[i]))[-24:]
                 released_by[i] += rel
                 commits += commit(frs[i], sealed)
-        try:
-            u = rng.choice(batch)
-            v = rng.choice(sorted(adj[u])) if adj[u] else u
-            audit(frs[u], released_by[v][-20:], rng)
-        except Budget:
-            stop = True
-        st = ledger.stats
-        print(f"cycle {cyc}: commits {commits}, spent ${st['spent']:.3f}, reads {st['reads']}", flush=True)
-        if cyc % 3 == 2:
-            push()
-        if stop or commits >= a.commits or st["spent"] >= a.budget or time.time() - t0 > a.hours * 3600:
-            break
+            finished += 1
+            if finished % a.workers == 0:
+                try:
+                    u = i
+                    v = rng.choice(sorted(adj[u])) if adj[u] else u
+                    audit(frs[u], released_by[v][-20:], rng)
+                except Budget:
+                    stop = True
+                st = ledger.stats
+                print(f"cycle {cyc}: commits {commits}, spent ${st['spent']:.3f}, reads {st['reads']}", flush=True)
+                if cyc % 3 == 2:
+                    push()
+                cyc += 1
+            st = ledger.stats
+            if stop or cyc >= a.cycles or commits >= a.commits or st["spent"] >= a.budget or time.time() - t0 > a.hours * 3600:
+                stop = True
+            else:
+                fill()
     ledger_summary = {"commits": commits, "spentUSD": round(ledger.stats["spent"], 4),
                       "perCommitUSD": round(ledger.stats["spent"] / commits, 5) if commits else None,
                       "reads": ledger.stats["reads"], "calls": ledger.stats["calls"], "tokens": ledger.stats["tokens"],

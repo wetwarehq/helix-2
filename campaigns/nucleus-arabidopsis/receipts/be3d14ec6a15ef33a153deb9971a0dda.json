@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q8VZS8",
+  "root": "263d886d5ebd00d8d4dbcb5d240025f78625e34e3f929223ed91399e3412cfd9",
+  "receipt": {
+    "success": true,
+    "transaction": "263d886d5ebd00d8d4dbcb5d240025f78625e34e3f929223ed91399e3412cfd9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c9f3ca64064aa3ba337f33d2d29ab2dc81f5e77e3f9f50df1bbbea6e9c4633c6",
+            "id": "uniprot:Q8VZS8",
+            "root": "263d886d5ebd00d8d4dbcb5d240025f78625e34e3f929223ed91399e3412cfd9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:50:01.656Z"
+          },
+          "sig": "HCIGQIQrejOw91fEcZwp6IJN3btxeIuh4Xy6aXR5P8uDj8q_OnX2SVAuFH8BtUfgDtPSxVYynzQcv8aVcDRUCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Abscisic acid receptor PYL1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8VZS8.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:11b141da2e298ec9536472e52d53612bf406c894de634babe524c8fbabc1e9b3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8VZS8"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "221"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8VZS8.json",
+        "field": "/sequence/length",
+        "digest": "sha256:67e9c3acebb154a282f326d4ff1951cd1f342e58e74d562b556b517da5e56132"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8VZS8"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P49597"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31245670%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ece986f1a4cfbbc670f081f4de71063f3ed3da369ac91f8e7ae6f35e148604fe"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8VZS8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "QFFVxFXxuYKOuwe-75X0lEGn0ApP07GHuaZU13U6MSJOa3OiHD9jRpPE6qONEjS-ElWbMxyaLQbyfwqzVUzxCw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q94CL8"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31245670%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ece986f1a4cfbbc670f081f4de71063f3ed3da369ac91f8e7ae6f35e148604fe"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8VZS8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "UssDoQVIj5_v9ewFtrcyDaGVkvnglTnsyL4rOgs_z8IwUGLaCgBN4DxDJgeT6oGgLwJ_28lncN2VOnyUBQjcDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31245670"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31245670%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ece986f1a4cfbbc670f081f4de71063f3ed3da369ac91f8e7ae6f35e148604fe"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8VZS8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "CH3m9xHgSXb-vCXHNLPw55uTg7NbPKw1Ep-qOZ2X8hMxzAhis2HyIC0NW-sGyKLtLVatbdEGFtK2QkPOSZ-ADw"
+        }
+      ]
+    }
+  ]
+}

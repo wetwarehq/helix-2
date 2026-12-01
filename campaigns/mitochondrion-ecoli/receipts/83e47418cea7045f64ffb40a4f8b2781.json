@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P03886",
+  "root": "e29e965137b69582e148fdeb0dc6f958cc805870b94ff44b31137c820b4031b9",
+  "receipt": {
+    "success": true,
+    "transaction": "e29e965137b69582e148fdeb0dc6f958cc805870b94ff44b31137c820b4031b9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8552392aaf8d977f361df70a3366bd3184827631835d478b0facda3beba47882",
+            "id": "uniprot:P03886",
+            "root": "e29e965137b69582e148fdeb0dc6f958cc805870b94ff44b31137c820b4031b9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:40:39.515Z"
+          },
+          "sig": "Ya-EevAEGNi2xz7h1VLD2xDTbLCZ3fGFzMYLuHC-BKFLdwBlgnF2OVLb7Rp3MyNLwe_DTYNyfEKAQVlJqtrkBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "NADH-ubiquinone oxidoreductase chain 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P03886.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f7be53ae23ec1f9389a7b6127ec6ea8842467eb29ca4c73db0f78cd335c3494c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P03886"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "318"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P03886.json",
+        "field": "/sequence/length",
+        "digest": "sha256:aae02129362d611717b6c00ad8d73bf820a0f6d88fca8e515cafe78d3a335965"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P03886"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O75306"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34767441%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:55d3c87624b005ef666a0a0fd47845368e19db36cec9a4971390463772ac9780"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P03886",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "fLHvrRPquglLsh9RSI622BL5pP1Ij0PiPWpAAn95cgVg8V5zd2XRzseYTII3AmiwdIvshu075RJ4rdULkduGBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34767441"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34767441%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:55d3c87624b005ef666a0a0fd47845368e19db36cec9a4971390463772ac9780"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P03886",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "D4AKeEfttwaugruncSBG8FF8bhUEC-yxRb5qO1278gnzJkVR56p44b2PEF8G1RZvh8n5IJRno3LI_VeB2VrCCg"
+        }
+      ]
+    }
+  ]
+}

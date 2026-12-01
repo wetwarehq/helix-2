@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:F4JEX5",
+  "root": "3669135377dbe7539e287932825739a56b4926bb99491e02f9407797fe07077b",
+  "receipt": {
+    "success": true,
+    "transaction": "3669135377dbe7539e287932825739a56b4926bb99491e02f9407797fe07077b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6a0dec2738e2bdde9439baace9f84f70b6d2251ec3bf87fd328c914978c59813",
+            "id": "uniprot:F4JEX5",
+            "root": "3669135377dbe7539e287932825739a56b4926bb99491e02f9407797fe07077b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:45:20.007Z"
+          },
+          "sig": "dMhk_PZJk8-CX7NXml4VOC1RooszQZtOe8vO3-G3pnJSh3RC_xbBCowwDrDboFADa1yMkGUlLZOp1RpyXf7KDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ATPase family AAA domain-containing protein FIGL1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/F4JEX5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2f84360c613ed0b73e68ac363df3822ef8f195e591978223f45efa3de4571036"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:F4JEX5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "680"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/F4JEX5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a4c6af0cb6f02dff01ba174e4cf11f24f73d9ed16ca7a1e3c9d831c0139faa5c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:F4JEX5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P94102"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29608566%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:224479be3dcfd2b4250563d672d03d429c6e2dadb377cb526dda439a77098c62"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:F4JEX5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "k4twrrTlpA2AWqh3PWxgMO7Xboi_tzWZCEbmbXLmpX8nlDlji0e_je3oy6AsO3HH1djLL7YsU_aSY8zlOHdNBg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q39009"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29608566%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:224479be3dcfd2b4250563d672d03d429c6e2dadb377cb526dda439a77098c62"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:F4JEX5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Wh-epfgtAA4U8L8se8P8X-sP1-ak7X-2DskF2edB1NQZB_IyD-sZWRzUDdTBEGV8FP5j3-WYu7LrHS3cwSCtAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:29608566"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29608566%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:224479be3dcfd2b4250563d672d03d429c6e2dadb377cb526dda439a77098c62"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:F4JEX5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "V1Zb1u_1xaD_Xy6ULe0FXVagY_2PsQNQ7L0f1q5G5xBownB3aiz-3th1BWtR047rRSBD6kFTs5ZjGy8GAJOEBg"
+        }
+      ]
+    }
+  ]
+}

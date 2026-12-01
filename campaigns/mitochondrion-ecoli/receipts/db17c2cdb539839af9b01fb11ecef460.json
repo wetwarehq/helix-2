@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P0A6G7",
+  "root": "8e56809fb0f4f832d995a5bf7216efac1568248e314f5aa970eb5bc45aefd0ca",
+  "receipt": {
+    "success": true,
+    "transaction": "8e56809fb0f4f832d995a5bf7216efac1568248e314f5aa970eb5bc45aefd0ca",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d3ad85d36e46a047d6f0362c28fe45dd30d6043984997adbd4baeeb2d22659f9",
+            "id": "uniprot:P0A6G7",
+            "root": "8e56809fb0f4f832d995a5bf7216efac1568248e314f5aa970eb5bc45aefd0ca",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:45:16.515Z"
+          },
+          "sig": "fGJ-GINJ75MDvaj4jYkhBFg_pi4cqfsrUUCK0BH9_Cek02jqjHM2WR9Tha_uhQ7l42hDYTpisMlqjp37rLAqAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ATP-dependent Clp protease proteolytic subunit"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P0A6G7.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c26e86e9a504b7e7c9b533b20e22b968208625a772b0b929701841b54923c8cb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0A6G7"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "207"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P0A6G7.json",
+        "field": "/sequence/length",
+        "digest": "sha256:968076be2e38cf897d4d6cea3faca9c037e1a4e3b4b7744fb2533e07751bd30a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0A6G7"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:52717"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31517045%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0e90760210bc3b4b604df143e5e8bc9f3815dc49cdc292635b42a5f3eb237cdd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0A6G7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "0WSHIB9dPLX2BlTT0u5Y5m3wdL05C5oaZ83H6e_Qy3cET-BeLdd2zriYu2TNG72Ppq_GGDpJD8uh6YhOoCkfDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31517045"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31517045%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0e90760210bc3b4b604df143e5e8bc9f3815dc49cdc292635b42a5f3eb237cdd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0A6G7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Jxo-mQlydLFTOVKbOaRWq2DAgFj-LdjqvIn_6hGQZ3Tcee6GFfODeXesXZ9blnKh4Rk6XA0HGu9ekBRxPL6bDw"
+        }
+      ]
+    }
+  ]
+}

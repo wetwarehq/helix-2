@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O04719",
+  "root": "13b6729af87b8ae917ddf48faf6941decc326af1f02a527ecfcb0237695c57e6",
+  "receipt": {
+    "success": true,
+    "transaction": "13b6729af87b8ae917ddf48faf6941decc326af1f02a527ecfcb0237695c57e6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a01ae90fe03421ef27766724280af1c9b74bd7c8dacd0b7b674948d0079a1c2d",
+            "id": "uniprot:O04719",
+            "root": "13b6729af87b8ae917ddf48faf6941decc326af1f02a527ecfcb0237695c57e6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:46:30.877Z"
+          },
+          "sig": "E2Q5Ab62Wbe4Lc_kCTRB0ZVxcnEeZ-juJobY1olnOAGJFT7NV9XsJvfDqz9UToIoPemlYsUKyWSFxN2L2vwTDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein phosphatase 2C 77"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O04719.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:493242b1251306468a97cbdf4be75a854f40105dd3834664464109dd13c78aa1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O04719"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "423"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O04719.json",
+        "field": "/sequence/length",
+        "digest": "sha256:814bb6b8dc12188a44b71e378dc20a4292e01979aa9ab95b09b8a681391dfc9d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O04719"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:16914"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31245670%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ece986f1a4cfbbc670f081f4de71063f3ed3da369ac91f8e7ae6f35e148604fe"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O04719",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "CkXSw1g2rfugkYTrss0nxTl0K85bcxTZFGAknfffAglJzgBo0AMx1TrPEZ1STsvIGSe3KA-SE8kALyCLB4i0Dw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31245670"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31245670%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ece986f1a4cfbbc670f081f4de71063f3ed3da369ac91f8e7ae6f35e148604fe"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O04719",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "g7paUtVo6ch7FSWVaRVYcCNRzm4NQ5uqyD6zRT4_iPRxhFdeN-lHsC1XMwk7mfZE5FnoSr-p2N5z-UyC1-4ICA"
+        }
+      ]
+    }
+  ]
+}
