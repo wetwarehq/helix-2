@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37068237",
+  "root": "373d67105d46b9f80299505b883a8778b03364ec03b51e3f85430a9af3d518fc",
+  "receipt": {
+    "success": true,
+    "transaction": "373d67105d46b9f80299505b883a8778b03364ec03b51e3f85430a9af3d518fc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6e5c72107218d42521f8794817ffdb65622eab396998e77f00653f9b91830b8b",
+            "id": "pmid:37068237",
+            "root": "373d67105d46b9f80299505b883a8778b03364ec03b51e3f85430a9af3d518fc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:45:51.679Z"
+          },
+          "sig": "mYZwrXv2ND2LbIjbhRf_S5TKM3BGjnnCvinHZqPT5MBGE-kVmLVHLFAOggjVJf7NBslgU-G3mFqW6AkT6P_BBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A PDLP-NHL3 complex integrates plasmodesmal immune signaling cascades."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37068237%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9aae8c3a30b71a8aed72b0348c81f44dfcf936f5cb7565a79d2c9cf07a8c7cc1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37068237"
+    }
+  ]
+}
