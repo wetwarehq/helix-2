@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42006249",
+  "root": "e8b04b946bcfcc7d47f3eb4e99f7e13098b96582f9f826c4ba24f76f56a867dc",
+  "receipt": {
+    "success": true,
+    "transaction": "e8b04b946bcfcc7d47f3eb4e99f7e13098b96582f9f826c4ba24f76f56a867dc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1dee6ac472c0ab4f68aff3040b94a24a41477fe4cafb21b39fef4f77367dfc91",
+            "id": "pmid:42006249",
+            "root": "e8b04b946bcfcc7d47f3eb4e99f7e13098b96582f9f826c4ba24f76f56a867dc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T05:39:04.843Z"
+          },
+          "sig": "0DpkV6GImE_NpNA3gjIc3zJdPoLqz6YD92MwBwoQyMvhsIRKsz2EHWe1H3_oHv3IEi4SuYujqjZcFNgwhvPCDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "MAPK Pathway Inhibition Reshapes Kinase Chemical Probe Reactivity Reflecting Cellular Activation States."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42006249%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6f7870ee2c1d7a688c575cd448af5123265f228155062dc7d5a1733d9bb0509b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42006249"
+    }
+  ]
+}
