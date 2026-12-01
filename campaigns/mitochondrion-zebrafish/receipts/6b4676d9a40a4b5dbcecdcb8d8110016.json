@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q149M9",
+  "root": "d7501ae3e32b6e143c5a5f316d4422974c23daa34bb6f5967f1c73d5e8637ac3",
+  "receipt": {
+    "success": true,
+    "transaction": "d7501ae3e32b6e143c5a5f316d4422974c23daa34bb6f5967f1c73d5e8637ac3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b6f7ae202a68c8cd91e2b780825a765379d7fb85bcaac8cd627482e4b3b72b53",
+            "id": "uniprot:Q149M9",
+            "root": "d7501ae3e32b6e143c5a5f316d4422974c23daa34bb6f5967f1c73d5e8637ac3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:55:50.838Z"
+          },
+          "sig": "baDrPend2OKaSHtPrNwgGLHM0XPeNgPlsDAgeXH-U0MFDZ1u-BxV5W5bBraHwxtjnK0W3mdYuW8jwoeOSsl9DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "NACHT domain- and WD repeat-containing protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q149M9.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:efd7bd2b4bfdd8fdaac6cb740e6b2e05065a5456f21539669736454068e2e26c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q149M9"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1564"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q149M9.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2163909115c0f6f1e638bd2c2279387cbe37cc327150a7b5cddfde3d1cd4ef0e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q149M9"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P22234"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32344379%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5d85c2d669a9975e032f0deb26542c6c1c3cd036fe6ed01de5541fdba5cfe927"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q149M9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "FZ05SoEV5xk9z3B2n3zPF-4syOLGI8zj7DGXOpco5Zl6S7iAVyfsthttnpXM3fWoNrdQoBD3JzNwN5CINx9fCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32344379"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32344379%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5d85c2d669a9975e032f0deb26542c6c1c3cd036fe6ed01de5541fdba5cfe927"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q149M9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "n6S1QabD85u_QqcL-MHk79evUBQE3HgOmJf-nKBgcdKbKC-khjJcLm43Nu6Nvqj8RfqJPV_mDnMA-IbFQCPFDQ"
+        }
+      ]
+    }
+  ]
+}
