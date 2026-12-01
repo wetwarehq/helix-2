@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30926776",
+  "root": "01583e29cfc52d9cb2e3956cced33c158b3f625b7043228da655df3f0c00f156",
+  "receipt": {
+    "success": true,
+    "transaction": "01583e29cfc52d9cb2e3956cced33c158b3f625b7043228da655df3f0c00f156",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "401c7f7b7c689467f7598761bd53a9b9d4993c662be4c08211f32cd8f91e4e24",
+            "id": "pmid:30926776",
+            "root": "01583e29cfc52d9cb2e3956cced33c158b3f625b7043228da655df3f0c00f156",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:37:05.758Z"
+          },
+          "sig": "IVf1BSKtAxxJxjmntUUEgtsgt8siU5ir8v4LR7_A9TQUTUxUHpK1uQdBjlN5JTb763VTBOMStAlcU06sGIoNBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Human RAD51 paralogue SWSAP1 fosters RAD51 filament by regulating the anti-recombinase FIGNL1 AAA+ ATPase."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30926776%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:88c68599d3e66115d1bef07c4af6d95daca351d936c7d8eee86ded8f862c77c7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30926776"
+    }
+  ]
+}
