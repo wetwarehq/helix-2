@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P06778",
+  "root": "0311d51da471b203450d5e187a60fda0cba0f0cf11595829033393f61ae4d348",
+  "receipt": {
+    "success": true,
+    "transaction": "0311d51da471b203450d5e187a60fda0cba0f0cf11595829033393f61ae4d348",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "56386bd0b3ef402708345ba86df7c38450d4899556f8d6e81158ad6d2a1eb864",
+            "id": "uniprot:P06778",
+            "root": "0311d51da471b203450d5e187a60fda0cba0f0cf11595829033393f61ae4d348",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:46:22.751Z"
+          },
+          "sig": "7pIq6sBGJJvqtUuo3K_4gLSoYgkEID4pmFPMLUAxt78FFlAGFTNdZi6AVG9D8Fum1tLpAdxaZ0n1MId7PCgiBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA repair and recombination protein RAD52"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P06778.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:8ff4f0b8bf8d6648058b1dc4b0e7d5bff75025ef0368ea401517731a9fb2fa6d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P06778"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "471"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P06778.json",
+        "field": "/sequence/length",
+        "digest": "sha256:064c3e311ef63912b0cc91db9681ce2d301c3e76c447febf8faa303de38cc005"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P06778"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q12223"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34207997%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d72d263b9a88f2c647679ea67f62ebec0f11055e64fb74edaa0390fd90400858"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P06778",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "-tRXtISBQjsuLh7XFr2q5eoZIxrGBhb0S-EK550Yg2fvSoYEvKOaVsrne18uLxW0dU6PCdUL3jDrt5nmWIKdAg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P12954"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34207997%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d72d263b9a88f2c647679ea67f62ebec0f11055e64fb74edaa0390fd90400858"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P06778",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "OAMVKAKZod7t-B2Ff4-qqQpeDi8TRPhUPEAvYIYDSUmCjpRLQFNhjfypU08dU8XOlcdTlZ8QvEjEj7AlGg8_Ag"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34207997"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34207997%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d72d263b9a88f2c647679ea67f62ebec0f11055e64fb74edaa0390fd90400858"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P06778",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "hREBgUIxWOHYIvMLNEipPXLswds1LVAtAESwBy1k_3NldWkAz4Qgiv7Lw7ZFG1SleGgp_5Q6Y-snw-QLBuyqBw"
+        }
+      ]
+    }
+  ]
+}
