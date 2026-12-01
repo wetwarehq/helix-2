@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P47008",
+  "root": "07bf862f4534ade0b5578515c9a601e000190b6e540238d9158e5d4302555b6e",
+  "receipt": {
+    "success": true,
+    "transaction": "07bf862f4534ade0b5578515c9a601e000190b6e540238d9158e5d4302555b6e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f677f5bbf739305ed6926d36743960c1be7779196cf0882551d97645e84dc309",
+            "id": "uniprot:P47008",
+            "root": "07bf862f4534ade0b5578515c9a601e000190b6e540238d9158e5d4302555b6e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:42:24.121Z"
+          },
+          "sig": "27ENMiYTJsSx9bd3Gnl8WKoGLEAvlR0pQCAa82Q0odg_aGaOa2Mz2mzJTgMGfkzYxhq40yoPw6_NUFisAYFXAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Phosphatidylinositol transfer protein SFH5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P47008.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2fdb9169c2c0754b1fd70c35c45925a9944e9d45beee2134535b0dcc867ddef7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P47008"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "294"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P47008.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2cfc8ccbd7c0b17615323b41e815651ff2ae9ffae45a4599c0499b98ff940429"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P47008"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:30413"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32780017%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:54327960814460eda66f9d0d49b8b2b8edcd45bf0ee29db31bc02f75a0d16371"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P47008",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rvLQezZebdKcr4WyRWMXhn1RBlXw4_3d41hEMkz9qtxXD_nfhkq4r89pTdXIecxgrWjR3ilaBaYQMTN1KEuDCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:17245"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32780017%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:54327960814460eda66f9d0d49b8b2b8edcd45bf0ee29db31bc02f75a0d16371"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P47008",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9rYOa444RxdQq-r1mfYw9YzgMrUU1pKcgqKhEXgTkQYrrBDNyFP9cRsjJVzo7spM7BmtJMiWO4xqeUg6w9G5Bg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32780017"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32780017%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:54327960814460eda66f9d0d49b8b2b8edcd45bf0ee29db31bc02f75a0d16371"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P47008",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "wuzyimSr68AYPJMxTBhsq3HM0ZprwN1T40gBF21G8Vg87Q6o8vHK5b6iAGkJI9mwgxHeNz6dL7a9mG3MWq-bAQ"
+        }
+      ]
+    }
+  ]
+}
