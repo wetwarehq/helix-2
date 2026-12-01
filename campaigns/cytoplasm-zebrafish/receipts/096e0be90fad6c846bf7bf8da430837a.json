@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:O43365",
+  "root": "3296d2e89f3c699b472e2def3de9d3fce871275565a565bd603e4768cb076db7",
+  "receipt": {
+    "success": true,
+    "transaction": "3296d2e89f3c699b472e2def3de9d3fce871275565a565bd603e4768cb076db7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8747e31535bb01f1b2a0665c47043a5b45bf35b65938eb67fb3106130e6833c7",
+            "id": "uniprot:O43365",
+            "root": "3296d2e89f3c699b472e2def3de9d3fce871275565a565bd603e4768cb076db7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:16:48.124Z"
+          },
+          "sig": "OGWN88THY8MOibdXR2ikE3X3PLJsBK8UGr5XrMxS98VbB1Ker8flcM09fK7PfIjCpJRvv8sJ7wl4_BzwlcrWAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Homeobox protein Hox-A3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O43365.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c2c33064fc15ec54682b2f213412dc9a0c3364ec5df5040bd81d0aa24659a6e7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43365"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "443"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O43365.json",
+        "field": "/sequence/length",
+        "digest": "sha256:6d05621ab7cb7b4fb796ca2ffbe1a141e0d4319d3deb6a05322b9de85d69b923"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43365"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O00470"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33315856%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:94d87558cd977f77603526fe47fffe58441ab9560b5d29696982921f820a1a3a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43365",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "uIUZO7UyBndhelD5dqM47DfXHGjIVad7doZL1IwS8b9ch0I4fYA9oosaSDkCpmIiA-4sLiLG9iEeTOXR3bKfAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O14770"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33315856%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:94d87558cd977f77603526fe47fffe58441ab9560b5d29696982921f820a1a3a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43365",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "O0IllEvPjMhX18zuV0TeqqQWlQ5btLvPHM_jaTFTIjJf9eohHsbiok6DeDvqZNIoMym9Ro4q4Q7_u8jjDXi2BQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33315856"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33315856%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:94d87558cd977f77603526fe47fffe58441ab9560b5d29696982921f820a1a3a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43365",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1uQ_e96XDOJeO1pBJprajxKn3JJMF04UVc9yfv8cuIFODBC9hkcwuqf_g1EylMKBP71yuQhyQffc_U6XFbfBBQ"
+        }
+      ]
+    }
+  ]
+}
