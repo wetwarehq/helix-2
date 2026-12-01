@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40372713",
+  "root": "83a43e7f4ce88970b1a4b0b4c2c7669446b7383c91696533864cc64436468fd4",
+  "receipt": {
+    "success": true,
+    "transaction": "83a43e7f4ce88970b1a4b0b4c2c7669446b7383c91696533864cc64436468fd4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ee4246bdf807bb20d8e4706b1ed7ce4a1a2da52b3fe2e296dd16d3c0cd7ca3f2",
+            "id": "pmid:40372713",
+            "root": "83a43e7f4ce88970b1a4b0b4c2c7669446b7383c91696533864cc64436468fd4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:54:03.648Z"
+          },
+          "sig": "UlazHkRUfOKIXkHGSA4ZlWtC7Rgm0qYUWWeXy38hz_0fjh6xclAlJ_SSyYdGvqBU32cpdGAJk6Q5MmJBNEU5DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Binding of CEP152 to PLK4 stimulates kinase activity to promote centriole assembly."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40372713%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b70ea8e173a6c27ec273346b8f42955dbe86b595da6791af6285c3a24f9a58b5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40372713"
+    }
+  ]
+}
