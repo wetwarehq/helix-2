@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O43707",
+  "root": "f0810b2363b28d35edf4a5d68b48bf306d036afc20bb432e2972a95c86a5e9a0",
+  "receipt": {
+    "success": true,
+    "transaction": "f0810b2363b28d35edf4a5d68b48bf306d036afc20bb432e2972a95c86a5e9a0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "083805dd0aecd2192303a9d9578e8495c5c206816449519e306955efbaf91612",
+            "id": "uniprot:O43707",
+            "root": "f0810b2363b28d35edf4a5d68b48bf306d036afc20bb432e2972a95c86a5e9a0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T07:44:32.490Z"
+          },
+          "sig": "Kat_2KH0oJVy1mdYXnls2iDto3AoHKuuo5S-1LPLAyBWhfkstXNDEA4AGDSBJI4PwJVH_pEJYHyIbW7F10TEDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Alpha-actinin-4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O43707.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0882151799880c69426f495d9609f51c1edb2fd83194e688a1a9c5032e1dc275"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43707"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "911"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O43707.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a5ccb1c538e34663a658b1be28b16455ee5285efb10e6f1d4caba1f69ec9782b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43707"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q16643"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39052867%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:404bfadee88a5465d51b4b8b53bc85912c0382ed4773dc97e3bb85810e1ed986"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43707",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "p2Eq3eASr2rr7nLv8CvyENXFEcaaZjk-P2pVnx8Oy0-PnhchmAX0IJqyksVhTM3JYwQX1UA1fXdMr9ZavObFDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39052867"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39052867%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:404bfadee88a5465d51b4b8b53bc85912c0382ed4773dc97e3bb85810e1ed986"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43707",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "3wpgIA_aaWOKGp-iqswX0tFDa4TS6nUHhJN2OH0n7Q7grCb3ernS1GoyjnHsBEbdsZIVc4_2aQHwxftX4gF9Ag"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36551284",
+  "root": "3aafeadf1f94582ca6c61f652b86531185522bbb9a6a2693d4a92a9c3dcfafeb",
+  "receipt": {
+    "success": true,
+    "transaction": "3aafeadf1f94582ca6c61f652b86531185522bbb9a6a2693d4a92a9c3dcfafeb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "90b6ffe34ace31d71bcc6ae33d487490d7c40086240c69fcb2a0841d6bac8002",
+            "id": "pmid:36551284",
+            "root": "3aafeadf1f94582ca6c61f652b86531185522bbb9a6a2693d4a92a9c3dcfafeb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T09:35:17.899Z"
+          },
+          "sig": "V7gKWJvD1uU1TZs_i04vUucr4PIthrZ8lIgRD5mtb9OKRm-dAXB4v4TuGidWqmpynDbAXY9aufB5VrxVeIqMBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Gabapentin Disrupts Binding of Perlecan to the \u03b1&lt;sub&gt;2&lt;/sub&gt;\u03b4&lt;sub&gt;1&lt;/sub&gt; Voltage Sensitive Calcium Channel Subunit and Impairs Skeletal Mechanosensation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36551284%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ce254b28e6ca3b22e55275fb61c204df97d32ad49e6a73c6cba6dfae3f3f3a44"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36551284"
+    }
+  ]
+}

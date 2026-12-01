@@ -573,3 +573,38 @@
 {"kind": "skip", "paper": "PPR790170", "t": "2026-12-01T03:26:39Z", "why": "no cue window"}
 {"kind": "verdict", "object": "uniprot:P48678", "ok": true, "paper": "PPR874981", "sentence": "As a genetic risk factor for Emery-Dreifuss muscular dystrophy, studies on Emerin have focused on skeletal and cardiac myocytes, where it is largely located in the inner nuclear membrane through high-affinity binding with Lamin A 43 \u2013 45 and modulates chromatin structure and transcription factor signaling by interacting with other nuclear proteins.", "subject": "uniprot:O08579", "t": "2026-12-01T03:26:50Z", "trail": [["cheap", "Lamin A (Lmna)", true], ["cheap", "APOA1", false], ["cheap", "ALB", false], ["panel_a", "Lamin A (Lmna)", true], ["panel_b", "Lamin A (Lmna)", false], ["strong", "Lamin A (Lmna)", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
 {"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 0, "spent": 5.743, "t": "2026-12-01T03:26:50Z"}
+{"kind": "skip", "paper": "PPR1012936", "t": "2026-12-01T07:48:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR630598", "t": "2026-12-01T07:48:06Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR749189", "t": "2026-12-01T07:48:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR913044", "t": "2026-12-01T07:48:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR736805", "t": "2026-12-01T07:48:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR705303", "t": "2026-12-01T07:48:06Z", "why": "no cue window"}
+{"chars": 1856, "kind": "distil", "n": 2, "paper": "PPR666016", "t": "2026-12-01T07:48:08Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR666016", "t": "2026-12-01T07:48:09Z"}
+{"chars": 1106, "kind": "distil", "n": 0, "paper": "PPR569399", "t": "2026-12-01T07:48:10Z"}
+{"chars": 640, "kind": "distil", "n": 0, "paper": "PPR673252", "t": "2026-12-01T07:48:11Z"}
+{"kind": "skip", "paper": "PPR665235", "t": "2026-12-01T07:48:11Z", "why": "no full text"}
+{"chars": 2315, "kind": "distil", "n": 1, "paper": "PPR410509", "t": "2026-12-01T07:48:13Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR410509", "t": "2026-12-01T07:48:13Z"}
+{"kind": "skip", "paper": "PPR868257", "t": "2026-12-01T07:48:13Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR609170", "t": "2026-12-01T07:48:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR535900", "t": "2026-12-01T07:48:13Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR702983", "t": "2026-12-01T07:48:13Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR469020", "t": "2026-12-01T07:48:13Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR205488", "t": "2026-12-01T07:48:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR660664", "t": "2026-12-01T07:48:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR677605", "t": "2026-12-01T07:48:13Z", "why": "no cue window"}
+{"chars": 774, "kind": "distil", "n": 1, "paper": "PPR448337", "t": "2026-12-01T07:48:14Z"}
+{"kind": "skip", "paper": "PPR448095", "t": "2026-12-01T07:48:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR494345", "t": "2026-12-01T07:48:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR706393", "t": "2026-12-01T07:48:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR618472", "t": "2026-12-01T07:48:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR355609", "t": "2026-12-01T07:48:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR779395", "t": "2026-12-01T07:48:16Z", "why": "no cue window"}
+{"chars": 1318, "kind": "distil", "n": 1, "paper": "PPR852402", "t": "2026-12-01T07:48:17Z"}
+{"code": "unresolved", "gene": "Tcrb", "kind": "refuse", "paper": "PPR852402", "partner": "Mhc", "t": "2026-12-01T07:48:18Z"}
+{"kind": "skip", "paper": "PPR704298", "t": "2026-12-01T07:48:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR487263", "t": "2026-12-01T07:48:18Z", "why": "no full text"}
+{"chars": 5225, "kind": "distil", "n": 0, "paper": "PPR579627", "t": "2026-12-01T07:48:19Z"}
+{"kind": "verdict", "object": "uniprot:P00520", "ok": true, "paper": "PPR666016", "sentence": "To test this hypothesis, reciprocal immunoprecipitation was performed to reveal a strong interaction between RAPSYN and BCR-ABL in Ph + leukemia cells ( Figure 2A , Figure 2\u2014figure supplement 1D ).", "subject": "uniprot:P12672", "t": "2026-12-01T07:48:23Z", "trail": [["cheap", "BCR-ABL (ABL1)", true], ["cheap", "HBB", false], ["cheap", "ACTB", false], ["panel_a", "BCR-ABL (ABL1)", true], ["panel_b", "BCR-ABL (ABL1)", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "chebi:42265", "ok": true, "paper": "PPR448337", "sentence": "BE-unique biotin bands were detected exclusively in the membrane fraction at both 30 min and 6 h after the injection, suggesting that BE binding to the 20S \u03b2 subunits on the membrane (i.e. NMPs) was stable, consistent with prior work demonstrating irreversible covalent binding between Epox and the catalytic \u03b2 subunits ( 13 , 14 , 26 ).", "subject": "uniprot:O55234", "t": "2026-12-01T07:48:31Z", "trail": [["cheap", "Epox (epoxomicin)", true], ["cheap", "heparin", false], ["cheap", "serotonin", false], ["panel_a", "Epox (epoxomicin)", false], ["panel_b", "Epox (epoxomicin)", false], ["strong", "Epox (epoxomicin)", true], ["panel_a", "calcium", false], ["panel_b", "calcium", false]]}

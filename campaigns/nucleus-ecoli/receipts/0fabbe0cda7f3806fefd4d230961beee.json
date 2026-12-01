@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:O43566",
+  "root": "d6907b8ff51b01b3e966067057593ddbcb4963a743f45ebf8be1233a682ea891",
+  "receipt": {
+    "success": true,
+    "transaction": "d6907b8ff51b01b3e966067057593ddbcb4963a743f45ebf8be1233a682ea891",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bee5aeeb9d940556e3bc6f0fdbd8f9252fe7d4358393df4e5c5c0ef946aa3676",
+            "id": "uniprot:O43566",
+            "root": "d6907b8ff51b01b3e966067057593ddbcb4963a743f45ebf8be1233a682ea891",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T07:47:01.386Z"
+          },
+          "sig": "GCfJKOlQJbuIAi900L8q-R7gT_3RRl5S5u-fkDL8G35PUsgOtJVPW7hRSlouAzk4wCsn3rMQKutiX3OtSqMRAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Regulator of G protein signaling 14"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O43566.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e738c29a0636d380aafe8ed24c85b3783220ed8fb5237ff1dc4519cd7e1857fd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43566"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "566"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O43566.json",
+        "field": "/sequence/length",
+        "digest": "sha256:c57727d64e318e2ea42af2b4c3360999ced134403066d050c980e7c6b70d49e4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43566"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P63096"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33410399%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:57c4808a7f2174ecd86bd62d67f0514d93c3b166ebfc468bc2f4209e17e2022b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43566",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2aGCC2pto0IqNb5odoZ_2WC1D2-Qd2dhU_NxJU0D0nt3xU3niEVkB6NJMaszoHf5Kov10cdX7Fb7WzshncyeCw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O14980"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33410399%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:57c4808a7f2174ecd86bd62d67f0514d93c3b166ebfc468bc2f4209e17e2022b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43566",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "6UQIr-GcaPPuSOVdSXMgiOcVBHXFUJTFF5rwiv-QiTOM1YruWsGm1HaprogrpR-wOujmpw8AtOC7V7EHQn81Bw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33410399"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33410399%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:57c4808a7f2174ecd86bd62d67f0514d93c3b166ebfc468bc2f4209e17e2022b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43566",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "RFQG0fQLzIzuCF3byp7SroblfezeACG045_nl6cpTKOoh5-YE5Fq9zhHmGUWNIsmzoojVKP35ycpO-Kh83n2Cw"
+        }
+      ]
+    }
+  ]
+}

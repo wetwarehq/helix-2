@@ -1156,3 +1156,53 @@
 {"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q02880\"}", "kind": "refused", "page": "uniprot:Q02880", "status": 503, "t": "2026-12-01T06:49:36Z"}
 {"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q02880\"}", "kind": "refused", "page": "uniprot:Q02880", "status": 503, "t": "2026-12-01T06:50:10Z"}
 {"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q02880\"}", "kind": "refused", "page": "uniprot:Q02880", "status": 503, "t": "2026-12-01T07:35:31Z"}
+{"kind": "skip", "paper": "PPR417399", "t": "2026-12-01T07:38:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR46830", "t": "2026-12-01T07:38:28Z", "why": "no cue window"}
+{"chars": 642, "kind": "distil", "n": 0, "paper": "PPR373052", "t": "2026-12-01T07:38:29Z"}
+{"chars": 862, "kind": "distil", "n": 0, "paper": "PPR94518", "t": "2026-12-01T07:38:30Z"}
+{"kind": "skip", "paper": "PPR570803", "t": "2026-12-01T07:38:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR98484", "t": "2026-12-01T07:38:30Z", "why": "no cue window"}
+{"chars": 949, "kind": "distil", "n": 0, "paper": "PPR179264", "t": "2026-12-01T07:38:31Z"}
+{"chars": 557, "kind": "distil", "n": 0, "paper": "PPR304562", "t": "2026-12-01T07:38:32Z"}
+{"chars": 6187, "kind": "distil", "n": 4, "paper": "PPR101416", "t": "2026-12-01T07:38:35Z"}
+{"code": "unresolved", "gene": "Smad5", "kind": "refuse", "paper": "PPR101416", "partner": "DNA", "t": "2026-12-01T07:38:36Z"}
+{"code": "unresolved", "gene": "Smad8", "kind": "refuse", "paper": "PPR101416", "partner": "DNA", "t": "2026-12-01T07:38:37Z"}
+{"code": "unresolved", "gene": "Smad5", "kind": "refuse", "paper": "PPR101416", "partner": "DNA", "t": "2026-12-01T07:38:37Z"}
+{"kind": "skip", "paper": "PPR415589", "t": "2026-12-01T07:38:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR578795", "t": "2026-12-01T07:38:37Z", "why": "no cue window"}
+{"chars": 708, "kind": "distil", "n": 0, "paper": "PPR224290", "t": "2026-12-01T07:38:38Z"}
+{"chars": 1037, "kind": "distil", "n": 1, "paper": "PPR46716", "t": "2026-12-01T07:38:39Z"}
+{"code": "unresolved", "gene": "unc-10", "kind": "refuse", "paper": "PPR46716", "partner": "rim-1", "t": "2026-12-01T07:38:40Z"}
+{"kind": "skip", "paper": "PPR17427", "t": "2026-12-01T07:38:40Z", "why": "no cue window"}
+{"chars": 1137, "kind": "distil", "n": 0, "paper": "PPR92182", "t": "2026-12-01T07:38:41Z"}
+{"kind": "skip", "paper": "PPR190919", "t": "2026-12-01T07:38:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR486621", "t": "2026-12-01T07:38:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR11475", "t": "2026-12-01T07:38:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR160971", "t": "2026-12-01T07:38:41Z", "why": "no cue window"}
+{"chars": 525, "kind": "distil", "n": 0, "paper": "PPR127015", "t": "2026-12-01T07:38:42Z"}
+{"chars": 2706, "kind": "distil", "n": 1, "paper": "PPR130425", "t": "2026-12-01T07:38:44Z"}
+{"kind": "skip", "paper": "PPR8437", "t": "2026-12-01T07:38:45Z", "why": "no cue window"}
+{"chars": 2973, "kind": "distil", "n": 3, "paper": "PPR334838", "t": "2026-12-01T07:38:47Z"}
+{"chars": 1209, "kind": "distil", "n": 4, "paper": "PPR175433", "t": "2026-12-01T07:38:52Z"}
+{"kind": "skip", "paper": "PPR84001", "t": "2026-12-01T07:38:53Z", "why": "no cue window"}
+{"chars": 480, "kind": "distil", "n": 0, "paper": "PPR82856", "t": "2026-12-01T07:38:54Z"}
+{"kind": "skip", "paper": "PPR571079", "t": "2026-12-01T07:38:54Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR179185", "t": "2026-12-01T07:38:54Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR449539", "t": "2026-12-01T07:38:54Z", "why": "no cue window"}
+{"chars": 658, "kind": "distil", "n": 0, "paper": "PPR479618", "t": "2026-12-01T07:38:55Z"}
+{"kind": "verdict", "object": "uniprot:O15198", "ok": false, "paper": "PPR101416", "sentence": "Overall, these results show that homodimers of Smad5 and Smad8 MH1 domains interact with DNA using the conserved binding mode displayed by all Smad proteins.", "subject": "uniprot:Q99717", "t": "2026-12-01T07:38:56Z", "trail": [["cheap", "Smad8 MH1 domains (Smad8)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9P021", "ok": true, "paper": "PPR130425", "sentence": "The binding of Ho. sapiens CRIPT to Ho. sapiens DLG4 PDZ3 is well characterized ( Doyle et al. 1996 ; Niethammer et al. 1998 ; Saro et al. 2007 ; Gianni et al. 2011 ; Toto et al. 2016 ), and we report a similar binding affinity (0.40 \u00b5M) as previous studies ( figs. 3 and 5 ; tables 1 and 2 ).", "subject": "uniprot:P78352", "t": "2026-12-01T07:39:04Z", "trail": [["cheap", "CRIPT", true], ["cheap", "MB", false], ["cheap", "ACTB", false], ["panel_a", "CRIPT", true], ["panel_b", "CRIPT", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:O75581", "ok": true, "paper": "PPR334838", "sentence": "Immunoprecipitation of Unc5B from primary microvascular mouse brain ECs pulled down LRP6, pLRP6, Frizzled4 and the Wnt co-receptor GPR124 (Fig. 3f ), demonstrating a physical interaction between Unc5B and Wnt receptors.", "subject": "uniprot:Q8IZJ1", "t": "2026-12-01T07:39:16Z", "trail": [["cheap", "Lrp6", true], ["cheap", "MB", false], ["cheap", "CALM1", false], ["panel_a", "Lrp6", true], ["panel_b", "Lrp6", true], ["panel_a", "APOA1", false], ["panel_b", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:O95631", "ok": false, "paper": "PPR334838", "sentence": "Unc5B immunoprecipitation from mouse brain lysates revealed reduced LRP6 co-IP in the Ntn1iko mice when compared to controls (Fig. 5g, h ), suggesting that Netrin-1 binding to Unc5B regulated LRP6 phosphorylation and Wnt/\u03b2-catenin activation in CNS ECs.", "subject": "uniprot:Q8IZJ1", "t": "2026-12-01T07:39:17Z", "trail": [["cheap", "Netrin-1 (Ntn1)", false]]}
+{"kind": "verdict", "object": "uniprot:P07437", "ok": true, "paper": "PPR175433", "sentence": "Using total internal reflection fluorescence microscopy (TIRF-M), we imaged sfGFP-tagged WT, \u0394C, and D511N proteins binding to taxol-stabilized microtubules ( Figure 1C ) at concentrations differing by eightfold.", "subject": "uniprot:O15075", "t": "2026-12-01T07:39:23Z", "trail": [["cheap", "taxol-stabilized microtubules (TUBB)", true], ["cheap", "APOA1", false], ["cheap", "HBB", false], ["panel_a", "taxol-stabilized microtubules (TUBB)", true], ["panel_b", "taxol-stabilized microtubules (TUBB)", true], ["panel_a", "CRP", false], ["panel_b", "CRP", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O15075\"}", "kind": "refused", "page": "uniprot:O15075", "status": 503, "t": "2026-12-01T07:40:30Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O15075\"}", "kind": "refused", "page": "uniprot:O15075", "status": 503, "t": "2026-12-01T07:41:16Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q8IZJ1\"}", "kind": "refused", "page": "uniprot:Q8IZJ1", "status": 503, "t": "2026-12-01T07:44:58Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q8IZJ1\"}", "kind": "refused", "page": "uniprot:Q8IZJ1", "status": 503, "t": "2026-12-01T07:46:45Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q8IZJ1\"}", "kind": "refused", "page": "uniprot:Q8IZJ1", "status": 503, "t": "2026-12-01T07:48:22Z"}
+{"kind": "post_error", "page": "uniprot:Q8IZJ1", "stderr": "transcribe timed out", "t": "2026-12-01T08:34:36Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:32750125\"}", "kind": "refused", "page": "pmid:32750125", "status": 503, "t": "2026-12-01T08:35:18Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:32750125\"}", "kind": "refused", "page": "pmid:32750125", "status": 503, "t": "2026-12-01T08:35:33Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:32750125\"}", "kind": "refused", "page": "pmid:32750125", "status": 503, "t": "2026-12-01T08:36:50Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:32750125\"}", "kind": "refused", "page": "pmid:32750125", "status": 503, "t": "2026-12-01T08:39:24Z"}
+{"kind": "post_error", "page": "pmid:34310279", "stderr": "transcribe timed out", "t": "2026-12-01T09:34:39Z"}

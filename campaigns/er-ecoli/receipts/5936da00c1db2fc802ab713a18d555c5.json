@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31531998",
+  "root": "e7ef6b383019f95b47cc3654009d31aefb8dee0e89add4e10bc08102b5f687cf",
+  "receipt": {
+    "success": true,
+    "transaction": "e7ef6b383019f95b47cc3654009d31aefb8dee0e89add4e10bc08102b5f687cf",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "09c8f1164663cf4953741e971f15eb40237a25fb9479f6cd82458556179f81aa",
+            "id": "pmid:31531998",
+            "root": "e7ef6b383019f95b47cc3654009d31aefb8dee0e89add4e10bc08102b5f687cf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T09:35:17.046Z"
+          },
+          "sig": "xgyib-byXWQP2rSj09mQW4p5RFX1TeJ2JPDCUQtpsDuxKWWdicyZdk3w3X8Q3DTdWCkeS-N4LIHHtJUzOCg5Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "An oligomeric state-dependent switch in the ER enzyme FICD regulates AMPylation and deAMPylation of BiP."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31531998%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7895171db77698757c928f7da61d5bc81faef43861fcd4e6a28a2a27440893ed"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31531998"
+    }
+  ]
+}

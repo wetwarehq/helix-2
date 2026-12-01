@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34310279",
+  "root": "2be99fc0b8d583837f8e32f80406a9e5d1b337a27cd34109a1a372c74bae2246",
+  "receipt": {
+    "success": true,
+    "transaction": "2be99fc0b8d583837f8e32f80406a9e5d1b337a27cd34109a1a372c74bae2246",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "73d9b5661677cfb86c5addc78e6df4d8d38e9dc8122a60976b4ab4c1ee0ffb7e",
+            "id": "pmid:34310279",
+            "root": "2be99fc0b8d583837f8e32f80406a9e5d1b337a27cd34109a1a372c74bae2246",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T09:35:17.617Z"
+          },
+          "sig": "HAjk-HEZuh9bmIySfbR9CCWX0dNsfWLbxhPbcHPRixNF3vc-v_AnAAQy0rLAkjE0jpCtK6HzqBWiTqmfD6WCBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Autoregulatory control of microtubule binding in doublecortin-like kinase 1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34310279%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7f5067323809986aa77f688e1a288dfd9f0d2e4215391056143c21f78345a058"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34310279"
+    }
+  ]
+}

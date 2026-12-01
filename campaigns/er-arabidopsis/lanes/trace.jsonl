@@ -253,3 +253,20 @@
 {"kind": "verdict", "object": "uniprot:Q84W98", "ok": false, "paper": "PPR109321", "sentence": "Fully eliminating CLE41* binding to PXY* and therefore PXY* activity but keeping the positional information of PXY* for xylem cell differentiation (Model 3C, Figure 4\u2014figure supplement 1 ) generated a patchy outline of the distal cambium* subdomain ( Figure 4F , Video 30 , Video 31 , Video 32 , Video 33 , Video 34 , Video 35 ).", "subject": "uniprot:Q9FII5", "t": "2026-12-01T02:54:01Z", "trail": [["cheap", "CLE41", false]]}
 {"kind": "verdict", "object": "uniprot:Q15118", "ok": true, "paper": "PPR61994", "sentence": "The combined results indicate that UCN and PDK1 can interact in the cytoplasm of a plant cell, that kinase activity of UCN and PDK1 as well as the presence of the PIF domain in UCN are important for interaction in a living cell, and that UCN can interact with different partners in different subcellular compartments.", "subject": "uniprot:P55089", "t": "2026-12-01T02:54:06Z", "trail": [["cheap", "PDK1", true], ["cheap", "HBB", false], ["cheap", "APOA1", false], ["panel_a", "PDK1", true], ["panel_b", "PDK1", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
 {"candidates": 2, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.9884, "t": "2026-12-01T02:54:26Z"}
+{"kind": "skip", "paper": "PPR59499", "t": "2026-12-01T08:38:16Z", "why": "no cue window"}
+{"chars": 654, "kind": "distil", "n": 0, "paper": "PPR384800", "t": "2026-12-01T08:38:17Z"}
+{"chars": 602, "kind": "distil", "n": 0, "paper": "PPR88921", "t": "2026-12-01T08:38:18Z"}
+{"kind": "skip", "paper": "PPR70783", "t": "2026-12-01T08:38:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR12923", "t": "2026-12-01T08:38:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR32393", "t": "2026-12-01T08:38:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR90914", "t": "2026-12-01T08:38:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR118069", "t": "2026-12-01T08:38:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR45413", "t": "2026-12-01T08:38:18Z", "why": "no cue window"}
+{"chars": 804, "kind": "distil", "n": 1, "paper": "PPR105950", "t": "2026-12-01T08:38:19Z"}
+{"chars": 2476, "kind": "distil", "n": 0, "paper": "PPR78392", "t": "2026-12-01T08:38:21Z"}
+{"kind": "skip", "paper": "PPR22989", "t": "2026-12-01T08:38:21Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR22694", "t": "2026-12-01T08:38:21Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR31852", "t": "2026-12-01T08:38:21Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR57467", "t": "2026-12-01T08:38:21Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q9SFD8", "ok": true, "paper": "PPR105950", "sentence": "We selected four genes encoding tung tree transcription factors ( FUS3 , ABI3 , LEC1-1 , and LEC1-2 ) for a yeast two-hybrid assay ( File S8 ), and observed an interaction between FUS3 and LEC1-2 ( Figure S20 ).", "subject": "uniprot:Q9LW31", "t": "2026-12-01T08:38:36Z", "trail": [["cheap", "LEC1-2 (LEC1)", true], ["cheap", "CALM1", false], ["cheap", "APOA1", false], ["panel_a", "LEC1-2 (LEC1)", true], ["panel_b", "LEC1-2 (LEC1)", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "post_error", "page": "uniprot:Q9LW31", "stderr": "transcribe timed out", "t": "2026-12-01T09:34:39Z"}

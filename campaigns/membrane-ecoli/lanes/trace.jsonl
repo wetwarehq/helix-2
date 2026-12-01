@@ -467,3 +467,8 @@
 {"kind": "verdict", "object": "uniprot:P0ABV2", "ok": false, "paper": "PPR850138", "sentence": "Overall, our findings demonstrate that the TonB TM -TolA fusion, in complex with ExbBD, is able to execute the native function of Tol-Pal in maintaining OM stability, but not in cell division processes.", "subject": "uniprot:P19934", "t": "2026-12-01T04:42:57Z", "trail": [["cheap", "ExbBD (exbD)", false]]}
 {"body": "{\"code\":\"bad_predicate\",\"id\":\"uniprot:O95271\"}", "kind": "refused", "page": "uniprot:O95271", "status": 400, "t": "2026-12-01T04:44:21Z"}
 {"body": "{\"code\":\"bad_predicate\",\"id\":\"uniprot:O95271\"}", "kind": "refused", "page": "uniprot:O95271", "status": 400, "t": "2026-12-01T04:46:06Z"}
+{"kind": "skip", "paper": "PPR1287422", "t": "2026-12-01T07:42:02Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1231751", "t": "2026-12-01T07:42:02Z", "why": "no cue window"}
+{"chars": 547, "kind": "distil", "n": 1, "paper": "PPR1021474", "t": "2026-12-01T07:42:04Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR1021474", "partner": "ADP", "t": "2026-12-01T07:42:04Z"}
+{"candidates": 0, "kind": "turn", "papers": 3, "released": 0, "sealed": 0, "spent": 6.2699, "t": "2026-12-01T07:42:04Z"}

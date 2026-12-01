@@ -437,3 +437,26 @@
 {"candidates": 4, "kind": "turn", "papers": 30, "released": 1, "sealed": 0, "spent": 5.6674, "t": "2026-12-01T02:45:57Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5323, "t": "2026-12-01T02:47:47Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5323, "t": "2026-12-01T02:47:54Z"}
+{"chars": 1099, "kind": "distil", "n": 0, "paper": "PPR200866", "t": "2026-12-01T08:40:00Z"}
+{"kind": "skip", "paper": "PPR444909", "t": "2026-12-01T08:40:00Z", "why": "no cue window"}
+{"chars": 2976, "kind": "distil", "n": 2, "paper": "PPR153411", "t": "2026-12-01T08:40:02Z"}
+{"code": "unresolved", "gene": "TRPC5", "kind": "refuse", "paper": "PPR153411", "partner": "CMZ", "t": "2026-12-01T08:40:04Z"}
+{"code": "unresolved", "gene": "TRPC5", "kind": "refuse", "paper": "PPR153411", "partner": "HC-070", "t": "2026-12-01T08:40:06Z"}
+{"chars": 2062, "kind": "distil", "n": 1, "paper": "PPR261305", "t": "2026-12-01T08:40:07Z"}
+{"code": "unresolved", "gene": "HA", "kind": "refuse", "paper": "PPR261305", "partner": "GM2", "t": "2026-12-01T08:40:09Z"}
+{"kind": "skip", "paper": "PPR763230", "t": "2026-12-01T08:40:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR409508", "t": "2026-12-01T08:40:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR576765", "t": "2026-12-01T08:40:09Z", "why": "no cue window"}
+{"chars": 3748, "kind": "distil", "n": 4, "paper": "PPR116549", "t": "2026-12-01T08:40:12Z"}
+{"kind": "skip", "paper": "PPR70759", "t": "2026-12-01T08:40:15Z", "why": "no cue window"}
+{"chars": 1107, "kind": "distil", "n": 2, "paper": "PPR671414", "t": "2026-12-01T08:40:17Z"}
+{"code": "unresolved", "gene": "uox", "kind": "refuse", "paper": "PPR671414", "partner": "AZA", "t": "2026-12-01T08:40:18Z"}
+{"code": "unresolved", "gene": "uox", "kind": "refuse", "paper": "PPR671414", "partner": "AZA", "t": "2026-12-01T08:40:18Z"}
+{"kind": "skip", "paper": "PPR679852", "t": "2026-12-01T08:40:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR742913", "t": "2026-12-01T08:40:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR705821", "t": "2026-12-01T08:40:18Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q09472", "ok": true, "paper": "PPR116549", "sentence": "At the level of transcriptional regulation, DAZL binds to Ep300 (also known as p300 ), a histone acetyltransferase; Polr2d , a component of RNA polymerase II; and Taf4b , a germline-enriched subunit of the general transcription factor TFIID ( Figure 3B ).", "subject": "uniprot:Q92904", "t": "2026-12-01T08:40:23Z", "trail": [["cheap", "Ep300 (also known as p300) (Ep300)", true], ["cheap", "APOA1", false], ["cheap", "HBB", false], ["panel_a", "Ep300 (also known as p300) (Ep300)", true], ["panel_b", "Ep300 (also known as p300) (Ep300)", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:O15514", "ok": true, "paper": "PPR116549", "sentence": "At the level of transcriptional regulation, DAZL binds to Ep300 (also known as p300 ), a histone acetyltransferase; Polr2d , a component of RNA polymerase II; and Taf4b , a germline-enriched subunit of the general transcription factor TFIID ( Figure 3B ).", "subject": "uniprot:Q92904", "t": "2026-12-01T08:40:29Z", "trail": [["cheap", "Polr2d, a component of RNA polymerase II (Polr2d)", true], ["cheap", "GCG", false], ["cheap", "ALB", false], ["panel_a", "Polr2d, a component of RNA polymerase II (Polr2d)", true], ["panel_b", "Polr2d, a component of RNA polymerase II (Polr2d)", true], ["panel_a", "INS", false], ["panel_b", "INS", false]]}
+{"kind": "verdict", "object": "uniprot:Q92750", "ok": true, "paper": "PPR116549", "sentence": "At the level of transcriptional regulation, DAZL binds to Ep300 (also known as p300 ), a histone acetyltransferase; Polr2d , a component of RNA polymerase II; and Taf4b , a germline-enriched subunit of the general transcription factor TFIID ( Figure 3B ).", "subject": "uniprot:Q92904", "t": "2026-12-01T08:40:33Z", "trail": [["cheap", "Taf4b", true], ["cheap", "GAPDH", false], ["cheap", "GCG", false], ["panel_a", "Taf4b", true], ["panel_b", "Taf4b", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:Q9IBD0", "ok": true, "paper": "PPR116549", "sentence": "At the level of splicing regulation, DAZL binds to Celf1 , an RNA-binding protein involved in alternative splicing; Sf1 , a splicing factor required for spliceosome assembly; and Snrpb , a core spliceosomal protein ( Figure 3B ).", "subject": "uniprot:Q9YGW7", "t": "2026-12-01T08:40:38Z", "trail": [["cheap", "Celf1 , an RNA-binding protein involved in alternative splicing (Celf1)", true], ["cheap", "GCG", false], ["cheap", "APOA1", false], ["panel_a", "Celf1 , an RNA-binding protein involved in alternative splicing (Celf1)", true], ["panel_b", "Celf1 , an RNA-binding protein involved in alternative splicing (Celf1)", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "post_error", "page": "uniprot:Q92904", "stderr": "transcribe timed out", "t": "2026-12-01T09:34:39Z"}

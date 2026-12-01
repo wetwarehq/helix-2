@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P39517",
+  "root": "28e85d455785b3bf8a51f3c310b6613e841607bdb7e2b85f28b8077e11aa8d57",
+  "receipt": {
+    "success": true,
+    "transaction": "28e85d455785b3bf8a51f3c310b6613e841607bdb7e2b85f28b8077e11aa8d57",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "962d5562527b4ccf691800943d9c788159be953c249ac662aa610617e7caded9",
+            "id": "uniprot:P39517",
+            "root": "28e85d455785b3bf8a51f3c310b6613e841607bdb7e2b85f28b8077e11aa8d57",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T07:46:30.927Z"
+          },
+          "sig": "FS6q0ZN7S7SRcj9EJOXqvqBfVWZJHwk39E1qsRJdKk630qifG5voIc-AnLUAyyMw5TTVhA66Ds5jMRlBdOUgBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ATP-dependent RNA helicase DHH1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P39517.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:85ae72cd0207978e8362a90252887b95752e297801e0aaf6cc1bce59079c9b25"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P39517"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "506"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P39517.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a2075145d3cc47b2b56aeec5e9c78fe7e0055169961b6823629772c96f1f0319"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P39517"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P34230"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30648970%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:14be72c8a5ac46e133a93f416355800ba32aabfabb8fefbd1cc1242c97e2ebbc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P39517",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "59dPNJ1IrJce4xgyV9fHmy3QaiufYZajc4ViCTMx57Cb3mKR9RgcU2S080RP3YfisZfYzrSBIEOV1Q8eg8tzBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:30648970"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30648970%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:14be72c8a5ac46e133a93f416355800ba32aabfabb8fefbd1cc1242c97e2ebbc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P39517",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "M_PofTs4V2IjB6YBRPodcQcBZKjgFXsB-15JyaCJ-FsJ4HHGOWaJJFOL3dNMu-v1TXH6Zak41MY0CAw8g4kZBQ"
+        }
+      ]
+    }
+  ]
+}

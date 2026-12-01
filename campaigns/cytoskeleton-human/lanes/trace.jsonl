@@ -887,3 +887,55 @@
 {"kind": "verdict", "object": "uniprot:P33151", "ok": false, "paper": "PPR1054406", "sentence": "The inhibition of the overall morphodynamics in Ad-VEcad-EGFP-overexpressing cells is attributed to increased clustering of VE-cadherin along junctions and strong recruitment of junctional actin, which likely interacts with VE-cadherin and prevents its lateral displacement, as demonstrated by false color analysis in time-lapse recordings ( Figure 4h , Supplementary Video S1 , right panel).", "subject": "uniprot:P60709", "t": "2026-12-01T06:42:10Z", "trail": [["cheap", "VE-cadherin (CDH5)", false]]}
 {"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P28347\"}", "kind": "refused", "page": "uniprot:P28347", "status": 503, "t": "2026-12-01T06:43:04Z"}
 {"candidates": 7, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 6.1942, "t": "2026-12-01T06:43:11Z"}
+{"kind": "skip", "paper": "PPR903488", "t": "2026-12-01T07:38:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR425626", "t": "2026-12-01T07:38:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR923581", "t": "2026-12-01T07:38:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR938764", "t": "2026-12-01T07:38:22Z", "why": "no cue window"}
+{"chars": 1255, "kind": "distil", "n": 0, "paper": "PPR666661", "t": "2026-12-01T07:38:23Z"}
+{"kind": "skip", "paper": "PPR380313", "t": "2026-12-01T07:38:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR684455", "t": "2026-12-01T07:38:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1056837", "t": "2026-12-01T07:38:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR996714", "t": "2026-12-01T07:38:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR991570", "t": "2026-12-01T07:38:23Z", "why": "no cue window"}
+{"chars": 3205, "kind": "distil", "n": 4, "paper": "PPR791753", "t": "2026-12-01T07:38:26Z"}
+{"chars": 913, "kind": "distil", "n": 0, "paper": "PPR990559", "t": "2026-12-01T07:38:29Z"}
+{"chars": 395, "kind": "distil", "n": 1, "paper": "PPR525795", "t": "2026-12-01T07:38:31Z"}
+{"kind": "skip", "paper": "PPR1019084", "t": "2026-12-01T07:38:32Z", "why": "no cue window"}
+{"chars": 1571, "kind": "distil", "n": 0, "paper": "PPR954066", "t": "2026-12-01T07:38:33Z"}
+{"chars": 207, "kind": "distil", "n": 1, "paper": "PPR575723", "t": "2026-12-01T07:38:34Z"}
+{"code": "unresolved", "gene": "APOPTIN", "kind": "refuse", "paper": "PPR575723", "partner": "XPO1", "t": "2026-12-01T07:38:36Z"}
+{"kind": "skip", "paper": "PPR674032", "t": "2026-12-01T07:38:36Z", "why": "no cue window"}
+{"chars": 587, "kind": "distil", "n": 0, "paper": "PPR803655", "t": "2026-12-01T07:38:37Z"}
+{"chars": 3219, "kind": "distil", "n": 1, "paper": "PPR1025597", "t": "2026-12-01T07:38:38Z"}
+{"kind": "skip", "paper": "PPR758616", "t": "2026-12-01T07:38:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1100217", "t": "2026-12-01T07:38:39Z", "why": "no cue window"}
+{"chars": 690, "kind": "distil", "n": 0, "paper": "PPR704556", "t": "2026-12-01T07:38:42Z"}
+{"chars": 1242, "kind": "distil", "n": 0, "paper": "PPR770175", "t": "2026-12-01T07:38:43Z"}
+{"chars": 3479, "kind": "distil", "n": 2, "paper": "PPR504068", "t": "2026-12-01T07:38:44Z"}
+{"code": "unresolved", "gene": "TOM20", "kind": "refuse", "paper": "PPR504068", "partner": "MTOR", "t": "2026-12-01T07:38:46Z"}
+{"code": "unresolved", "gene": "POLG", "kind": "refuse", "paper": "PPR504068", "partner": "G-quadruplex structure", "t": "2026-12-01T07:38:47Z"}
+{"kind": "skip", "paper": "PPR1091158", "t": "2026-12-01T07:38:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1032846", "t": "2026-12-01T07:38:47Z", "why": "no cue window"}
+{"chars": 1372, "kind": "distil", "n": 1, "paper": "PPR667557", "t": "2026-12-01T07:38:49Z"}
+{"kind": "skip", "paper": "PPR999028", "t": "2026-12-01T07:38:50Z", "why": "no cue window"}
+{"chars": 2859, "kind": "distil", "n": 4, "paper": "PPR532736", "t": "2026-12-01T07:38:52Z"}
+{"chars": 4752, "kind": "distil", "n": 0, "paper": "PPR653327", "t": "2026-12-01T07:38:56Z"}
+{"kind": "verdict", "object": "uniprot:Q16643", "ok": true, "paper": "PPR791753", "sentence": "Collectively, these findings suggest that Mg 2+ diminishes the interaction between DBN1 and ACTN4 by decreasing the level of DBN1 S142p .", "subject": "uniprot:O43707", "t": "2026-12-01T07:39:00Z", "trail": [["cheap", "DBN1", true], ["cheap", "ACTB", false], ["cheap", "CRP", false], ["panel_a", "DBN1", true], ["panel_b", "DBN1", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:Q16643", "ok": true, "paper": "PPR791753", "sentence": "The results showed that Mg suppressed DBN1 S142p to inhibit the interaction of three proteins, namely, ACTN4, CDC42, and PARK7 ( Figure 7D and E , Figure S7E\u2013G ; Table S7 ), while it enhanced the interaction of six other proteins, namely, ALDH1B1, DCAF7, PLOD1, PGM3, NDUFV2, and PISD ( Figure 7D , Figure S7F ).", "subject": "uniprot:P60953", "t": "2026-12-01T07:39:06Z", "trail": [["cheap", "DBN1", true], ["cheap", "CALM1", false], ["cheap", "TTR", false], ["panel_a", "DBN1", true], ["panel_b", "DBN1", true], ["panel_a", "MB", false], ["panel_b", "MB", false]]}
+{"kind": "verdict", "object": "uniprot:Q99497", "ok": true, "paper": "PPR791753", "sentence": "The results showed that Mg suppressed DBN1 S142p to inhibit the interaction of three proteins, namely, ACTN4, CDC42, and PARK7 ( Figure 7D and E , Figure S7E\u2013G ; Table S7 ), while it enhanced the interaction of six other proteins, namely, ALDH1B1, DCAF7, PLOD1, PGM3, NDUFV2, and PISD ( Figure 7D , Figure S7F ).", "subject": "uniprot:Q16643", "t": "2026-12-01T07:39:17Z", "trail": [["cheap", "PARK7", true], ["cheap", "APOA1", false], ["cheap", "HBB", false], ["panel_a", "PARK7", true], ["panel_b", "PARK7", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:P12643", "ok": true, "paper": "PPR525795", "sentence": "Here, we show that exogenous BMP-2 binds to PEA-FN (Fig. 2g ) allowing us to present low levels of this endosteal-related GF to cells.", "subject": "uniprot:P02751", "t": "2026-12-01T07:39:22Z", "trail": [["cheap", "BMP-2 (BMP2)", true], ["cheap", "CALM1", false], ["cheap", "GCG", false], ["panel_a", "BMP-2 (BMP2)", true], ["panel_b", "BMP-2 (BMP2)", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:P37173", "ok": true, "paper": "PPR1025597", "sentence": "Using BioID and mass spectrometry with confirmation via co\u2010immunoprecipitation experiments, we found that TGF\u2010\u03b2R2 directly interacts with VE\u2010cadherin, and that this interaction is modulated by EC adhesive state.", "subject": "uniprot:P33151", "t": "2026-12-01T07:39:27Z", "trail": [["cheap", "TGF-\u03b2R2 (TGFBR2)", true], ["cheap", "MB", false], ["cheap", "APOA1", false], ["panel_a", "TGF-\u03b2R2 (TGFBR2)", true], ["panel_b", "TGF-\u03b2R2 (TGFBR2)", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:P60709", "ok": true, "paper": "PPR667557", "sentence": "The dissociation constant of VASP-actin was measured experimentally to be 1.8 nM 18 .", "subject": "uniprot:P50552", "t": "2026-12-01T07:39:34Z", "trail": [["cheap", "actin (ACTB)", true], ["cheap", "CRP", false], ["cheap", "GAPDH", false], ["panel_a", "actin (ACTB)", false], ["panel_b", "actin (ACTB)", false], ["strong", "actin (ACTB)", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:P05107", "ok": true, "paper": "PPR532736", "sentence": "ITGA2 precipitated both ITGB2 and ITGB6, thus validating our in silico analysis and demonstrating the interaction between these integrin receptor subunits.", "subject": "uniprot:P17301", "t": "2026-12-01T07:39:44Z", "trail": [["cheap", "ITGB2", true], ["cheap", "ACTB", false], ["cheap", "HBB", false], ["panel_a", "ITGB2", true], ["panel_b", "ITGB2", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:P18564", "ok": true, "paper": "PPR532736", "sentence": "ITGA2 precipitated both ITGB2 and ITGB6, thus validating our in silico analysis and demonstrating the interaction between these integrin receptor subunits.", "subject": "uniprot:P17301", "t": "2026-12-01T07:39:48Z", "trail": [["cheap", "ITGB6", true], ["cheap", "CALM1", false], ["cheap", "TTR", false], ["panel_a", "ITGB6", true], ["panel_b", "ITGB6", false], ["strong", "ITGB6", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:P00533", "ok": true, "paper": "PPR532736", "sentence": "We found that endogenous ITGB6 interacts with non-phosphorylated EGFR and ITGB2 overexpression abolished this interaction.", "subject": "uniprot:P18564", "t": "2026-12-01T07:39:54Z", "trail": [["cheap", "EGFR", true], ["cheap", "GCG", false], ["cheap", "ACTB", false], ["panel_a", "EGFR", true], ["panel_b", "EGFR", true], ["panel_a", "APOA1", false], ["panel_b", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:P00533", "ok": true, "paper": "PPR532736", "sentence": "Our results demonstrate the interaction between endogenous ITGB6 and EGFR in the NSCLC cell line A549, whereas endogenous ITGB2 interacts with pEGFR in the SCLC cell line NCI-H196.", "subject": "uniprot:P05107", "t": "2026-12-01T07:39:58Z", "trail": [["cheap", "pEGFR (EGFR)", true], ["cheap", "GAPDH", false], ["cheap", "APOA1", false], ["panel_a", "pEGFR (EGFR)", true], ["panel_b", "pEGFR (EGFR)", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O43707\"}", "kind": "refused", "page": "uniprot:O43707", "status": 503, "t": "2026-12-01T07:43:45Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P02751\"}", "kind": "refused", "page": "uniprot:P02751", "status": 503, "t": "2026-12-01T07:45:10Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P05107\"}", "kind": "refused", "page": "uniprot:P05107", "status": 503, "t": "2026-12-01T07:47:39Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P05107\"}", "kind": "refused", "page": "uniprot:P05107", "status": 503, "t": "2026-12-01T07:48:43Z"}
+{"kind": "post_error", "page": "uniprot:P05107", "stderr": "transcribe timed out", "t": "2026-12-01T08:34:36Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P05107\"}", "kind": "refused", "page": "uniprot:P05107", "status": 503, "t": "2026-12-01T08:35:56Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P18564\"}", "kind": "refused", "page": "uniprot:P18564", "status": 503, "t": "2026-12-01T08:37:41Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P18564\"}", "kind": "refused", "page": "uniprot:P18564", "status": 503, "t": "2026-12-01T08:39:19Z"}
+{"kind": "post_error", "page": "uniprot:P18564", "stderr": "transcribe timed out", "t": "2026-12-01T09:34:39Z"}

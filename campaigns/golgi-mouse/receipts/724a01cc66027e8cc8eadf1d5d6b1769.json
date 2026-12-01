@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q3TBT3",
+  "root": "97e8df1167ff17fce728ba645825ac80f27c56550a8c2760f2f9d01335d5fad4",
+  "receipt": {
+    "success": true,
+    "transaction": "97e8df1167ff17fce728ba645825ac80f27c56550a8c2760f2f9d01335d5fad4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "727b4d88a31820d9de6c9d08fae51bfb88f9507f6513a9811112b0ea09abef4f",
+            "id": "uniprot:Q3TBT3",
+            "root": "97e8df1167ff17fce728ba645825ac80f27c56550a8c2760f2f9d01335d5fad4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T08:35:23.730Z"
+          },
+          "sig": "RXXkgkqFSVcg9Z8jRSvngfKhlvXdDqQ70iJ50iDO1n6dJem8v8zU9hsucUXxGozfQElFJsoERKl-gkAFL0WtAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Stimulator of interferon genes protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q3TBT3.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f6161474548df995f0c5e1512ea1eb439c880bfbb02d69abec8201df73252ff8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q3TBT3"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "378"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q3TBT3.json",
+        "field": "/sequence/length",
+        "digest": "sha256:21ef779311a43f0e067d0f4f600bb5451a8a7e093662086a1fe6a75d27d7892a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q3TBT3"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q61187"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36918692%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:20f79d1eb310888e2b354a81a89deb0cf9237f9c3c5cd266f1877dd97f3a659c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q3TBT3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "h6dTVRvcjxmtqyp_jgyHyo5Z8HrlYokKM43iVNTqYgPeLGVZo3KRvpSvIXoAqGFoiXzx7_kpliU3c_-PoL2DAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36918692"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36918692%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:20f79d1eb310888e2b354a81a89deb0cf9237f9c3c5cd266f1877dd97f3a659c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q3TBT3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "qaLhpLujQPo6erx21D2bfci5IdjvRHBT680Tm8-8bkxQca2MS7dv__30uTUqoJgwxzrnFzdAU-61Gt7xJbBODA"
+        }
+      ]
+    }
+  ]
+}

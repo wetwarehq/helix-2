@@ -691,3 +691,41 @@
 {"kind": "post_error", "page": "uniprot:Q12196", "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\n[DOMException [TimeoutError]: The operation was aborted due to timeout]\n\nNode.js v24.22.2\n", "t": "2026-12-01T03:39:18Z"}
 {"kind": "post_error", "page": "uniprot:Q12196", "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\n[DOMException [TimeoutError]: The operation was aborted due to timeout]\n\nNode.js v24.22.2\n", "t": "2026-12-01T03:39:49Z"}
 {"kind": "post_error", "page": "uniprot:Q14204", "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\n[DOMException [TimeoutError]: The operation was aborted due to timeout]\n\nNode.js v24.22.2\n", "t": "2026-12-01T03:40:33Z"}
+{"kind": "skip", "paper": "PPR427803", "t": "2026-12-01T07:40:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR10599", "t": "2026-12-01T07:40:00Z", "why": "no cue window"}
+{"chars": 1213, "kind": "distil", "n": 1, "paper": "PPR105604", "t": "2026-12-01T07:40:01Z"}
+{"chars": 2506, "kind": "distil", "n": 2, "paper": "PPR97814", "t": "2026-12-01T07:40:04Z"}
+{"chars": 2977, "kind": "distil", "n": 3, "paper": "PPR54219", "t": "2026-12-01T07:40:09Z"}
+{"code": "unresolved", "gene": "PAT1", "kind": "refuse", "paper": "PPR54219", "partner": "RNA", "t": "2026-12-01T07:40:10Z"}
+{"code": "unresolved", "gene": "PAT1", "kind": "refuse", "paper": "PPR54219", "partner": "RNA", "t": "2026-12-01T07:40:10Z"}
+{"chars": 894, "kind": "distil", "n": 0, "paper": "PPR183545", "t": "2026-12-01T07:40:11Z"}
+{"chars": 417, "kind": "distil", "n": 0, "paper": "PPR95733", "t": "2026-12-01T07:40:11Z"}
+{"kind": "skip", "paper": "PPR9806", "t": "2026-12-01T07:40:11Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR372309", "t": "2026-12-01T07:40:11Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR84679", "t": "2026-12-01T07:40:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR110852", "t": "2026-12-01T07:40:11Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR11466", "t": "2026-12-01T07:40:11Z", "why": "no cue window"}
+{"chars": 2245, "kind": "distil", "n": 0, "paper": "PPR31347", "t": "2026-12-01T07:40:12Z"}
+{"chars": 3281, "kind": "distil", "n": 1, "paper": "PPR168087", "t": "2026-12-01T07:40:13Z"}
+{"chars": 1318, "kind": "distil", "n": 0, "paper": "PPR54006", "t": "2026-12-01T07:40:15Z"}
+{"chars": 729, "kind": "distil", "n": 1, "paper": "PPR45131", "t": "2026-12-01T07:40:17Z"}
+{"code": "unresolved", "gene": "VAD1", "kind": "refuse", "paper": "PPR45131", "partner": "ECM15", "t": "2026-12-01T07:40:19Z"}
+{"chars": 1089, "kind": "distil", "n": 0, "paper": "PPR163557", "t": "2026-12-01T07:40:20Z"}
+{"chars": 1257, "kind": "distil", "n": 2, "paper": "PPR77374", "t": "2026-12-01T07:40:22Z"}
+{"chars": 2264, "kind": "distil", "n": 1, "paper": "PPR12517", "t": "2026-12-01T07:40:25Z"}
+{"code": "unresolved", "gene": "eIF4E", "kind": "refuse", "paper": "PPR12517", "partner": "m7G", "t": "2026-12-01T07:40:27Z"}
+{"kind": "skip", "paper": "PPR311520", "t": "2026-12-01T07:40:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR118249", "t": "2026-12-01T07:40:27Z", "why": "no full text"}
+{"kind": "verdict", "object": "uniprot:Q8IZH2", "ok": true, "paper": "PPR105604", "sentence": "This physical interaction was supported by reciprocal co-immunoprecipitation of Ago1p and Xrn1p as assayed by immunoblotting (Figure 2A ).", "subject": "uniprot:Q9UL18", "t": "2026-12-01T07:40:31Z", "trail": [["cheap", "Ago1p (AGO1)", true], ["cheap", "TTR", false], ["cheap", "APOA1", false], ["panel_a", "Ago1p (AGO1)", true], ["panel_b", "Ago1p (AGO1)", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:Q14671", "ok": true, "paper": "PPR97814", "sentence": "We observed that the Pum N-terminus associates with Not1 (Figure 7A ), similar to Nanos, and that this interaction is resistant to treatment with RNase (Figure 7A and B ), indicating that the association is not bridged by RNA.", "subject": "uniprot:A5YKK6", "t": "2026-12-01T07:40:35Z", "trail": [["cheap", "Pum N-terminus (PUM1)", true], ["cheap", "CALM1", false], ["cheap", "GAPDH", false], ["panel_a", "Pum N-terminus (PUM1)", true], ["panel_b", "Pum N-terminus (PUM1)", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:P06100", "ok": false, "paper": "PPR97814", "sentence": "As expected, Not1 robustly co-purified with Not2 and Not3.", "subject": "uniprot:P25655", "t": "2026-12-01T07:40:36Z", "trail": [["cheap", "NOT2", false]]}
+{"kind": "verdict", "object": "uniprot:P34230", "ok": true, "paper": "PPR54219", "sentence": "Whereas Pat1 binding to Dhh1 enhances the assembly of PBs, the interaction of Not1 with Dhh1 promotes PB disassembly, likely through activation of the ATPase activity of Dhh1.", "subject": "uniprot:P39517", "t": "2026-12-01T07:40:42Z", "trail": [["cheap", "PAT1", true], ["cheap", "GAPDH", false], ["cheap", "GCG", false], ["panel_a", "PAT1", true], ["panel_b", "PAT1", false], ["strong", "PAT1", true], ["panel_a", "HBB", false], ["panel_b", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:Q9C658", "ok": true, "paper": "PPR168087", "sentence": "Indeed, in vitro pull-down experiments in presence of RNase A confirmed a direct interaction between 6His-GST-URT1 and 6His-MBP-DCP5 (Fig. 2d ).", "subject": "uniprot:O64642", "t": "2026-12-01T07:40:46Z", "trail": [["cheap", "DCP5", true], ["cheap", "APOA1", false], ["cheap", "GCG", false], ["panel_a", "DCP5", true], ["panel_b", "DCP5", true], ["panel_a", "GAPDH", false], ["panel_b", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:Q03063", "ok": true, "paper": "PPR77374", "sentence": "Furthermore, our data indicate that RST1 binds Exo9 and SKI7, while RIPR binds to RST1-SKI7 and the Ski complex.", "subject": "uniprot:Q08491", "t": "2026-12-01T07:40:51Z", "trail": [["cheap", "RST1", true], ["cheap", "HBB", false], ["cheap", "CRP", false], ["panel_a", "RST1", true], ["panel_b", "RST1", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:F4K8S5", "ok": false, "paper": "PPR77374", "sentence": "Furthermore, a protein of unknown function encoded by AT5G44150 and that we termed RIPR for RST1 INTERACTING PROTEIN was the most enriched protein in all RST1 IPs (Fig. 4a ).", "subject": "uniprot:Q7XZF5", "t": "2026-12-01T07:40:52Z", "trail": [["cheap", "RIPR (AT5G44150)", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:A5YKK6\"}", "kind": "refused", "page": "uniprot:A5YKK6", "status": 503, "t": "2026-12-01T07:41:04Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O64642\"}", "kind": "refused", "page": "uniprot:O64642", "status": 503, "t": "2026-12-01T07:42:33Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O64642\"}", "kind": "refused", "page": "uniprot:O64642", "status": 503, "t": "2026-12-01T07:43:39Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P39517\"}", "kind": "refused", "page": "uniprot:P39517", "status": 503, "t": "2026-12-01T07:45:17Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q08491\"}", "kind": "refused", "page": "uniprot:Q08491", "status": 503, "t": "2026-12-01T07:47:24Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q08491\"}", "kind": "refused", "page": "uniprot:Q08491", "status": 503, "t": "2026-12-01T07:48:24Z"}
