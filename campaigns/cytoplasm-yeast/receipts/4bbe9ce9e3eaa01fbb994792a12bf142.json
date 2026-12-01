@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P48561",
+  "root": "e80f4b6ec123ad14eae56513f59a4a062c4ead97881580236dabdb7513920163",
+  "receipt": {
+    "success": true,
+    "transaction": "e80f4b6ec123ad14eae56513f59a4a062c4ead97881580236dabdb7513920163",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2156bb1bf24e1fff04a6698be944447e98c4770b1a21b667c7bea3f332e79a7a",
+            "id": "uniprot:P48561",
+            "root": "e80f4b6ec123ad14eae56513f59a4a062c4ead97881580236dabdb7513920163",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:00:23.507Z"
+          },
+          "sig": "J9HZX6rgjrbE7s5k7DwGX0KJ_aEqWZsk81nN4k0O6PkBeuBgv84HYVP3i5IWlg0-p-fq3hfwXQw-sh_keCiFAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Poly(A) RNA polymerase protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P48561.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:dc14fb991cf9ec6e446a506079e1db6e00b99b2846349d0e758c698de0c5961c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P48561"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "642"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P48561.json",
+        "field": "/sequence/length",
+        "digest": "sha256:68fcd1eb684859a314bbf7f7c99037cead480f5bb209ccd4725bd319423e832f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P48561"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P47047"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32561742%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:06ffbabb07e252cc070f4850e8a767f4771421b2e9a32665bbde12ef04086418"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P48561",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "yjdpbY8R9WEv3ZzEqw1ij3r-QmnVkJhCeLiflIwXmW8W2txTeFVY8cEUqi9n3GsN2dbfO5OiCLfemL7OCpi1Cw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32561742"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32561742%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:06ffbabb07e252cc070f4850e8a767f4771421b2e9a32665bbde12ef04086418"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P48561",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "a3BsYMTW1F3ggYmtAaeXRI_M0fkV_i663PxgvgKzWmB5tZgJMo5YsdYrWkbKhC69_oSBKW9w8QeV8vZWctSTCA"
+        }
+      ]
+    }
+  ]
+}
