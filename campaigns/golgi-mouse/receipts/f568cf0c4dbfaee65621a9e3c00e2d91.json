@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P40075",
+  "root": "010c1e25febfdb6e2ec7c2ca897d1e242ea9410997bfcfc4f62ea8940c6116dd",
+  "receipt": {
+    "success": true,
+    "transaction": "010c1e25febfdb6e2ec7c2ca897d1e242ea9410997bfcfc4f62ea8940c6116dd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b70e8aef245a49ddba962839179b6fd28091297ba94c0b078a0465c4d2c67bc5",
+            "id": "uniprot:P40075",
+            "root": "010c1e25febfdb6e2ec7c2ca897d1e242ea9410997bfcfc4f62ea8940c6116dd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:22:01.428Z"
+          },
+          "sig": "slF0nozui4gfDZMrGoSNDODneG9pySzfDQzt-P4JNERg9JaAFs9ZfpumFvLTKdSz3PUTD59n3cXlHSR3wUw9Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Vesicle-associated membrane protein-associated protein SCS2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40075.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:64481e339190d72f44402d475091f6328c0d893e6fc7a910e3eea3fca2cde83b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40075"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "244"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40075.json",
+        "field": "/sequence/length",
+        "digest": "sha256:82c01ce15b431d420eb6a1febfba7d7a2b69e5bcdcb929cb42cd3e9179d43fc4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40075"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q06628"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1209605%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:8f1c57bc1a9a8d0646ad967385a5c3aa669e1d740a0ee0ccc30f1a01fb537605"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40075",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "mBZTYkkAvxYEQE4PGWC0v_pfh7mSACfSmSqp2dJmENsvDeUBOPYn5sA5TOcBzgDBhbaJ5pYiLfWcGMG7cpaMDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P53104"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1209605%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:8f1c57bc1a9a8d0646ad967385a5c3aa669e1d740a0ee0ccc30f1a01fb537605"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40075",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ea92eb8AUmwNS2HbRGetl9gkTXN4h2NI2rr3iKwBTU19xdljPnMmEF-ExEBpQG5vuF96iCFzJONke5MHuPUnDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1209605"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1209605%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:8f1c57bc1a9a8d0646ad967385a5c3aa669e1d740a0ee0ccc30f1a01fb537605"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40075",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "MvZ8IxpOHWGj63RdUVEKD7lEL_StgSacqB-GzAvY2U3YtMzDiQ54_INKdasVAzUW52dezWnIrRAHJhCjMDPtDA"
+        }
+      ]
+    }
+  ]
+}
