@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P12382",
+  "root": "8d03434c27f04ea79a78568b08807e70ac7c743fbb1a4affe961554ae791561f",
+  "receipt": {
+    "success": true,
+    "transaction": "8d03434c27f04ea79a78568b08807e70ac7c743fbb1a4affe961554ae791561f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c58efd8d62b4cce05bfc9a2948a5a9ae6e58e66123dc8765dbd375afa496b312",
+            "id": "uniprot:P12382",
+            "root": "8d03434c27f04ea79a78568b08807e70ac7c743fbb1a4affe961554ae791561f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:30:39.786Z"
+          },
+          "sig": "J4U3Kyz1PxKIT2IFpuyWf3beDQvD2Gaw0ebYEtTEjHqpg6ImBmlHGqJm-ruNsIG3oAAe4D-Ni_1WR7UQm3yDCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ATP-dependent 6-phosphofructokinase, liver type"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P12382.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:5f0911c982be67549284669068fed9dd3fd88857fefda2b34d3f62ad9cf3b89e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P12382"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "780"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P12382.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0e78437805639c14d6413de94c031fd1babdb561b7728d31ae06bfc5ff1766d4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P12382"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:15422"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39183237%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a338d1afdeda91fd81a270626e004d72c6f2e1abe4e3b3242cd97e0e917b7124"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P12382",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "LqTuXG579z1Z4rHS1dnvihq0Yc5nH_-QD6JoU-R8LNX_ENnAt9-6n_eB3RaNFz89AAlY1zmL54LJmvantcxVCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39183237"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39183237%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a338d1afdeda91fd81a270626e004d72c6f2e1abe4e3b3242cd97e0e917b7124"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P12382",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Z9NPedSqIwcP8KmGltF4Ao5jhrQ1d93M6efP7OwTvnwWQ1dHaGSKFMGlEqEXi3mCQdmytA3KhssqHhJwNszICQ"
+        }
+      ]
+    }
+  ]
+}
