@@ -669,3 +669,69 @@
 {"kind": "post_error", "page": "ppr:PPR898286", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:38:52Z"}
 {"kind": "post_error", "page": "ppr:PPR898286", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:38:52Z"}
 {"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 5.4916, "t": "2026-12-01T01:38:52Z"}
+{"kind": "skip", "paper": "PPR844318", "t": "2026-12-01T01:41:34Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR917742", "t": "2026-12-01T01:41:34Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR790110", "t": "2026-12-01T01:41:34Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR844503", "t": "2026-12-01T01:41:34Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR853210", "t": "2026-12-01T01:41:34Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR632805", "t": "2026-12-01T01:41:34Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1033403", "t": "2026-12-01T01:41:34Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR786396", "t": "2026-12-01T01:41:34Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR799949", "t": "2026-12-01T01:41:34Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR891149", "t": "2026-12-01T01:41:34Z", "why": "no full text"}
+{"chars": 641, "kind": "distil", "n": 0, "paper": "PPR804315", "t": "2026-12-01T01:41:35Z"}
+{"kind": "skip", "paper": "PPR934568", "t": "2026-12-01T01:41:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR842622", "t": "2026-12-01T01:41:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR861183", "t": "2026-12-01T01:41:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR790310", "t": "2026-12-01T01:41:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR680171", "t": "2026-12-01T01:41:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR682912", "t": "2026-12-01T01:41:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR595348", "t": "2026-12-01T01:41:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR807610", "t": "2026-12-01T01:41:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR667798", "t": "2026-12-01T01:41:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR725390", "t": "2026-12-01T01:41:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR814027", "t": "2026-12-01T01:41:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR648802", "t": "2026-12-01T01:41:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR700459", "t": "2026-12-01T01:41:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR551594", "t": "2026-12-01T01:41:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR758745", "t": "2026-12-01T01:41:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR845865", "t": "2026-12-01T01:41:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR854054", "t": "2026-12-01T01:41:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR831564", "t": "2026-12-01T01:41:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR682897", "t": "2026-12-01T01:41:35Z", "why": "no full text"}
+{"candidates": 0, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 5.5275, "t": "2026-12-01T01:41:35Z"}
+{"kind": "skip", "paper": "PPR769379", "t": "2026-12-01T02:16:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR641550", "t": "2026-12-01T02:16:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR693941", "t": "2026-12-01T02:16:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR682229", "t": "2026-12-01T02:16:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR576400", "t": "2026-12-01T02:16:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR506058", "t": "2026-12-01T02:16:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR696776", "t": "2026-12-01T02:16:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR524468", "t": "2026-12-01T02:16:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR739043", "t": "2026-12-01T02:16:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR596054", "t": "2026-12-01T02:16:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR407221", "t": "2026-12-01T02:16:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR480904", "t": "2026-12-01T02:16:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR223716", "t": "2026-12-01T02:16:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR575331", "t": "2026-12-01T02:16:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR806991", "t": "2026-12-01T02:16:35Z", "why": "no cue window"}
+{"chars": 3387, "kind": "distil", "n": 1, "paper": "PPR785063", "t": "2026-12-01T02:16:37Z"}
+{"kind": "skip", "paper": "PPR1068617", "t": "2026-12-01T02:16:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1012377", "t": "2026-12-01T02:16:38Z", "why": "no cue window"}
+{"chars": 1179, "kind": "distil", "n": 1, "paper": "PPR843196", "t": "2026-12-01T02:16:39Z"}
+{"chars": 860, "kind": "distil", "n": 0, "paper": "PPR1034151", "t": "2026-12-01T02:16:42Z"}
+{"kind": "skip", "paper": "PPR1116327", "t": "2026-12-01T02:16:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1080115", "t": "2026-12-01T02:16:42Z", "why": "no cue window"}
+{"chars": 1690, "kind": "distil", "n": 0, "paper": "PPR1033328", "t": "2026-12-01T02:16:42Z"}
+{"kind": "skip", "paper": "PPR981635", "t": "2026-12-01T02:16:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1067763", "t": "2026-12-01T02:16:42Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1226558", "t": "2026-12-01T02:16:42Z", "why": "no cue window"}
+{"chars": 1440, "kind": "distil", "n": 2, "paper": "PPR984121", "t": "2026-12-01T02:16:44Z"}
+{"kind": "skip", "paper": "PPR1071736", "t": "2026-12-01T02:16:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1085738", "t": "2026-12-01T02:16:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1081065", "t": "2026-12-01T02:16:46Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q6ZPV2", "ok": false, "paper": "PPR785063", "sentence": "To test for a direct physical interaction between OLIG2 and the INO80 complex, we immunoprecipitated OLIG2 (OLIG2\u2010IP) from cultured mouse OL lineage cells derived from E13.5 dissociated cortical precursor/stem cells and identified co\u2010precipitated proteins by mass spectrometry.", "subject": "uniprot:Q9EQW6", "t": "2026-12-01T02:16:50Z", "trail": [["cheap", "Ino80", true], ["cheap", "TTR", false], ["cheap", "CALM1", false], ["panel_a", "Ino80", false], ["panel_b", "Ino80", true], ["strong", "Ino80", false]]}
+{"kind": "verdict", "object": "uniprot:P09055", "ok": false, "paper": "PPR843196", "sentence": "We specifically assessed the interaction between the PC-derived ligand Vegfa and its MSC-expressed receptors Itgb1 and Nrp1 using a proximity ligation assay (Navinci Kit) (Supplementary Fig. 12B, C ), as well as conventional IF (Supplementary Fig. 12D, E ).", "subject": "uniprot:Q00731", "t": "2026-12-01T02:16:50Z", "trail": [["cheap", "Itgb1", false]]}
+{"kind": "verdict", "object": "uniprot:Q02858", "ok": false, "paper": "PPR984121", "sentence": "Thus, to establish a link between Elf2 expression and the transcription of Tie2 and Cdh5, we performed ChIP assay and identified Elf2 binding to sites in the Tie2 and Cdh5 promoter regions under baseline conditions in HLMVEC ( Figures 6 B and 6C).", "subject": "uniprot:Q9JHC9", "t": "2026-12-01T02:16:51Z", "trail": [["cheap", "Tie2", false]]}
+{"kind": "verdict", "object": "uniprot:P55284", "ok": true, "paper": "PPR984121", "sentence": "Thus, to establish a link between Elf2 expression and the transcription of Tie2 and Cdh5, we performed ChIP assay and identified Elf2 binding to sites in the Tie2 and Cdh5 promoter regions under baseline conditions in HLMVEC ( Figures 6 B and 6C).", "subject": "uniprot:Q9JHC9", "t": "2026-12-01T02:16:55Z", "trail": [["cheap", "Cdh5", true], ["cheap", "LEP", false], ["cheap", "CRP", false], ["panel_a", "Cdh5", true], ["panel_b", "Cdh5", true], ["panel_a", "HBB", false], ["panel_b", "HBB", false]]}
+{"candidates": 4, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.8164, "t": "2026-12-01T02:18:06Z"}
