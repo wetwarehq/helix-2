@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31508245",
+  "root": "46bc9906dbc3575443c42fc497f919e6bf26872a5efef76968ffdddccfbc267d",
+  "receipt": {
+    "success": true,
+    "transaction": "46bc9906dbc3575443c42fc497f919e6bf26872a5efef76968ffdddccfbc267d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ffffa6d01ab851685db87fe30b1d5e03b1dd94bb774e41b562695ad4b606e65a",
+            "id": "pmid:31508245",
+            "root": "46bc9906dbc3575443c42fc497f919e6bf26872a5efef76968ffdddccfbc267d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:39:00.226Z"
+          },
+          "sig": "FhQBG09SgawkSh_N4tjgftR63AVMKInr_PBBe-pSJiGmRezIt-QsXifWI4P1dEDh1mony4oC7Av7FUewZsmBAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ER stress-linked autophagy stabilizes apoptosis effector PERP and triggers its co-localization with SERCA2b at ER-plasma membrane junctions."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31508245%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:48d9a100dce8ec12ec57539b099b9348e7ef17562ebc20b24973ef58fcb41f2f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31508245"
+    }
+  ]
+}
