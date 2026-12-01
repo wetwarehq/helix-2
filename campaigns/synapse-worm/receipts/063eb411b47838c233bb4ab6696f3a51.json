@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q7Z408",
+  "root": "1e32fb6f39a23da275a522f034ba7b3acae25735151d20ce16c3d43861f60675",
+  "receipt": {
+    "success": true,
+    "transaction": "1e32fb6f39a23da275a522f034ba7b3acae25735151d20ce16c3d43861f60675",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8d17e7d0d4ad5c4890aae52481b175266eaccb67187a506490c62059c2935468",
+            "id": "uniprot:Q7Z408",
+            "root": "1e32fb6f39a23da275a522f034ba7b3acae25735151d20ce16c3d43861f60675",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T08:40:35.262Z"
+          },
+          "sig": "aXLivIwBuDcgSf0JMtC9d1hqvGEOFGbRwOEUc6Yg_1_CgxoQPDQTPhwKJJLskUfMJUlaslmcv0XVtw3J4UdICg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CUB and sushi domain-containing protein 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q7Z408.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:5ab68f77547e79d53304bc8b1ed757a43ea098232adcb691f698ec4b4bd55776"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7Z408"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "3487"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q7Z408.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0f95db90112a9f3f54f856c168caedb1adfff74d62bde915cfae1d54acac1231"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7Z408"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P78352"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31068362%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:41353abd883183997e4802f86190c55b52a7eae1ee153f74f1a52f3426dc667f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7Z408",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "6SAG4-N7BdiyixxjRicjfxGKZ7zcZpsRjRYy52z76rTYxpn1W2g3jlC7LepKl1PnkTWYfAfda6U23hHavFIUDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31068362"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31068362%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:41353abd883183997e4802f86190c55b52a7eae1ee153f74f1a52f3426dc667f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7Z408",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "3tbmy0ba3SkcBVFBkgy4gvbFTYRoOFDFptiIBgVpud0df7aY-y39jIdQ7fVgw0-VHEhxh6Q4Ns1bKNLqxAh7Ag"
+        }
+      ]
+    }
+  ]
+}
