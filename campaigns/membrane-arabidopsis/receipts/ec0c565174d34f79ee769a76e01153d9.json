@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39604359",
+  "root": "b3349fb7bedf687b6bed95c2dc5f0aa9022e089ba79e086fe6a160b144f2a28d",
+  "receipt": {
+    "success": true,
+    "transaction": "b3349fb7bedf687b6bed95c2dc5f0aa9022e089ba79e086fe6a160b144f2a28d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5a937bcd771c12f27dfb76bb737c62953ce30856d802c8f2ead092978b41a01b",
+            "id": "pmid:39604359",
+            "root": "b3349fb7bedf687b6bed95c2dc5f0aa9022e089ba79e086fe6a160b144f2a28d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:31:51.582Z"
+          },
+          "sig": "4Ne-yZRke17ZBgbGfSd9LJAoQPiZxu7CZd1qS4MV_nt4ulTu4HWCznyvN2-IorXfht-deZBQxHHU0ePltsf5Bg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CLSY docking to Pol IV requires a conserved domain critical for small RNA biogenesis and transposon silencing."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39604359%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0da54010cadaaae235c16acb222786e6b60a05054e63f8c25035419e156dcdfc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39604359"
+    }
+  ]
+}
