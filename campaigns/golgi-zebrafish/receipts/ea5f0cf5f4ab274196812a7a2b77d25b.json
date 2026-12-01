@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33372037",
+  "root": "bef001bd94d4211b023e97a9b31f314a5523b6d893dd7aa0797d9947ecc8917e",
+  "receipt": {
+    "success": true,
+    "transaction": "bef001bd94d4211b023e97a9b31f314a5523b6d893dd7aa0797d9947ecc8917e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eb0e5d1324275f72974f58b9086be2c7f91828b7588a54ece074e1801a9ed330",
+            "id": "pmid:33372037",
+            "root": "bef001bd94d4211b023e97a9b31f314a5523b6d893dd7aa0797d9947ecc8917e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:39:33.592Z"
+          },
+          "sig": "DOQeMMLxhFLyObsGZixomUK7J1jOLE9Umm9l5gypUfHnflWPWo0Y3pXf9EX_nOeyckGic1Q3Fnss1uJrWqD2Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "HTR6 and SSTR3 ciliary targeting relies on both IC3 loops and C-terminal tails."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33372037%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a797ddf8f293b4e23d35c5c7ccb9d8f4235cbaaee93511a83b216ada465881bb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33372037"
+    }
+  ]
+}
