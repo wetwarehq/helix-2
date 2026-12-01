@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8N6U8",
+  "root": "b71f987f6ed5148939d5238aafe8f6ab64c9c9bb9b028151ea26056ed00e33d6",
+  "receipt": {
+    "success": true,
+    "transaction": "b71f987f6ed5148939d5238aafe8f6ab64c9c9bb9b028151ea26056ed00e33d6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "44dabf2ec5911ec8a44e31c776b9b17cf75e8efa8eab5fe02fcae7711d378492",
+            "id": "uniprot:Q8N6U8",
+            "root": "b71f987f6ed5148939d5238aafe8f6ab64c9c9bb9b028151ea26056ed00e33d6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:39:01.350Z"
+          },
+          "sig": "e4E7DWgpjtpsS22gdYvL2GzI7qYmYKtkrj1TJ14xdkpg05vNcOYKTflLXnvRwFHzPeofHcClMDCnvSsWAIp5AQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "G protein-coupled receptor 161"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8N6U8.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:221ccedae329ca106e4a221da474e865524a9e19581ec5931dff48d507ae5212"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N6U8"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "529"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8N6U8.json",
+        "field": "/sequence/length",
+        "digest": "sha256:8920a14a7f6469b955b114111564cb9736440238d220fc9fd525efdb9a056d3e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N6U8"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O75386"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33372037%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e74571870b3ec1be12eac044fbd7bff589cb7edf32c952f7f7605286e9377371"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N6U8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "vNUw1dccFl6tuNQSnxpZ-aoDZj2c0nqrdAtsshV09Xfp3CieXyojOGXgCrtSbEqignIMG5TamsDl1ImNsVD3BA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33372037"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33372037%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e74571870b3ec1be12eac044fbd7bff589cb7edf32c952f7f7605286e9377371"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N6U8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "30s6GLp7wPQV41F-Rm195EGMPKMMwEOTvBi-dvpRU1NMCDQR92YUK5SXzV7fMx01_eBGJScKMjHNLBey9pnBCA"
+        }
+      ]
+    }
+  ]
+}
