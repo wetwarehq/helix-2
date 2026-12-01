@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35831023",
+  "root": "203366c29985f99a4c71e9ca8eea08881720aa42b35b1a1a782a5718c301045b",
+  "receipt": {
+    "success": true,
+    "transaction": "203366c29985f99a4c71e9ca8eea08881720aa42b35b1a1a782a5718c301045b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "609ea2ee18b6dfad64df947b199ef77c4acda229b556ffe3c0e21e544648c6a4",
+            "id": "pmid:35831023",
+            "root": "203366c29985f99a4c71e9ca8eea08881720aa42b35b1a1a782a5718c301045b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:44:41.818Z"
+          },
+          "sig": "nEcz87dKsHbY3xA0Ki5bnpu9lClE_w-g_VmVJfnbjiE6SZWYc2IdX90doIDNP_Sr6h2N4Nnq10Fb4fgTmLy3DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ERK2 MAP kinase regulates SUFU binding by multisite phosphorylation of GLI1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35831023%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:95fad6a0bb19a36215567c1aef6b48aacd051a277ccd23656916dcb53f363159"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35831023"
+    }
+  ]
+}
