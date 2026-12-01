@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39609404",
+  "root": "50f120a86ff0429e8d4e236b084f457776dd92ebf60f7ddb3d5f442287471581",
+  "receipt": {
+    "success": true,
+    "transaction": "50f120a86ff0429e8d4e236b084f457776dd92ebf60f7ddb3d5f442287471581",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "440adad55910d27cb335f7a2a93ec91a9f93d9bb638259f30525caecdb672977",
+            "id": "pmid:39609404",
+            "root": "50f120a86ff0429e8d4e236b084f457776dd92ebf60f7ddb3d5f442287471581",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:45:35.262Z"
+          },
+          "sig": "2RDtmHxvWHpV4OYEZIyTta1hp4_SUSEQw66s6gkzhThyioAoT9RY2r5caZqY0CtYrdJ3N1rug6kbMoPaw1x3AQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Vascular FLRT2 regulates venous-mediated angiogenic expansion and CNS barriergenesis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39609404%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:08395056fbdf5027af2949bf9e005a045b0da37c6618cbf6565a043ea84aa43e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39609404"
+    }
+  ]
+}
