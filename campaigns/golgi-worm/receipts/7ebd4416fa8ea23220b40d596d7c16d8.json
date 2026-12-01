@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32069276",
+  "root": "7d78c765a6558481f2e46bcb707369fe7760555a9c0f97ac7dc55642f21ce931",
+  "receipt": {
+    "success": true,
+    "transaction": "7d78c765a6558481f2e46bcb707369fe7760555a9c0f97ac7dc55642f21ce931",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "df024c1421d7ed54712afd44443f65bf80c4b61a3a6c52636983518512147cb5",
+            "id": "pmid:32069276",
+            "root": "7d78c765a6558481f2e46bcb707369fe7760555a9c0f97ac7dc55642f21ce931",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:56:49.277Z"
+          },
+          "sig": "DtD2tbaKteGFAr30Qw53_Qft87v19qjhIbq5NVPLYOVmoOizYEd3pPaYfZtfPAi8ijpKqmBHb8IkJO450LgjDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Control of clathrin-mediated endocytosis by NIMA family kinases."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32069276%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4eb7ee2393531c7a61cb90e7b7410e682028127f4489cb476bc7dd9928bbff1f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32069276"
+    }
+  ]
+}
