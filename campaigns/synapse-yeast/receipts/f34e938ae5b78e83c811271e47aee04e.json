@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34181736",
+  "root": "a62060542cfeb699e04f39c61e6481808607b7bd2e5950c89aa65cab9114e860",
+  "receipt": {
+    "success": true,
+    "transaction": "a62060542cfeb699e04f39c61e6481808607b7bd2e5950c89aa65cab9114e860",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a4664c63af4ff58a0f3ad3c00458ff2f3a8fb4ab039ca8a88a0e70121817eb48",
+            "id": "pmid:34181736",
+            "root": "a62060542cfeb699e04f39c61e6481808607b7bd2e5950c89aa65cab9114e860",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:45:27.376Z"
+          },
+          "sig": "75Whtm4TQ2J8GAUJMjSxuTv0RC_UBXdOsjyGKUBDb5zq0BJv3CyzkvTuKAmbBrqeDfxaeokT0OFd4jn-WruyBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CROssBAR: comprehensive resource of biomedical relations with knowledge graph representations."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34181736%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:61585d0f14666f39449ebb5cc2382013072aab24a9716b8ae7e5ee912d47a409"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34181736"
+    }
+  ]
+}
