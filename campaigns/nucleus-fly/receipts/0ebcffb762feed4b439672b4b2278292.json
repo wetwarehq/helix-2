@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q02241",
+  "root": "7e048c483ea88f402b52ada2da63e4f93f3f83bfb908f19b632fef98185dd4ea",
+  "receipt": {
+    "success": true,
+    "transaction": "7e048c483ea88f402b52ada2da63e4f93f3f83bfb908f19b632fef98185dd4ea",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a672c154eb3f6d46697015f3280648f51755d64080ec7929076135693ac7ef3d",
+            "id": "uniprot:Q02241",
+            "root": "7e048c483ea88f402b52ada2da63e4f93f3f83bfb908f19b632fef98185dd4ea",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T07:44:15.989Z"
+          },
+          "sig": "RnnSNobN4MJWAtBKxL_bdyx6ipELtP15WhSVZXlVh0qrfBYkRwhAyLXAWwO8UZ8XWhHl536EtXsR02oBXbk8Aw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Kinesin-like protein KIF23"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q02241.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:371acc7c017574de7653418648fb3f0ec4ba35b544dd7059081678c463ff8389"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q02241"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "960"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q02241.json",
+        "field": "/sequence/length",
+        "digest": "sha256:7f5642cd0c851c48e5dfbd492e1cdee9a93cba81b38677376437c6587b3af95e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q02241"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P62140"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31586073%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:46d78ccccad52cf200c7f4601b1e0d6544b05d3ea35b004bb4dcc4bb9a940207"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q02241",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "e4Bz6a6967tn-6d4f5c_zicP1J08yNyuoUBrObnUEk9slzC9MFiIukCluN635_0BfJaxBUHmVRHtKSusWKoxCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31586073"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31586073%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:46d78ccccad52cf200c7f4601b1e0d6544b05d3ea35b004bb4dcc4bb9a940207"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q02241",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "DBntKICgvAH4W5cwud-BYyFQq_MDl1svv4FjXh0utbenEFxesxELm3sZZO8GCxIpGuMFOa3DC_7ME1tPJUymCg"
+        }
+      ]
+    }
+  ]
+}
