@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P25815",
+  "root": "60054ad16e6604aaa96b3a53a1a3cc98ed51d85f925d84379e5aedf43052fd45",
+  "receipt": {
+    "success": true,
+    "transaction": "60054ad16e6604aaa96b3a53a1a3cc98ed51d85f925d84379e5aedf43052fd45",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "57b72f88123d013bc763875f05b0277573af3e59dac98d4eaf6ce208b8087c9c",
+            "id": "uniprot:P25815",
+            "root": "60054ad16e6604aaa96b3a53a1a3cc98ed51d85f925d84379e5aedf43052fd45",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:38:39.871Z"
+          },
+          "sig": "9xk81wJpX_WUmaqN-mCat3DweZZjNmPSy0jI0QfL7Wf4AI-EISIAmdZBTKRzAr6nRSceNkE0eJnu9h0novpKBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein S100-P"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P25815.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:3b34af06f85f622ab0b76464395eb9e6ee965ca39007df8c30fbba20dd84d0f1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25815"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "95"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P25815.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ad48ff99415b2f007dc35b7eb553fd1eb35ebfa2f2f308acd9488eeb86f71fa8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25815"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P32971"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42809589%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:aacf2d666b085928f46eb62fef88e656c2daa63b425dbb9843e02ee0351360d7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25815",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "-Nekt5kXUUMijxLIaD-MNu78EIoGeqnsgYa_lBoOhC6J1uFZlgsRkNBOVWScDLol_ZOIegV00OONT0ResFceBw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O95150"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42809589%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:aacf2d666b085928f46eb62fef88e656c2daa63b425dbb9843e02ee0351360d7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25815",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "lvRfOxJhXDkKSPk49khgAZsKU_goEfYDvyC-OLKQexrU12vzsA_mNkpDqiVKkvPmlaCSEJqjB827Az4bSDoBAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42809589"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42809589%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:aacf2d666b085928f46eb62fef88e656c2daa63b425dbb9843e02ee0351360d7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25815",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "-DzB0mV_wDkyzA0SsP6uSLz_mNG89GEQZ26R_3Q3TlFUXSmyNWXawfqhEt4QSRaNt42RMqhP6J8ZV1_r2yBOBg"
+        }
+      ]
+    }
+  ]
+}
