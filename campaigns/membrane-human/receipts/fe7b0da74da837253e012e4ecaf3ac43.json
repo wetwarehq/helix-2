@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42013449",
+  "root": "931fd5d26ae2c2e9d49fbcf9a5f344ea601f4188199e510d21981373ed5309da",
+  "receipt": {
+    "success": true,
+    "transaction": "931fd5d26ae2c2e9d49fbcf9a5f344ea601f4188199e510d21981373ed5309da",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c23003291d372caf14f3751670f9d4d373742b8415d41e408d9d1d0ae8cbf4b5",
+            "id": "pmid:42013449",
+            "root": "931fd5d26ae2c2e9d49fbcf9a5f344ea601f4188199e510d21981373ed5309da",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:46:10.033Z"
+          },
+          "sig": "XWcfLHGp1cmj4Bc7aDfV1zxnqic_rMm8sMGYcVhm8UdvR02RqE1Ij_MMgAcHIxki9tdusM23zycxSjZL-qkiCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Free Energy and Flexibility Analysis of Autoinhibited Human BRAF."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42013449%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:55a343f6b02c1d5769fa9823c1af9a72b56b60ec3ca199a5cf32195838fca138"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42013449"
+    }
+  ]
+}
