@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31068362",
+  "root": "5e64f47cde49e2f3cd959ac13badbd8c34bd06d52adc8c33c4677d24226b370d",
+  "receipt": {
+    "success": true,
+    "transaction": "5e64f47cde49e2f3cd959ac13badbd8c34bd06d52adc8c33c4677d24226b370d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "15f45ddf8ad2c126bf8a0fb45c7d02e087895c0d74eacab903f3edc65b1c8c8a",
+            "id": "pmid:31068362",
+            "root": "5e64f47cde49e2f3cd959ac13badbd8c34bd06d52adc8c33c4677d24226b370d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T09:35:17.671Z"
+          },
+          "sig": "YYunHkLX769XUBDIlUHWtKAgxIL7aB9FJq37pTAK6vQoga-U04wZpqn-Vf01LDzifllTR-beLVvIVof_tubRAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Csmd2 Is a Synaptic Transmembrane Protein that Interacts with PSD-95 and Is Required for Neuronal Maturation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31068362%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4c12a947fa14104c0fcafe03828f8376dd270ba146509bcf081c93667c719fe4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31068362"
+    }
+  ]
+}
