@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38001074",
+  "root": "727908177fefe7948cf11c667135872e094ec0ccf1abaa19dcb6e93529a59317",
+  "receipt": {
+    "success": true,
+    "transaction": "727908177fefe7948cf11c667135872e094ec0ccf1abaa19dcb6e93529a59317",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e7f233546fc6b981d66e00347a0c5e4eef22fa35a16fff28925a2476f23d93e4",
+            "id": "pmid:38001074",
+            "root": "727908177fefe7948cf11c667135872e094ec0ccf1abaa19dcb6e93529a59317",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:43:07.775Z"
+          },
+          "sig": "NEJSae5ZiaHT5Ohw16cjXShhxarFDhEW-4FR54w9Owv9Cs8PDHm5NCXXZue8FugkMJJjIhkS2SAnFgIAqQLvCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Stochastic chain termination in bacterial pilus assembly."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38001074%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b5ac8180c1fd090ae2d3a862b72cd78b6c8203250c6238fd4f60ede5f53afa1b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38001074"
+    }
+  ]
+}
