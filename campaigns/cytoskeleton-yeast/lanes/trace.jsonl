@@ -247,3 +247,24 @@
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5323, "t": "2026-12-01T02:47:47Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5362, "t": "2026-12-01T02:52:22Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5362, "t": "2026-12-01T02:52:35Z"}
+{"kind": "skip", "paper": "PPR103409", "t": "2026-12-01T09:35:33Z", "why": "no cue window"}
+{"chars": 2031, "kind": "distil", "n": 1, "paper": "PPR389092", "t": "2026-12-01T09:35:35Z"}
+{"chars": 5975, "kind": "distil", "n": 2, "paper": "PPR82950", "t": "2026-12-01T09:35:38Z"}
+{"kind": "skip", "paper": "PPR74376", "t": "2026-12-01T09:35:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR73163", "t": "2026-12-01T09:35:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR316512", "t": "2026-12-01T09:35:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR12159", "t": "2026-12-01T09:35:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR15639", "t": "2026-12-01T09:35:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR67372", "t": "2026-12-01T09:35:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR90411", "t": "2026-12-01T09:35:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR316458", "t": "2026-12-01T09:35:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR13871", "t": "2026-12-01T09:35:39Z", "why": "no full text"}
+{"chars": 576, "kind": "distil", "n": 0, "paper": "PPR114602", "t": "2026-12-01T09:35:40Z"}
+{"chars": 949, "kind": "distil", "n": 1, "paper": "PPR107108", "t": "2026-12-01T09:35:41Z"}
+{"code": "unresolved", "gene": "H98", "kind": "refuse", "paper": "PPR107108", "partner": "H1", "t": "2026-12-01T09:35:43Z"}
+{"kind": "verdict", "object": "uniprot:P25382", "ok": true, "paper": "PPR389092", "sentence": "Together, these results show that while the Mdn1 MIDAS domain can bind to Rsa4 in solution, the binding affinity is weak (~7 \u03bcM).", "subject": "uniprot:Q12019", "t": "2026-12-01T09:35:47Z", "trail": [["cheap", "RSA4", true], ["cheap", "APOA1", false], ["cheap", "HBB", false], ["panel_a", "RSA4", true], ["panel_b", "RSA4", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:Q8IX90", "ok": true, "paper": "PPR82950", "sentence": "Collectively, these results demonstrate, for the first time, a direct interaction between full length Ndc80 and Ska complexes, and show that phosphorylation of Thr358 and Thr360 in SKA3 C by CDK1:Cyclin B is necessary for its formation.", "subject": "uniprot:O14777", "t": "2026-12-01T09:35:52Z", "trail": [["cheap", "phosphorylated Ska (SKA3)", true], ["cheap", "GAPDH", false], ["cheap", "HBB", false], ["panel_a", "phosphorylated Ska (SKA3)", true], ["panel_b", "phosphorylated Ska (SKA3)", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O14777\"}", "kind": "refused", "page": "uniprot:O14777", "status": 503, "t": "2026-12-01T09:37:44Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:31804178\"}", "kind": "refused", "page": "pmid:31804178", "status": 503, "t": "2026-12-01T09:39:04Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:35147499\"}", "kind": "refused", "page": "pmid:35147499", "status": 503, "t": "2026-12-01T09:40:12Z"}
+{"candidates": 2, "kind": "turn", "papers": 14, "released": 2, "sealed": 4, "spent": 6.2048, "t": "2026-12-01T09:40:16Z"}

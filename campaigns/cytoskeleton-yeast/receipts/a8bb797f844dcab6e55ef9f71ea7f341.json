@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O14777",
+  "root": "a58332e24ffbbd8dac060328c2a5ed404ca2be10ccaa7f8a986a934a0e8f55b8",
+  "receipt": {
+    "success": true,
+    "transaction": "a58332e24ffbbd8dac060328c2a5ed404ca2be10ccaa7f8a986a934a0e8f55b8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "81898f53a633d01f36c9d87175e93c56d108ba99bcfb0155efa43dfc595d3d08",
+            "id": "uniprot:O14777",
+            "root": "a58332e24ffbbd8dac060328c2a5ed404ca2be10ccaa7f8a986a934a0e8f55b8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T09:38:35.731Z"
+          },
+          "sig": "REssE0BJfDSirxYi1jzSMXMidliNcTEJQRuM2bPUjmIbb27Tb2z4IIKS4FgJXPoSzNO1UFS3HmFQnbMljmJ_Bg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Kinetochore protein NDC80 homolog"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O14777.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:431f1eecc274f881d4034b32de0181b072493a78938631b64567274b5d2f99f6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O14777"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "642"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O14777.json",
+        "field": "/sequence/length",
+        "digest": "sha256:68fcd1eb684859a314bbf7f7c99037cead480f5bb209ccd4725bd319423e832f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O14777"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8IX90"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31804178%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b60a7259d73d2bcb15107c1d6511a481bb57fb2e96576078a0f87541f3f5cbd8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O14777",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "kJbvPSR3ht0Tj4EFD6_xZWevLXgxWMxlLLHpvT-mWzP-WDuWcFmcMbaxseTGLp23UyX_TeLGOheX2EOFP1BxDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31804178"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31804178%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b60a7259d73d2bcb15107c1d6511a481bb57fb2e96576078a0f87541f3f5cbd8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O14777",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "kVg3r8OoHMWSLz3HJT-XdkGCKy-tn7eQ74z8KJy4P_CK5BuLGB44Kg-QCgL_xTzGPScLT9g25I4zkJ_apO71CA"
+        }
+      ]
+    }
+  ]
+}
