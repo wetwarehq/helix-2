@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P04387",
+  "root": "9ff4ffcb98dbab21b869cc8773a92cf2a2f5183931dad2ab42603b23791c0530",
+  "receipt": {
+    "success": true,
+    "transaction": "9ff4ffcb98dbab21b869cc8773a92cf2a2f5183931dad2ab42603b23791c0530",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "09e4aee058406d1221f806ac1983be185d5ed1f32621caf931f68a3b7a81ba27",
+            "id": "uniprot:P04387",
+            "root": "9ff4ffcb98dbab21b869cc8773a92cf2a2f5183931dad2ab42603b23791c0530",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:49:51.072Z"
+          },
+          "sig": "DvN6eKYhQAWO8EJlmv66U4VA7k4BoCtISjrmuPqEJG_KD3f0S5lsv26KpVpIWg022CRGMHJJEg7Jrz-4meThDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Galactose/lactose metabolism regulatory protein GAL80"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P04387.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:39031689026b607ec4844ea6e6cded3a38a9bc4c0bd7a5c0a4bbf015cd7a5959"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04387"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "435"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P04387.json",
+        "field": "/sequence/length",
+        "digest": "sha256:5f2703a5211db19a9020f7443f6a440fbc95cda90b7c2d53912f5ce47d050056"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04387"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:22676"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37401420%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:eca40833f2cf3dded9d03ffc4341672db228834764a213ef6f58bb8d220bd990"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04387",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ZOnToGbNavYZMji4eggXxNWjP79tMEz7nKrXuJ5hLl8xecyWmz_ru49OszVfLk2FhsabLRLeE7AvTK9btSa7Ag"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37401420"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37401420%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:eca40833f2cf3dded9d03ffc4341672db228834764a213ef6f58bb8d220bd990"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04387",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "P0PMW_X8lvG4aldxU9LdZ-DbLpk1SKECaKIhg8iLJtgjpARXS6mes-vj2Y7mlEFJqxLTlcbq6NqCkAgZany0Aw"
+        }
+      ]
+    }
+  ]
+}
