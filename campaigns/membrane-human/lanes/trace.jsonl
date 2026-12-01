@@ -452,3 +452,97 @@
 {"kind": "verdict", "object": "uniprot:P99999", "ok": false, "paper": "PPR876483", "sentence": "In vitro, cyt c is known to bind to the Apaf1-WD40 repeats, leading to apoptosome formation 10 , 14 , 17 \u2013 19 , 23 , 40 .", "subject": "uniprot:O14727", "t": "2026-11-30T23:11:53Z", "trail": [["cheap", "cyt c (CYCS)", true], ["cheap", "HBB", false], ["cheap", "CALM1", false], ["mid", "cyt c (CYCS)", true], ["mid", "HBB", false], ["strong", "cyt c (CYCS)", false]]}
 {"kind": "verdict", "object": "uniprot:P04637", "ok": true, "paper": "PPR1079345", "sentence": "These findings suggest a weaker interaction between the TS protein and TP53 mRNA following 5FdUR treatment and a stronger interaction after RTX treatment.", "subject": "uniprot:P04818", "t": "2026-11-30T23:11:58Z", "trail": [["cheap", "TP53 mRNA (TP53)", true], ["cheap", "TTR", false], ["cheap", "APOA1", false], ["mid", "TP53 mRNA (TP53)", true], ["mid", "TTR", false], ["strong", "TP53 mRNA (TP53)", true], ["strong", "ACTB", false]]}
 {"candidates": 11, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.8709, "t": "2026-11-30T23:12:03Z"}
+{"chars": 4018, "kind": "distil", "n": 3, "paper": "PPR1217484", "t": "2026-12-01T01:50:05Z"}
+{"code": "unresolved", "gene": "CNTN1", "kind": "refuse", "paper": "PPR1217484", "partner": "S", "t": "2026-12-01T01:50:06Z"}
+{"code": "unresolved", "gene": "CNTN1", "kind": "refuse", "paper": "PPR1217484", "partner": "S", "t": "2026-12-01T01:50:06Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR1217484", "t": "2026-12-01T01:50:06Z"}
+{"chars": 2849, "kind": "distil", "n": 1, "paper": "PPR1209887", "t": "2026-12-01T01:50:07Z"}
+{"code": "unresolved", "gene": "TRPM4", "kind": "refuse", "paper": "PPR1209887", "partner": "PBA", "t": "2026-12-01T01:50:09Z"}
+{"chars": 1380, "kind": "distil", "n": 0, "paper": "PPR1235562", "t": "2026-12-01T01:50:10Z"}
+{"chars": 1009, "kind": "distil", "n": 1, "paper": "PPR1255306", "t": "2026-12-01T01:50:11Z"}
+{"code": "unresolved", "gene": "LRRC15", "kind": "refuse", "paper": "PPR1255306", "partner": "samrotamab", "t": "2026-12-01T01:50:12Z"}
+{"chars": 3724, "kind": "distil", "n": 2, "paper": "PPR1209558", "t": "2026-12-01T01:50:14Z"}
+{"code": "unresolved", "gene": "DruE", "kind": "refuse", "paper": "PPR1209558", "partner": "ATP", "t": "2026-12-01T01:50:15Z"}
+{"code": "unresolved", "gene": "DruH", "kind": "refuse", "paper": "PPR1209558", "partner": "ATP", "t": "2026-12-01T01:50:16Z"}
+{"chars": 721, "kind": "distil", "n": 2, "paper": "PPR1093675", "t": "2026-12-01T01:50:18Z"}
+{"code": "unresolved", "gene": "EGFR", "kind": "refuse", "paper": "PPR1093675", "partner": "EGFR", "t": "2026-12-01T01:50:19Z"}
+{"code": "unresolved", "gene": "INSR", "kind": "refuse", "paper": "PPR1093675", "partner": "INSR", "t": "2026-12-01T01:50:19Z"}
+{"chars": 1140, "kind": "distil", "n": 1, "paper": "PPR1278190", "t": "2026-12-01T01:50:21Z"}
+{"code": "unresolved", "gene": "PTK2", "kind": "refuse", "paper": "PPR1278190", "partner": "FAK_A1", "t": "2026-12-01T01:50:21Z"}
+{"kind": "skip", "paper": "PPR1056026", "t": "2026-12-01T01:50:21Z", "why": "no full text"}
+{"chars": 404, "kind": "distil", "n": 0, "paper": "PPR1260436", "t": "2026-12-01T01:50:23Z"}
+{"chars": 2817, "kind": "distil", "n": 2, "paper": "PPR1279195", "t": "2026-12-01T01:50:25Z"}
+{"kind": "skip", "paper": "PPR1080065", "t": "2026-12-01T01:50:27Z", "why": "no full text"}
+{"chars": 1938, "kind": "distil", "n": 4, "paper": "PPR1011740", "t": "2026-12-01T01:50:29Z"}
+{"code": "unresolved", "gene": "W64", "kind": "refuse", "paper": "PPR1011740", "partner": "AMP", "t": "2026-12-01T01:50:30Z"}
+{"code": "unresolved", "gene": "T110", "kind": "refuse", "paper": "PPR1011740", "partner": "MTA-AMP", "t": "2026-12-01T01:50:34Z"}
+{"code": "unresolved", "gene": "T112", "kind": "refuse", "paper": "PPR1011740", "partner": "MTA", "t": "2026-12-01T01:50:35Z"}
+{"code": "unresolved", "gene": "S50", "kind": "refuse", "paper": "PPR1011740", "partner": "MTA", "t": "2026-12-01T01:50:36Z"}
+{"kind": "skip", "paper": "PPR1287302", "t": "2026-12-01T01:50:36Z", "why": "no cue window"}
+{"chars": 2718, "kind": "distil", "n": 0, "paper": "PPR1211365", "t": "2026-12-01T01:50:37Z"}
+{"chars": 2381, "kind": "distil", "n": 2, "paper": "PPR1217574", "t": "2026-12-01T01:50:38Z"}
+{"kind": "skip", "paper": "PPR1080817", "t": "2026-12-01T01:50:41Z", "why": "no full text"}
+{"chars": 2901, "kind": "distil", "n": 2, "paper": "PPR1247070", "t": "2026-12-01T01:50:43Z"}
+{"code": "unresolved", "gene": "IGHV1-8", "kind": "refuse", "paper": "PPR1247070", "partner": "RBD", "t": "2026-12-01T01:50:44Z"}
+{"code": "unresolved", "gene": "IGHV1-46", "kind": "refuse", "paper": "PPR1247070", "partner": "RBD", "t": "2026-12-01T01:50:45Z"}
+{"chars": 715, "kind": "distil", "n": 1, "paper": "PPR1259940", "t": "2026-12-01T01:50:46Z"}
+{"code": "unresolved", "gene": "unknown", "kind": "refuse", "paper": "PPR1259940", "partner": "KMR-82-13", "t": "2026-12-01T01:50:49Z"}
+{"chars": 6045, "kind": "distil", "n": 4, "paper": "PPR1230610", "t": "2026-12-01T01:50:52Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR1230610", "t": "2026-12-01T01:50:52Z"}
+{"code": "unresolved", "gene": "CRBN", "kind": "refuse", "paper": "PPR1230610", "partner": "dihydrouracil", "t": "2026-12-01T01:50:54Z"}
+{"code": "unresolved", "gene": "CRBN", "kind": "refuse", "paper": "PPR1230610", "partner": "spirolactam", "t": "2026-12-01T01:50:56Z"}
+{"kind": "skip", "paper": "PPR1112392", "t": "2026-12-01T01:50:57Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1285726", "t": "2026-12-01T01:50:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR979208", "t": "2026-12-01T01:50:57Z", "why": "no full text"}
+{"chars": 1546, "kind": "distil", "n": 1, "paper": "PPR1230163", "t": "2026-12-01T01:50:58Z"}
+{"code": "unresolved", "gene": "CD1D", "kind": "refuse", "paper": "PPR1230163", "partner": "\u03b1-GalCer", "t": "2026-12-01T01:51:00Z"}
+{"kind": "skip", "paper": "PPR990134", "t": "2026-12-01T01:51:00Z", "why": "no full text"}
+{"chars": 1494, "kind": "distil", "n": 2, "paper": "PPR1228937", "t": "2026-12-01T01:51:01Z"}
+{"code": "unresolved", "gene": "E1182", "kind": "refuse", "paper": "PPR1228937", "partner": "K947", "t": "2026-12-01T01:51:03Z"}
+{"code": "unresolved", "gene": "R1185", "kind": "refuse", "paper": "PPR1228937", "partner": "D936", "t": "2026-12-01T01:51:04Z"}
+{"kind": "skip", "paper": "PPR1331816", "t": "2026-12-01T01:51:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1253407", "t": "2026-12-01T01:51:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1313967", "t": "2026-12-01T01:51:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1250622", "t": "2026-12-01T01:51:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1072320", "t": "2026-12-01T01:51:04Z", "why": "no full text"}
+{"kind": "verdict", "object": "uniprot:P04439", "ok": false, "paper": "PPR1279195", "sentence": "All TCRs were modelled in complex with the epitope, and the mean AF3 ipTM between TCR chains (TCR\u03b1 and TCR\u03b2) and the epitope (peptide + MHC) was computed ( Fig. 2B , Table S4A ).", "subject": "uniprot:P0DTU3", "t": "2026-12-01T01:51:05Z", "trail": [["cheap", "epitope (peptide + MHC) (HLA-A)", false]]}
+{"kind": "verdict", "object": "uniprot:P04439", "ok": false, "paper": "PPR1279195", "sentence": "All TCRs were modelled in complex with the epitope, and the mean AF3 ipTM between TCR chains (TCR\u03b1 and TCR\u03b2) and the epitope (peptide + MHC) was computed ( Fig. 2B , Table S4A ).", "subject": "uniprot:P0DTU4", "t": "2026-12-01T01:51:06Z", "trail": [["cheap", "epitope (peptide + MHC) (HLA-A)", false]]}
+{"kind": "verdict", "object": "uniprot:P33681", "ok": false, "paper": "PPR1217574", "sentence": "Clustering of CD28 without a ligand on the SLBs likely results from cis interaction with CD80/CD86 in tubular invaginations, as recently described 36 .", "subject": "uniprot:P10747", "t": "2026-12-01T01:51:07Z", "trail": [["cheap", "CD80/CD86 (CD80)", false]]}
+{"kind": "verdict", "object": "uniprot:P06239", "ok": false, "paper": "PPR1217574", "sentence": "Lastly, the close correspondence between CD8 and Lck stoichiometries in the microclusters and cSMAC ( Fig. 3g,i ) is consistent with a substantial fraction of Lck being associated with CD8, as expected 38 .", "subject": "uniprot:P01732", "t": "2026-12-01T01:51:08Z", "trail": [["cheap", "LCK", false]]}
+{"kind": "verdict", "object": "uniprot:Q16531", "ok": false, "paper": "PPR1230610", "sentence": "We next used Isothermal Titration Calorimetry (ITC) as an orthogonal binding assay, utilising the full-length CRBN:DDB1 \u0394BPB complex, and observed an interesting difference in the binding thermodynamics with the different binder classes.", "subject": "uniprot:Q96SW2", "t": "2026-12-01T01:51:09Z", "trail": [["cheap", "DDB1", false]]}
+{"candidates": 5, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 5.5007, "t": "2026-12-01T01:51:09Z"}
+{"kind": "skip", "paper": "PPR1094302", "t": "2026-12-01T02:02:17Z", "why": "no full text"}
+{"chars": 785, "kind": "distil", "n": 1, "paper": "PPR1258290", "t": "2026-12-01T02:02:18Z"}
+{"code": "unresolved", "gene": "GLRX1", "kind": "refuse", "paper": "PPR1258290", "partner": "HMSiR", "t": "2026-12-01T02:02:22Z"}
+{"kind": "skip", "paper": "PPR1055937", "t": "2026-12-01T02:02:22Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1285667", "t": "2026-12-01T02:02:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1284264", "t": "2026-12-01T02:02:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1012747", "t": "2026-12-01T02:02:22Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1251429", "t": "2026-12-01T02:02:22Z", "why": "no cue window"}
+{"chars": 1501, "kind": "distil", "n": 0, "paper": "PPR1240287", "t": "2026-12-01T02:02:22Z"}
+{"kind": "skip", "paper": "PPR1238540", "t": "2026-12-01T02:02:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1214667", "t": "2026-12-01T02:02:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1122869", "t": "2026-12-01T02:02:22Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1256278", "t": "2026-12-01T02:02:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1119102", "t": "2026-12-01T02:02:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR962849", "t": "2026-12-01T02:02:22Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1086917", "t": "2026-12-01T02:02:22Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1035737", "t": "2026-12-01T02:02:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1212791", "t": "2026-12-01T02:02:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1215140", "t": "2026-12-01T02:02:22Z", "why": "no cue window"}
+{"chars": 1339, "kind": "distil", "n": 1, "paper": "PPR1041141", "t": "2026-12-01T02:02:24Z"}
+{"kind": "skip", "paper": "PPR1222189", "t": "2026-12-01T02:02:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1053859", "t": "2026-12-01T02:02:25Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1221146", "t": "2026-12-01T02:02:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1232094", "t": "2026-12-01T02:02:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1227053", "t": "2026-12-01T02:02:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1105466", "t": "2026-12-01T02:02:25Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR903437", "t": "2026-12-01T02:02:25Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1091325", "t": "2026-12-01T02:02:25Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1072153", "t": "2026-12-01T02:02:25Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1227871", "t": "2026-12-01T02:02:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1231493", "t": "2026-12-01T02:02:25Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q06330", "ok": true, "paper": "PPR1041141", "sentence": "This gene is widely expressed across major populations ( Fig. 4a ), and encodes a nuclear co-activator essential for canonical Notch pathway activation: following ligand-induced release of the Notch intracellular domain (NICD), MAML2 binds RBP-J and enables transcription of target genes such as HES 1 31 , 32 .", "subject": "uniprot:Q8IZL2", "t": "2026-12-01T02:02:33Z", "trail": [["cheap", "RBP-J (RBPJ)", true], ["cheap", "HBB", false], ["cheap", "LEP", false], ["panel_a", "RBP-J (RBPJ)", true], ["panel_b", "RBP-J (RBPJ)", false], ["strong", "RBP-J (RBPJ)", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "post_error", "page": "ppr:PPR1041141", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T02:02:47Z"}
+{"kind": "post_error", "page": "ppr:PPR1041141", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T02:02:47Z"}
+{"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 5.5095, "t": "2026-12-01T02:02:47Z"}
