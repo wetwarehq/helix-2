@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9I7K6",
+  "root": "c980d581dea192059cb45a9f35835418fcbab52e4e41d135d06de1beca1f91c2",
+  "receipt": {
+    "success": true,
+    "transaction": "c980d581dea192059cb45a9f35835418fcbab52e4e41d135d06de1beca1f91c2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0466bc184a354eb08ddc3ae37035b4796f2fd4ff242ad278164555036377d84f",
+            "id": "uniprot:Q9I7K6",
+            "root": "c980d581dea192059cb45a9f35835418fcbab52e4e41d135d06de1beca1f91c2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:57:44.011Z"
+          },
+          "sig": "oW8Tuv3Wm7TC-GXynS_OkcVkKpzKSidk6QIoHrDjyMzSx7SsXufifVrAgtHh5pta9PpT8nEjxDhJacNgwg9bDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nuclear autoantigenic sperm protein homolog"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9I7K6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2b584e41b2beebba8c2cb46400502d6f864e3f0bb3d5770c2ee3920c0ddda738"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9I7K6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "492"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9I7K6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:23e8b0175874e1bb3b4799e13a6634a8eddb456c1b8675b871e07ec09abc0c07"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9I7K6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P84040"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36930688%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:43c2ef63b2d60423b88b01cb8f680558382962c107558cac24c075a031b5d9d2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9I7K6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_PxaSWWFedAA0knlEkbwf7viVaBtTI9F4edha0yP6_2vP47qhmVKuRlrYE9AmpD67UEOM49R259sUjCo7h_jCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36930688"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36930688%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:43c2ef63b2d60423b88b01cb8f680558382962c107558cac24c075a031b5d9d2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9I7K6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "VGq7aLfXu1f_DOId_wQtSwAdxREwxgwGQyhBiq1R-4nsLagM-UC5lpI95Bsr0GMK9ZBYnzBdDoadfVD4Snf6Cg"
+        }
+      ]
+    }
+  ]
+}
