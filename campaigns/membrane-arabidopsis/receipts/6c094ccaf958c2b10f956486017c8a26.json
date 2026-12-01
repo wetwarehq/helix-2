@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31964818",
+  "root": "04e9ff229730ac349afd007f441272dfd472dfd2c58d91d106004ed235dbeb8d",
+  "receipt": {
+    "success": true,
+    "transaction": "04e9ff229730ac349afd007f441272dfd472dfd2c58d91d106004ed235dbeb8d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5ab4f85ebc52596081de3d4dbaf2f2ad0c816b1e954818e18f1f207e5768c54c",
+            "id": "pmid:31964818",
+            "root": "04e9ff229730ac349afd007f441272dfd472dfd2c58d91d106004ed235dbeb8d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T07:48:46.111Z"
+          },
+          "sig": "u3UrDqW0nc-XY54FCyAp_Z-JikLpYuYvDJ7U2wBJFJLZIw4K1fkhF1xf_x-Tlsq3powkuK1a3vwOgLCc5XCeCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular mechanism for the recognition of sequence-divergent CIF peptides by the plant receptor kinases GSO1/SGN3 and GSO2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31964818%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d230c86737cc5636d463dfbee3447cd14e6d2dfbfa769a76210ebf86688d00ee"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31964818"
+    }
+  ]
+}
