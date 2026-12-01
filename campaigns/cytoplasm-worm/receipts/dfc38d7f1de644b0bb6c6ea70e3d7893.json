@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31769754",
+  "root": "236c1f2e128680514b64ef72443fed9100361d4d3da81ab67da108c3c9cd0709",
+  "receipt": {
+    "success": true,
+    "transaction": "236c1f2e128680514b64ef72443fed9100361d4d3da81ab67da108c3c9cd0709",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "543448120af03d23382f72efc789a9b9823b9f8976c6290206be64962a118320",
+            "id": "pmid:31769754",
+            "root": "236c1f2e128680514b64ef72443fed9100361d4d3da81ab67da108c3c9cd0709",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T03:32:51.952Z"
+          },
+          "sig": "6no19PHh7nXyfmVLAeHBKIuJ7CvN4-ugntz9s2HNqsDOTIpmIzNbDzAw1_LxAWlWAPXromwt6X1l_XMUZ1EPCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Entry by multiple picornaviruses is dependent on a pathway that includes TNK2, WASL, and NCK1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31769754%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5102fcbf8b9af6d18a0be469b417119bce4eb4fc7a7f8e61ac3376d410c273b5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31769754"
+    }
+  ]
+}
