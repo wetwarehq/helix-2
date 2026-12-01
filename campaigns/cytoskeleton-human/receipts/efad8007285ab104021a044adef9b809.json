@@ -1,0 +1,74 @@
+{
+  "page": "uniprot:P28347",
+  "root": "cc61bfd7d716d1bc814973c85440e735f1e0d4c2ac33460c9aa3da611febf24c",
+  "receipt": {
+    "success": true,
+    "transaction": "cc61bfd7d716d1bc814973c85440e735f1e0d4c2ac33460c9aa3da611febf24c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6e494bb8a4f1b65d97711b88a1e93cc78e157f735cf2827278d548231d6f4770",
+            "id": "uniprot:P28347",
+            "root": "cc61bfd7d716d1bc814973c85440e735f1e0d4c2ac33460c9aa3da611febf24c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:43:09.678Z"
+          },
+          "sig": "JjopkFUHenM1lSv4uj4Ln8cKvCSk7W88mCfukRMeLWIfeKXRJRuYA_9NnF_JwyfWWVIm8uqVhxCRvX7FW2NMBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P46937"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38784009%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:513a53a5de6782f22656a8008a77f7f5c37b9cef1630e0ea29bdcd5512161fde"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P28347",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "o5R3yYPgPBXTed4fRtZfO1Hav1yt7klB729pGofx08HKdxfpNdc5HkjEn9DuaZ88kvaegOV9CEEvtv-wHsNpAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38784009"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38784009%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:513a53a5de6782f22656a8008a77f7f5c37b9cef1630e0ea29bdcd5512161fde"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P28347",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "YyOIWn1GknMA-yE3AsOfg0wb2SCff4ag7w-4s0TFyWhicis1zbDtSLDRNJTYsnBCDZ8tq3D-_xIbnEAaW3TRBw"
+        }
+      ]
+    }
+  ]
+}
