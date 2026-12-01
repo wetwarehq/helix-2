@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37401420",
+  "root": "d847207049cb15aa2caddf092dfe5623e574bbb0b434ec30496bbb6a3ba0c402",
+  "receipt": {
+    "success": true,
+    "transaction": "d847207049cb15aa2caddf092dfe5623e574bbb0b434ec30496bbb6a3ba0c402",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "116db0762a24ae6f03c014ba54968abe07131e45a341b09ccac3ea0b3534fee6",
+            "id": "pmid:37401420",
+            "root": "d847207049cb15aa2caddf092dfe5623e574bbb0b434ec30496bbb6a3ba0c402",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:50:34.714Z"
+          },
+          "sig": "OFnXwkl5enfYxEAseBFap8TA4SiBmAZa1kBiWtnwDUw7CTVyJ6qNAdm_WWWAfcBDboY-Ot1vDcge5sOU_wAmCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "VCP promotes tTAF-target gene expression and spermatocyte differentiation by downregulating mono-ubiquitylated H2A."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37401420%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e11a7b90141150a8743759c4798807e2ea0d04f22c31014ef3af6ae548d56684"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37401420"
+    }
+  ]
+}
