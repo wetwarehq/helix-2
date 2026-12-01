@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38514794",
+  "root": "7dd31c1e15897474c6c009de0a5499f79bf2ff5092471b6fc20081d565ed779b",
+  "receipt": {
+    "success": true,
+    "transaction": "7dd31c1e15897474c6c009de0a5499f79bf2ff5092471b6fc20081d565ed779b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e4378c67088007ccc72eb5aa72809306507983774ca079cadcb758fd612cceb6",
+            "id": "pmid:38514794",
+            "root": "7dd31c1e15897474c6c009de0a5499f79bf2ff5092471b6fc20081d565ed779b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:31:46.638Z"
+          },
+          "sig": "MWKrA0EZsoKJsvRhKslmciU7NO_n2HCuQNwfvHB4RjzF41_JiKnoI3kpECX2ZE4lqJY5sc4U3H-rdclLdW-WAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The CB&lt;sub&gt;1&lt;/sub&gt; receptor interacts with cereblon and drives cereblon deficiency-associated memory shortfalls."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38514794%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:32bee73a23b31aed8fbaed594538bde7bc905001fe9006049869a199d6ef5a55"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38514794"
+    }
+  ]
+}
