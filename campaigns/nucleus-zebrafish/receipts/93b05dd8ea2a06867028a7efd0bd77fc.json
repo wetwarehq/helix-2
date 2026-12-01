@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31021318",
+  "root": "1bcc082150229a412e4a14658fec70add3027e9e294a675496b044e6e336a022",
+  "receipt": {
+    "success": true,
+    "transaction": "1bcc082150229a412e4a14658fec70add3027e9e294a675496b044e6e336a022",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e63d4001baa5d1e7327bba3e74d7ee5f1600ffea7561ac5922b0480ba61e1762",
+            "id": "pmid:31021318",
+            "root": "1bcc082150229a412e4a14658fec70add3027e9e294a675496b044e6e336a022",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:55:34.457Z"
+          },
+          "sig": "rjIGfsNgU11AHVK93HnGZCjVe6ZHKksuch-4BxUd9_t9e0_0L7MFnf48qSsad2FbCZmaOnBVQuuz37VPKu85Aw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Distinct RanBP1 nuclear export and cargo dissociation mechanisms between fungi and animals."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31021318%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7c06c695799f6e389354121e2c33c9004dacb9a792e7023bf6c6dd5cc37eef53"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31021318"
+    }
+  ]
+}
