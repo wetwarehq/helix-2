@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30653529",
+  "root": "98eb5f22e68c5ec9a80fd0a01210d50429fa42772729b0f8dc7ba2f12ca06100",
+  "receipt": {
+    "success": true,
+    "transaction": "98eb5f22e68c5ec9a80fd0a01210d50429fa42772729b0f8dc7ba2f12ca06100",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "57f1a13652b0314e7c8e9758b7552fd35ef96ebecb92e4e0dee1d35ec4b9ada9",
+            "id": "pmid:30653529",
+            "root": "98eb5f22e68c5ec9a80fd0a01210d50429fa42772729b0f8dc7ba2f12ca06100",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T07:48:05.912Z"
+          },
+          "sig": "PXNYL8EavSr3iTKTHKCAlMkxc6sK0K2MbVcZUCW4D2uI0wiTC8nunalb6XPuX_ryUqlCY2L7EhdtZX3zHJP6AA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Hydroxycholesterol binds and enhances the anti-viral activities of zebrafish monomeric c-reactive protein isoforms."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30653529%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:61b333e950365cbf1110dd8944e8e04bff4a918d07450f497c4600656cabfdcb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30653529"
+    }
+  ]
+}
