@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8R4B8",
+  "root": "910eb99b2860039311a8d857c1bbb2ccc46ac053cd69afbe3c137a48b520474a",
+  "receipt": {
+    "success": true,
+    "transaction": "910eb99b2860039311a8d857c1bbb2ccc46ac053cd69afbe3c137a48b520474a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fe776c038b1afb6a6bba4365cd9ad5174b603dbe223bf987a40b8d1d87f2a7e4",
+            "id": "uniprot:Q8R4B8",
+            "root": "910eb99b2860039311a8d857c1bbb2ccc46ac053cd69afbe3c137a48b520474a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:40:49.263Z"
+          },
+          "sig": "Yhn5RNx0S4cC0_9n2PNXY4BS_fBqhb2E2WE87vIZYwl2-wAKg8lsc8mtNP0sqQBbqhLCBOZV39Q4SisSCa4FCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "NACHT, LRR and PYD domains-containing protein 3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8R4B8.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7a440da2a7a74098e1ca78be8e64532ee2f076f70dc9c4f14c25a5e93707274a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8R4B8"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1033"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8R4B8.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f8b7291025863577c250b562e8aa0d7a70387bc67029915cd5c2dfda40a9e055"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8R4B8"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9ES74"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38528004%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:26912f0f8210d3d4efc27bcacebde15cc5546a4dd5e420c25f987c3b16e0d60e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8R4B8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "kbSisPoEzOYXMSjulO39F4F4s8_pt5oRUHscwwB0qx_Taf0dYeSlVGdyDYjE4YbL5wQMomi8rmCE0GX4V9FDCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38528004"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38528004%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:26912f0f8210d3d4efc27bcacebde15cc5546a4dd5e420c25f987c3b16e0d60e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8R4B8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "xWYSE5ejRgA2I_CmdijUljKO30iIK4onNKc5o4sTOhSxven_nDf_1ZT-ncCSQfrQf7zAvCHV1JBnlDi055BaDw"
+        }
+      ]
+    }
+  ]
+}
