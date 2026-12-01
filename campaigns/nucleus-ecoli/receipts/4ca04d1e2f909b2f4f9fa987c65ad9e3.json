@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P41226",
+  "root": "2aa0689c043ba001e0b443d96b7a618aa2b94a9c0b5b6dc8c5a821e4bb3a959a",
+  "receipt": {
+    "success": true,
+    "transaction": "2aa0689c043ba001e0b443d96b7a618aa2b94a9c0b5b6dc8c5a821e4bb3a959a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "34e5ecf32dd77f684bf33853fb701273cffc2898f0d6ca9d13a2d4fdc5908229",
+            "id": "uniprot:P41226",
+            "root": "2aa0689c043ba001e0b443d96b7a618aa2b94a9c0b5b6dc8c5a821e4bb3a959a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:38:27.157Z"
+          },
+          "sig": "Rn9n9NWb8glHLMy-0uSAbVjHYYhimBWWrI3rQSQaiLYeOvts_HZWwETtf0MdoIEHLJfMXFJGIg0F2zOg5NjlBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ubiquitin-like modifier-activating enzyme 7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P41226.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:568c3dca650c95e58e92329635b52ab3bb60588d09267d5013655028e9b9e01a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P41226"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1012"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P41226.json",
+        "field": "/sequence/length",
+        "digest": "sha256:165940940a02a187e4463ff467090930038c5af8fc26107bf301e714f599a1da"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P41226"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P05161"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38042859%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6eefa9408031bab8c162da517341a879024aa254bbea2a681b476712ecedd033"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P41226",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Ksneo3oD6xxzfpz4czbDjdb9XZm6Q6HYUkIRwtsEzpGb0klKVeU9sww6ru7SuFgWijZ7nT2T8Z8DNoKZ4MrzDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O14933"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38042859%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6eefa9408031bab8c162da517341a879024aa254bbea2a681b476712ecedd033"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P41226",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "TTwd6_G-Tr166HdYxPWYkWt5Sa9W5mwb4uzwiy-PeeJD_dUaPQtx0MTkJfyiw4foPSCh71HbxlP_I7wRKtIHBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38042859"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38042859%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6eefa9408031bab8c162da517341a879024aa254bbea2a681b476712ecedd033"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P41226",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "RaCYsdtqQBVXJZ723woNbFLX0hYtqNNaNlbx94VUO7obo-UGqQpdpHn6BgpriJvbYQoEyZHdYiqamHH7jAwECw"
+        }
+      ]
+    }
+  ]
+}
