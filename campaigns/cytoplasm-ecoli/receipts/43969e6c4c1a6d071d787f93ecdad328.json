@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37733798",
+  "root": "e9bd9505d83007ea1d560aba2655d475ef5179fed881c40e6baf9d234ec11c4d",
+  "receipt": {
+    "success": true,
+    "transaction": "e9bd9505d83007ea1d560aba2655d475ef5179fed881c40e6baf9d234ec11c4d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7e8b5a9d8e934d75f13a6503765e6f1ac712e10efd2571fb679d4043de8080ed",
+            "id": "pmid:37733798",
+            "root": "e9bd9505d83007ea1d560aba2655d475ef5179fed881c40e6baf9d234ec11c4d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:49:24.140Z"
+          },
+          "sig": "c1v0yE7RvVcKLCGQydwZg54uaKIh8tIQX2PkIsMkxARjXIqiUd3PA6IzAUSmnFDYm9aHBe0-zjooLgY9OGV-Cg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cell cycle-dependent organization of a bacterial centromere through multi-layered regulation of the ParABS system."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37733798%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5ae0cd94ce34a0c94ecf5e1e3f597f626d7c1eb03ab37da7ff98fc2b17726605"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37733798"
+    }
+  ]
+}
