@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q09472",
+  "root": "d1cb6e32b27fa8ab6b99d30760f49f117e1124a0717b76fbca2ccfd87fd816d3",
+  "receipt": {
+    "success": true,
+    "transaction": "d1cb6e32b27fa8ab6b99d30760f49f117e1124a0717b76fbca2ccfd87fd816d3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6d8401e65ab017154c077c221ec90d910ba6e69783a5379c3a6d2821b8dd7fa6",
+            "id": "uniprot:Q09472",
+            "root": "d1cb6e32b27fa8ab6b99d30760f49f117e1124a0717b76fbca2ccfd87fd816d3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:38:41.899Z"
+          },
+          "sig": "OMMD-X-zwrj0WQGdgtXz9zfRc7YeNOFLdxqgDcxX1i4AuewbPLa_Rn76gHdPS6h4Uuids6DTBSdqTMpK4xoRAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Histone acetyltransferase p300"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q09472.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:767c36a7bf9d6941fd56412d706718f68bd0e7a86a6ba1b5ffcb3af8b6e82e19"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q09472"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "2414"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q09472.json",
+        "field": "/sequence/length",
+        "digest": "sha256:e1fee01ee26d26469e2502548dd4053b2f52dd595d97aabddc98b5dfafff0843"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q09472"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:7625"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31602311%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7f3f5d21dd3cd7961c76dc56635e257c9704fb4d794fe483eba6a49c97bf3c72"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q09472",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "3TYQ-9ieWZfM1cL03qaiyco62iKnTGycS6XNwrsn00qDDdd_9C8HAeIe3TkoTMRtRbGEqTqmRyia1Ig3fainCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31602311"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31602311%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7f3f5d21dd3cd7961c76dc56635e257c9704fb4d794fe483eba6a49c97bf3c72"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q09472",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zeAx0bqpE4PPVl5q7aa71E9txPkKWskG_S66z0qiSc_q1wmsebPTVWLKOWEiEMEv56NzpwiPwbi1tApCcLzjAg"
+        }
+      ]
+    }
+  ]
+}
