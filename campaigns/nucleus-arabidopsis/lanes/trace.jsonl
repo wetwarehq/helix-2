@@ -777,3 +777,51 @@
 {"kind": "verdict", "object": "uniprot:Q9M9G6", "ok": true, "paper": "PPR76052", "sentence": "Most importantly, the PANS1 pulldown identified numerous peptides of SEPARASE (ESP1) in all three purification experiments, showing that PANS1 interacts with SEPARASE in vivo.", "subject": "uniprot:Q9LJG6", "t": "2026-12-01T02:58:57Z", "trail": [["cheap", "SEPARASE (ESP1)", true], ["cheap", "GAPDH", false], ["cheap", "LEP", false], ["panel_a", "SEPARASE (ESP1)", true], ["panel_b", "SEPARASE (ESP1)", true], ["panel_a", "MB", false], ["panel_b", "MB", false]]}
 {"kind": "verdict", "object": "uniprot:Q94CK6", "ok": true, "paper": "PPR76052", "sentence": "Y2H assays and bimolecular fluorescent complementation (BiFC) experiments both confirmed that PANS1 and PANS2 interact with SEPARASE ( Fig. 8 and SI Appendix , Fig. S4 ).", "subject": "uniprot:Q9M9G6", "t": "2026-12-01T02:59:02Z", "trail": [["cheap", "PANS2", true], ["cheap", "GAPDH", false], ["cheap", "TTR", false], ["panel_a", "PANS2", false], ["panel_b", "PANS2", true], ["strong", "PANS2", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
 {"kind": "verdict", "object": "uniprot:P35631", "ok": true, "paper": "PPR68649", "sentence": "GFP-LFY exhibited a specific binding to pAP1 and no binding to any other oligonucleotide or to the oligonucleotide-free ELISA plate ( Figure 7 ).", "subject": "uniprot:Q00958", "t": "2026-12-01T02:59:07Z", "trail": [["cheap", "pAP1 (AP1)", true], ["cheap", "APOA1", false], ["cheap", "GAPDH", false], ["panel_a", "pAP1 (AP1)", true], ["panel_b", "pAP1 (AP1)", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "skip", "paper": "PPR384756", "t": "2026-12-01T04:41:02Z", "why": "no full text"}
+{"chars": 1905, "kind": "distil", "n": 1, "paper": "PPR190418", "t": "2026-12-01T04:41:04Z"}
+{"kind": "skip", "paper": "PPR760699", "t": "2026-12-01T04:41:05Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR469059", "t": "2026-12-01T04:41:05Z", "why": "no full text"}
+{"chars": 864, "kind": "distil", "n": 0, "paper": "PPR390467", "t": "2026-12-01T04:41:06Z"}
+{"kind": "skip", "paper": "PPR348459", "t": "2026-12-01T04:41:06Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR350016", "t": "2026-12-01T04:41:06Z", "why": "no full text"}
+{"chars": 844, "kind": "distil", "n": 2, "paper": "PPR101028", "t": "2026-12-01T04:41:08Z"}
+{"code": "unresolved", "gene": "BIN4", "kind": "refuse", "paper": "PPR101028", "partner": "MAT3", "t": "2026-12-01T04:41:09Z"}
+{"chars": 1109, "kind": "distil", "n": 1, "paper": "PPR392122", "t": "2026-12-01T04:41:11Z"}
+{"chars": 720, "kind": "distil", "n": 1, "paper": "PPR384725", "t": "2026-12-01T04:41:14Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR384725", "t": "2026-12-01T04:41:14Z"}
+{"chars": 1385, "kind": "distil", "n": 2, "paper": "PPR292975", "t": "2026-12-01T04:41:16Z"}
+{"code": "unresolved", "gene": "MTA", "kind": "refuse", "paper": "PPR292975", "partner": "NCED5", "t": "2026-12-01T04:41:19Z"}
+{"kind": "skip", "paper": "PPR99851", "t": "2026-12-01T04:41:19Z", "why": "no cue window"}
+{"chars": 2183, "kind": "distil", "n": 1, "paper": "PPR516457", "t": "2026-12-01T04:41:20Z"}
+{"chars": 1492, "kind": "distil", "n": 1, "paper": "PPR350021", "t": "2026-12-01T04:41:24Z"}
+{"code": "unresolved", "gene": "PIF7", "kind": "refuse", "paper": "PPR350021", "partner": "AN3", "t": "2026-12-01T04:41:25Z"}
+{"chars": 4647, "kind": "distil", "n": 3, "paper": "PPR54370", "t": "2026-12-01T04:41:27Z"}
+{"code": "unresolved", "gene": "MBD9", "kind": "refuse", "paper": "PPR54370", "partner": "H4", "t": "2026-12-01T04:41:28Z"}
+{"code": "unresolved", "gene": "MBD9", "kind": "refuse", "paper": "PPR54370", "partner": "H3", "t": "2026-12-01T04:41:28Z"}
+{"code": "unresolved", "gene": "MBD9", "kind": "refuse", "paper": "PPR54370", "partner": "ISWI", "t": "2026-12-01T04:41:29Z"}
+{"chars": 1677, "kind": "distil", "n": 0, "paper": "PPR113818", "t": "2026-12-01T04:41:30Z"}
+{"kind": "skip", "paper": "PPR566293", "t": "2026-12-01T04:41:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR546465", "t": "2026-12-01T04:41:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR277616", "t": "2026-12-01T04:41:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR515415", "t": "2026-12-01T04:41:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR28455", "t": "2026-12-01T04:41:30Z", "why": "no full text"}
+{"chars": 3863, "kind": "distil", "n": 0, "paper": "PPR313431", "t": "2026-12-01T04:41:30Z"}
+{"kind": "skip", "paper": "PPR519363", "t": "2026-12-01T04:41:30Z", "why": "no cue window"}
+{"chars": 4764, "kind": "distil", "n": 2, "paper": "PPR116845", "t": "2026-12-01T04:41:32Z"}
+{"code": "unresolved", "gene": "TASOR", "kind": "refuse", "paper": "PPR116845", "partner": "benzamide adenosine dinucleotide", "t": "2026-12-01T04:41:33Z"}
+{"kind": "skip", "paper": "PPR749698", "t": "2026-12-01T04:41:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR390464", "t": "2026-12-01T04:41:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR99105", "t": "2026-12-01T04:41:33Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR404328", "t": "2026-12-01T04:41:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR439176", "t": "2026-12-01T04:41:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR391478", "t": "2026-12-01T04:41:33Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P01024", "ok": true, "paper": "PPR190418", "sentence": "Interestingly, we found that C3 interacts with the N-terminal part of DNA polymerase \u03b1 subunit 2 (SlPOLA2), the regulatory subunit of this holoenzyme (Fig. 1a ); this interaction was confirmed in yeast and in planta through Y2H, co-immunoprecipitation (co-IP), and bimolecular fluorescence complementation (BiFC) assays, and could also be detected with POLA2 from the Solanaceae experimental host Nic", "subject": "uniprot:Q14181", "t": "2026-12-01T04:41:38Z", "trail": [["cheap", "C3 protein encoded by the geminiviruses (C3)", true], ["cheap", "ACTB", false], ["cheap", "HBB", false], ["panel_a", "C3 protein encoded by the geminiviruses (C3)", true], ["panel_b", "C3 protein encoded by the geminiviruses (C3)", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:O81242", "ok": true, "paper": "PPR101028", "sentence": "A strong interaction with the Topo VI subunit RHL1 was detected, thereby demonstrating the reliability of the screening procedure ( Dataset S6 ).", "subject": "uniprot:Q9FLU1", "t": "2026-12-01T04:41:42Z", "trail": [["cheap", "Topo VI subunit RHL1 (RHL1)", true], ["cheap", "ALB", false], ["cheap", "CALM1", false], ["panel_a", "Topo VI subunit RHL1 (RHL1)", true], ["panel_b", "Topo VI subunit RHL1 (RHL1)", true], ["panel_a", "HBB", false], ["panel_b", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:Q1ACB3", "ok": false, "paper": "PPR392122", "sentence": "Recently, we have reported that HST associates with MIRNA loci through the interaction with the mediator complex, recruiting DCL1 to the MIRNA loci 17 .", "subject": "uniprot:Q9SP32", "t": "2026-12-01T04:41:43Z", "trail": [["cheap", "HST", false]]}
+{"kind": "verdict", "object": "uniprot:Q94AI4", "ok": true, "paper": "PPR292975", "sentence": "As shown in Fig. 5 f, the yeast cells co-expressing AD-MTA and BD-MTB, but not the negative controls, displayed normal growth on the selective SD/-Leu-Trp-His (-LWH) and SD/-Leu-Trp-His-Ade (-LWHA) solid medium and turn to blue with the addition of X-\u03b1-gal, indicating that MTA interacts with MTB.", "subject": "uniprot:O82486", "t": "2026-12-01T04:41:46Z", "trail": [["cheap", "MTB", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["panel_a", "MTB", true], ["panel_b", "MTB", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:Q9FMF5", "ok": true, "paper": "PPR516457", "sentence": "We then solubilized these microsomes, immunoprecipitated PKS4 (WT and C* variant), and observed that both PKS4 WT and PKS4 C* interact with NPH3, as seen by a co-immunoprecipitation with anti-HA antibodies, followed by immunoblotting with an anti-NPH3 antibody ( Fig. 7B ).", "subject": "uniprot:O65554", "t": "2026-12-01T04:41:52Z", "trail": [["cheap", "NPH3", true], ["cheap", "CALM1", false], ["cheap", "GCG", false], ["panel_a", "NPH3", true], ["panel_b", "NPH3", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:Q99549", "ok": true, "paper": "PPR116845", "sentence": "However, we were able to purify a stable, 1:1 TASOR-MPP8 complex following recombinant co-expression of a tandem TASOR SPOC-DomI construct (residues 354\u2013633) and the MPP8 C-terminus (residues 528\u2013860) (Fig. 3c ).", "subject": "uniprot:Q9UK61", "t": "2026-12-01T04:41:56Z", "trail": [["cheap", "MPP8", true], ["cheap", "LEP", false], ["cheap", "CRP", false], ["panel_a", "MPP8", true], ["panel_b", "MPP8", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O82486\"}", "kind": "refused", "page": "uniprot:O82486", "status": 503, "t": "2026-12-01T04:42:08Z"}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:34078442\"}", "kind": "refused", "page": "pmid:34078442", "status": 400, "t": "2026-12-01T04:42:46Z"}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:34078442\"}", "kind": "refused", "page": "pmid:34078442", "status": 400, "t": "2026-12-01T04:42:59Z"}
+{"candidates": 6, "kind": "turn", "papers": 30, "released": 5, "sealed": 1, "spent": 6.1057, "t": "2026-12-01T04:42:59Z"}

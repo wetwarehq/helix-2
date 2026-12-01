@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O82486",
+  "root": "c36359121bce50cf1966012bb2529e25faffefa84ee981913088131082db33d9",
+  "receipt": {
+    "success": true,
+    "transaction": "c36359121bce50cf1966012bb2529e25faffefa84ee981913088131082db33d9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "40fe1db2adec6554e1d6691aecd9da3c7f3d8a36015ea7107046614ddb7a93e4",
+            "id": "uniprot:O82486",
+            "root": "c36359121bce50cf1966012bb2529e25faffefa84ee981913088131082db33d9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T04:42:11.637Z"
+          },
+          "sig": "a63qyPS1kN4l1whBdM7kemJFiYkbV7Aomn9Tb7G_lt0LbqohUJ21wDdSRw_oSxH7-28U0YYPSf625FByELJwCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "N(6)-adenosine-methyltransferase MT-A70-like"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O82486.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e23548310b5c42e9ab9ff2f84952bfe08c8efbdc234d9ad79997859503969349"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O82486"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "685"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O82486.json",
+        "field": "/sequence/length",
+        "digest": "sha256:bb9b8ef813475d1e0ad84e2505af6656d16c990b1f77efaf9324e8fbcae2db67"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O82486"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q94AI4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34078442%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0d38e3430e4b28cd617d1cc06375fc3a5bc48f3b747c00c0e2ae0232f2abbb88"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O82486",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ersiu6WJcb97jXrcAsBXMHYK2IDI5wCWijb97GrbSnk0_IwH7s4ygfUwIuauoEsUs9aIhrqqkDPWGe8CAgOpDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34078442"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34078442%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0d38e3430e4b28cd617d1cc06375fc3a5bc48f3b747c00c0e2ae0232f2abbb88"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O82486",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "cQCh8xB8oFjhH9PY6daUxrRSxuUorvibeV62WmbAx_3A4M4WXq60YwuZPc7Arz5OXko4-tC3Ji-rzIej5NtKDw"
+        }
+      ]
+    }
+  ]
+}
