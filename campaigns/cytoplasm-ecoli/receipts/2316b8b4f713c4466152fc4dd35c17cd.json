@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36775935",
+  "root": "fdba4ad076651af838dcdc9c97d1e7fbb5a31919c1adfc9437192c085e96dd9c",
+  "receipt": {
+    "success": true,
+    "transaction": "fdba4ad076651af838dcdc9c97d1e7fbb5a31919c1adfc9437192c085e96dd9c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "47c7c13b9873f293e4030a8148b70847ad53e7ee89980c006884a5c59aabeae4",
+            "id": "pmid:36775935",
+            "root": "fdba4ad076651af838dcdc9c97d1e7fbb5a31919c1adfc9437192c085e96dd9c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T04:45:52.540Z"
+          },
+          "sig": "IeEtM-VQcxSBJmlQoh02o7EG1lt-RqDcd-bFHhjeFj6fTedsTOIt0hJWSG9CxNiPZU-UC3KN6c_2FF4sd8MZDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "FkpA enhances membrane protein folding using an extensive interaction surface."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36775935%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5c8f9c037d46858b15c7bfd73e736ee451653d92c34403a1aa46273065c39e52"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36775935"
+    }
+  ]
+}
