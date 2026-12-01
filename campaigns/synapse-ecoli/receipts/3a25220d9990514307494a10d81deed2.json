@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8N0S2",
+  "root": "dda287502ea72786a11b65fb927efdae4a56cdbb309777892d2038dcd39a33f0",
+  "receipt": {
+    "success": true,
+    "transaction": "dda287502ea72786a11b65fb927efdae4a56cdbb309777892d2038dcd39a33f0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c4e1c5889c3412d69f14dc3396c3b3236861956fdf103f20b85b89ab16b6498d",
+            "id": "uniprot:Q8N0S2",
+            "root": "dda287502ea72786a11b65fb927efdae4a56cdbb309777892d2038dcd39a33f0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:42:38.762Z"
+          },
+          "sig": "77q6Uy0KqBvBHtA_kaRYGXl1pSICm4GWtywU6PbEftyRV7deFmTdW08MmJpfZcBOnW4EXHCPL12DFd7gDdxsDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Synaptonemal complex central element protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8N0S2.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e98e6abe60f98035aa81a0e85d89118c829add88c218ad75ad78b5adada35946"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N0S2"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "351"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8N0S2.json",
+        "field": "/sequence/length",
+        "digest": "sha256:04a8708c3a481ced13845a30de522486895de0592222c29326d9139ec2b9df25"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N0S2"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8N1H7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32917591%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7e394aa5057b410430249e80787074ad3c92902f69751cf5972454cc54b13de4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N0S2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ScYCa7aUYAkeuGNqEUS7lMRsRrVhER8ag_R1pJrUb73USKOOrCRa7ncAO9VF94Vp2miqJwxiwd8a7Ds3tExMCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32917591"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32917591%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7e394aa5057b410430249e80787074ad3c92902f69751cf5972454cc54b13de4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N0S2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "6DJ27awz5p_Sfzu4-WV_5J2peU-G9eQYJowJazUqI3aiPt8N-bEQi5XbWnooKkpoNT55P7OQl3THxbto4ajzCQ"
+        }
+      ]
+    }
+  ]
+}
