@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33893293",
+  "root": "245501cb4dabad94b111115496f6418188196da55e68b6d70da455ac21c6fae2",
+  "receipt": {
+    "success": true,
+    "transaction": "245501cb4dabad94b111115496f6418188196da55e68b6d70da455ac21c6fae2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bc4278e3340852bbcab865f26b1bc45035986c2085a0fdf3b0d192cb73e4d4fb",
+            "id": "pmid:33893293",
+            "root": "245501cb4dabad94b111115496f6418188196da55e68b6d70da455ac21c6fae2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T00:45:49.514Z"
+          },
+          "sig": "exwSS_TyWgv3KV8jn-jVJbHNF_X6u3aCnt7Z9uQ7ixHf8JIDP9_6rBF9gMjzx4gzjl4cXTtqZvg4bCYRAUx6AA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cdk5 and GSK3\u03b2 inhibit fast endophilin-mediated endocytosis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33893293%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6d227974165b401e371672e5c2d22d6cf0b29594e9f6a35e34dab5729a133110"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33893293"
+    }
+  ]
+}

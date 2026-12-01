@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q14195",
+  "root": "9e2766213dd3bd004afbc075f3daf20515c1202b2ba569447bee0976ef78377f",
+  "receipt": {
+    "success": true,
+    "transaction": "9e2766213dd3bd004afbc075f3daf20515c1202b2ba569447bee0976ef78377f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cda9e35bf7273e27ba9d59f48b0edefba85629f2c05de93ca510bece1de83fbe",
+            "id": "uniprot:Q14195",
+            "root": "9e2766213dd3bd004afbc075f3daf20515c1202b2ba569447bee0976ef78377f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T00:45:37.418Z"
+          },
+          "sig": "FSE50a2W_O3b4oZ61NVdR7JnPxczwHChyjXdt-HULM-ksKNhQHCQ2SwvaeDFrvcTIai_Uupueh0IV9zTZzgCBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Dihydropyrimidinase-related protein 3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14195.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:b6cbdb77bd997792d3b004222aec7f0af0f61a15377e64e3d6b2073419f14f1c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14195"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "570"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14195.json",
+        "field": "/sequence/length",
+        "digest": "sha256:085b2a38876eeddc33e3fbf612912d3d52a45c37cee95cf42cd3099d0a3fd8cb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14195"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q99962"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33893293%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:4ff5b1d6449d5e207248eb8aa6e547fff617cd7860fc0156fa22d69ebfdaf298"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14195",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "hrEpkO_e6N-BWDkXShd9wTB9bTkVjlR_tqgesS6xBFiux3Wv6npm6eMFhjGCY3Ak67EV9I9ov_Zmv6uK7CEVDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33893293"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33893293%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:4ff5b1d6449d5e207248eb8aa6e547fff617cd7860fc0156fa22d69ebfdaf298"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14195",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ep5vhQMnmAg-TQkRIpFEOoH1ihyDfKwNW_Swjzt0iPxwizXuuwPITQA66bj4y0gv9ZjzHZpsIRbPxkv7vbJFAA"
+        }
+      ]
+    }
+  ]
+}
