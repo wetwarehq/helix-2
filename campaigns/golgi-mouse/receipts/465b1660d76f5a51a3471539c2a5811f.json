@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P42866",
+  "root": "f0792506fe256b20c145dacb884308409af6dd3d4d89bd18c4ed6d8e85180911",
+  "receipt": {
+    "success": true,
+    "transaction": "f0792506fe256b20c145dacb884308409af6dd3d4d89bd18c4ed6d8e85180911",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4d37763dae47a24c11ff66a5f1ee8c6bf5651285e76abfa3676a7f455b5ab75b",
+            "id": "uniprot:P42866",
+            "root": "f0792506fe256b20c145dacb884308409af6dd3d4d89bd18c4ed6d8e85180911",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:44:08.661Z"
+          },
+          "sig": "T02aIlBJ9e4A5_f2TO3hwRmQqdNbpENFTOw0vXU1kOPU_sv1Qot5rKAat2rVvyDYbZ7e5n2DvpMY2KC8X2y9Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mu-type opioid receptor"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P42866.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:65f6e388a02727cdcbab27f120f9e4603ac75e53138a5b1d855e25316c7a3c51"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42866"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "398"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P42866.json",
+        "field": "/sequence/length",
+        "digest": "sha256:188c1fdca79d927f6e812133173fc41d3a4e57074de521020274caa9bb29af7d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42866"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:B2RSH2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37075112%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:01611f945ec1b8411d28b92baf824bad2a63b3403360decf32ef2966190be0c4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42866",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zRIoSLr7OBDwgsxkNM6xor2GWZpW73yK1EkBZFQeTvPPkU7KTXqkaFlgqhAF0erNtHLHr-ljr4WVzd2kEGLaCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37075112"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37075112%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:01611f945ec1b8411d28b92baf824bad2a63b3403360decf32ef2966190be0c4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42866",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "cCvWQqOqoXdubpvHX1TB-AtMzAXUNCbWWnUpcJ2uUdfU6pwkXnKbaS9Wg2NFM1Ji6Sfvon6vgMG6bGS-WbpBDA"
+        }
+      ]
+    }
+  ]
+}
