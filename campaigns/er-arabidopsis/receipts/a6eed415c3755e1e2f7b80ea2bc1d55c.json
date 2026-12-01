@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34591013",
+  "root": "48921214c18a75d79eeb67c3566472c25a47aa73326d6c18785393f479d63a72",
+  "receipt": {
+    "success": true,
+    "transaction": "48921214c18a75d79eeb67c3566472c25a47aa73326d6c18785393f479d63a72",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aab4d1d224ed5ce126696f44622c793d931c2732b83150559a141312cef8adec",
+            "id": "pmid:34591013",
+            "root": "48921214c18a75d79eeb67c3566472c25a47aa73326d6c18785393f479d63a72",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:39:38.309Z"
+          },
+          "sig": "yiBEaGYsdufzLY0SHJwQKSB8OggwNMLSx9epkxc9E8_94XDCg1jQkOnlCiCzqNBoHFzOlH9EoLMeF5XFPGo8AA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The YTHDF proteins ECT2 and ECT3 bind largely overlapping target sets and influence target mRNA abundance, not alternative polyadenylation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34591013%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ec6bea01f9b6efb6a439254573f93c1ee488a146d1369fe6c6918f544c6700b2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34591013"
+    }
+  ]
+}
