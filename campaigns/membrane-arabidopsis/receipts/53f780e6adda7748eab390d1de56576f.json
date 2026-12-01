@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9LQ02",
+  "root": "07fd381a154dddeb1357b79d5cfe46c64d0087a48f8903b83d3a370a2b60292e",
+  "receipt": {
+    "success": true,
+    "transaction": "07fd381a154dddeb1357b79d5cfe46c64d0087a48f8903b83d3a370a2b60292e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f713b230d28869cfa64bc6756352ba9dc3f40bd9a8e5742765e280d818f1e8ae",
+            "id": "uniprot:Q9LQ02",
+            "root": "07fd381a154dddeb1357b79d5cfe46c64d0087a48f8903b83d3a370a2b60292e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:30:02.061Z"
+          },
+          "sig": "6qEx1eWKvYLqiE671a4vO1KUvmkLFtL_nu42SwJCeBtTgu6nGcCsfj6gsFqlJ3CmieGdHVaCL77ODGn9T7c6DQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA-directed RNA polymerase IV subunit 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9LQ02.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0c6eeb3308b892104e2f57a590a364520e1d81a595a56039f2d32a91acc05965"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9LQ02"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1453"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9LQ02.json",
+        "field": "/sequence/length",
+        "digest": "sha256:53d2dd2504402eec1bc49ad74daf2e90c352f399842f3d5a3606892213c110fc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9LQ02"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9XI47"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39604359%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0cefc398de1f99221d2c466372777daf2e9ddafadf563d2bbae573959f5191e3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9LQ02",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "lX324SlM3GoM6SPiNjZyLZ4yO4za_duoafwD2DXu9cGKJMqZGgL9euvHHeZ4VijbikWbAy8QQBuXUcvYK1t2CQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39604359"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39604359%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0cefc398de1f99221d2c466372777daf2e9ddafadf563d2bbae573959f5191e3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9LQ02",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "kSQ9f30r8T5Da2QBmFcgkvP7Anup3bttpQxWET6tzNIP4pbUTjAzbBNaW7UB4HklbI1iGoDhmvgwkK5cYfaoAg"
+        }
+      ]
+    }
+  ]
+}
