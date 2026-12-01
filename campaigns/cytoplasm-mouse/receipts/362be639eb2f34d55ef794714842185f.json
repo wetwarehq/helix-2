@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P70377",
+  "root": "6105d0479b806ca9bf655f055a471b60b88da3668bd510abe9668eade7d49f87",
+  "receipt": {
+    "success": true,
+    "transaction": "6105d0479b806ca9bf655f055a471b60b88da3668bd510abe9668eade7d49f87",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "07d776028c2deb6759864fe45538ec17b5e74ee0d7537a8933fd75b66e6bd4b0",
+            "id": "uniprot:P70377",
+            "root": "6105d0479b806ca9bf655f055a471b60b88da3668bd510abe9668eade7d49f87",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:47:35.777Z"
+          },
+          "sig": "E1syRL8v9iB6hgfiaieLoAa0JOo_OG3xr4X0s7T7sw0FBorvPg0uQIFopm6x8gZosHvuYBRCooOros_3jGyCDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Fibroblast growth factor 13"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P70377.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1ac4199d941acb52a0cf865ef1d642fd7dbd3333e14dd13772498645316cfe6a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P70377"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "245"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P70377.json",
+        "field": "/sequence/length",
+        "digest": "sha256:011af72a910ac4acf367eef9e6b761e0980842c30d4e9809840f4141d5163ede"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P70377"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9JJV9"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40794434%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:110477ed87d4be754812981b329d8db9de56b5ffecdae1eeb32e2a98bf566375"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P70377",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "qjYTCMW68omBRkj-RPgADDbx8YUFVtQmaLl31h3TAL-hBMmgzDV4qnR96-EAoRdcGNcP50V7HTgqdnwFlHgTDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40794434"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40794434%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:110477ed87d4be754812981b329d8db9de56b5ffecdae1eeb32e2a98bf566375"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P70377",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "qFM3k02f2ny0GlmwPWa621X2Y5bqCTvFGKqDpzzqEG7SWLOzPVI2umNRFOk6CeFaqQr8TQIgv5XPvfkKgDb3BQ"
+        }
+      ]
+    }
+  ]
+}
