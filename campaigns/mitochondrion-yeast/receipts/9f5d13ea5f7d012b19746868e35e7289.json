@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P32606",
+  "root": "de99a76d92891621f472bd7b491e87df3e3f4d82944f9ec59b570f83deba9eed",
+  "receipt": {
+    "success": true,
+    "transaction": "de99a76d92891621f472bd7b491e87df3e3f4d82944f9ec59b570f83deba9eed",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "084b5fc56d9a9d344014a77d68fe90dd939e20fa2e11ee83eddf574dddacc638",
+            "id": "uniprot:P32606",
+            "root": "de99a76d92891621f472bd7b491e87df3e3f4d82944f9ec59b570f83deba9eed",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:56:17.915Z"
+          },
+          "sig": "UscvIaQj7NFrqUgz8oq2rPCptL-Uz4uwD11QYHZmls8bLdS9K9T9MIh7NUhNHKJbb6eDx9jPl21402RZ4P1aAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Putative mitochondrial translation system component PET127"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P32606.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:8c564f2ce9edf3f0d3e4110d489c1d0d90016beb05ec2b78603b20387896d9ee"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32606"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "800"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P32606.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1a1cf797fabe7f95836fabeca626907c77b3e6c9aff7c2290b396a238c69362e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32606"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P13433"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34665800%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3a8e9ae9824f0fc805cb140216d13c1af40a71d6de873866faae2d4b739c96f2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32606",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "MI8P57HSbx4Ytw4N4oGWsyTbXWrrY5Z6w-MUk0u4e_u9NSgk6znuJs6_ccNFdBXbT6B9iY6cToaNgmCrvT5vCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34665800"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34665800%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3a8e9ae9824f0fc805cb140216d13c1af40a71d6de873866faae2d4b739c96f2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32606",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "sOmO4G-EfNzdfEHyLwdt7Aav5csQCztdC0b9RFuyiogG85jkfX6SVw-4gMawA2XOwEg4mOzup2biDciTbjJSAQ"
+        }
+      ]
+    }
+  ]
+}
