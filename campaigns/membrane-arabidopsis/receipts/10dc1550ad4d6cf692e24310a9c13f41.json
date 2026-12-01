@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q39244",
+  "root": "09a4685d560f317fcc1bd28bf3ab7c1e9115f1616bcd7a498b30a1ef92a7a7ec",
+  "receipt": {
+    "success": true,
+    "transaction": "09a4685d560f317fcc1bd28bf3ab7c1e9115f1616bcd7a498b30a1ef92a7a7ec",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e476e74e726a8e4c1c924b4cb6a91f05a369d5563f92868636222f04e5155773",
+            "id": "uniprot:Q39244",
+            "root": "09a4685d560f317fcc1bd28bf3ab7c1e9115f1616bcd7a498b30a1ef92a7a7ec",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:42:25.058Z"
+          },
+          "sig": "B-jF0gBf_Epem2aIolEcwzRZndq0L0DXuYYdLyMcax2UYrlD8MzHOJN4vVy9BWaj-o8kRV4fLYGKVyBwcq0CCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "U1 small nuclear ribonucleoprotein A"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q39244.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:07cdce7e631d770f61f9f2b11a1918d06cd9be1e6aa2868c8343a3dcb70598d6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q39244"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "250"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q39244.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1e472b39b105d349bcd069c4a711b44a2fffb8e274714bb07ecfff69a9a7f67b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q39244"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9C952"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39313562%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:156fcdad0565aaf5de5eabdd4d0c7ca34c38648f1149ded8ad41bacbf643de11"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q39244",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1YWsuPXCE5N5lQIDCAKOoqHAo-LIumktLEIOwbl2CE7oC5tkM8mATV8kmqATiR33JPL4fMn0WH0uPqtE-N-2DQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39313562"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39313562%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:156fcdad0565aaf5de5eabdd4d0c7ca34c38648f1149ded8ad41bacbf643de11"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q39244",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "vKmHtY9_IpjE5_DEh5Bxb3SOOOABxOqFqHDrX854qrzNaeWpMT6SThL7ySI3IMcZ4r_LFkU37HRXs-uRpxYFCw"
+        }
+      ]
+    }
+  ]
+}
