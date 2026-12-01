@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40698142",
+  "root": "88091dcbf676469a2b039cd02fdd9c6a8ab0871a84ffb1f6a0f0aea6f64047ca",
+  "receipt": {
+    "success": true,
+    "transaction": "88091dcbf676469a2b039cd02fdd9c6a8ab0871a84ffb1f6a0f0aea6f64047ca",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2000263b8ecb6be8d9d92a6e6a074dbba95ad5646587c46bb612900f3c0e3fda",
+            "id": "pmid:40698142",
+            "root": "88091dcbf676469a2b039cd02fdd9c6a8ab0871a84ffb1f6a0f0aea6f64047ca",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:54:25.358Z"
+          },
+          "sig": "WrIeu2aXtmZ8nxD4kx6Nmmkefm9KAdOuuGFsoX_153zv_E1YybTfxgpLPuvg4_cupbJc1O7JvkpAl_-zQzl3Bg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Enzyme-independent functions of HDAC3 in the adult heart."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40698142%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:11e4783321b6d95896c66995408c1031d601a42322b796e82c0e6ecf35352a58"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40698142"
+    }
+  ]
+}
