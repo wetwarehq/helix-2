@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36341546",
+  "root": "83699c4ed8f0a9fb2186c02ef95864bedb86d47d813776b3c4aac43acdec416d",
+  "receipt": {
+    "success": true,
+    "transaction": "83699c4ed8f0a9fb2186c02ef95864bedb86d47d813776b3c4aac43acdec416d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6509e7f9a4b1454473da9e6d138b8dd0eb270b2f8a04714a76aed3d8aa8f9087",
+            "id": "pmid:36341546",
+            "root": "83699c4ed8f0a9fb2186c02ef95864bedb86d47d813776b3c4aac43acdec416d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:40:38.848Z"
+          },
+          "sig": "gropq6qjm1vTT_j2CK1pHqbmfuQ3QnXmRVFmFkxzit0vVDxXL6vBh4qW5VgiOwueMYI3Kr2DjrpLfCyqAHqGDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structure and functional mapping of the KRAB-KAP1 repressor complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36341546%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:63e28f9d71b5e785eee0f5cd294856e3a85f91fe2dcf4fa9a7cceb4ba0c98b78"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36341546"
+    }
+  ]
+}
