@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30239828",
+  "root": "ab29eb3f36777c6a6124d6afbccdbfa9cdc5ca3cbf83e93165e1bf8b1d8da932",
+  "receipt": {
+    "success": true,
+    "transaction": "ab29eb3f36777c6a6124d6afbccdbfa9cdc5ca3cbf83e93165e1bf8b1d8da932",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "568617f1a637eaa515bfa1b08ed979d67db25b1eeda8a7c93dc2f287813b56ab",
+            "id": "pmid:30239828",
+            "root": "ab29eb3f36777c6a6124d6afbccdbfa9cdc5ca3cbf83e93165e1bf8b1d8da932",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:33:12.263Z"
+          },
+          "sig": "D375MOHaUEP9oacqioWCCa97nGHS-rSPqov2VMhv-JZY-EWj1bwBk9bLZAJlIQTBzMkkBB18OQ4FpdtqDEaUBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A Rev-CBP80-eIF4AI complex drives Gag synthesis from the HIV-1 unspliced mRNA."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30239828%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9af8369f5be8a6f0d69c6603323012d7ae33696dc8e785139ac70e9c62dcc9e8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30239828"
+    }
+  ]
+}
