@@ -1,0 +1,44 @@
+{
+  "page": "ppr:PPR1230610",
+  "root": "397a9f09831a2c486412083a99f74f3508eb5cb2ead3a09cfa037b3433cc2f1d",
+  "receipt": {
+    "success": true,
+    "transaction": "397a9f09831a2c486412083a99f74f3508eb5cb2ead3a09cfa037b3433cc2f1d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2da9cbf113f1922e23dca34b4a2240b4ef0c91debfdafab727cffca14a222761",
+            "id": "ppr:PPR1230610",
+            "root": "397a9f09831a2c486412083a99f74f3508eb5cb2ead3a09cfa037b3433cc2f1d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:56:28.001Z"
+          },
+          "sig": "MvJm_VA62GgpJ6-to9EAiVIIDYwQhRCDJ-liWGg_0KAN4FChS4I8_tUaPZkpeKLt6F29vg4YYWSFe0Jd5vNhBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tuning the open-close equilibrium of Cereblon with small molecules influences protein degradation"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1230610%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2a182836ec7d6e52b1f3e2b5bd42bb987cb549a2f02081e0d065ba6ca77386e5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "ppr:PPR1230610"
+    }
+  ]
+}
