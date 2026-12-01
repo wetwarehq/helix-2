@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35042402",
+  "root": "64723837b97ab18bfa188dbbfa8675c71c39281e6aadb316ab806993ceb49d9f",
+  "receipt": {
+    "success": true,
+    "transaction": "64723837b97ab18bfa188dbbfa8675c71c39281e6aadb316ab806993ceb49d9f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "032ceee761070ca14ecc3072b672200513264fc5947243bb0eaf849e89985f27",
+            "id": "pmid:35042402",
+            "root": "64723837b97ab18bfa188dbbfa8675c71c39281e6aadb316ab806993ceb49d9f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:03:45.904Z"
+          },
+          "sig": "CEacRZDUMs66INVXYhAlM1p2XvZhCYDcBB7i4Jm1_ef233-H10Pik3WjhZw1ppKo2abWfNw-pXSfiLeaU0rPDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Kre28-Spc105 interaction is essential for Spc105 loading at the kinetochore."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35042402%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9fc405f80e4b8c587b5ddcccd44f6f32821b15551cabd8da793c4295c31215b0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35042402"
+    }
+  ]
+}
