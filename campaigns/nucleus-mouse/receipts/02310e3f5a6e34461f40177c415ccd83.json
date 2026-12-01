@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38575753",
+  "root": "dd86b3dac3e8c700202dc7c14e3de7f4555af59b406e1f7b1bfd8f6da36a846e",
+  "receipt": {
+    "success": true,
+    "transaction": "dd86b3dac3e8c700202dc7c14e3de7f4555af59b406e1f7b1bfd8f6da36a846e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a21eb31e4ac419b9273e5d1e6de048b947eddfb48da3a90e920565e02cc7a877",
+            "id": "pmid:38575753",
+            "root": "dd86b3dac3e8c700202dc7c14e3de7f4555af59b406e1f7b1bfd8f6da36a846e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T08:38:44.083Z"
+          },
+          "sig": "PF1Vigxo3oHbMLBsofB4VY67Ra1tUrxJ7v1qhSQxbjvpG_rfC4TJP6DkOqNFKmIsx4TlDoMwBGtUB0CJid01AQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Enzalutamide induces cytotoxicity in desmoplastic small round cell tumor independent of the androgen receptor."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38575753%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:99597787033eb857051e31c04c07830ba85ec2a9a64f620c87515aa64c115f44"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38575753"
+    }
+  ]
+}
