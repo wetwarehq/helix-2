@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38879015",
+  "root": "bf55b7ae6218a597385bbf9944e24115098ba14dc0b56225eddb6d14656c4f55",
+  "receipt": {
+    "success": true,
+    "transaction": "bf55b7ae6218a597385bbf9944e24115098ba14dc0b56225eddb6d14656c4f55",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a94d94111ff1d00b063e179ab50beb834f53de1d75ba751ec4ec82352bf77fa4",
+            "id": "pmid:38879015",
+            "root": "bf55b7ae6218a597385bbf9944e24115098ba14dc0b56225eddb6d14656c4f55",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:43:24.675Z"
+          },
+          "sig": "C3vw-3QQ5UZo_QnoqvZVbMQjfCovHeYSp4IJkp_sNpLPDprt7FFgQdmHVjq4Ql8Nnkgd7z3QhTsJpLjozG7FDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Designing monomeric IFN\u03b3: The significance of domain-swapped dimer structure in IFN\u03b3 immune responses."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38879015%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e82446b87bd06d3f29be05ad97de0b651539d8e5f1f21d96b5169492f18d32bb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38879015"
+    }
+  ]
+}
