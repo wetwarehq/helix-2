@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P18334",
+  "root": "b19783fe8dd47c57a0e24887b520a93679f9e3f682531267abca30c89eacd56d",
+  "receipt": {
+    "success": true,
+    "transaction": "b19783fe8dd47c57a0e24887b520a93679f9e3f682531267abca30c89eacd56d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cf2da9926085f82117a01f1884272d7fa06cfd5acc1c0904d621e484a33b820d",
+            "id": "uniprot:P18334",
+            "root": "b19783fe8dd47c57a0e24887b520a93679f9e3f682531267abca30c89eacd56d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:26:45.807Z"
+          },
+          "sig": "dCVe6Lba8FXhAssAoe49yoB1rGMl_z8DzxqKSK_My-DUwDduATY11Mr5jb5eFIguKioz1Vh09lxDHGopjFW9Bw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Casein kinase II subunit alpha"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P18334.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:9037f0cacf9c8ead9ff3ac0a467f22d159aa8af29c716894bf4c5efc9db583a6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18334"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "360"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P18334.json",
+        "field": "/sequence/length",
+        "digest": "sha256:838f461c2fa673cec73e6eecdafa88b127802d6cb0a61c53175197a122cb645a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18334"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:G5EGU9"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:27881437%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f9b58f3a026b26f470ecb7cc01b46bec3784be8de761c63cfb26663438141e3c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18334",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "7HR05dVMo2kF9dEDd-JoU7Hs_37FcrbdnzD8RV1ZfD_jfkSxKBI7cGrhI8svHo-UTHCjfikLwPyuuAqE9MjVBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:27881437"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:27881437%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f9b58f3a026b26f470ecb7cc01b46bec3784be8de761c63cfb26663438141e3c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18334",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "6kN49LLxkj8HIoSTjzSoU11uruYo-EluEj_22YS-WUH-J2z91GtEAB6vmcF-C2ndaWYScgFyRzctxV0_rN1xDw"
+        }
+      ]
+    }
+  ]
+}
