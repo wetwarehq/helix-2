@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36972404",
+  "root": "6fbc1a2d89ba1bf4e6392998e34b6fa9c08730e4dd90dab6f999a8918bd8e264",
+  "receipt": {
+    "success": true,
+    "transaction": "6fbc1a2d89ba1bf4e6392998e34b6fa9c08730e4dd90dab6f999a8918bd8e264",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b1258190f846189f332b65454209239915ec80b672c73e13d5bf7b76b2477749",
+            "id": "pmid:36972404",
+            "root": "6fbc1a2d89ba1bf4e6392998e34b6fa9c08730e4dd90dab6f999a8918bd8e264",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:39:42.956Z"
+          },
+          "sig": "CMbW7k2Dpx-OP9--gPn5hGYHcQ76nbW2mtr4RxnUdOtC686T6nOfpiXKP07bnwiSXEkL6ZddfdlVoPNnRb6pCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein S-acylation controls the subcellular localization and biological activity of PHYTOCHROME KINASE SUBSTRATE."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36972404%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4dfe0318abcd8f8e00127ba95d620b52c11d740474053416e9674782aa6166b4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36972404"
+    }
+  ]
+}
