@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36161446",
+  "root": "ed48ef15934b9a680400405293c93363267cfcf26ae582610e5e85226098f7b5",
+  "receipt": {
+    "success": true,
+    "transaction": "ed48ef15934b9a680400405293c93363267cfcf26ae582610e5e85226098f7b5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fbf8b5758a799e594cf40b1473dc75d606fd206c91ad131aa7fe6b9c0be5db48",
+            "id": "pmid:36161446",
+            "root": "ed48ef15934b9a680400405293c93363267cfcf26ae582610e5e85226098f7b5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:34:31.208Z"
+          },
+          "sig": "ZStic1JTGT29BaGRhABQ6rMqWQYoR47NQKgtRrx7NoofrW16PiUauztUcUG0YWHa8bhCgTrbOaJix4Igm97YCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The DEAD box RNA helicase DDX42 is an intrinsic inhibitor of positive-strand RNA viruses."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36161446%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:41009230596671063bf8ce68e293f4a566220fe02601b9e31f7e757d343b6450"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36161446"
+    }
+  ]
+}
