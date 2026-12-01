@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40703443",
+  "root": "29601f2196df342ba3fcc9b2a31ba87a981b0c75d0c55b6700fcaab1b8c6e3c2",
+  "receipt": {
+    "success": true,
+    "transaction": "29601f2196df342ba3fcc9b2a31ba87a981b0c75d0c55b6700fcaab1b8c6e3c2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7b8fa7a4a25bdc58cc7ea99bdc3246efb98d58b118917ed25f30892a9c36ca16",
+            "id": "pmid:40703443",
+            "root": "29601f2196df342ba3fcc9b2a31ba87a981b0c75d0c55b6700fcaab1b8c6e3c2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:41:33.185Z"
+          },
+          "sig": "smPqit7Me20fncyKCC43Z1_W7GDFKHcFG1U657VwBxHZbSBJANzr1Ssf5q0JTSnLi91wCtxwFdmvbN0-8XIHBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The E3 ubiquitin ligase DTX3L and the deubiquitinase USP28 fine-tune DNA repair through mutual regulation of their protein levels."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40703443%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ae044ece8600cf8190d1b75338fb4465393c931c999863a641f4e64d70a965e3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40703443"
+    }
+  ]
+}
