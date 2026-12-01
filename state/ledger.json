@@ -1,24 +1,24 @@
 {
   "calls": {
-    "anthropic/claude-haiku-5.5": 14008,
-    "anthropic/claude-sonnet-5.5": 2149,
-    "deepseek/deepseek-v4-flash": 237,
+    "anthropic/claude-haiku-5.5": 14988,
+    "anthropic/claude-sonnet-5.5": 2174,
+    "deepseek/deepseek-v4-flash": 511,
     "google/gemini-3.1-flash-lite": 2767,
-    "google/gemma-4-31b-it": 237
+    "google/gemma-4-31b-it": 510
   },
   "reads": {
-    "cheap": 7736,
+    "cheap": 8257,
     "mid": 2767,
-    "panel_a": 237,
-    "panel_b": 237,
-    "strong": 2149
+    "panel_a": 511,
+    "panel_b": 510,
+    "strong": 2174
   },
-  "spent": 5.622968165000003,
+  "spent": 5.857669244000027,
   "tokens": {
-    "anthropic/claude-haiku-5.5": 13702072,
-    "anthropic/claude-sonnet-5.5": 1504031,
-    "deepseek/deepseek-v4-flash": 120228,
+    "anthropic/claude-haiku-5.5": 14685574,
+    "anthropic/claude-sonnet-5.5": 1527734,
+    "deepseek/deepseek-v4-flash": 260096,
     "google/gemini-3.1-flash-lite": 1189827,
-    "google/gemma-4-31b-it": 121864
+    "google/gemma-4-31b-it": 261382
   }
 }

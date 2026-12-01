@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P07207",
+  "root": "136bb6d417f6957040d4a7f54bb23c74b7745efc12493291d087b6999fdf5cbd",
+  "receipt": {
+    "success": true,
+    "transaction": "136bb6d417f6957040d4a7f54bb23c74b7745efc12493291d087b6999fdf5cbd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "efacd880b722010d086b728cd3b2332a1521f2f24eea16e68b73c1ec3ba5df72",
+            "id": "uniprot:P07207",
+            "root": "136bb6d417f6957040d4a7f54bb23c74b7745efc12493291d087b6999fdf5cbd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:31:46.955Z"
+          },
+          "sig": "-2x4iGwTFAGvd2fydzjb3IWLRfSb-GXs78zgHCU242dgh4XKvZ4ueaHap_Ax998QKrm0-eDpnsWpWSnzwQtjCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Neurogenic locus Notch protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P07207.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1b64d328b1334bad914208fe420b289e2ce29f111770acdb60b33e162925aee6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07207"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "2703"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P07207.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f038ba9c0704d9592982863a3f42f4e65fddb98de431555e9af55d099d779425"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07207"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:37530"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38866325%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c6b76a4604ef9dbda7ce10b31335882a5973e1492c43d8b10bcc21b2b07f20f3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07207",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "XEmuUkiFUXZSWaH7R2KqXR8vnzQ9LLu0tgT12RQKRUMnrrgk0S9x5x7LQmCtC2IdN0IhPvOCHYW07tieqrZIDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38866325"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38866325%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c6b76a4604ef9dbda7ce10b31335882a5973e1492c43d8b10bcc21b2b07f20f3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07207",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5tsM-m6xVeSOECY-wJaAvRPPdA52WWQq7bDjDzLFelrY_7PPC9vYJITjMrBUsQ3Vu-0v7MhaZh4mnQlHYi4LAw"
+        }
+      ]
+    }
+  ]
+}
