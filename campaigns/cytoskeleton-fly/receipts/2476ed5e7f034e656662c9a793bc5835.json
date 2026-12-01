@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q99567",
+  "root": "bcca55483f187ceac1db77bac0c4578f6ee2574f2615b94b56cd89c7e0d81828",
+  "receipt": {
+    "success": true,
+    "transaction": "bcca55483f187ceac1db77bac0c4578f6ee2574f2615b94b56cd89c7e0d81828",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1c5a0443ec92250da72ec5c8888b726639dd2badfb14460b079600a59d3a7001",
+            "id": "uniprot:Q99567",
+            "root": "bcca55483f187ceac1db77bac0c4578f6ee2574f2615b94b56cd89c7e0d81828",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:47:41.604Z"
+          },
+          "sig": "GX9a1dD0hgpf8E3c4d48By1_xyEkgH62z9DZIRYWw4QFakbyNaSB9htfIB-bSXXGBh0wWeroC7UIjkelmuseCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nuclear pore complex protein Nup88"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99567.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ade1eedbdb9867483fa0920748a602360158152f7d4fac5bd48ecb25452881f7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99567"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "741"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99567.json",
+        "field": "/sequence/length",
+        "digest": "sha256:75f7313c20144e39edcf57a14733d074aee0c482320d5178ee0ef2f2608c2996"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99567"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q04206"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36845732%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b3a3e4cafd00847239353c8966758c751f93b81e3c4918ea8c2d8e3e2cfaf170"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99567",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "pr7cxlZZGjdnY2m5UOfCXaGHRRlC1FXNmYZCDoMGJBHDn1iFf3dn02nEwTF6Dq8FChF1mtYmG5s3Fk_gxwD4Cw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36845732"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36845732%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b3a3e4cafd00847239353c8966758c751f93b81e3c4918ea8c2d8e3e2cfaf170"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99567",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "egGGetpkdO4-1u8zBXs7XLDxmVycrEIjnrZjO14IUtR-zc5dyPtmQAMPCgfOesspFYwy-IEV77vvEBtnx46jDA"
+        }
+      ]
+    }
+  ]
+}
