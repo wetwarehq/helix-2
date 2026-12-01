@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35522669",
+  "root": "648fa2e3876267a07809562c781d0bd4127bb61e97b6f7dce59408130cdf7d98",
+  "receipt": {
+    "success": true,
+    "transaction": "648fa2e3876267a07809562c781d0bd4127bb61e97b6f7dce59408130cdf7d98",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "90174c6ce738e5c7a2f47091dc8d8ee4cc6316a0376fb920b2ee039d10ed29e7",
+            "id": "pmid:35522669",
+            "root": "648fa2e3876267a07809562c781d0bd4127bb61e97b6f7dce59408130cdf7d98",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T08:35:52.888Z"
+          },
+          "sig": "3rLfxqnOW6iX1kKNLRVFROoqIDZl7tOv8VuXIveH0KSWYgiHNapHaohaf-bOxA68RjA6BYoaEGW42z_xLTUBDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Differential mitochondrial protein interaction profile between human translocator protein and its A147T polymorphism variant."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35522669%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5c9603f3d63072b686ce6fc035e1e9791ac92cf0d8b3b3ad92127f415a712c95"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35522669"
+    }
+  ]
+}
