@@ -372,3 +372,40 @@
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5362, "t": "2026-12-01T02:53:35Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5362, "t": "2026-12-01T02:54:02Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 6.0721, "t": "2026-12-01T04:42:23Z"}
+{"kind": "skip", "paper": "PPR115694", "t": "2026-12-01T06:40:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR93481", "t": "2026-12-01T06:40:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR509616", "t": "2026-12-01T06:40:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR86932", "t": "2026-12-01T06:40:08Z", "why": "no cue window"}
+{"chars": 1439, "kind": "distil", "n": 2, "paper": "PPR22680", "t": "2026-12-01T06:40:09Z"}
+{"code": "unresolved", "gene": "rig-6", "kind": "refuse", "paper": "PPR22680", "partner": "sax-7", "t": "2026-12-01T06:40:12Z"}
+{"kind": "skip", "paper": "PPR117959", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR184407", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR189211", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR16122", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR10217", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR108442", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR431915", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR452927", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR282051", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR472429", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR73872", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR106789", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR15968", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR16103", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR369740", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR7453", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR27900", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR81830", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR531746", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR15670", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR536474", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR102677", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR249138", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR14978", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR388015", "t": "2026-12-01T06:40:12Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:G5ECL4", "ok": true, "paper": "PPR22680", "sentence": "Finally, we tested protein interaction of CASY-1 and BAM-2 in a co-immunoprecipitation assay and found that Flag-tagged CASY-1 binds to V5-tagged BAM-2 ( Figure 5F ).", "subject": "uniprot:G5ED46", "t": "2026-12-01T06:40:17Z", "trail": [["cheap", "bam-2", true], ["cheap", "CRP", false], ["cheap", "GCG", false], ["panel_a", "bam-2", true], ["panel_b", "bam-2", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:G5ED46\"}", "kind": "refused", "page": "uniprot:G5ED46", "status": 503, "t": "2026-12-01T06:41:18Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:G5ED46\"}", "kind": "refused", "page": "uniprot:G5ED46", "status": 503, "t": "2026-12-01T06:42:21Z"}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:28901288\"}", "kind": "refused", "page": "pmid:28901288", "status": 400, "t": "2026-12-01T06:44:13Z"}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:28901288\"}", "kind": "refused", "page": "pmid:28901288", "status": 400, "t": "2026-12-01T06:44:24Z"}
+{"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 6.2032, "t": "2026-12-01T06:44:24Z"}
