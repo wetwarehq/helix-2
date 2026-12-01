@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40593487",
+  "root": "7bc2917f47b0567571278e92e480a561ed7d1e384bd2e557c6bcf24aa7c50c54",
+  "receipt": {
+    "success": true,
+    "transaction": "7bc2917f47b0567571278e92e480a561ed7d1e384bd2e557c6bcf24aa7c50c54",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "22d9a1a8c776514d71e4f0e792af4f1f1da6227b186a1cce64c0e9c8c94f0c08",
+            "id": "pmid:40593487",
+            "root": "7bc2917f47b0567571278e92e480a561ed7d1e384bd2e557c6bcf24aa7c50c54",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:45:43.032Z"
+          },
+          "sig": "uqwSY_krdrCv575ri4XNG5HQ9Uoh9W1sXqVSpNTV2j0lLKhrjJKsQmiGieISyG7hTcRUTTZEjja_oH1mVElIAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Memantine inhibits calcium-permeable AMPA receptors."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40593487%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:668572434959e25e2a2f7dad5a146325b853f7a062fafb916d2487e7cbdd9e04"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40593487"
+    }
+  ]
+}
