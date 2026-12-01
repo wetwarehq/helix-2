@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36044574",
+  "root": "2cbbebdc5340a007cf856151c050fb857a7f03f43dc0912bd5731dd6d97a65bc",
+  "receipt": {
+    "success": true,
+    "transaction": "2cbbebdc5340a007cf856151c050fb857a7f03f43dc0912bd5731dd6d97a65bc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "562983b5df99e1d0fb791a99d7aa1fbf871d349868edba111f4dd4a314894776",
+            "id": "pmid:36044574",
+            "root": "2cbbebdc5340a007cf856151c050fb857a7f03f43dc0912bd5731dd6d97a65bc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:43:45.782Z"
+          },
+          "sig": "rE2WXoL1_9oOTxWVAKkK0Oz7iHaoAPtcyueaJojuovsWg0xQ3kpVSS4yx62YOhsv2WSUIzj29aMSIDpm4kYoAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural insights into crista junction formation by the Mic60-Mic19 complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36044574%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a26fb41da64113b29ab80aef77b8bcee740cee99b898cd534d70eb01c18607b6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36044574"
+    }
+  ]
+}
