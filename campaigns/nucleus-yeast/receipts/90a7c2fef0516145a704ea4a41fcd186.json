@@ -1,0 +1,44 @@
+{
+  "page": "pmid:28242692",
+  "root": "144f463ee9b164e681a10658ebf8c34cd6d77f84bf4a4c13e4fb55098187262d",
+  "receipt": {
+    "success": true,
+    "transaction": "144f463ee9b164e681a10658ebf8c34cd6d77f84bf4a4c13e4fb55098187262d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "82a933b31117eb38f35afc9b1a6f200e04b974e063a32ae6eb995ce1f9b0ff1a",
+            "id": "pmid:28242692",
+            "root": "144f463ee9b164e681a10658ebf8c34cd6d77f84bf4a4c13e4fb55098187262d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:10:24.403Z"
+          },
+          "sig": "vCAIqyMmw__WTgQHR0By2Q4q5ljuqu5bwZ_tYVA404P6fUEbHJ8lygiSWn6bkHTNC-vIabtDEyYptZ2eyhpnBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "LEM2 recruits CHMP7 for ESCRT-mediated nuclear envelope closure in fission yeast and human cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28242692%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8aba0e35fe288942b2b26bfa9e1eb52e32fb2dce55b49030ebb5084acca2e49d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:28242692"
+    }
+  ]
+}
