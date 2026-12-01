@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37910431",
+  "root": "766d6862c9271af1deb064707cebc77cea4f9e721306642db683034b0b2cb468",
+  "receipt": {
+    "success": true,
+    "transaction": "766d6862c9271af1deb064707cebc77cea4f9e721306642db683034b0b2cb468",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "49880cae04049da7a767385386437b17ee761cd0ae42f107758a5179fb63390f",
+            "id": "pmid:37910431",
+            "root": "766d6862c9271af1deb064707cebc77cea4f9e721306642db683034b0b2cb468",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:47:02.439Z"
+          },
+          "sig": "hgPtFBmEfdmrRvIvJ0Np6deIb72eAicTKiCM7JgjGqp6ZrkHSf7_2Ox9af7q0w0sKxzUOpfM0kHdHUfWItQDAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A human mitofusin 2 mutation can cause mitophagic cardiomyopathy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37910431%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:90ff4e950d8ee397fac55272503cf87d3a86e5a23335264ee9e169bd9af53ec1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37910431"
+    }
+  ]
+}
