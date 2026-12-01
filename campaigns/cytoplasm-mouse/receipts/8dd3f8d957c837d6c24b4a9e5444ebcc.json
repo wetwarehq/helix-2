@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39626965",
+  "root": "f559c1af7ac6ae239a8e028dafb3b1472022248fae04e5df2406a46d8ada1d01",
+  "receipt": {
+    "success": true,
+    "transaction": "f559c1af7ac6ae239a8e028dafb3b1472022248fae04e5df2406a46d8ada1d01",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b0eb890793a2c8ed16998262baf47d70407dccd5da2078589954fd94da8a2059",
+            "id": "pmid:39626965",
+            "root": "f559c1af7ac6ae239a8e028dafb3b1472022248fae04e5df2406a46d8ada1d01",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:49:52.445Z"
+          },
+          "sig": "CDjRKT9bRWFp-SrbfsNpZFObWH1DNvV99W61Cju4c1rGYhoJQlDqP26QCSKTR5McP8UFh-5kkB_LlrGWO9a3Dg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "&lt;i&gt;N&lt;/i&gt;-6-methyladenosine (m6A) promotes the nuclear retention of mRNAs with intact 5' splice site motifs."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39626965%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b926dea0f0110e8cba6400d5298e75c446f44bf1bbbd64009cc13866a542b540"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39626965"
+    }
+  ]
+}
