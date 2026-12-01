@@ -316,3 +316,40 @@
 {"kind": "verdict", "object": "uniprot:P16401", "ok": true, "paper": "PPR399138", "sentence": "One prominent example is a ubiquitin E3 ligase complex (KLHL13, KLHL22, CUL3, and BIRC6) that showed a robust interaction with the unmodified peptides ( Figure 4 G left panel).", "subject": "uniprot:Q9P2N7", "t": "2026-12-01T08:38:25Z", "trail": [["cheap", "unmodified peptides (H1-5)", true], ["cheap", "HBB", false], ["cheap", "GCG", false], ["panel_a", "unmodified peptides (H1-5)", true], ["panel_b", "unmodified peptides (H1-5)", true], ["panel_a", "MB", false], ["panel_b", "MB", false]]}
 {"kind": "verdict", "object": "uniprot:P16401", "ok": true, "paper": "PPR399138", "sentence": "Interestingly, the Nt-acetylated and phosphorylated version of the peptide preferentially bound a co-translational quality control factor PELOTA while disfavoring the interaction with a molecular chaperone HSPA6 ( Figure 4 G right panel).", "subject": "uniprot:Q9BRX2", "t": "2026-12-01T08:38:31Z", "trail": [["cheap", "the Nt-acetylated and phosphorylated version of the peptide (H1-5)", true], ["cheap", "ALB", false], ["cheap", "CALM1", false], ["panel_a", "the Nt-acetylated and phosphorylated version of the peptide (H1-5)", true], ["panel_b", "the Nt-acetylated and phosphorylated version of the peptide (H1-5)", true], ["panel_a", "APOA1", false], ["panel_b", "APOA1", false]]}
 {"kind": "post_error", "page": "uniprot:P10636", "stderr": "transcribe timed out", "t": "2026-12-01T09:34:39Z"}
+{"kind": "skip", "paper": "PPR210259", "t": "2026-12-01T09:35:31Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR423982", "t": "2026-12-01T09:35:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR468309", "t": "2026-12-01T09:35:31Z", "why": "no full text"}
+{"chars": 1752, "kind": "distil", "n": 1, "paper": "PPR20753", "t": "2026-12-01T09:35:33Z"}
+{"code": "unresolved", "gene": "Kr-h1", "kind": "refuse", "paper": "PPR20753", "partner": "dFOXO", "t": "2026-12-01T09:35:34Z"}
+{"kind": "skip", "paper": "PPR75775", "t": "2026-12-01T09:35:34Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR275564", "t": "2026-12-01T09:35:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR77187", "t": "2026-12-01T09:35:34Z", "why": "no cue window"}
+{"chars": 729, "kind": "distil", "n": 0, "paper": "PPR398930", "t": "2026-12-01T09:35:35Z"}
+{"kind": "skip", "paper": "PPR345332", "t": "2026-12-01T09:35:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR920220", "t": "2026-12-01T09:35:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR263143", "t": "2026-12-01T09:35:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR359040", "t": "2026-12-01T09:35:35Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR387601", "t": "2026-12-01T09:35:35Z", "why": "no cue window"}
+{"chars": 3562, "kind": "distil", "n": 4, "paper": "PPR177759", "t": "2026-12-01T09:35:37Z"}
+{"kind": "skip", "paper": "PPR409513", "t": "2026-12-01T09:35:38Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR205989", "t": "2026-12-01T09:35:38Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR574978", "t": "2026-12-01T09:35:38Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR107687", "t": "2026-12-01T09:35:38Z", "why": "no cue window"}
+{"chars": 422, "kind": "distil", "n": 1, "paper": "PPR448394", "t": "2026-12-01T09:35:39Z"}
+{"code": "unresolved", "gene": "Sarm1", "kind": "refuse", "paper": "PPR448394", "partner": "NMN", "t": "2026-12-01T09:35:41Z"}
+{"chars": 492, "kind": "distil", "n": 2, "paper": "PPR372265", "t": "2026-12-01T09:35:42Z"}
+{"code": "unresolved", "gene": "PLC\u03b4", "kind": "refuse", "paper": "PPR372265", "partner": "PIP2", "t": "2026-12-01T09:35:42Z"}
+{"code": "unresolved", "gene": "AKT", "kind": "refuse", "paper": "PPR372265", "partner": "PIP3", "t": "2026-12-01T09:35:44Z"}
+{"kind": "skip", "paper": "PPR495102", "t": "2026-12-01T09:35:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR498142", "t": "2026-12-01T09:35:44Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR460760", "t": "2026-12-01T09:35:44Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR373404", "t": "2026-12-01T09:35:44Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR374338", "t": "2026-12-01T09:35:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR423974", "t": "2026-12-01T09:35:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR127003", "t": "2026-12-01T09:35:44Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR86916", "t": "2026-12-01T09:35:44Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR689919", "t": "2026-12-01T09:35:44Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR229325", "t": "2026-12-01T09:35:44Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q9UHD2", "ok": true, "paper": "PPR177759", "sentence": "Furthermore, tau showed increased interaction with TBK1 in FTDP-17, but not control cases following co-IP ( Fig. 2 D ).", "subject": "uniprot:P10636", "t": "2026-12-01T09:35:49Z", "trail": [["cheap", "TBK1", true], ["cheap", "ACTB", false], ["cheap", "ALB", false], ["panel_a", "TBK1", true], ["panel_b", "TBK1", true], ["panel_a", "GAPDH", false], ["panel_b", "GAPDH", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:33965374\"}", "kind": "refused", "page": "pmid:33965374", "status": 503, "t": "2026-12-01T09:36:26Z"}
+{"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 6.1871, "t": "2026-12-01T09:36:58Z"}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33965374",
+  "root": "83213e7314febb3c11379152a18a9fd33261a55965364d0ddb8c502d498ad16c",
+  "receipt": {
+    "success": true,
+    "transaction": "83213e7314febb3c11379152a18a9fd33261a55965364d0ddb8c502d498ad16c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eddf1cfecf2a115195c9d8cb6008fea995fe4c9eba6f21e4067dbf554cc07e17",
+            "id": "pmid:33965374",
+            "root": "83213e7314febb3c11379152a18a9fd33261a55965364d0ddb8c502d498ad16c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T09:36:58.898Z"
+          },
+          "sig": "S5K6ykiEIUYG7uakPe5YgKWGLke9JP0Y5HQITbZIzYBYyccTq1B4nAAlXgWu0f4uVg5NSgsDYR1ptyv_c5AfBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TBK1 interacts with tau and enhances neurodegeneration in tauopathy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33965374%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2a1648b4a3ef9d5756190854c73773244d577286f342259a10d3c87894360e81"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33965374"
+    }
+  ]
+}
