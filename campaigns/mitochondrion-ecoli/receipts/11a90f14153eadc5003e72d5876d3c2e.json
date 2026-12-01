@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P30536",
+  "root": "dc226c70bf487edc37466392d542b5f6e8dfeb6d2da02cbfe9d5b2bf8dd070a7",
+  "receipt": {
+    "success": true,
+    "transaction": "dc226c70bf487edc37466392d542b5f6e8dfeb6d2da02cbfe9d5b2bf8dd070a7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "da49724e7fd03db7774350a52e9035f150b30295efd441f53fcffd7e9accf8bc",
+            "id": "uniprot:P30536",
+            "root": "dc226c70bf487edc37466392d542b5f6e8dfeb6d2da02cbfe9d5b2bf8dd070a7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T07:44:35.448Z"
+          },
+          "sig": "qPBTbiwWHIsGSdZv4JJapp4Rb3AbyH4jxlhADoh-mQ0n44slOfEi47-elIogjngo9WV5ZzSFr-absWsdRbWwCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Translocator protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P30536.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:8e93f6c2bd7aca44838ce0885e458dc17a9919e3215f95f2c4ca328d667e0b76"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P30536"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "169"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P30536.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f57e5cb1f4532c008183057ecc94283801fcb5afe2d1c190e3dfd38c4da08042"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P30536"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P27348"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35522669%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:4da3910362dc63bbc9aa3195f6b7031c0b28ab202f4e7c8a52886c6b94637fed"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P30536",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "jKvy4yESIycTId316oTrh91FPJO9vXI6zDX0qv8t7AUTGT1520JLX1-bdFeRaJDywVE1wow3cznMsySE3FzpAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35522669"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35522669%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:4da3910362dc63bbc9aa3195f6b7031c0b28ab202f4e7c8a52886c6b94637fed"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P30536",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "g6_B2MCFVtVDOLRF4WOZqLmTqlz40bjXyUfZSTM7BPMn8Y_If0WkTI5rQjxwF_gJP4sTkgnMyULmn55nOOumBg"
+        }
+      ]
+    }
+  ]
+}
