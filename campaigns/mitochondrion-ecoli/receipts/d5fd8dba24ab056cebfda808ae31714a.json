@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32695416",
+  "root": "d1508d5f1eb44249611a60569bfc6ac3711368138eedc2749a096ee50a2ae1a1",
+  "receipt": {
+    "success": true,
+    "transaction": "d1508d5f1eb44249611a60569bfc6ac3711368138eedc2749a096ee50a2ae1a1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a13865094ce528b39b5f90f100d94364313f212e87b32a81a49e08de69b2ab50",
+            "id": "pmid:32695416",
+            "root": "d1508d5f1eb44249611a60569bfc6ac3711368138eedc2749a096ee50a2ae1a1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T05:40:43.504Z"
+          },
+          "sig": "moasp6_J5zmUSfI_GIozkCtq1Z2HXHfHDXpmJsv_-K4mUKELuShqFK4fGCCDyXR8p6eQ-ygYfRMEbRp9EUgzCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Crystal structure and interaction studies of human DHTKD1 provide insight into a mitochondrial megacomplex in lysine catabolism."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32695416%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4caee1b539cd04ffda6975593be7dd496c14f3ccb6be5c96bd4618ded85fe626"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32695416"
+    }
+  ]
+}
