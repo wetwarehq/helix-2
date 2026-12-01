@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37629161",
+  "root": "524a08ebf15d8816635e570d4c16527be8457e932c4ce22741bd537a81650be1",
+  "receipt": {
+    "success": true,
+    "transaction": "524a08ebf15d8816635e570d4c16527be8457e932c4ce22741bd537a81650be1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dae2365d2c7bba4c8f2d393b59adb94aad4c2a661fc69605ca97865a98eca473",
+            "id": "pmid:37629161",
+            "root": "524a08ebf15d8816635e570d4c16527be8457e932c4ce22741bd537a81650be1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:21:46.349Z"
+          },
+          "sig": "8K9a3SwBLAxDeAtzEQfgA1YNDt0bsJ5guAZ0sowieEdQDZSVBux6Y9_C_cBhfI4G_ehNK7sljfIS3bEEVsSMDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ubiquitination Is a Novel Post-Translational Modification of VMP1 in Autophagy of Human Tumor Cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37629161%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a9b14f1ac97c032b04505ac88ade87dcb6abf85f4d24ffca2ea2204d5f2c6bd6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37629161"
+    }
+  ]
+}
