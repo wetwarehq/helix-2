@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40110710",
+  "root": "7aa912e08e7137f3072b65a69340ca0e19940f01e852361fb453807fe99c2f21",
+  "receipt": {
+    "success": true,
+    "transaction": "7aa912e08e7137f3072b65a69340ca0e19940f01e852361fb453807fe99c2f21",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fb0310eafee3970b5178e63cb0ad7e9b57ca46a5c47ee311a0f86b6c058b37da",
+            "id": "pmid:40110710",
+            "root": "7aa912e08e7137f3072b65a69340ca0e19940f01e852361fb453807fe99c2f21",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:36:45.749Z"
+          },
+          "sig": "YfP1uRvOZkClr0DlZDE72Lj5ra2sqsyQ2u17wUDJDPZWc4xP6GglCzL5qdX484fAiP7B5e3pMQypeA6bdkX9BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Rab40 GTPases regulate AMBRA1-mediated transcription and cell migration."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40110710%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:787b315a3377d33bad70f627d1c5280578165ac44cc92f92f6103127527ecfe3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40110710"
+    }
+  ]
+}
