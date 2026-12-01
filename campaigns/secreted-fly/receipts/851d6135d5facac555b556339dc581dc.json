@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34376687",
+  "root": "1c965a76aafed9575a7a9bafe1b4181904a2174fec91a60c3e4a1dba92f23ff0",
+  "receipt": {
+    "success": true,
+    "transaction": "1c965a76aafed9575a7a9bafe1b4181904a2174fec91a60c3e4a1dba92f23ff0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b351c2a56a57cd4483a37cd47ecbd8d8c7aae437dff130f3692319046b3efa03",
+            "id": "pmid:34376687",
+            "root": "1c965a76aafed9575a7a9bafe1b4181904a2174fec91a60c3e4a1dba92f23ff0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T08:35:34.159Z"
+          },
+          "sig": "1W7mTKvByOnYsjLBovJkM56ZT0gS5E3gw3U4bigVPqL0pmFlvXVYWMy2CnPBOYXS6-nQIfqeNEhzIkZcBzGHBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The sugar-responsive enteroendocrine neuropeptide F regulates lipid metabolism through glucagon-like and insulin-like hormones in Drosophila melanogaster."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34376687%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9fb456f95e0baddd7700ee30b26483e0cba5266c30cddb9b7f6dadf9bfc4e6e1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34376687"
+    }
+  ]
+}
