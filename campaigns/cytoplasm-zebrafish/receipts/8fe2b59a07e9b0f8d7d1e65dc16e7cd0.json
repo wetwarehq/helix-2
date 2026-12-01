@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9Y5S1",
+  "root": "fb50f33fdf3771758da0dc023e9807cf27abd1ba53b83dfc85228e9968da9b07",
+  "receipt": {
+    "success": true,
+    "transaction": "fb50f33fdf3771758da0dc023e9807cf27abd1ba53b83dfc85228e9968da9b07",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "287613f60f394996a6e3156538bed254a172363906f89876e2469c0f7f14d9a3",
+            "id": "uniprot:Q9Y5S1",
+            "root": "fb50f33fdf3771758da0dc023e9807cf27abd1ba53b83dfc85228e9968da9b07",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:39:43.263Z"
+          },
+          "sig": "sb9RW00ybtpXIO0FaykhW6RmgM8vHkT76QpD94MENaK49WPVwN5Je82c5jkCAB_XMvUKS_Z50hUsRCUD6WVLDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Transient receptor potential cation channel subfamily V member 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y5S1.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e8d96fdd36669c6e9dcf69aa08d09e27df42825740a419131a6c63f5876a50d8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y5S1"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "764"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y5S1.json",
+        "field": "/sequence/length",
+        "digest": "sha256:aaee0ce51abf0849e68b257ab97d83a36d9d082916b939cd1012f27d7f6bb873"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y5S1"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:69478"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32804077%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e237db52c8340cca682d8737d89182d595d1db21de1d920274f8338efb715393"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y5S1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "s5T3Ayr2dTFu5OFfRijR7DfeiybClwHo0HmSeUFX0fl-0VvUOTGVMGipKfVZDWXD1luEXACimeBsgzOcnPIeAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32804077"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32804077%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e237db52c8340cca682d8737d89182d595d1db21de1d920274f8338efb715393"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y5S1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_AEgx31ZL2muh9Wzshyy-ElS7TqZ3I3RFITL2ouPG8nUPu98PFqt7GNDv16lxSYZ9cNulMB1Zh8v2kEvuZcNDQ"
+        }
+      ]
+    }
+  ]
+}
