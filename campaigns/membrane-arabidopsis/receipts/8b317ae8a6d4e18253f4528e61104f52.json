@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9XFD1",
+  "root": "225e9f8aae77ff39db49b89d561ba8fbcac825603cabe9d9476627426c098753",
+  "receipt": {
+    "success": true,
+    "transaction": "225e9f8aae77ff39db49b89d561ba8fbcac825603cabe9d9476627426c098753",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d4a6d8f52b6f1b9a20c3ddee90940e692d6e4a5ffa31f19e4a9dda5f5b17e132",
+            "id": "uniprot:Q9XFD1",
+            "root": "225e9f8aae77ff39db49b89d561ba8fbcac825603cabe9d9476627426c098753",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:43:02.986Z"
+          },
+          "sig": "KfM2sCUSqqX0kht5LCogHqgMocOL7uT7Ofab8n1Zpv0RqPAFphxSIzjqXBJaAjOR-KZnRK7IDi0prClijuHNDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nuclear cap-binding protein subunit 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9XFD1.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:bc01d2a404c94e08951ca17e7460983e168c8f7ff25a320fa6dbe80cd91f83aa"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9XFD1"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "257"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9XFD1.json",
+        "field": "/sequence/length",
+        "digest": "sha256:4c970004b0678d439f177e77d3cabdb7e9a44df770948ddc2467cbc76b7211c3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9XFD1"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q39244"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39313562%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:156fcdad0565aaf5de5eabdd4d0c7ca34c38648f1149ded8ad41bacbf643de11"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9XFD1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "OrjZ9KddpmC2AgNAd0ga_FN6mS3s8TmdrqkYGM8qxFNQoAyeOe3sLQ4RfAbXPQ3_sArDnFK2vAM9EGD4I84cAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39313562"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39313562%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:156fcdad0565aaf5de5eabdd4d0c7ca34c38648f1149ded8ad41bacbf643de11"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9XFD1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "mKNs-Y8aQ2wU2-l1i0JlIdFTEn3-4t_KwINrfDirHvY3OV1xGJmlXo7YfYOlh6w9_5NwF69VDlyncXLtItNJBg"
+        }
+      ]
+    }
+  ]
+}
