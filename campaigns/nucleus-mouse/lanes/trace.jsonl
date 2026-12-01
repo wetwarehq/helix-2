@@ -873,3 +873,56 @@
 {"kind": "verdict", "object": "uniprot:Q61221", "ok": false, "paper": "PPR761016", "sentence": "The results showed that the interaction between HIF-1\u03b1 and PKM2 was decreased by TIPE interference, whereas the interaction was increased when TIPE was overexpressed ( Figure 3F, G ).", "subject": "uniprot:P52480", "t": "2026-12-01T06:37:31Z", "trail": [["cheap", "HIF-1\u03b1 (HIF1A)", false]]}
 {"kind": "verdict", "object": "uniprot:Q9JHD1", "ok": false, "paper": "PPR1019135", "sentence": "BRCA2 comprises a transactivation domain in its N-terminus 51 whose activity requires its interaction with the acetyl-transferase PCAF 12 .", "subject": "uniprot:P97929", "t": "2026-12-01T06:37:32Z", "trail": [["cheap", "PCAF (Kat2b)", false]]}
 {"kind": "verdict", "object": "uniprot:P83917", "ok": true, "paper": "PPR768091", "sentence": "However, the detailed mechanism of how the SUV420H2 HTM binds to HP1 remains elusive.", "subject": "uniprot:Q6Q783", "t": "2026-12-01T06:37:36Z", "trail": [["cheap", "HP1 (Cbx1)", true], ["cheap", "GCG", false], ["cheap", "CALM1", false], ["panel_a", "HP1 (Cbx1)", true], ["panel_b", "HP1 (Cbx1)", true], ["panel_a", "GAPDH", false], ["panel_b", "GAPDH", false]]}
+{"kind": "skip", "paper": "PPR1076908", "t": "2026-12-01T06:40:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR930579", "t": "2026-12-01T06:40:53Z", "why": "no cue window"}
+{"chars": 1232, "kind": "distil", "n": 4, "paper": "PPR942688", "t": "2026-12-01T06:40:56Z"}
+{"code": "unresolved", "gene": "Catsper1", "kind": "refuse", "paper": "PPR942688", "partner": "Catspergamma", "t": "2026-12-01T06:40:58Z"}
+{"code": "unresolved", "gene": "Catsper1", "kind": "refuse", "paper": "PPR942688", "partner": "Catspergamma", "t": "2026-12-01T06:40:58Z"}
+{"kind": "skip", "paper": "PPR1232524", "t": "2026-12-01T06:40:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1062956", "t": "2026-12-01T06:40:58Z", "why": "no cue window"}
+{"chars": 8946, "kind": "distil", "n": 4, "paper": "PPR753212", "t": "2026-12-01T06:41:01Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR753212", "t": "2026-12-01T06:41:01Z"}
+{"kind": "skip", "paper": "PPR1107776", "t": "2026-12-01T06:41:02Z", "why": "no cue window"}
+{"chars": 795, "kind": "distil", "n": 0, "paper": "PPR1125739", "t": "2026-12-01T06:41:03Z"}
+{"kind": "skip", "paper": "PPR1107274", "t": "2026-12-01T06:41:03Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1090528", "t": "2026-12-01T06:41:03Z", "why": "no cue window"}
+{"chars": 557, "kind": "distil", "n": 1, "paper": "PPR1108262", "t": "2026-12-01T06:41:04Z"}
+{"code": "unresolved", "gene": "FOLR1", "kind": "refuse", "paper": "PPR1108262", "partner": "Folr1", "t": "2026-12-01T06:41:05Z"}
+{"chars": 1403, "kind": "distil", "n": 0, "paper": "PPR900431", "t": "2026-12-01T06:41:06Z"}
+{"kind": "skip", "paper": "PPR1055062", "t": "2026-12-01T06:41:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1011616", "t": "2026-12-01T06:41:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR981665", "t": "2026-12-01T06:41:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1029231", "t": "2026-12-01T06:41:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1007968", "t": "2026-12-01T06:41:06Z", "why": "no cue window"}
+{"chars": 1133, "kind": "distil", "n": 0, "paper": "PPR177724", "t": "2026-12-01T06:41:07Z"}
+{"kind": "skip", "paper": "PPR1094396", "t": "2026-12-01T06:41:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR982365", "t": "2026-12-01T06:41:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1224612", "t": "2026-12-01T06:41:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1043345", "t": "2026-12-01T06:41:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1109245", "t": "2026-12-01T06:41:07Z", "why": "no cue window"}
+{"chars": 707, "kind": "distil", "n": 1, "paper": "PPR768899", "t": "2026-12-01T06:41:08Z"}
+{"chars": 772, "kind": "distil", "n": 1, "paper": "PPR1011622", "t": "2026-12-01T06:41:12Z"}
+{"chars": 2790, "kind": "distil", "n": 4, "paper": "PPR893798", "t": "2026-12-01T06:41:16Z"}
+{"chars": 2572, "kind": "distil", "n": 2, "paper": "PPR1007991", "t": "2026-12-01T06:41:22Z"}
+{"code": "unresolved", "gene": "Ca4", "kind": "refuse", "paper": "PPR1007991", "partner": "AAV9", "t": "2026-12-01T06:41:23Z"}
+{"code": "unresolved", "gene": "Lrp6", "kind": "refuse", "paper": "PPR1007991", "partner": "Lrp6", "t": "2026-12-01T06:41:24Z"}
+{"chars": 1550, "kind": "distil", "n": 2, "paper": "PPR1232021", "t": "2026-12-01T06:41:26Z"}
+{"kind": "skip", "paper": "PPR950394", "t": "2026-12-01T06:41:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1085639", "t": "2026-12-01T06:41:28Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:E9Q9F6", "ok": false, "paper": "PPR942688", "sentence": "Truncation of the canopy roof alters the interaction of CATSPER\u03b5 with \u03b4 and \u03b3, impairing \u03b5 incorporation into the canopy and thus into the entire CatSper channel complex ( Figs. 3 and 4 ).", "subject": "uniprot:Q91ZR5", "t": "2026-12-01T06:41:29Z", "trail": [["cheap", "\u03b4 (Catsperd)", false]]}
+{"kind": "verdict", "object": "uniprot:Q99104", "ok": true, "paper": "PPR753212", "sentence": "Taking together, we identified the middle portion of Mlph-ABD (residues 446\u2013571) as the core of the novel binding site for Myo5a-MTD.", "subject": "uniprot:Q91V27", "t": "2026-12-01T06:41:36Z", "trail": [["cheap", "Myo5a-MTD (Myo5a)", true], ["cheap", "TTR", false], ["cheap", "CRP", false], ["panel_a", "Myo5a-MTD (Myo5a)", true], ["panel_b", "Myo5a-MTD (Myo5a)", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:Q9WU42", "ok": false, "paper": "PPR768899", "sentence": "Next, we examined the effect of the R306C mutation, which disrupts MeCP2 binding to the transcriptional co-repressor NCoR/SMRT (nuclear receptor corepressor/silencing mediator of retinoic acid and thyroid hormone receptor) complex ( Fig. 5F ) ( 80 , 85 ).", "subject": "uniprot:Q9Z2D6", "t": "2026-12-01T06:41:37Z", "trail": [["cheap", "Ncor2", false]]}
+{"kind": "verdict", "object": "uniprot:Q62296", "ok": true, "paper": "PPR1011622", "sentence": "We further confirmed VGLL1 binding to TEAD4 in BMP4-IWP2-treated TE-like cells by coimmunoprecipitation ( SI Appendix , Fig. S5 B ).", "subject": "uniprot:Q99NC0", "t": "2026-12-01T06:41:43Z", "trail": [["cheap", "TEAD4", true], ["cheap", "INS", false], ["cheap", "GCG", false], ["panel_a", "TEAD4", true], ["panel_b", "TEAD4", true], ["panel_a", "HBB", false], ["panel_b", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:P56959", "ok": false, "paper": "PPR893798", "sentence": "Consistent with its association with PS, many known paraspeckle proteins (PSPs)\u2014including FUS, HNRNPK, NONO, RBM14, and SFPQ\u2014were strongly enriched in UV-crosslinked SRSF5 pulldowns after limited RNase I digestion (generating \u223c150 nt RNA fragments) as well as complete RNase T1/A digestion (which preserves only tightly bound complexes) (Fig. 1C and Supplementary Table S1 ).", "subject": "uniprot:O35326", "t": "2026-12-01T06:41:44Z", "trail": [["cheap", "Fus", false]]}
+{"kind": "verdict", "object": "uniprot:P61979", "ok": false, "paper": "PPR893798", "sentence": "Consistent with its association with PS, many known paraspeckle proteins (PSPs)\u2014including FUS, HNRNPK, NONO, RBM14, and SFPQ\u2014were strongly enriched in UV-crosslinked SRSF5 pulldowns after limited RNase I digestion (generating \u223c150 nt RNA fragments) as well as complete RNase T1/A digestion (which preserves only tightly bound complexes) (Fig. 1C and Supplementary Table S1 ).", "subject": "uniprot:O35326", "t": "2026-12-01T06:41:45Z", "trail": [["cheap", "Hnrnpk", false]]}
+{"kind": "verdict", "object": "uniprot:Q99K48", "ok": false, "paper": "PPR893798", "sentence": "Consistent with its association with PS, many known paraspeckle proteins (PSPs)\u2014including FUS, HNRNPK, NONO, RBM14, and SFPQ\u2014were strongly enriched in UV-crosslinked SRSF5 pulldowns after limited RNase I digestion (generating \u223c150 nt RNA fragments) as well as complete RNase T1/A digestion (which preserves only tightly bound complexes) (Fig. 1C and Supplementary Table S1 ).", "subject": "uniprot:O35326", "t": "2026-12-01T06:41:45Z", "trail": [["cheap", "Nono", false]]}
+{"kind": "verdict", "object": "uniprot:Q8VIJ6", "ok": false, "paper": "PPR893798", "sentence": "Consistent with its association with PS, many known paraspeckle proteins (PSPs)\u2014including FUS, HNRNPK, NONO, RBM14, and SFPQ\u2014were strongly enriched in UV-crosslinked SRSF5 pulldowns after limited RNase I digestion (generating \u223c150 nt RN", "subject": "uniprot:O35326", "t": "2026-12-01T06:41:46Z", "trail": [["cheap", "Sfpq", false]]}
+{"kind": "verdict", "object": "uniprot:Q61735", "ok": true, "paper": "PPR1232021", "sentence": "Furthermore, immunofluorescence analysis demonstrated that SIRP\u03b1 ECD could bind the CD47 ligand in a manner similar to the native CD47\u2013SIRP\u03b1 interaction during macrophage and tumor cell co-culture (Fig. 3 D).", "subject": "uniprot:P97797", "t": "2026-12-01T06:41:57Z", "trail": [["cheap", "CD47 ligand (Cd47)", true], ["cheap", "TTR", false], ["cheap", "CRP", false], ["panel_a", "CD47 ligand (Cd47)", true], ["panel_b", "CD47 ligand (Cd47)", true], ["panel_a", "HBB", false], ["panel_b", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:P35235", "ok": false, "paper": "PPR1232021", "sentence": "Third, we assessed SHP2 abundance in Flag antibody-precipitated proteins from macrophages overexpressing SIRP\u03b1 ECD -Flag and SIRP\u03b1-Flag, and found that SHP2 enrichment was apparently reduced upon SIRP\u03b1 ECD co-expression (Fig. 3 E), confirming that SIRP\u03b1 ECD disrupts the interaction between ITIM and SHP2 via a negative dominant manner.", "subject": "uniprot:P97797", "t": "2026-12-01T06:41:58Z", "trail": [["cheap", "SHP2 (Ptpn11)", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P97797\"}", "kind": "refused", "page": "uniprot:P97797", "status": 503, "t": "2026-12-01T06:42:50Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P97797\"}", "kind": "refused", "page": "uniprot:P97797", "status": 503, "t": "2026-12-01T06:43:14Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P97797\"}", "kind": "refused", "page": "uniprot:P97797", "status": 503, "t": "2026-12-01T06:45:10Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P97797\"}", "kind": "refused", "page": "uniprot:P97797", "status": 503, "t": "2026-12-01T06:46:26Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:42192422\"}", "kind": "refused", "page": "pmid:42192422", "status": 503, "t": "2026-12-01T06:47:39Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:42192422\"}", "kind": "refused", "page": "pmid:42192422", "status": 503, "t": "2026-12-01T06:47:53Z"}
+{"candidates": 10, "kind": "turn", "papers": 30, "released": 3, "sealed": 4, "spent": 6.2041, "t": "2026-12-01T06:48:41Z"}
