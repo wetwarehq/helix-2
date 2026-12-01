@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37850655",
+  "root": "c813f4344cc722c698c64243ab3e28e4c4a71ddc2a6c6c283998b23fcc29349b",
+  "receipt": {
+    "success": true,
+    "transaction": "c813f4344cc722c698c64243ab3e28e4c4a71ddc2a6c6c283998b23fcc29349b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "11c0ee437b03f7b4e4a6c9536e2d5c837c4857930704d76216bfe0e7a1608853",
+            "id": "pmid:37850655",
+            "root": "c813f4344cc722c698c64243ab3e28e4c4a71ddc2a6c6c283998b23fcc29349b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:39:14.876Z"
+          },
+          "sig": "PPypzCopmBCn6ulqZVevyV0OAyEEv7jyValzGmrOIiGORIHCFMC4Xc8gKWBIVN-eJcYhlhwYIAfqwhMnCLLmCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Rad53 regulates the lifetime of Rdh54 at homologous recombination intermediates."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37850655%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d2d947345a84d2c37ee1e750a2483f22629d883376258b9c67f9c4fe538b0314"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37850655"
+    }
+  ]
+}
