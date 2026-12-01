@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35042901",
+  "root": "c030603101f9489118bfed6e2b9c5dd210db5082e9a552059e918c0ba8f3086f",
+  "receipt": {
+    "success": true,
+    "transaction": "c030603101f9489118bfed6e2b9c5dd210db5082e9a552059e918c0ba8f3086f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c76a39a20cb87c1e189c454c987cc474df5986e38940b8dfc4ce666fb8910ce9",
+            "id": "pmid:35042901",
+            "root": "c030603101f9489118bfed6e2b9c5dd210db5082e9a552059e918c0ba8f3086f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:50:57.435Z"
+          },
+          "sig": "tt_7ajewMiUC-qXr8JawkuA41LytbN6m0Tt6mCLGwhKLxzypioioi6WIMJhPRCCUGTnUmtScOu6yJU5DrkigDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mutations affecting the N-terminal domains of SHANK3 point to different pathomechanisms in neurodevelopmental disorders."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35042901%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1ff515b7177a33eb4fafd7af23345ac95203bd830c7bf8e39e67dd7d2b38ade7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35042901"
+    }
+  ]
+}
