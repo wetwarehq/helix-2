@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32500121",
+  "root": "82d6694f577972f5d1ec308839ec7a60903b049f76ba635634f54f27598a78b3",
+  "receipt": {
+    "success": true,
+    "transaction": "82d6694f577972f5d1ec308839ec7a60903b049f76ba635634f54f27598a78b3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ad4ca98a571d302931d41962a330fadcf80dbb950610cde1f4e5a217da9280ed",
+            "id": "pmid:32500121",
+            "root": "82d6694f577972f5d1ec308839ec7a60903b049f76ba635634f54f27598a78b3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:54:06.479Z"
+          },
+          "sig": "hFDUvMpzp3I6YgEQKqsNonXrzX3VMvzP_ALzkYiy-I1YyoczU9uPCZjiyl--fC2iJzenPPXa-ydAaZea_7oXAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Bridging Integrator-1 protein loss in Alzheimer's disease promotes synaptic tau accumulation and disrupts tau release."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32500121%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b8e17603e0009feb4e65f2549df1a32a0f7932905ac6e66d7f4f291731b1c66a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32500121"
+    }
+  ]
+}
