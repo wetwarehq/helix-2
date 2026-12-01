@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9Y4W6",
+  "root": "a2ba1b780b1dbe8eeb88a12b7d090acfd5e51cab651cbe355c3a83f86e546fc9",
+  "receipt": {
+    "success": true,
+    "transaction": "a2ba1b780b1dbe8eeb88a12b7d090acfd5e51cab651cbe355c3a83f86e546fc9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1e5c4b163e2c7dc9cfc5d12a0f056acbe50083d143cc869f296b682618da30e7",
+            "id": "uniprot:Q9Y4W6",
+            "root": "a2ba1b780b1dbe8eeb88a12b7d090acfd5e51cab651cbe355c3a83f86e546fc9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:15:23.155Z"
+          },
+          "sig": "mRHwhm29n0VWk3xtZELUGFe_7eJZlsdxAr-STF-6dHEpZKqsjgAJemXvURj39_I-Xmex3TDD1irIZWzvPAMsAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mitochondrial inner membrane m-AAA protease component AFG3L2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y4W6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:55f36833ed70c71d2a98fe127fdb62f4ee5298b2d05df646081e0f612714dabb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y4W6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "797"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y4W6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f7abf2a084c3668c7b90654bf01205085e5d0219ffad0564904e5c923af11523"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y4W6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9UQ90"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33075064%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0141b960e4c9ff30ddb20192dff23a39b3c81aa345913673153727851895a2f9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y4W6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9yRJ1_CehjUai3JS2HmUzDPDW0-1SwsMYFyvRz9I-NdTF3-hi7dzN_XLX3xAkFHyCinVYDAAzAP44CgU3NnzDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33075064"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33075064%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0141b960e4c9ff30ddb20192dff23a39b3c81aa345913673153727851895a2f9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y4W6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HXG7aHxtkJwle-aHXSp5uxZX6VOG65OxPTLXPDEBQXMuPpPzCG70xJQiITbWNAgcM498AlvrQngzkeKustHnBw"
+        }
+      ]
+    }
+  ]
+}

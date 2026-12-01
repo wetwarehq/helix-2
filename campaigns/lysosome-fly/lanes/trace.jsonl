@@ -162,3 +162,43 @@
 {"kind": "verdict", "object": "uniprot:Q9CQV6", "ok": false, "paper": "PPR141159", "sentence": "AURKA still interacted with PHB2 when Ser39 was converted into an Ala, indicating that the phosphorylation of this residue is not necessary for AURKA and PHB2 to interact ( Figs 6C and S6A ).", "subject": "uniprot:P97477", "t": "2026-11-30T23:43:34Z", "trail": [["cheap", "MAP1LC3", false]]}
 {"candidates": 7, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 4.7094, "t": "2026-11-30T23:43:34Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.4879, "t": "2026-12-01T01:35:38Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.496, "t": "2026-12-01T01:47:08Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5132, "t": "2026-12-01T02:02:51Z"}
+{"kind": "skip", "paper": "PPR445471", "t": "2026-12-01T02:14:53Z", "why": "no cue window"}
+{"chars": 1945, "kind": "distil", "n": 2, "paper": "PPR55844", "t": "2026-12-01T02:14:55Z"}
+{"code": "unresolved", "gene": "Arg170", "kind": "refuse", "paper": "PPR55844", "partner": "Tyr230", "t": "2026-12-01T02:14:56Z"}
+{"code": "unresolved", "gene": "Arg165", "kind": "refuse", "paper": "PPR55844", "partner": "Phe94", "t": "2026-12-01T02:14:58Z"}
+{"kind": "skip", "paper": "PPR349932", "t": "2026-12-01T02:14:58Z", "why": "no cue window"}
+{"chars": 663, "kind": "distil", "n": 0, "paper": "PPR225597", "t": "2026-12-01T02:14:58Z"}
+{"kind": "skip", "paper": "PPR449656", "t": "2026-12-01T02:14:58Z", "why": "no cue window"}
+{"chars": 149, "kind": "distil", "n": 0, "paper": "PPR263117", "t": "2026-12-01T02:14:59Z"}
+{"chars": 945, "kind": "distil", "n": 0, "paper": "PPR347992", "t": "2026-12-01T02:15:00Z"}
+{"chars": 778, "kind": "distil", "n": 1, "paper": "PPR46202", "t": "2026-12-01T02:15:02Z"}
+{"code": "unresolved", "gene": "TAB2", "kind": "refuse", "paper": "PPR46202", "partner": "Lys63-linked polyubiquitin chains", "t": "2026-12-01T02:15:04Z"}
+{"kind": "skip", "paper": "PPR380939", "t": "2026-12-01T02:15:04Z", "why": "no cue window"}
+{"chars": 945, "kind": "distil", "n": 1, "paper": "PPR107816", "t": "2026-12-01T02:15:05Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR107816", "t": "2026-12-01T02:15:05Z"}
+{"kind": "skip", "paper": "PPR68176", "t": "2026-12-01T02:15:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR190445", "t": "2026-12-01T02:15:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR275490", "t": "2026-12-01T02:15:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR272540", "t": "2026-12-01T02:15:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR461477", "t": "2026-12-01T02:15:05Z", "why": "no cue window"}
+{"chars": 401, "kind": "distil", "n": 1, "paper": "PPR169822", "t": "2026-12-01T02:15:06Z"}
+{"kind": "skip", "paper": "PPR77126", "t": "2026-12-01T02:15:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR542710", "t": "2026-12-01T02:15:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR249072", "t": "2026-12-01T02:15:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR24464", "t": "2026-12-01T02:15:07Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR171827", "t": "2026-12-01T02:15:07Z", "why": "no cue window"}
+{"chars": 387, "kind": "distil", "n": 0, "paper": "PPR391268", "t": "2026-12-01T02:15:08Z"}
+{"kind": "skip", "paper": "PPR69108", "t": "2026-12-01T02:15:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR116835", "t": "2026-12-01T02:15:08Z", "why": "no cue window"}
+{"chars": 426, "kind": "distil", "n": 0, "paper": "PPR8710", "t": "2026-12-01T02:15:10Z"}
+{"kind": "skip", "paper": "PPR252092", "t": "2026-12-01T02:15:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR275482", "t": "2026-12-01T02:15:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR110929", "t": "2026-12-01T02:15:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR208456", "t": "2026-12-01T02:15:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR186525", "t": "2026-12-01T02:15:10Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q9UQ90", "ok": true, "paper": "PPR169822", "sentence": "We found that Afg3l2 can co-immunoprecipitate Paraplegin, whereas no such co-immunoprecipitation was observed with a control protein that does not interact with Afg3l2 ( Fig 1J ).", "subject": "uniprot:Q9Y4W6", "t": "2026-12-01T02:15:15Z", "trail": [["cheap", "Paraplegin (Spg7)", true], ["cheap", "ALB", false], ["cheap", "CALM1", false], ["panel_a", "Paraplegin (Spg7)", true], ["panel_b", "Paraplegin (Spg7)", false], ["strong", "Paraplegin (Spg7)", true], ["panel_a", "CRP", false], ["panel_b", "CRP", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:33075064\"}", "kind": "refused", "page": "pmid:33075064", "status": 503, "t": "2026-12-01T02:15:41Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:33075064\"}", "kind": "refused", "page": "pmid:33075064", "status": 503, "t": "2026-12-01T02:16:06Z"}
+{"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 5.7753, "t": "2026-12-01T02:16:06Z"}
