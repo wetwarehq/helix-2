@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33558764",
+  "root": "70b52aed67e5d15e2d86050a32332b315040ca46e468890d0a9793a2180cfdb2",
+  "receipt": {
+    "success": true,
+    "transaction": "70b52aed67e5d15e2d86050a32332b315040ca46e468890d0a9793a2180cfdb2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b67895ef5b5effb7ec7795802d75eaf4ab79ee7420e883730d8d0f6cbb2aa30b",
+            "id": "pmid:33558764",
+            "root": "70b52aed67e5d15e2d86050a32332b315040ca46e468890d0a9793a2180cfdb2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:10:46.270Z"
+          },
+          "sig": "274WOvzBi_mO6Z0efsMkDXk7D9BNeBWl0un8FUeCt14RdbjKogaSs_qCfi0g1Yq8BTHl9nFQqczCIF48KNlaBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-EM structures of human RNA polymerase III in its unbound and transcribing states."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33558764%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:51cda0c9ec893bb78de2e26a57b465242ab9ed2b690f653a08fb5d380f66bc9a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33558764"
+    }
+  ]
+}
