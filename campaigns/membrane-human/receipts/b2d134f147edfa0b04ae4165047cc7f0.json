@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42163392",
+  "root": "a8a648d31af1723154866917afe39908a489d09bfee54c56474d268c7ff22911",
+  "receipt": {
+    "success": true,
+    "transaction": "a8a648d31af1723154866917afe39908a489d09bfee54c56474d268c7ff22911",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8221e5bc3febca9935d9b9a557cc8d349306f39f9cd66cfce0d872220b890ef2",
+            "id": "pmid:42163392",
+            "root": "a8a648d31af1723154866917afe39908a489d09bfee54c56474d268c7ff22911",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:46:43.863Z"
+          },
+          "sig": "zu2B10du2Su8SqQ4d4Cl2anSmFALrNouVdqNWQ-SBtXn8QJQhVaVB2TVyPzkD6vUGnJjXZyiLPq79XDI8IzvAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Sequence-based drug-target binding site pre-training enables cryptic pocket detection and improves binding affinity and kinetics prediction."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42163392%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:08bf3b27226d45892568b7ed917e8380fa7b1b0bf1fc07a67689d7d6b36b0491"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42163392"
+    }
+  ]
+}
