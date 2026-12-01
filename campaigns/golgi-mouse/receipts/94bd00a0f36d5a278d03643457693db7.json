@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37737843",
+  "root": "0171f0adc12ecfe04626bcc8e2d6663ac41b827b580c9b8291cb06e7ac35f787",
+  "receipt": {
+    "success": true,
+    "transaction": "0171f0adc12ecfe04626bcc8e2d6663ac41b827b580c9b8291cb06e7ac35f787",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a3bb5f4bcec9338456fadee5093c03dac38a9ca2b54cc34d4a25dd4b9d6a3f0d",
+            "id": "pmid:37737843",
+            "root": "0171f0adc12ecfe04626bcc8e2d6663ac41b827b580c9b8291cb06e7ac35f787",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:45:21.539Z"
+          },
+          "sig": "NNJiM9bfYuFbujel1DbPVfz-CcASc6cMADqtw3uarWKJJklcz-WIy_878TSkFAuKABBGg7KTp-WNaQ1YgZSwBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CRB3 navigates Rab11 trafficking vesicles to promote \u03b3TuRC assembly during ciliogenesis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37737843%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:11456408ab852f36d84720bd3f7030c36fe94e82cc214880c52beb6066ebb9c7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37737843"
+    }
+  ]
+}
