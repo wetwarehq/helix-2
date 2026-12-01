@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38378792",
+  "root": "c519069320976972f62ea344ca5cda7f9407aa93aaffd372126339c1faf123d3",
+  "receipt": {
+    "success": true,
+    "transaction": "c519069320976972f62ea344ca5cda7f9407aa93aaffd372126339c1faf123d3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e42efd961cb4b1384dec02447cfe9df576841eb10756d039d32e06f596156711",
+            "id": "pmid:38378792",
+            "root": "c519069320976972f62ea344ca5cda7f9407aa93aaffd372126339c1faf123d3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:36:32.035Z"
+          },
+          "sig": "_SIZgYK4s-imgMDLGTW7_Oe-_fJmt2dR3uumIhMrq3jinr_LMbo-Je7Bowv7WNmb2sJ7P5xdbk1lyHyPL2VjDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The exocyst complex and intracellular vesicles mediate soluble protein trafficking to the primary cilium."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38378792%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:15869391a6301f4235f64058c68a37856bd1c670dd5e588610d4f4bded7a430d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38378792"
+    }
+  ]
+}
