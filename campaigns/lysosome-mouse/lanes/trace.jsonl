@@ -291,3 +291,40 @@
 {"candidates": 0, "kind": "turn", "papers": 8, "released": 0, "sealed": 0, "spent": 4.8413, "t": "2026-11-30T23:46:48Z"}
 {"chars": 4813, "kind": "distil", "n": 4, "paper": "PPR1249008", "t": "2026-12-01T01:38:30Z"}
 {"code": "prose_leak", "kind": "refuse", "paper": "PPR1249008", "t": "2026-12-01T01:38:32Z"}
+{"chars": 1915, "kind": "distil", "n": 1, "paper": "PPR1272044", "t": "2026-12-01T01:38:34Z"}
+{"code": "unresolved", "gene": "Tfrc", "kind": "refuse", "paper": "PPR1272044", "partner": "Tfrc", "t": "2026-12-01T01:38:35Z"}
+{"chars": 2232, "kind": "distil", "n": 1, "paper": "PPR1226012", "t": "2026-12-01T01:38:37Z"}
+{"code": "unresolved", "gene": "Bcl2l1", "kind": "refuse", "paper": "PPR1226012", "partner": "Gfp", "t": "2026-12-01T01:38:38Z"}
+{"chars": 1997, "kind": "distil", "n": 0, "paper": "PPR1250715", "t": "2026-12-01T01:38:39Z"}
+{"kind": "skip", "paper": "PPR1114111", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1008031", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1013390", "t": "2026-12-01T01:38:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR995432", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR906276", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR932166", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1027401", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1021461", "t": "2026-12-01T01:38:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR575343", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR787105", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1025192", "t": "2026-12-01T01:38:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR696907", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR884646", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR976047", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR813836", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR571000", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR614962", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR598089", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR706342", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR562474", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR600398", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR373428", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR474045", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR553360", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR535990", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR355186", "t": "2026-12-01T01:38:39Z", "why": "no full text"}
+{"kind": "verdict", "object": "uniprot:P61079", "ok": true, "paper": "PPR1249008", "sentence": "Together, these results show that ZFAND5 and ZFAND6 regulate the abundance of UBCH5c, an abundant E2 enzyme with direct relevance to NF-\u03baB signalling.", "subject": "uniprot:O88878", "t": "2026-12-01T01:38:44Z", "trail": [["cheap", "UBCH5c (Ube2d3)", true], ["cheap", "CRP", false], ["cheap", "TTR", false], ["panel_a", "UBCH5c (Ube2d3)", true], ["panel_b", "UBCH5c (Ube2d3)", true], ["panel_a", "HBB", false], ["panel_b", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:P70196", "ok": true, "paper": "PPR1249008", "sentence": "Immunoprecipitation of endogenously tagged TRAF6 confirmed that TRAF6 and p62 physically interact in RAW264.7 cells ( Fig. 7B ).", "subject": "uniprot:Q64337", "t": "2026-12-01T01:38:48Z", "trail": [["cheap", "Traf6", true], ["cheap", "GCG", false], ["cheap", "CRP", false], ["panel_a", "Traf6", true], ["panel_b", "Traf6", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:P61079", "ok": true, "paper": "PPR1249008", "sentence": "We also validated the interaction between TRAF6 and UBCH5c ( Fig. S15A ).", "subject": "uniprot:P70196", "t": "2026-12-01T01:38:52Z", "trail": [["cheap", "UBCH5c (Ube2d3)", true], ["cheap", "CRP", false], ["cheap", "GCG", false], ["panel_a", "UBCH5c (Ube2d3)", true], ["panel_b", "UBCH5c (Ube2d3)", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "post_error", "page": "ppr:PPR1249008", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:39:26Z"}
+{"kind": "post_error", "page": "ppr:PPR1249008", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:39:26Z"}
+{"candidates": 3, "kind": "turn", "papers": 30, "released": 3, "sealed": 3, "spent": 5.4917, "t": "2026-12-01T01:39:26Z"}
