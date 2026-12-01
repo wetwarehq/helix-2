@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P10109",
+  "root": "8af848fad88dbfc0866691229f4b008b991f25b69811d48e2090370677f19443",
+  "receipt": {
+    "success": true,
+    "transaction": "8af848fad88dbfc0866691229f4b008b991f25b69811d48e2090370677f19443",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7eea970c50c3a4ac7660bcaca3bbbab1e7b0731d8a9808d76955129ad545e236",
+            "id": "uniprot:P10109",
+            "root": "8af848fad88dbfc0866691229f4b008b991f25b69811d48e2090370677f19443",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:42:31.090Z"
+          },
+          "sig": "wks92ab16hRzHte4XiVIHE4SUBu5PsXbcc8-cRNi53InYNlTdAwX840Hc-o2WWAEui6nBwrZZ4q84Ky7XIE0Dg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Adrenodoxin, mitochondrial"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P10109.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:8a205d863d39a871cfed96d754483c05a5a3a83f9ee58daa958ab3d1c71e36ce"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10109"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "184"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P10109.json",
+        "field": "/sequence/length",
+        "digest": "sha256:52f11620e397f867b7d9f19e48caeb64658356a6b5d17138c00dd9feaf5d7ad6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10109"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O43766"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37453661%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:db3607fedb6e1d29cbfa42543c403cb92af7383e742d609b97e2139e4a2a1cbb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10109",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "c-YJQaYJclVlAVrLDs_EqBZgX0nMd1kPkeG4x-ZIayfTjrpvi6uut3f1y9tRL9kxMUe5ypFJn5U93x8xF2lECQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37453661"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37453661%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:db3607fedb6e1d29cbfa42543c403cb92af7383e742d609b97e2139e4a2a1cbb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10109",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rS1iqiE33stg-mCNExvB4QyZiUTRdrNPP_70UfF3rB8BQrBpe4psgdhHax-n0DYCNLuEgfwZpuL5RMQNfJ5-Cg"
+        }
+      ]
+    }
+  ]
+}
