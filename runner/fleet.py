@@ -81,16 +81,18 @@ def git(*args, check=True):
 
 
 def commit(fr, sealed):
+    """One git commit per sealed RNA; returns how many carried a binds claim (useful commits)."""
     n = 0
-    for s in sealed:
-        paths = [str(p.relative_to(ROOT)) for p in (fr.dir / "receipts").glob("*.json")] + \
-                [str((fr.dir / f).relative_to(ROOT)) for f in ("campaign.json", "lanes/trace.jsonl") if (fr.dir / f).exists()] + \
-                [str((ROOT / "state" / f).relative_to(ROOT)) for f in ("ledger.json", "claims.jsonl", "papers.jsonl") if (ROOT / "state" / f).exists()]
-        git("add", "--", *paths)
+    shared = [str((fr.dir / f).relative_to(ROOT)) for f in ("campaign.json", "lanes/trace.jsonl") if (fr.dir / f).exists()] + \
+             [str((ROOT / "state" / f).relative_to(ROOT)) for f in ("ledger.json", "claims.jsonl", "papers.jsonl") if (ROOT / "state" / f).exists()]
+    for s in sorted(sealed, key=lambda s: not s.get("useful", True)):
+        r = fr.dir / "receipts" / f"{s.get('key')}.json"
+        git("add", "--", *([str(r.relative_to(ROOT))] if r.exists() else []), *shared)
         if git("diff", "--cached", "--quiet", check=False).returncode == 0:
             continue
-        git("commit", "-q", "-m", f"seal {s['page']} +{s['n']} ({fr.m['id']})\n\nroot {s['root']}")
-        n += 1
+        verb = "seal" if s.get("useful", True) else "label"
+        git("commit", "-q", "-m", f"{verb} {s['page']} +{s['n']} ({fr.m['id']})\n\nroot {s['root']}")
+        n += s.get("useful", True)
     return n
 
 

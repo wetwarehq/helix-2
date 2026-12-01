@@ -441,6 +441,7 @@ class Frontier:
         else:
             self.log("refused", page=pid, status=res["status"], body=str(res.get("body", ""))[:300])
         out.unlink(missing_ok=True)
+        res["key"] = key
         return res
 
     def seal(self, pid, build):
@@ -455,7 +456,8 @@ class Frontier:
             for i in range(0, len(claims), 32):
                 res = self.post(pid, claims[i:i + 32])
                 if res and res["status"] == 200:
-                    sealed.append({"page": pid, "n": len(res["rna"]["append"]), "root": res["root"]})
+                    sealed.append({"page": pid, "n": len(res["rna"]["append"]), "root": res["root"], "key": res["key"],
+                                   "useful": any(c["predicate"] == "binds" for c in claims[i:i + 32])})
                 else:
                     ok = False
                     break
