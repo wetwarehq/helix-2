@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33470457",
+  "root": "16ebd46ab2e61a2c45ce8e50d22997923355ff8e7e357aecf2c82c14cdf4044e",
+  "receipt": {
+    "success": true,
+    "transaction": "16ebd46ab2e61a2c45ce8e50d22997923355ff8e7e357aecf2c82c14cdf4044e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ed82b12c0001907c6b785a54d6774d0c14efd5344b86c3b2ca32d1f8a048974e",
+            "id": "pmid:33470457",
+            "root": "16ebd46ab2e61a2c45ce8e50d22997923355ff8e7e357aecf2c82c14cdf4044e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:47:55.703Z"
+          },
+          "sig": "wM2bA1z0qfED65QjQTXTKRiwZ-xmyuPHXm9PcudDu5fMsK0fMadVleboTt05z2NNV5XUq0-swJiMO_CoHglTBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "LSP1-myosin1e bimolecular complex regulates focal adhesion dynamics and cell migration."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33470457%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e275dd692c5ea6f0d6666a0d558a5d5a9f8761f3349f4f16708eda4153ade02c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33470457"
+    }
+  ]
+}
