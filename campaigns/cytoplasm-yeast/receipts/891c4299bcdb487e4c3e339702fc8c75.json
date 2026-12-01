@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P53148",
+  "root": "c06830c5861003c7391c88efe6d30870fc9c78168fd0fb81da4600fe70c53e68",
+  "receipt": {
+    "success": true,
+    "transaction": "c06830c5861003c7391c88efe6d30870fc9c78168fd0fb81da4600fe70c53e68",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a75803c050da3e046371bc5bb73c2de5121a9ee31f9815246719f03c5c62f7dd",
+            "id": "uniprot:P53148",
+            "root": "c06830c5861003c7391c88efe6d30870fc9c78168fd0fb81da4600fe70c53e68",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:00:42.294Z"
+          },
+          "sig": "tV2zdWTqyzARyKFv2j7_h0rDu6LbX3srrOCbi8IP5Qea87UXtVZ-z_A28nQYstjJFqICeErfiJWDJijGAAU5Cw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Outer kinetochore KNL1 complex subunit SPC105"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P53148.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:173248e19d6dd7b3c8428505c7c98ebb6b89bc44b924bbd8487e5132cf75901b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53148"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "917"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P53148.json",
+        "field": "/sequence/length",
+        "digest": "sha256:c4ed8e89485d94f74489c8120a6734bb7a9ebdd906328e22a7d89a79be6513cf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53148"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q04431"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35042402%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:98766978c45409be7d3de21a60026cfbb0fed6fd7f9447228cbdafc55e9bde7c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53148",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "kd0RBl_DrBO6M2qIe1q0newwX2_MPjaLgHL76mBqqTha2IfJIn8BLvwlUPPo69LEnMMM90hnG1MpS_ORSgviCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35042402"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35042402%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:98766978c45409be7d3de21a60026cfbb0fed6fd7f9447228cbdafc55e9bde7c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P53148",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "IFtVNPNZW7BbZFD1gHKmkYTFReKOo0x0w93COsBLYl64e5Bbw4G3NeIrBogy140iGa6ZmC6b8aJk0Ll_cL5YDA"
+        }
+      ]
+    }
+  ]
+}
