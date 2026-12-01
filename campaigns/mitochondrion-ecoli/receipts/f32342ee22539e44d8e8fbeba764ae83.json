@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q96HY7",
+  "root": "60e1383022960da7c475e9fc2e5a853de303c8e7b3d6b3b07a6498df68e15c6d",
+  "receipt": {
+    "success": true,
+    "transaction": "60e1383022960da7c475e9fc2e5a853de303c8e7b3d6b3b07a6498df68e15c6d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ea477fcc695875f5b5c4d6c0dbe0a928b3419a4690c5f102240c0cafa7510294",
+            "id": "uniprot:Q96HY7",
+            "root": "60e1383022960da7c475e9fc2e5a853de303c8e7b3d6b3b07a6498df68e15c6d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T05:40:20.092Z"
+          },
+          "sig": "vRIRH5-BLc7m7elAAPHO0ADjaF_lIbvpfFSRkvcrXmEzl8y03eLqjpNgNKPoD_vI5wTdbf3wTdEDpcqftqr3Bw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "2-oxoadipate dehydrogenase complex component E1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96HY7.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1cb0d683a580cae3cbb1718e53d87f939e189604e928bd154cc40a968ba62e57"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96HY7"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "919"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96HY7.json",
+        "field": "/sequence/length",
+        "digest": "sha256:b50d427a71ef5f98a1bdd4335b71d381dc6a3e937d899f87b92af24121bb9579"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96HY7"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P36957"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32695416%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7bb350be0a1bf9b308f31a5e223ffecb8be16c974c05665120d4567b08a8188d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96HY7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "OChiqryRTybfDDkqxHOfCKVsd7x58PNm7Y51StO09uqzNwY5wmw_vd4oH9FdE0Qfn6Iu81VOxeiFhjTNCZEgDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32695416"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32695416%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7bb350be0a1bf9b308f31a5e223ffecb8be16c974c05665120d4567b08a8188d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96HY7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "pUWUi3qyQHKSpiXLyzOs1Ru86_3jxSinLpOWWNXnTD1lmKaT97Y9yxEeuoHoN51GHoDdoARGQaopkZtmbXG-Cg"
+        }
+      ]
+    }
+  ]
+}
