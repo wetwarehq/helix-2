@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41405856",
+  "root": "fe950596423eb187643916c610dfb2140353a33fae5b08484d6e9a90814b6b54",
+  "receipt": {
+    "success": true,
+    "transaction": "fe950596423eb187643916c610dfb2140353a33fae5b08484d6e9a90814b6b54",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d6b60317dbcad10bea01845945baf61edb97dddb144bcb1c71fe626e93295a26",
+            "id": "pmid:41405856",
+            "root": "fe950596423eb187643916c610dfb2140353a33fae5b08484d6e9a90814b6b54",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:48:54.577Z"
+          },
+          "sig": "Zg0WHg2Lopotvdir6pwnKvhMFpxB5AonK76T-mv2xZ5i811vRJCMuS1WLmVKqfWocxeSvvxK18TlJYIWUUKxDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Turncoat antibodies unmasked in a model of autoimmune demyelination: From biology to therapy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41405856%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:77f1a22d904b3b59442bebb7c7f535b23d607c5c529dad2e8e4d4a9fa37776b9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41405856"
+    }
+  ]
+}
