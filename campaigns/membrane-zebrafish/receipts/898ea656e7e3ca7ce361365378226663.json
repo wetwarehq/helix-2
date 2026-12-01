@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38000028",
+  "root": "fec9fa6b7f3239d5d2ff6843b57da0dc98f19e2cacc83fb96279855cf1bd55c9",
+  "receipt": {
+    "success": true,
+    "transaction": "fec9fa6b7f3239d5d2ff6843b57da0dc98f19e2cacc83fb96279855cf1bd55c9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4e23bd0cc722740163cddd0e0667ddf44bbb5a14f49af85303fdda1ff8605d08",
+            "id": "pmid:38000028",
+            "root": "fec9fa6b7f3239d5d2ff6843b57da0dc98f19e2cacc83fb96279855cf1bd55c9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:51:53.109Z"
+          },
+          "sig": "B_TelsMzZDSIs30VDvaN11UTBvx5zldAFLvrJuJFrH4r6x8DVYJfMxEY62S1BXtgdiI_K6iAIpViOThvYkz1AA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Intestinal Paneth cell differentiation relies on asymmetric regulation of Wnt signaling by Daam1/2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38000028%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f331e0c7c617681d0aad88f8cea9b5982f6397f27786e96271f33fdd26cda590"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38000028"
+    }
+  ]
+}
