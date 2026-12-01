@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40208794",
+  "root": "0f53b8dc12bf8b602e0db1d35d72a3e6a89b530ca38613ef0e76d7a7012a4db5",
+  "receipt": {
+    "success": true,
+    "transaction": "0f53b8dc12bf8b602e0db1d35d72a3e6a89b530ca38613ef0e76d7a7012a4db5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aa19d4f8e0a7965f8e425886298c10249b33249592860d09098a3e397e92a602",
+            "id": "pmid:40208794",
+            "root": "0f53b8dc12bf8b602e0db1d35d72a3e6a89b530ca38613ef0e76d7a7012a4db5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:32:46.297Z"
+          },
+          "sig": "6VfYfty4hVSbAeynuxD3KJTTa-kGvXEQBKHkJLr4QA9l-2ke9VkvgR2fzUtPCF04hYmsEtTzN0BSOnqD0DHhAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Activity-dependent synthesis of Emerin gates neuronal plasticity by regulating proteostasis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40208794%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e0417293f7630a1f0d6c919ac1abda2e709a336a627271a7c2a82c486963e887"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40208794"
+    }
+  ]
+}
