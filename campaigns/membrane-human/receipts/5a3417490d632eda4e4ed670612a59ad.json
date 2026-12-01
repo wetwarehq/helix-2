@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42694444",
+  "root": "c0830101f1d11440e7fb968c6ed82e6ddbb9dbee782b2d9b0c27e40c3b759eec",
+  "receipt": {
+    "success": true,
+    "transaction": "c0830101f1d11440e7fb968c6ed82e6ddbb9dbee782b2d9b0c27e40c3b759eec",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cf5a916ecdf68a544c5520428942d2e275cb8ea33bf05f4291b9f4bc5fcf289f",
+            "id": "pmid:42694444",
+            "root": "c0830101f1d11440e7fb968c6ed82e6ddbb9dbee782b2d9b0c27e40c3b759eec",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:47:01.021Z"
+          },
+          "sig": "tMxxkMK0VEE_QiYL7PryddjN4NzsFEVaRjG7hOnWKUD4dvrm-9Ok6CLgigWla31XV-zzS46tQuXaNkRrGw42Aw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular Dynamics Simulations Demonstrate Reduced Antibiotic Affinity to Mirror Bacterial Targets."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42694444%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0432fee7ac21848200de41bd30951569b69e9c737630fec0706f3fa2357dd9cb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42694444"
+    }
+  ]
+}
