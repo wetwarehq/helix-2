@@ -1,0 +1,44 @@
+{
+  "page": "ppr:PPR1046945",
+  "root": "f7ef6d747ef5ff17ae9a2784c7400d980e41d7f4888b2632ce432ec0176bd5d1",
+  "receipt": {
+    "success": true,
+    "transaction": "f7ef6d747ef5ff17ae9a2784c7400d980e41d7f4888b2632ce432ec0176bd5d1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4ecf369678e7f4e060d2e14aba9f865c324bf39b12d29394bf99955c11ba09c5",
+            "id": "ppr:PPR1046945",
+            "root": "f7ef6d747ef5ff17ae9a2784c7400d980e41d7f4888b2632ce432ec0176bd5d1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:57:28.051Z"
+          },
+          "sig": "c8DdUwx7JMfsJnDDuWGXCyNjDpNMeEI1doAy2EmB1an6-Qqe_cuoZKoQJezYjt_xDhv5Wob0ucHAcyiybRUzCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Remodeling Activity of ChAHP Restricts Transcription Factor Access to Chromatin"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1046945%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:afd83e2e77ba194a3e204fbfc7c2e15770bf53f62ece31f1a4b5560576729c22"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "ppr:PPR1046945"
+    }
+  ]
+}
