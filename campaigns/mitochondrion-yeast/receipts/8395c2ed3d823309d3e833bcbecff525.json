@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35357422",
+  "root": "74725561ed9dd90d25bbd2e91b8ff84b81ca88c2473aec42477f98b9e57b6030",
+  "receipt": {
+    "success": true,
+    "transaction": "74725561ed9dd90d25bbd2e91b8ff84b81ca88c2473aec42477f98b9e57b6030",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7dd7578d29d692b8eb509644cfba4b280cdc8c07ef3046e5bf70bdbea720d437",
+            "id": "pmid:35357422",
+            "root": "74725561ed9dd90d25bbd2e91b8ff84b81ca88c2473aec42477f98b9e57b6030",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:57:28.114Z"
+          },
+          "sig": "7Zas0D5zhlz_v05G8Ck1jJkd7sI-ygh4Sdb34DTtJEB2Zx40IIyolvOnl7K_LQqYjmzaB7r_sLnk6GpNbCOpBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural and biochemical insights into lipid transport by VPS13 proteins."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35357422%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5df9b6776a1a394d2ce31b3d414e16c69115f8b8047431b79559288f550054cd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35357422"
+    }
+  ]
+}
