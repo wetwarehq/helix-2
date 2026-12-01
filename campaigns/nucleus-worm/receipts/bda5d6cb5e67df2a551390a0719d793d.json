@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36243871",
+  "root": "c071f137cebdeec867411056f016f6ea3fca30e9b62a5e07dcda6d3b5642182e",
+  "receipt": {
+    "success": true,
+    "transaction": "c071f137cebdeec867411056f016f6ea3fca30e9b62a5e07dcda6d3b5642182e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aaf718d1fd6e78404cdbc1c6f4fa34916f208907ca53f5489a00386efebf930b",
+            "id": "pmid:36243871",
+            "root": "c071f137cebdeec867411056f016f6ea3fca30e9b62a5e07dcda6d3b5642182e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:56:07.782Z"
+          },
+          "sig": "VW4iUQCNF-HbSsd0zPitEIdLhZHWukwcav6YGf3nxOpYWAWWnOFhfDzcdRY7NZJoELEIKof8oHpOKgp3qJLvAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Maintenance of neurotransmitter identity by Hox proteins through a homeostatic mechanism."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36243871%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2e4bc98bdca68d3516896de65e8f30101bd3b235d45a7db2381249753ee53635"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36243871"
+    }
+  ]
+}
