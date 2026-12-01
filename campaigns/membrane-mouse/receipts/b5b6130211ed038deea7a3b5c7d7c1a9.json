@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8BKI2",
+  "root": "57242a8021285c6420001294eee0cf4f073727ffb4aa5410fc9e67844e057c4f",
+  "receipt": {
+    "success": true,
+    "transaction": "57242a8021285c6420001294eee0cf4f073727ffb4aa5410fc9e67844e057c4f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "427f5db74ceefd5022fb63c6a9e74211d1f9e3c6e7e31515f50d322c916474d8",
+            "id": "uniprot:Q8BKI2",
+            "root": "57242a8021285c6420001294eee0cf4f073727ffb4aa5410fc9e67844e057c4f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:53:58.311Z"
+          },
+          "sig": "ZzfPXmmxJj8epqNkocKgtoIniHSrllwF57BlPUgMyIKqd7qvA1iHE_FxiiX-9S0iqMXKhIftJnlq6LkWF3-AAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Trinucleotide repeat-containing gene 6B protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8BKI2.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:dbfe1b38b828488ce2695b8dd7cac5ce73b33bb638cd525470f4414da60edb29"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8BKI2"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1810"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8BKI2.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1a09807a0e6928a66d91025ed5fccd713c9edb101e72a1bbcb8a01cd9a53cb51"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8BKI2"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8CJG0"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1231523%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:025cf56998074c5e5737b4d6547dfeb26ae049994db46229c10ed6d4bb79d6b8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8BKI2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "EsfCKUzCEWY9ZRGYwj9PRsONd2a53Gm-EIfWsVz1M36z5WFXkfAurWGPF9Oy1UoOIqejEFzSdBK0GyIEOILqDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1231523"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1231523%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:025cf56998074c5e5737b4d6547dfeb26ae049994db46229c10ed6d4bb79d6b8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8BKI2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "pjO-JZt7bKUWp0gm2SNBlEsDnwWI_JGivckEBFnRO8uAnNabem2Opv3T5AhU1h_XVHkbRHc8YpO_8LokQJrYCA"
+        }
+      ]
+    }
+  ]
+}
