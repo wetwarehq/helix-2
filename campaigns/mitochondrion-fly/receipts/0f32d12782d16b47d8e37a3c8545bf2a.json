@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32561740",
+  "root": "6f7429799106e1750b92452d81cbc93eddbbfa6c77a3ff157526e8e8ac458f78",
+  "receipt": {
+    "success": true,
+    "transaction": "6f7429799106e1750b92452d81cbc93eddbbfa6c77a3ff157526e8e8ac458f78",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7a52d68ed42cbc23aba420f83ec15a37e27c8f5ad3e779633d49f8ecf5ccff30",
+            "id": "pmid:32561740",
+            "root": "6f7429799106e1750b92452d81cbc93eddbbfa6c77a3ff157526e8e8ac458f78",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:46:43.708Z"
+          },
+          "sig": "XgGSJE-fYMifKGnSDnCarcnALOe85KVbrMxbNvSqPMezy1YqqkcCHVJrS_WkuiF63RcrTIfvAVO6biCf9ukgDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mitochondria-adaptor TRAK1 promotes kinesin-1 driven transport in crowded environments."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32561740%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c441fe4eb289a70d0381196e93bc573f48b3e555804a912e97cff03c17001997"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32561740"
+    }
+  ]
+}
