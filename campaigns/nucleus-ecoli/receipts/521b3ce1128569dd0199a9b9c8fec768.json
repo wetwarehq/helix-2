@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30462332",
+  "root": "9f185c5fcbf4c9765821f6b26b706a1f2125159d58e160f5cadd15de66f8d808",
+  "receipt": {
+    "success": true,
+    "transaction": "9f185c5fcbf4c9765821f6b26b706a1f2125159d58e160f5cadd15de66f8d808",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7a9c9f57a0f153f231ffd7cc79abe67e755a3534bf967955d56254d7e6f275c0",
+            "id": "pmid:30462332",
+            "root": "9f185c5fcbf4c9765821f6b26b706a1f2125159d58e160f5cadd15de66f8d808",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:46:35.036Z"
+          },
+          "sig": "vBPI77Wz04IxNJnP4oPX2VbB5pAi7C9YMBzhIc7H9Q-pf2T1gIIXbVQ0BZtToKWbwUDDc22eIfcfqXGMhI9ABw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RPA resolves conflicting activities of accessory proteins during reconstitution of Dmc1-mediated meiotic recombination."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30462332%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3ef955c15be51c55f0b1a7fb992272451cabf899691f8a4da2260d138bb94fce"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30462332"
+    }
+  ]
+}
