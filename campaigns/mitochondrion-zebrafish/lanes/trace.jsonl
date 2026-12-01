@@ -147,3 +147,49 @@
 {"held": true, "kind": "audit", "object": "chebi:17306", "paper": "PPR380882", "subject": "uniprot:P02686", "t": "2026-12-01T00:01:21Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.496, "t": "2026-12-01T01:47:17Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5173, "t": "2026-12-01T02:10:06Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5319, "t": "2026-12-01T02:38:11Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5323, "t": "2026-12-01T02:47:52Z"}
+{"kind": "skip", "paper": "PPR577309", "t": "2026-12-01T02:53:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR303962", "t": "2026-12-01T02:53:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR494311", "t": "2026-12-01T02:53:43Z", "why": "no cue window"}
+{"chars": 1845, "kind": "distil", "n": 1, "paper": "PPR108231", "t": "2026-12-01T02:53:44Z"}
+{"kind": "skip", "paper": "PPR359068", "t": "2026-12-01T02:53:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR235542", "t": "2026-12-01T02:53:46Z", "why": "no cue window"}
+{"chars": 284, "kind": "distil", "n": 0, "paper": "PPR352567", "t": "2026-12-01T02:53:47Z"}
+{"chars": 597, "kind": "distil", "n": 0, "paper": "PPR150122", "t": "2026-12-01T02:53:48Z"}
+{"kind": "skip", "paper": "PPR215424", "t": "2026-12-01T02:53:48Z", "why": "no cue window"}
+{"chars": 687, "kind": "distil", "n": 0, "paper": "PPR263641", "t": "2026-12-01T02:53:48Z"}
+{"chars": 1240, "kind": "distil", "n": 0, "paper": "PPR197157", "t": "2026-12-01T02:53:49Z"}
+{"kind": "skip", "paper": "PPR110215", "t": "2026-12-01T02:53:49Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR89083", "t": "2026-12-01T02:53:49Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR340537", "t": "2026-12-01T02:53:49Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR47549", "t": "2026-12-01T02:53:49Z", "why": "no cue window"}
+{"chars": 1890, "kind": "distil", "n": 2, "paper": "PPR105882", "t": "2026-12-01T02:53:51Z"}
+{"code": "unresolved", "gene": "Nwd1", "kind": "refuse", "paper": "PPR105882", "partner": "Hsp90", "t": "2026-12-01T02:53:53Z"}
+{"chars": 2839, "kind": "distil", "n": 2, "paper": "PPR18542", "t": "2026-12-01T02:53:55Z"}
+{"chars": 679, "kind": "distil", "n": 0, "paper": "PPR117890", "t": "2026-12-01T02:53:57Z"}
+{"chars": 543, "kind": "distil", "n": 0, "paper": "PPR234482", "t": "2026-12-01T02:53:58Z"}
+{"kind": "skip", "paper": "PPR11248", "t": "2026-12-01T02:53:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR177820", "t": "2026-12-01T02:53:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR684488", "t": "2026-12-01T02:53:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR461891", "t": "2026-12-01T02:53:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR688713", "t": "2026-12-01T02:53:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR189943", "t": "2026-12-01T02:53:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR382866", "t": "2026-12-01T02:53:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR127021", "t": "2026-12-01T02:53:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR65035", "t": "2026-12-01T02:53:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR87994", "t": "2026-12-01T02:53:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR93701", "t": "2026-12-01T02:53:58Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P49411", "ok": true, "paper": "PPR108231", "sentence": "The interactome capture analysis suggests that FAM210A interacts with mitochondrial translation elongation factor EF\u2010Tu.", "subject": "uniprot:Q96ND0", "t": "2026-12-01T02:54:04Z", "trail": [["cheap", "mitochondrial translation elongation factor EF-Tu (TUFM)", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["panel_a", "mitochondrial translation elongation factor EF-Tu (TUFM)", true], ["panel_b", "mitochondrial translation elongation factor EF-Tu (TUFM)", false], ["strong", "mitochondrial translation elongation factor EF-Tu (TUFM)", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:P22234", "ok": true, "paper": "PPR105882", "sentence": "The interaction between Nwd1 and Paics in yeast was confirmed by the co-transformation of Nwd1 with the rescued Paics plasmid ( Figures 5 A and 5B).", "subject": "uniprot:Q149M9", "t": "2026-12-01T02:54:08Z", "trail": [["cheap", "Paics", true], ["cheap", "GCG", false], ["cheap", "ACTB", false], ["panel_a", "Paics", true], ["panel_b", "Paics", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5362, "t": "2026-12-01T02:54:14Z"}
+{"kind": "verdict", "object": "uniprot:H0WFA5", "ok": true, "paper": "PPR18542", "sentence": "The IP-mass spectrometry (MS) experiments on ovary extracts identified Buc as a strong interactor of Tdrd6a ( Figure 1 D).", "subject": "uniprot:F1R237", "t": "2026-12-01T02:54:17Z", "trail": [["cheap", "buc", true], ["cheap", "GAPDH", false], ["cheap", "APOA1", false], ["panel_a", "buc", true], ["panel_b", "buc", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5399, "t": "2026-12-01T02:54:33Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:F1R237\"}", "kind": "refused", "page": "uniprot:F1R237", "status": 503, "t": "2026-12-01T02:55:01Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q96ND0\"}", "kind": "refused", "page": "uniprot:Q96ND0", "status": 503, "t": "2026-12-01T02:56:22Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q96ND0\"}", "kind": "refused", "page": "uniprot:Q96ND0", "status": 503, "t": "2026-12-01T02:56:48Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:32344379\"}", "kind": "refused", "page": "pmid:32344379", "status": 503, "t": "2026-12-01T02:57:23Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:32344379\"}", "kind": "refused", "page": "pmid:32344379", "status": 503, "t": "2026-12-01T02:57:39Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:33369227\"}", "kind": "refused", "page": "pmid:33369227", "status": 503, "t": "2026-12-01T02:57:58Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:33369227\"}", "kind": "refused", "page": "pmid:33369227", "status": 503, "t": "2026-12-01T02:58:19Z"}
+{"candidates": 3, "kind": "turn", "papers": 30, "released": 3, "sealed": 3, "spent": 6.0458, "t": "2026-12-01T02:58:19Z"}
