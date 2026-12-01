@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35440494",
+  "root": "e1906aadfbc55f6440d88d5ced2bcc35259ff16a0bb18522af9c5b55bfbf3bad",
+  "receipt": {
+    "success": true,
+    "transaction": "e1906aadfbc55f6440d88d5ced2bcc35259ff16a0bb18522af9c5b55bfbf3bad",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ba3a28919cad722951845ca7101d2acb1cea71f23ed160203488122f103fb004",
+            "id": "pmid:35440494",
+            "root": "e1906aadfbc55f6440d88d5ced2bcc35259ff16a0bb18522af9c5b55bfbf3bad",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:10:34.600Z"
+          },
+          "sig": "S6NIbfix30iLgqc5QgK4yujfeujzsMPmPA-IbWVeTgwHDcaFknJKlAI7TGdEAgKmNjgNEnHx1VMJar2YRNOTDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tricalbin proteins regulate plasma membrane phospholipid homeostasis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35440494%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1a011186e4b2da3c96abdf81eccf55a1f5b09d869973820b9074f4f1894abdd2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35440494"
+    }
+  ]
+}
