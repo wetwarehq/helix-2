@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33056988",
+  "root": "e177ad897ac2232d7d29bfb270bed2a3163dc1039e0b451dab799a9e6aae63bc",
+  "receipt": {
+    "success": true,
+    "transaction": "e177ad897ac2232d7d29bfb270bed2a3163dc1039e0b451dab799a9e6aae63bc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fb241517e98b8de2a5bd74e4d920b2eb1484e9067dd70ae2c68b95502bcedc40",
+            "id": "pmid:33056988",
+            "root": "e177ad897ac2232d7d29bfb270bed2a3163dc1039e0b451dab799a9e6aae63bc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:56:49.022Z"
+          },
+          "sig": "YLWzH3I35t2QVSsiebufFU8t2GqefgRCeZoKXF7rkm3bbM5ifzyn636OYJW9hg731MAGInyKzGCmBjsyWXLNDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Analysis of translating mitoribosome reveals functional characteristics of translation in mitochondria of fungi."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33056988%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:485bb90eeb77ba9a8ab3cf86c4ffe24cb7c14c310f1eaa6b9c0e45dbe1afb976"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33056988"
+    }
+  ]
+}
