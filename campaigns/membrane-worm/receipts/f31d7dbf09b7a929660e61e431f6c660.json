@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9D1J1",
+  "root": "e80d4eccce78bb2569f8f5bb397cce0ca15db9dd24f373a99344e29502289bbb",
+  "receipt": {
+    "success": true,
+    "transaction": "e80d4eccce78bb2569f8f5bb397cce0ca15db9dd24f373a99344e29502289bbb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "07e25cfae0d25409066fc62fcc8867f0127bcfde1b05a3736054b3456305e7fa",
+            "id": "uniprot:Q9D1J1",
+            "root": "e80d4eccce78bb2569f8f5bb397cce0ca15db9dd24f373a99344e29502289bbb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:38:58.579Z"
+          },
+          "sig": "hcVG-3JGZUFYw8_nbCv0yfqQ2g-Ygqdh3CyTnh-nZxSJH-LQbjS00ztSmMwFuopTa2v8F4dU6RpBW3TZPv72Dg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Adaptin ear-binding coat-associated protein 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9D1J1.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2f9aace57232930f6f7a2c224236022baf1539266fe66ae87663a9d067853413"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9D1J1"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "266"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9D1J1.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ea5b27556fbb134def2c2fbf944d9cdda3dbdb6b10473a1aec59f6f170c4ca3a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9D1J1"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P04117"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31464684%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7c3b10b8b98975a7a7d87e099af14eb9819b091878c4bc7dd6f483eefdfabf29"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9D1J1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "a5OhlfEsYyfj8MouEB9tw125UxntAmrqtFYboAzXzlUSp5nNcgY3rM1x6qs-3ErXPUSYw_lUhxaB9zqUmnhsAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31464684"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31464684%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7c3b10b8b98975a7a7d87e099af14eb9819b091878c4bc7dd6f483eefdfabf29"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9D1J1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "LEbwz1cx61lwl6K4oRO2qlJq7UsHsAoOhX1DCVDE4lXnq-nOVOpe6U-tT_L8JEQMDPFErepp3IVAwI99NZvvDw"
+        }
+      ]
+    }
+  ]
+}
