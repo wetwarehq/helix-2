@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33203861",
+  "root": "f1348053a5b7fdff9c381ff474a88ade33264e615ca4d8953b1613f0e91dede1",
+  "receipt": {
+    "success": true,
+    "transaction": "f1348053a5b7fdff9c381ff474a88ade33264e615ca4d8953b1613f0e91dede1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8dfbe71098c7e5cac4e41a98b9eb7fffd7c96599f6b2b702e0f12473980e4726",
+            "id": "pmid:33203861",
+            "root": "f1348053a5b7fdff9c381ff474a88ade33264e615ca4d8953b1613f0e91dede1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:57:52.565Z"
+          },
+          "sig": "zajijWAKYZ8URAMlI4pINGzRGf-cjlJzeogFWceODe6rkCuxb39yToou-9SQhQdbrYYFvAqWA8Z7OTM8JrKaAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structure of the human sodium leak channel NALCN in complex with FAM155A."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33203861%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:99c294a6cf3e54ad092c822aee5795f979815fc367ffb1a4caad535d4bb5ca55"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33203861"
+    }
+  ]
+}
