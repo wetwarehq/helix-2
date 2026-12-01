@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38042859",
+  "root": "80ad44158a527210235dfbe9122fc6a67fe1a0eb0cf60b282053c9e64f2dba31",
+  "receipt": {
+    "success": true,
+    "transaction": "80ad44158a527210235dfbe9122fc6a67fe1a0eb0cf60b282053c9e64f2dba31",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1852243bf87787e90b62bf8985b02d7c3fb47b05b60a6ce289130af47f4b863b",
+            "id": "pmid:38042859",
+            "root": "80ad44158a527210235dfbe9122fc6a67fe1a0eb0cf60b282053c9e64f2dba31",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:41:16.899Z"
+          },
+          "sig": "v0Ms9odzoHktnv4fTHVF6fNBYRFnqCtHEhRMzbAV79kM00p2M4iLM0F5ayZGCklStUxFmFJ0YFNr36PDc_vjDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Insights into the ISG15 transfer cascade by the UBE1L activating enzyme."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38042859%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c3a147a6d0cae43dd05610d265cc8f1fe74cf1d4791c572ced35d8deabcc9a45"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38042859"
+    }
+  ]
+}
