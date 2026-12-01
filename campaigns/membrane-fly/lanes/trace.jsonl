@@ -483,3 +483,43 @@
 {"kind": "post_error", "page": "ppr:PPR1217454", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:21:26Z"}
 {"candidates": 4, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 5.4626, "t": "2026-12-01T01:21:26Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.4626, "t": "2026-12-01T01:22:42Z"}
+{"kind": "skip", "paper": "PPR961396", "t": "2026-12-01T01:41:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1056629", "t": "2026-12-01T01:41:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1116239", "t": "2026-12-01T01:41:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR618701", "t": "2026-12-01T01:41:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR928192", "t": "2026-12-01T01:41:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1027513", "t": "2026-12-01T01:41:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR998970", "t": "2026-12-01T01:41:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1117020", "t": "2026-12-01T01:41:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1009537", "t": "2026-12-01T01:41:54Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR758292", "t": "2026-12-01T01:41:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR753261", "t": "2026-12-01T01:41:54Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR725475", "t": "2026-12-01T01:41:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR672761", "t": "2026-12-01T01:41:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR751977", "t": "2026-12-01T01:41:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR672035", "t": "2026-12-01T01:41:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR563722", "t": "2026-12-01T01:41:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR619933", "t": "2026-12-01T01:41:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR524500", "t": "2026-12-01T01:41:54Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR402193", "t": "2026-12-01T01:41:54Z", "why": "no full text"}
+{"chars": 1310, "kind": "distil", "n": 2, "paper": "PPR730015", "t": "2026-12-01T01:41:56Z"}
+{"code": "unresolved", "gene": "Fas2", "kind": "refuse", "paper": "PPR730015", "partner": "Ephrin", "t": "2026-12-01T01:41:57Z"}
+{"code": "unresolved", "gene": "Ephrin", "kind": "refuse", "paper": "PPR730015", "partner": "Src42A", "t": "2026-12-01T01:41:58Z"}
+{"chars": 1729, "kind": "distil", "n": 0, "paper": "PPR946447", "t": "2026-12-01T01:41:59Z"}
+{"chars": 1522, "kind": "distil", "n": 1, "paper": "PPR91187", "t": "2026-12-01T01:42:01Z"}
+{"code": "unresolved", "gene": "Trek-1", "kind": "refuse", "paper": "PPR91187", "partner": "PIP2", "t": "2026-12-01T01:42:02Z"}
+{"chars": 4183, "kind": "distil", "n": 1, "paper": "PPR644144", "t": "2026-12-01T01:42:03Z"}
+{"kind": "skip", "paper": "PPR1013399", "t": "2026-12-01T01:42:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1034650", "t": "2026-12-01T01:42:04Z", "why": "no cue window"}
+{"chars": 2953, "kind": "distil", "n": 0, "paper": "PPR741742", "t": "2026-12-01T01:42:06Z"}
+{"chars": 3178, "kind": "distil", "n": 2, "paper": "PPR780657", "t": "2026-12-01T01:42:07Z"}
+{"chars": 3841, "kind": "distil", "n": 4, "paper": "PPR531681", "t": "2026-12-01T01:42:12Z"}
+{"code": "unresolved", "gene": "Cdc42", "kind": "refuse", "paper": "PPR531681", "partner": "Par-6", "t": "2026-12-01T01:42:13Z"}
+{"code": "unresolved", "gene": "Cdc42", "kind": "refuse", "paper": "PPR531681", "partner": "Par-6", "t": "2026-12-01T01:42:13Z"}
+{"kind": "skip", "paper": "PPR1095343", "t": "2026-12-01T01:42:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR899650", "t": "2026-12-01T01:42:14Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q69ZF8", "ok": true, "paper": "PPR644144", "sentence": "CLAMP binds MSL2 with its N-terminal zinc finger (ZF1, Figure 1A ).", "subject": "uniprot:Q99JL1", "t": "2026-12-01T01:42:19Z", "trail": [["cheap", "msl2", true], ["cheap", "GCG", false], ["cheap", "ACTB", false], ["panel_a", "msl2", true], ["panel_b", "msl2", false], ["strong", "msl2", true], ["panel_a", "APOA1", false], ["panel_b", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:P51532", "ok": false, "paper": "PPR780657", "sentence": "SMARCA4 and SMARCC2 were found to interact with CDK9, where the level of such interactions seemingly increased in response to activity ( Figure 5A ).", "subject": "uniprot:P50750", "t": "2026-12-01T01:42:20Z", "trail": [["cheap", "Smarca4", false]]}
+{"kind": "verdict", "object": "uniprot:Q8TAQ2", "ok": true, "paper": "PPR780657", "sentence": "SMARCA4 and SMARCC2 were found to interact with CDK9, where the level of such interactions seemingly increased in response to activity ( Figure 5A ).", "subject": "uniprot:P50750", "t": "2026-12-01T01:42:24Z", "trail": [["cheap", "Smarcc2", true], ["cheap", "INS", false], ["cheap", "CALM1", false], ["panel_a", "Smarcc2", true], ["panel_b", "Smarcc2", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NAN2", "ok": false, "paper": "PPR531681", "sentence": "We observed that addition of Cdc42 resulted in a reduction in the amount of Par complex bound to solid phase Par-3 PDZ3, indicating that Cdc42 is sufficient to displace PDZ3 from the Par complex ( Fig. 4 B ).", "subject": "uniprot:Q17353", "t": "2026-12-01T01:42:24Z", "trail": [["cheap", "Par complex (Par-6)", false]]}
+{"candidates": 4, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 5.5725, "t": "2026-12-01T01:43:27Z"}
