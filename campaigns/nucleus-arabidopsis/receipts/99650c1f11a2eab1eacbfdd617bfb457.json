@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q8IX21",
+  "root": "b8987d43a8e01eeb012d057d53434496809a372c809d2ee95c95d47696f0e24f",
+  "receipt": {
+    "success": true,
+    "transaction": "b8987d43a8e01eeb012d057d53434496809a372c809d2ee95c95d47696f0e24f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "792bd26266a8418a3d5cf7384623f8af64f58372e92aa6b733b22fc38ba6f061",
+            "id": "uniprot:Q8IX21",
+            "root": "b8987d43a8e01eeb012d057d53434496809a372c809d2ee95c95d47696f0e24f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:43:25.010Z"
+          },
+          "sig": "hwp_1qqoblvNQPPXOSRcXp_H4sm8a3PKU2YVDfpnpFRK84BWgn8S5Q_cXXoUGvH7fPf3rOicAwFje2dKCY8SDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "SMC5-SMC6 complex localization factor protein 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8IX21.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ba3b4f53e80a21db19a39b519870ce978dfc4b9dc957c9d122dddd06234421c9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IX21"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1173"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8IX21.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0e6801798cea548d4bdb92af10e38939f59af24c4558a458707f8c970801a9c7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IX21"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8NDZ2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36373674%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0b1214d6383f731070f9b7e4932283350ac09b4b1872319524d8ebd1c1f6d607"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IX21",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "cdjAGlHjbg_Iz1oeKosN7qVhxcaGtD5LYMwgzVE-6AbToqygvi27gQLA3X4hKENm_h51_bYsZETUOq6_AJMWCA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9BQI6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36373674%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0b1214d6383f731070f9b7e4932283350ac09b4b1872319524d8ebd1c1f6d607"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IX21",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "JEvtB9fydeiQDOsByymBQimzUH9-ji_a7aGWKiuVB0loiyxsl9zxwpv5O28TF9VdU92udpSzANmxIGhFS5rCBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36373674"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36373674%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0b1214d6383f731070f9b7e4932283350ac09b4b1872319524d8ebd1c1f6d607"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IX21",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "gh7FHeo4SRtovsJXPGKN8-ugD1DaFfqU3zg8JNEj93uSe3Exg0xFxcerpxr3hNV_IGU1PwUKgV2P5pAWshoHCA"
+        }
+      ]
+    }
+  ]
+}
