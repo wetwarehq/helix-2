@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31015486",
+  "root": "b80863ab95d8721df9c80280262c695ccddb7b782caa8c41bea021f643a300de",
+  "receipt": {
+    "success": true,
+    "transaction": "b80863ab95d8721df9c80280262c695ccddb7b782caa8c41bea021f643a300de",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f5dfd406588db7885630d20aad7ff56056f66883759f253e6690baea4b35daa5",
+            "id": "pmid:31015486",
+            "root": "b80863ab95d8721df9c80280262c695ccddb7b782caa8c41bea021f643a300de",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T07:46:35.930Z"
+          },
+          "sig": "4nWVdoMkZ9D_Ce4BeuzBUFMPfOpHbRgdGjV-2TU1W6armPKTAVomIVm4MQqwenwl2wlw5o57UWJwayM3gkTXCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RUNX3 regulates cell cycle-dependent chromatin dynamics by functioning as a pioneer factor of the restriction-point."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31015486%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5d8d87aeeafc9fb5ae2de76fb827dc1df8ca42a7f6327c32d3adfd32943ef4a3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31015486"
+    }
+  ]
+}
