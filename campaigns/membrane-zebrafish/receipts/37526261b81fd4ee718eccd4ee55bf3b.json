@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O14576",
+  "root": "46af957bc6ac756766bff37f056d80eaf12c2aedba68eb456798273235f41d1a",
+  "receipt": {
+    "success": true,
+    "transaction": "46af957bc6ac756766bff37f056d80eaf12c2aedba68eb456798273235f41d1a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4a11c7a7d5b22b36a32e5577aa62b5db3b410ca6482b69f472a360da44be76e4",
+            "id": "uniprot:O14576",
+            "root": "46af957bc6ac756766bff37f056d80eaf12c2aedba68eb456798273235f41d1a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:50:19.721Z"
+          },
+          "sig": "Nf_OktJ4R64dHCDiodOUajkpN1UB47WAdvdt32a7pEmMV8swNPhkPo0t2GIARWLXgy-mRjDICD__27vr-aQpCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cytoplasmic dynein 1 intermediate chain 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O14576.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:4680d86ce3b26cffd478af47ee4a01c9026db613ddb1e64974e9d071846d82c1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O14576"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "645"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O14576.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3c2308b1bc64683e5aed4111841da5bc3b3295b01a852f1dc4e68510f79dd37f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O14576"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q14203"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36416224%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9c920a4ab1ed8a215d4604b4d875b63373a99e8a17b0c13bbe0b4e3b42308dcc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O14576",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ns-lxgJH2y0bBDi-kWuywL4ZQq2AbZMfsGWBW_ik2HYns6A1WjKtcJy2hkMjXwLuObdFdqMdrH7EVA4rKP3cAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36416224"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36416224%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9c920a4ab1ed8a215d4604b4d875b63373a99e8a17b0c13bbe0b4e3b42308dcc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O14576",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "i6Xufs5tV4g072_2-dz9cn2b2AXrstzl6vNPCun6OK2xjpjwz0kqBzCOp4W-7PB10ka2S9MDHPNqvN-cBuiEAg"
+        }
+      ]
+    }
+  ]
+}
