@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30690555",
+  "root": "fb79264162dad9de51709116c36247309669f7b33100fc4008670ef3879c2353",
+  "receipt": {
+    "success": true,
+    "transaction": "fb79264162dad9de51709116c36247309669f7b33100fc4008670ef3879c2353",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a2405c840ffdd3443cad04611e2270ab98c85a20219e3103d599c728c577f605",
+            "id": "pmid:30690555",
+            "root": "fb79264162dad9de51709116c36247309669f7b33100fc4008670ef3879c2353",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:14:57.639Z"
+          },
+          "sig": "BKwmo6YupUBMOWz-Jjw2WzG1hSI60-yL6PURf5-GJbVI_WkopJmDyElELMSFrY5fJuPzv0ETCx0P9vzD9CgmCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Substrate channeling in oxylipin biosynthesis through a protein complex in the plastid envelope of Arabidopsis thaliana."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30690555%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:24b2e1ea5df0ebf0bd1b5f2fea20b81af873b8359f671897b88c305f8fc11eb8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30690555"
+    }
+  ]
+}
