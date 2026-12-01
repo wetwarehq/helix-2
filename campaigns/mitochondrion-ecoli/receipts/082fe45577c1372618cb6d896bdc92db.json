@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P60720",
+  "root": "41bfb8ddc8184ed148e2b7e1599ce5b9a911795923e462c8fd8b8522e6169d74",
+  "receipt": {
+    "success": true,
+    "transaction": "41bfb8ddc8184ed148e2b7e1599ce5b9a911795923e462c8fd8b8522e6169d74",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9b3501fb1901da52b5a3bce1362565550af909a4f5af0910df165d72f1af17eb",
+            "id": "uniprot:P60720",
+            "root": "41bfb8ddc8184ed148e2b7e1599ce5b9a911795923e462c8fd8b8522e6169d74",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:43:08.684Z"
+          },
+          "sig": "8wyVoAn2KJcXhfuDw-_cgnu383m-OIhMvxTss5QouyeVQQJT9XngQWRdMXnC1qRLSHqBZ3xvHCx7z57CVxorDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Octanoyltransferase"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P60720.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0f12f040f162579bf1e8b0cb76ff87628849108d4ae980d99ed022c07ed66f29"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P60720"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "213"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P60720.json",
+        "field": "/sequence/length",
+        "digest": "sha256:d48ff4b2f68a10fd7c86f185a6ccede0dc0f2c48538d697cb33b6ada3f1e85db"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P60720"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P0A6A8"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35764173%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0bfa5c378f4e4def16917218b2fb46399356ad56e56ab3d3c420edfdd0e685b7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P60720",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "qL2aYZz2bThXEvtBmZ0DIHl7Nxkq24cqs1IrAA_OZ1E7tAFLx27Bf-i_EluLDoCk4oPhB6EHAePB8iFK65RwBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35764173"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35764173%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0bfa5c378f4e4def16917218b2fb46399356ad56e56ab3d3c420edfdd0e685b7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P60720",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "qo315K--8zkAxqvXkE12d_PVNIZQWvBaP5pwQE9rJv3IC5G1vsbByUqCaJqMu8qaD2as47TAMhqz3dxNgkeTAQ"
+        }
+      ]
+    }
+  ]
+}
