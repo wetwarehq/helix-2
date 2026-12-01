@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36073787",
+  "root": "eda97bfe12ea0b8d0a6e1629622e8a3f038e7b75789c1587ced3411989d4c521",
+  "receipt": {
+    "success": true,
+    "transaction": "eda97bfe12ea0b8d0a6e1629622e8a3f038e7b75789c1587ced3411989d4c521",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e1d096fa7498772a53cae84337c286ac21441fc722554c9da6ae7185fb5161d0",
+            "id": "pmid:36073787",
+            "root": "eda97bfe12ea0b8d0a6e1629622e8a3f038e7b75789c1587ced3411989d4c521",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T04:45:41.033Z"
+          },
+          "sig": "p0iHMae9soM0Tld6zyx0_cKtUxvBNFZuT52yv9cEZPK0kKg3Kkwal4gxKODQDzyNN8aA_1jKwuGiDKKceVLJBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Fip1 is a multivalent interaction scaffold for processing factors in human mRNA 3' end biogenesis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36073787%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9842c159e79417849820de56935aed8e8036d97007ea7ae465f7fd7df44cc0e7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36073787"
+    }
+  ]
+}
