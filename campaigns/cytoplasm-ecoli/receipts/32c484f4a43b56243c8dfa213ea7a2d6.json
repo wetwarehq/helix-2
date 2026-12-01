@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P21817",
+  "root": "2d97b419931c853fa787a71accf0f8d1f9939e0ef3049c503829d5433b911b3a",
+  "receipt": {
+    "success": true,
+    "transaction": "2d97b419931c853fa787a71accf0f8d1f9939e0ef3049c503829d5433b911b3a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c93892949959c0519976dcdb984c65fcb74e551b50a185aa54b73312f11f783a",
+            "id": "uniprot:P21817",
+            "root": "2d97b419931c853fa787a71accf0f8d1f9939e0ef3049c503829d5433b911b3a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:15:48.382Z"
+          },
+          "sig": "E4TcSOW1vKvxTkuhS46heYpORfVSjFraBTvKbh6BMsdWpkqe4H-4mGW-q6CtM4ogWlhWT8bCuq2gPbvLIXqWDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ryanodine receptor 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P21817.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7a39d9f6174b26f0cd6e02f25ce486d1af40eab37876bd25e659a02996f3ff42"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P21817"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "5038"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P21817.json",
+        "field": "/sequence/length",
+        "digest": "sha256:672ec4dda4a89456ef2c4e2bc1893399a0f04b61d55d9bfb0cd72960bf860558"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P21817"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P0DP23"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38879623%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1b619178feaa9a947e095372abbe36712bf6a1151ead4559cefe8ad3ed54990c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P21817",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9e2Kj3FCn24cXPBYD1zn8aFeJWwMc2y7hRsA6Rf0N_vfvjXTctE17ar7AF4qoQxpjwp36Qxyikj_xn2_8MXrBA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P68106"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38879623%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1b619178feaa9a947e095372abbe36712bf6a1151ead4559cefe8ad3ed54990c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P21817",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "eY0w4nkeMx1HTTe0nXdtgwIg9gzegjnhhkQyEDeoMnBTokJMA3RVjbz0Rr3WDN5CSGrHBzWc-IDzrIXXwq2mCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38879623"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38879623%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1b619178feaa9a947e095372abbe36712bf6a1151ead4559cefe8ad3ed54990c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P21817",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "XffMyTqCMFN5aVqBytzOVCuYPC9TBM0QDsDAOYzGRfF5E3Dlxea7lEd4_h2qRID3A9pt7uaZoTSh7HiUQsvSBw"
+        }
+      ]
+    }
+  ]
+}
