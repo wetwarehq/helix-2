@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36453941",
+  "root": "20694e4659ab46b2f1a84a18f3567a56266aa934aa171781cf483958a27caae5",
+  "receipt": {
+    "success": true,
+    "transaction": "20694e4659ab46b2f1a84a18f3567a56266aa934aa171781cf483958a27caae5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7784de8086c718f85529c1b9ec410744408956efc38e62f8754e666ec7143ffd",
+            "id": "pmid:36453941",
+            "root": "20694e4659ab46b2f1a84a18f3567a56266aa934aa171781cf483958a27caae5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:54:30.396Z"
+          },
+          "sig": "X_YkB2eliM6hKW4mw_t9p46c9vpsTHlVumnml7OWRVMU_rJYiJh1AMcJ-WbZFzhDEFf30g4VK1uTbEJ3WFjPAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Characterization of DNA Processing Protein A (DprA) of the Radiation-Resistant Bacterium Deinococcus radiodurans."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36453941%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c59439fdd7a2bb90369266c32c4926d2539616dc30c955acc1bed0830602c071"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36453941"
+    }
+  ]
+}
