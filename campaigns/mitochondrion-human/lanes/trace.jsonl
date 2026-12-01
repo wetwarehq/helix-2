@@ -448,3 +448,47 @@
 {"kind": "verdict", "object": "uniprot:P32004", "ok": false, "paper": "PPR318994", "sentence": "Taken together, these results support a critical role for AnkB440 and the AnkB440-L1CAM complex in Sema 3A-induced GC collapse.", "subject": "uniprot:Q01484", "t": "2026-12-01T00:45:20Z", "trail": [["cheap", "L1CAM", true], ["cheap", "LEP", false], ["cheap", "ALB", false], ["mid", "L1CAM", false]]}
 {"candidates": 8, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 5.3383, "t": "2026-12-01T00:45:20Z"}
 {"held": true, "kind": "audit", "object": "uniprot:Q9UKV8", "paper": "PPR1218214", "subject": "uniprot:P48729", "t": "2026-12-01T00:46:17Z"}
+{"kind": "skip", "paper": "PPR1316954", "t": "2026-12-01T01:27:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1237424", "t": "2026-12-01T01:27:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1225530", "t": "2026-12-01T01:27:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1249816", "t": "2026-12-01T01:27:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1210496", "t": "2026-12-01T01:27:44Z", "why": "no cue window"}
+{"chars": 1216, "kind": "distil", "n": 1, "paper": "PPR1258334", "t": "2026-12-01T01:27:45Z"}
+{"chars": 2475, "kind": "distil", "n": 4, "paper": "PPR1246051", "t": "2026-12-01T01:27:50Z"}
+{"code": "unresolved", "gene": "CBR4", "kind": "refuse", "paper": "PPR1246051", "partner": "NADP(H)", "t": "2026-12-01T01:27:51Z"}
+{"code": "unresolved", "gene": "SDR39U1", "kind": "refuse", "paper": "PPR1246051", "partner": "NADP(H)", "t": "2026-12-01T01:27:52Z"}
+{"kind": "skip", "paper": "PPR935875", "t": "2026-12-01T01:27:55Z", "why": "no full text"}
+{"chars": 678, "kind": "distil", "n": 0, "paper": "PPR1277616", "t": "2026-12-01T01:27:56Z"}
+{"chars": 1061, "kind": "distil", "n": 2, "paper": "PPR1230801", "t": "2026-12-01T01:27:58Z"}
+{"code": "unresolved", "gene": "UQCRC1", "kind": "refuse", "paper": "PPR1230801", "partner": "ISPR1", "t": "2026-12-01T01:27:59Z"}
+{"code": "unresolved", "gene": "UQCRC1", "kind": "refuse", "paper": "PPR1230801", "partner": "ISPR2", "t": "2026-12-01T01:28:00Z"}
+{"kind": "skip", "paper": "PPR1076851", "t": "2026-12-01T01:28:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1211481", "t": "2026-12-01T01:28:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1225144", "t": "2026-12-01T01:28:00Z", "why": "no cue window"}
+{"chars": 803, "kind": "distil", "n": 0, "paper": "PPR1235954", "t": "2026-12-01T01:28:01Z"}
+{"kind": "skip", "paper": "PPR1229804", "t": "2026-12-01T01:28:01Z", "why": "no cue window"}
+{"chars": 1410, "kind": "distil", "n": 0, "paper": "PPR1270110", "t": "2026-12-01T01:28:01Z"}
+{"kind": "skip", "paper": "PPR1117774", "t": "2026-12-01T01:28:01Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR972347", "t": "2026-12-01T01:28:01Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1103920", "t": "2026-12-01T01:28:01Z", "why": "no full text"}
+{"chars": 588, "kind": "distil", "n": 0, "paper": "PPR1266964", "t": "2026-12-01T01:28:02Z"}
+{"kind": "skip", "paper": "PPR1025352", "t": "2026-12-01T01:28:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1284335", "t": "2026-12-01T01:28:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1229696", "t": "2026-12-01T01:28:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1225465", "t": "2026-12-01T01:28:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1256159", "t": "2026-12-01T01:28:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1229181", "t": "2026-12-01T01:28:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1034105", "t": "2026-12-01T01:28:02Z", "why": "no cue window"}
+{"chars": 713, "kind": "distil", "n": 1, "paper": "PPR981685", "t": "2026-12-01T01:28:04Z"}
+{"kind": "skip", "paper": "PPR1085645", "t": "2026-12-01T01:28:05Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1022908", "t": "2026-12-01T01:28:05Z", "why": "no full text"}
+{"kind": "verdict", "object": "uniprot:Q96G97", "ok": false, "paper": "PPR1258334", "sentence": "The liver-enriched microprotein SMLR1 interacts with seipin assemblies While our study indicates an intrinsic propensity of seipin to undergo substantial conformational transitions during LD formation, recent evidence suggests that seipin activity can also be controlled by tissue-specific partner proteins such as adipogenin 24 .", "subject": "uniprot:H3BR10", "t": "2026-12-01T01:28:06Z", "trail": [["cheap", "seipin (BSCL2)", false]]}
+{"kind": "verdict", "object": "uniprot:Q6P1L8", "ok": true, "paper": "PPR1246051", "sentence": "Both variants mapped to highly conserved residues/regions ( Fig. 3L ) and, when expressed in MALSU1 KO cells, failed to maintain interaction with the direct binding partner MRPL14 (PDB: 7OF0) and other mtLSU components ( Fig. 3M ), supporting their pathogenicity.", "subject": "uniprot:Q96EH3", "t": "2026-12-01T01:28:09Z", "trail": [["cheap", "MRPL14", true], ["cheap", "APOA1", false], ["cheap", "ALB", false], ["panel_a", "MRPL14", true], ["panel_b", "MRPL14", true], ["panel_a", "CRP", false], ["panel_b", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:P36776", "ok": true, "paper": "PPR1246051", "sentence": "These findings unexpectedly establish MMADHC as a regulator of mtDNA maintenance, likely mediated by its direct interaction with LONP1.", "subject": "uniprot:Q9H3L0", "t": "2026-12-01T01:28:14Z", "trail": [["cheap", "LONP1", true], ["cheap", "APOA1", false], ["cheap", "MB", false], ["panel_a", "LONP1", true], ["panel_b", "LONP1", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:P63208", "ok": false, "paper": "PPR981685", "sentence": "As well as SKP1, we find both CUL1 and RBX1, the other two core components of the SKP1-CUL1-F-box protein (SCF) ubiquitin ligase complex, and UBE2D2, a known E2 of the complex, to be CPL-enriched ( Figure 6B ).", "subject": "uniprot:Q13616", "t": "2026-12-01T01:28:15Z", "trail": [["cheap", "SKP1", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q96EH3\"}", "kind": "refused", "page": "uniprot:Q96EH3", "status": 503, "t": "2026-12-01T01:28:38Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q96EH3\"}", "kind": "refused", "page": "uniprot:Q96EH3", "status": 503, "t": "2026-12-01T01:29:05Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9H3L0\"}", "kind": "refused", "page": "uniprot:Q9H3L0", "status": 503, "t": "2026-12-01T01:29:17Z"}
+{"kind": "post_error", "page": "ppr:PPR1246051", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:29:55Z"}
+{"kind": "post_error", "page": "ppr:PPR1246051", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:29:55Z"}
+{"candidates": 4, "kind": "turn", "papers": 30, "released": 2, "sealed": 1, "spent": 5.4879, "t": "2026-12-01T01:29:55Z"}

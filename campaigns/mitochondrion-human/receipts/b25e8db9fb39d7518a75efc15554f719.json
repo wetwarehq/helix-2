@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9H3L0",
+  "root": "f20abdaf27b6de2000609bdea757ad5fbf2e07bfcc5f1c07abf43b30dff97b37",
+  "receipt": {
+    "success": true,
+    "transaction": "f20abdaf27b6de2000609bdea757ad5fbf2e07bfcc5f1c07abf43b30dff97b37",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2665162c1e33be665e772c16e0a0dbd3c35a7b00973e9b018e5f75538f3afc33",
+            "id": "uniprot:Q9H3L0",
+            "root": "f20abdaf27b6de2000609bdea757ad5fbf2e07bfcc5f1c07abf43b30dff97b37",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:29:55.330Z"
+          },
+          "sig": "3R67SD19xPH8EFu0hpvecqkEs2NVqyTZfLrrZJZvSzPMQbonk_NnX7vMv5szcMXmYp3WV-3T_8ZyZwtRkq72BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cobalamin trafficking protein CblD"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9H3L0.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:992f8959197c934ec9fac34bc53634f034f77ab59503c51fb2735a2b5e6cd532"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H3L0"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "296"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9H3L0.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a0f8b2c4cb1ac82abdb37f0fe5203b97be556c4468c83bba18684d620fd8eaf9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H3L0"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P36776"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1246051%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:7ba7ffe85667d2969edd6d6d8c86a7139ce60744686a33a668c5f1ce023a1133"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H3L0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "0FyALPiba6nmBTnSzS5inKD_bGuBVaHRj-RIfeDnSAYf-rpz0rzCiriQDBDD4IYk5wRBvy0HCbWB-35gjkGRCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1246051"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1246051%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:7ba7ffe85667d2969edd6d6d8c86a7139ce60744686a33a668c5f1ce023a1133"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H3L0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rT0bVJ00uYeF1LWt6IB5fLNJH2d-qugW7m5dY6vIk5bcs1Z8NagCnHlQcDXeZRPBa0TxMg4l5oQ-JDSv4mGbCA"
+        }
+      ]
+    }
+  ]
+}
