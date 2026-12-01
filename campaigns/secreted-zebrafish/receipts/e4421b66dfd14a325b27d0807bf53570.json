@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q4KMG0",
+  "root": "bfd0cd92ad07c9a999a71d3704919bec61628addb8999e4868513df86934a3de",
+  "receipt": {
+    "success": true,
+    "transaction": "bfd0cd92ad07c9a999a71d3704919bec61628addb8999e4868513df86934a3de",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dddbfeced0e1a5da0136c9d28510ad3725b24700fe16c4cbd38cbdf2db8124da",
+            "id": "uniprot:Q4KMG0",
+            "root": "bfd0cd92ad07c9a999a71d3704919bec61628addb8999e4868513df86934a3de",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:15:32.498Z"
+          },
+          "sig": "C6qyCXjs9uMfAKYjS7MKCe4YrP3FX9kg4s7Sl8NmA7nxNj1jX6Hs6MwTIu8QKBFsKD7lZmPSA1eDxe-myfskCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cell adhesion molecule-related/down-regulated by oncogenes"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q4KMG0.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:6b24a738e513b159081e9c4a658a27b57fa6de781aace9d8472c65d0e889458e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q4KMG0"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1287"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q4KMG0.json",
+        "field": "/sequence/length",
+        "digest": "sha256:065f4fa6723db9087ba06d66629821913cac0ec250a6e0e8e5e54f736751a132"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q4KMG0"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P13385"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32876567%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:716d71d0da5d55e7755180fcd2a6c13e5ef17d5337b770d23cc12b2aa3f4f144"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q4KMG0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "I7Kyk9yZ5s3HyHhoc16vplwKqFjLVAPOhn8JZ68vFq7KWddWN4Ai7khbNt1dVkqXTm5L4qcquFOLYDULQr0aAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32876567"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32876567%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:716d71d0da5d55e7755180fcd2a6c13e5ef17d5337b770d23cc12b2aa3f4f144"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q4KMG0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "KPhvhC42-jxgnWIfJFB30Lb02wcV-7-cnteNCgm_ABIjuqMPIQiLeIaGogdm-BALNKQhJc_ODzEzZBX3DSSiAg"
+        }
+      ]
+    }
+  ]
+}
