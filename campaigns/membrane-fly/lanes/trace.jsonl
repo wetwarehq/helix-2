@@ -443,3 +443,42 @@
 {"kind": "verdict", "object": "uniprot:Q13239", "ok": false, "paper": "PPR1229133", "sentence": "Importantly, a SLAP mutant (SLAP mut) that is unable to interact with EPHB2 fails to suppress tumoroid growth and restores sensitivity to EPHB2 inhibition, indicating that the tumor-suppressive activity of SLAP depends on its interaction with EPHB2 ( Figure 5A\u2013C ).", "subject": "uniprot:P29323", "t": "2026-11-30T22:46:33Z", "trail": [["cheap", "SLAP", true], ["cheap", "TTR", false], ["cheap", "MB", false], ["mid", "SLAP", true], ["mid", "TTR", false], ["strong", "SLAP", false]]}
 {"kind": "verdict", "object": "chebi:8809", "ok": false, "paper": "PPR659258", "sentence": "Further comparison between bound LPA and the ultrapotent vanilloid agonist resiniferatoxin (RTX) shows that both form H-bonds with Y511 and T550 (Fig. 4c ).", "subject": "uniprot:Q8NER1", "t": "2026-11-30T22:46:38Z", "trail": [["cheap", "resiniferatoxin (RTX) (resiniferatoxin)", true], ["cheap", "ATP", false], ["cheap", "heparin", false], ["mid", "resiniferatoxin (RTX) (resiniferatoxin)", true], ["mid", "ATP", false], ["strong", "resiniferatoxin (RTX) (resiniferatoxin)", false]]}
 {"candidates": 5, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 3.2946, "t": "2026-11-30T22:46:38Z"}
+{"chars": 828, "kind": "distil", "n": 0, "paper": "PPR1219098", "t": "2026-12-01T01:20:46Z"}
+{"chars": 575, "kind": "distil", "n": 1, "paper": "PPR1112203", "t": "2026-12-01T01:20:47Z"}
+{"code": "unresolved", "gene": "ImpL2", "kind": "refuse", "paper": "PPR1112203", "partner": "ImpL2", "t": "2026-12-01T01:20:48Z"}
+{"kind": "skip", "paper": "PPR1218825", "t": "2026-12-01T01:20:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1211899", "t": "2026-12-01T01:20:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1084981", "t": "2026-12-01T01:20:48Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1053864", "t": "2026-12-01T01:20:48Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1249765", "t": "2026-12-01T01:20:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1242521", "t": "2026-12-01T01:20:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1091046", "t": "2026-12-01T01:20:48Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1260568", "t": "2026-12-01T01:20:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1235571", "t": "2026-12-01T01:20:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1216891", "t": "2026-12-01T01:20:48Z", "why": "no cue window"}
+{"chars": 1013, "kind": "distil", "n": 0, "paper": "PPR1227392", "t": "2026-12-01T01:20:49Z"}
+{"chars": 511, "kind": "distil", "n": 0, "paper": "PPR1280412", "t": "2026-12-01T01:20:50Z"}
+{"kind": "skip", "paper": "PPR1120427", "t": "2026-12-01T01:20:50Z", "why": "no full text"}
+{"chars": 641, "kind": "distil", "n": 4, "paper": "PPR1026813", "t": "2026-12-01T01:20:52Z"}
+{"code": "unresolved", "gene": "KCNT1", "kind": "refuse", "paper": "PPR1026813", "partner": "antrafenine", "t": "2026-12-01T01:20:54Z"}
+{"kind": "skip", "paper": "PPR902980", "t": "2026-12-01T01:20:56Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1112600", "t": "2026-12-01T01:20:56Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR878892", "t": "2026-12-01T01:20:56Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR939827", "t": "2026-12-01T01:20:56Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1211082", "t": "2026-12-01T01:20:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1230339", "t": "2026-12-01T01:20:56Z", "why": "no cue window"}
+{"chars": 567, "kind": "distil", "n": 0, "paper": "PPR1051881", "t": "2026-12-01T01:20:57Z"}
+{"kind": "skip", "paper": "PPR1232358", "t": "2026-12-01T01:20:57Z", "why": "no cue window"}
+{"chars": 826, "kind": "distil", "n": 1, "paper": "PPR1217454", "t": "2026-12-01T01:20:59Z"}
+{"kind": "skip", "paper": "PPR986754", "t": "2026-12-01T01:21:00Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1008019", "t": "2026-12-01T01:21:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR872401", "t": "2026-12-01T01:21:00Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1072145", "t": "2026-12-01T01:21:00Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1251467", "t": "2026-12-01T01:21:00Z", "why": "no cue window"}
+{"kind": "verdict", "object": "chebi:39548", "ok": false, "paper": "PPR1026813", "sentence": "Antrafenine and atorvastatin are both predicted to make a hydrogen bonding interaction with the side chain of T314, which forms the intracellular-facing part of the selectivity filter, with atorvastatin making two additional hydrogen bonding interactions with the E347 side chain in the S6 segment.", "subject": "uniprot:Q5JUK3", "t": "2026-12-01T01:21:01Z", "trail": [["cheap", "atorvastatin", false]]}
+{"kind": "verdict", "object": "chebi:7496", "ok": false, "paper": "PPR1026813", "sentence": "Nelfinavir and regorafenib are both predicted to hydrogen bond with the backbone carbonyl of F312, with nelfinavir also interacting with the side chain of T314.", "subject": "uniprot:Q5JUK3", "t": "2026-12-01T01:21:07Z", "trail": [["cheap", "nelfinavir", true], ["cheap", "cholesterol", false], ["cheap", "zinc", false], ["panel_a", "nelfinavir", false], ["panel_b", "nelfinavir", false], ["strong", "nelfinavir", false]]}
+{"kind": "verdict", "object": "chebi:68647", "ok": false, "paper": "PPR1026813", "sentence": "Nelfinavir and regorafenib are both predicted to hydrogen bond with the backbone carbonyl of F312, with nelfinavir also interacting with the side chain of T314.", "subject": "uniprot:Q5JUK3", "t": "2026-12-01T01:21:08Z", "trail": [["cheap", "regorafenib", false]]}
+{"kind": "verdict", "object": "uniprot:Q9XZ25", "ok": true, "paper": "PPR1217454", "sentence": "Interestingly, a similar assembly principle is observed in Drosophila melanogaster , where the WD40-repeat nucleoporin Seh1 (UniProt accession Q7K2X8) forms a predicted interaction with the GATOR2 complex subunit Wdr24 (UniProt accession Q9XZ25), another WD40-repeat-containing protein involved in TOR signalling regulation.", "subject": "uniprot:Q7K2X8", "t": "2026-12-01T01:21:15Z", "trail": [["cheap", "the GATOR2 complex subunit Wdr24 (Wdr24)", true], ["cheap", "HBB", false], ["cheap", "GAPDH", false], ["panel_a", "the GATOR2 complex subunit Wdr24 (Wdr24)", false], ["panel_b", "the GATOR2 complex subunit Wdr24 (Wdr24)", false], ["strong", "the GATOR2 complex subunit Wdr24 (Wdr24)", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "post_error", "page": "ppr:PPR1217454", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:21:26Z"}
+{"kind": "post_error", "page": "ppr:PPR1217454", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:21:26Z"}
+{"candidates": 4, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 5.4626, "t": "2026-12-01T01:21:26Z"}

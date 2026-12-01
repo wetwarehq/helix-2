@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q7K2X8",
+  "root": "961d1bf085fbf50142a711c76ffd48fc5edd04ef9e18d9be315d4ecb7e1e153e",
+  "receipt": {
+    "success": true,
+    "transaction": "961d1bf085fbf50142a711c76ffd48fc5edd04ef9e18d9be315d4ecb7e1e153e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1d9822bb2d8094522737b5c746ba17eb559d4aae8f83aaaf2490ded21089ca3d",
+            "id": "uniprot:Q7K2X8",
+            "root": "961d1bf085fbf50142a711c76ffd48fc5edd04ef9e18d9be315d4ecb7e1e153e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:21:26.163Z"
+          },
+          "sig": "-VULEEof45POb6flXBYVFhnRRp_zN1yQktaIJScOCHVbSZpjnl1QMPYczlU83ljDrQFcAkk6sPyhu1i0JEpYAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nucleoporin seh1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q7K2X8.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:dc3571df4b88718303256964fdbf8816e4ebfe1082cd06f1f48eeb5af6c92e81"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7K2X8"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "354"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q7K2X8.json",
+        "field": "/sequence/length",
+        "digest": "sha256:09a1b036b82baba3177d83c27c1f7d0beacaac6de1c5fdcc9680c49f638c5fb9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7K2X8"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9XZ25"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1217454%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:7041639eef6edbfb5373637069af97fd217e11e58f4161d6f013fbebe7d5fcac"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7K2X8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "KlhbMjo2Wyu81w_sHrmorHXQhUxG85svBd5vQc175lIo-fJ4dV01RsKYbMJ3nVgc6Nx4NsUshggx98aA5IADBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1217454"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1217454%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:7041639eef6edbfb5373637069af97fd217e11e58f4161d6f013fbebe7d5fcac"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7K2X8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2KuSWMcZshKKFgdB4oLlI7GSzmbH_RgCh7ncE3VWasz3YXxeMGP6SQp7AUEvrUai-iEdvI7NcQUkT5VORLH8Aw"
+        }
+      ]
+    }
+  ]
+}
