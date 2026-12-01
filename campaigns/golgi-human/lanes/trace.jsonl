@@ -111,3 +111,50 @@
 {"kind": "verdict", "object": "uniprot:P39940", "ok": true, "paper": "PPR70675", "sentence": "Coimmunoprecipitation analysis showed that each loop and tail mutant was still able to interact with Rsp5, unlike the PPXY mutant ( art1 2xPY ; Supplemental Figure S1D).", "subject": "uniprot:P25302", "t": "2026-11-30T23:38:33Z", "trail": [["cheap", "RSP5", true], ["cheap", "ACTB", false], ["cheap", "LEP", false], ["mid", "RSP5", true], ["mid", "ACTB", false], ["strong", "RSP5", true], ["strong", "TTR", false]]}
 {"kind": "verdict", "object": "chebi:37530", "ok": false, "paper": "PPR56697", "sentence": "Similarly to other ER\u2010PM tethers 15 , 47 , 48 , 58 , MCTP C2 domains dock to the PM through electrostatic interaction with anionic lipids, especially PI4P and to a lesser extent PS.", "subject": "uniprot:Q9C8H3", "t": "2026-11-30T23:38:36Z", "trail": [["cheap", "PI4P (phosphatidylinositol 4-phosphate)", true], ["cheap", "zinc", false], ["cheap", "ATP", false], ["mid", "PI4P (phosphatidylinositol 4-phosphate)", false]]}
 {"candidates": 5, "kind": "turn", "papers": 20, "released": 1, "sealed": 2, "spent": 4.6156, "t": "2026-11-30T23:38:44Z"}
+{"chars": 3631, "kind": "distil", "n": 3, "paper": "PPR817493", "t": "2026-12-01T00:44:42Z"}
+{"code": "unresolved", "gene": "PRKCA", "kind": "refuse", "paper": "PPR817493", "partner": "N", "t": "2026-12-01T00:44:42Z"}
+{"chars": 733, "kind": "distil", "n": 1, "paper": "PPR647368", "t": "2026-12-01T00:44:44Z"}
+{"code": "unresolved", "gene": "PI4P", "kind": "refuse", "paper": "PPR647368", "partner": "PI4P", "t": "2026-12-01T00:44:44Z"}
+{"kind": "skip", "paper": "PPR913398", "t": "2026-12-01T00:44:44Z", "why": "no cue window"}
+{"chars": 108, "kind": "distil", "n": 0, "paper": "PPR550868", "t": "2026-12-01T00:44:46Z"}
+{"chars": 1302, "kind": "distil", "n": 0, "paper": "PPR741727", "t": "2026-12-01T00:44:47Z"}
+{"kind": "skip", "paper": "PPR418115", "t": "2026-12-01T00:44:47Z", "why": "no cue window"}
+{"chars": 1383, "kind": "distil", "n": 1, "paper": "PPR479059", "t": "2026-12-01T00:44:50Z"}
+{"code": "unresolved", "gene": "CALR", "kind": "refuse", "paper": "PPR479059", "partner": "Lac", "t": "2026-12-01T00:44:51Z"}
+{"chars": 5314, "kind": "distil", "n": 4, "paper": "PPR229409", "t": "2026-12-01T00:44:54Z"}
+{"kind": "skip", "paper": "PPR391107", "t": "2026-12-01T00:44:55Z", "why": "no cue window"}
+{"chars": 1811, "kind": "distil", "n": 1, "paper": "PPR184997", "t": "2026-12-01T00:44:58Z"}
+{"code": "unresolved", "gene": "GRASP65", "kind": "refuse", "paper": "PPR184997", "partner": "GM130", "t": "2026-12-01T00:44:59Z"}
+{"kind": "skip", "paper": "PPR506069", "t": "2026-12-01T00:44:59Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR742908", "t": "2026-12-01T00:44:59Z", "why": "no cue window"}
+{"chars": 644, "kind": "distil", "n": 1, "paper": "PPR696163", "t": "2026-12-01T00:45:00Z"}
+{"chars": 1959, "kind": "distil", "n": 2, "paper": "PPR290212", "t": "2026-12-01T00:45:05Z"}
+{"code": "unresolved", "gene": "M", "kind": "refuse", "paper": "PPR290212", "partner": "E", "t": "2026-12-01T00:45:05Z"}
+{"code": "unresolved", "gene": "M", "kind": "refuse", "paper": "PPR290212", "partner": "E", "t": "2026-12-01T00:45:05Z"}
+{"chars": 1108, "kind": "distil", "n": 1, "paper": "PPR67063", "t": "2026-12-01T00:45:07Z"}
+{"kind": "skip", "paper": "PPR130733", "t": "2026-12-01T00:45:07Z", "why": "no cue window"}
+{"chars": 710, "kind": "distil", "n": 0, "paper": "PPR609158", "t": "2026-12-01T00:45:08Z"}
+{"kind": "skip", "paper": "PPR150318", "t": "2026-12-01T00:45:08Z", "why": "no cue window"}
+{"chars": 684, "kind": "distil", "n": 0, "paper": "PPR117604", "t": "2026-12-01T00:45:09Z"}
+{"chars": 443, "kind": "distil", "n": 1, "paper": "PPR586253", "t": "2026-12-01T00:45:10Z"}
+{"kind": "skip", "paper": "PPR526896", "t": "2026-12-01T00:45:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR229394", "t": "2026-12-01T00:45:11Z", "why": "no cue window"}
+{"chars": 1378, "kind": "distil", "n": 1, "paper": "PPR361496", "t": "2026-12-01T00:45:12Z"}
+{"code": "unresolved", "gene": "NDE1", "kind": "refuse", "paper": "PPR361496", "partner": "HP1 (constitutive heterochromatin)", "t": "2026-12-01T00:45:12Z"}
+{"kind": "skip", "paper": "PPR110497", "t": "2026-12-01T00:45:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR343581", "t": "2026-12-01T00:45:12Z", "why": "no cue window"}
+{"chars": 687, "kind": "distil", "n": 0, "paper": "PPR344142", "t": "2026-12-01T00:45:13Z"}
+{"chars": 3147, "kind": "distil", "n": 2, "paper": "PPR248174", "t": "2026-12-01T00:45:15Z"}
+{"kind": "skip", "paper": "PPR532651", "t": "2026-12-01T00:45:15Z", "why": "no cue window"}
+{"chars": 1566, "kind": "distil", "n": 1, "paper": "PPR227251", "t": "2026-12-01T00:45:16Z"}
+{"kind": "skip", "paper": "PPR303379", "t": "2026-12-01T00:45:16Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P07207", "ok": true, "paper": "PPR817493", "sentence": "To validate the interaction between N protein and RACK1, we co-transfected plasmids encoding Flag-tagged IBV N and HA-tagged RACK1 into HEK-293T cells.", "subject": "uniprot:O18640", "t": "2026-12-01T00:45:22Z", "trail": [["cheap", "IBV N protein (N)", true], ["cheap", "ACTB", false], ["cheap", "GAPDH", false], ["mid", "IBV N protein (N)", true], ["mid", "ACTB", false], ["strong", "IBV N protein (N)", true], ["strong", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:Q9UJV3", "ok": false, "paper": "PPR229409", "sentence": "Thus, TRIM1 is a novel E3 ubiquitin ligase for LRRK2.", "subject": "uniprot:Q5S007", "t": "2026-12-01T00:45:23Z", "trail": [["cheap", "TRIM1", false]]}
+{"kind": "verdict", "object": "uniprot:P27348", "ok": false, "paper": "PPR229409", "sentence": "GFP-LRRK2-WT and V5-14-3-3 \u03b8 coimmunoprecipitated in the absence of myc-TRIM1, as reported in the literature ( Fig. 6 c ; Manschwetus et al., 2020 ; Nichols et al., 2010 ).", "subject": "uniprot:Q5S007", "t": "2026-12-01T00:45:28Z", "trail": [["cheap", "V5-14-3-3 \u03b8 (YWHAQ)", true], ["cheap", "CRP", false], ["cheap", "ACTB", false], ["mid", "V5-14-3-3 \u03b8 (YWHAQ)", true], ["mid", "CRP", false], ["strong", "V5-14-3-3 \u03b8 (YWHAQ)", false]]}
+{"kind": "verdict", "object": "uniprot:P01127", "ok": false, "paper": "PPR696163", "sentence": "These particles bind to surface PDGFRs and, following PDGF stimulation, are transported with the receptor into endocytic vesicles (~100 nm) (Supplementary Fig. 1a , b).", "subject": "uniprot:P09619", "t": "2026-12-01T00:45:29Z", "trail": [["cheap", "biotinylated PDGF-BB (PDGFB)", false]]}
+{"kind": "verdict", "object": "uniprot:P11142", "ok": false, "paper": "PPR67063", "sentence": "\u03b1-Synuclein interacts with Hsc70, the uncoating ATPase at synapses To determine how \u03b1-synuclein impairs clathrin uncoating, we next tested for possible interactions between \u03b1-synuclein and several key players that mediate CME at synapses, including those involved in the clathrin uncoating process ( Fig. 1 A ; Saheki and De Camilli, 2012 ).", "subject": "uniprot:P37840", "t": "2026-12-01T00:45:33Z", "trail": [["cheap", "Hsc70 (HSPA8)", true], ["cheap", "HBB", false], ["cheap", "ACTB", false], ["mid", "Hsc70 (HSPA8)", true], ["mid", "HBB", false], ["strong", "Hsc70 (HSPA8)", false]]}
+{"kind": "verdict", "object": "uniprot:Q14116", "ok": false, "paper": "PPR586253", "sentence": "IL-18 binds to its receptor IL-18R1 coupled to its adaptor protein IL-18RAP which is required for IL-18 signaling and IFN-\u03b3 expression.", "subject": "uniprot:Q13478", "t": "2026-12-01T00:45:34Z", "trail": [["cheap", "IL-18 (IL18)", false]]}
+{"kind": "verdict", "object": "uniprot:Q14258", "ok": false, "paper": "PPR248174", "sentence": "Collectively, these results suggested that RTN3 interacts with both RIG-I and TRIM25 and that this interaction could be enhanced by RNA viral infection.", "subject": "uniprot:O95197", "t": "2026-12-01T00:45:37Z", "trail": [["cheap", "TRIM25", true], ["cheap", "ACTB", false], ["cheap", "GCG", false], ["mid", "TRIM25", false]]}
+{"kind": "verdict", "object": "uniprot:O95786", "ok": true, "paper": "PPR248174", "sentence": "Collectively, these results suggested that RTN3 interacts with both RIG-I and TRIM25 and that this interaction could be enhanced by RNA viral infection.", "subject": "uniprot:O95197", "t": "2026-12-01T00:45:42Z", "trail": [["cheap", "RIG-I (DDX58)", true], ["cheap", "GCG", false], ["cheap", "LEP", false], ["mid", "RIG-I (DDX58)", true], ["mid", "GCG", false], ["strong", "RIG-I (DDX58)", true], ["strong", "INS", false]]}
+{"kind": "verdict", "object": "uniprot:Q9ULH0", "ok": false, "paper": "PPR227251", "sentence": "To confirm this interaction, we performed co-immunoprecipitation experiments and found that XPR1 and KIDINS220 indeed interact with few each other and few other partner proteins ( Figure 6b \u2013 c , Extended Data Figure 9f \u2013 g ).", "subject": "uniprot:Q9UBH6", "t": "2026-12-01T00:45:45Z", "trail": [["cheap", "KIDINS220", true], ["cheap", "HBB", false], ["cheap", "ALB", false], ["mid", "KIDINS220", false]]}
+{"candidates": 9, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 5.3616, "t": "2026-12-01T00:46:15Z"}

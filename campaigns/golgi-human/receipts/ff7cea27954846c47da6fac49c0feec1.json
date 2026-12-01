@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39602452",
+  "root": "1c9862179fbaa07891b96c9718fef15a4e43b5ecc735bf9841f484f878a04b4a",
+  "receipt": {
+    "success": true,
+    "transaction": "1c9862179fbaa07891b96c9718fef15a4e43b5ecc735bf9841f484f878a04b4a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a423fe6043ea3aab81c5ba29ab5b4dd1e12852e3b53bbc9f5d6521fdcfbf10a8",
+            "id": "pmid:39602452",
+            "root": "1c9862179fbaa07891b96c9718fef15a4e43b5ecc735bf9841f484f878a04b4a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T00:46:15.244Z"
+          },
+          "sig": "cYLzNrbDoF85oPXgrAZFeef7kLSCwQLRkIJY9X8B4JucvPzWgyeqPzR2amaUxjEkNCEe0e1S6MxS1OSO9Vu9Dg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Coronavirus nucleocapsid protein enhances the binding of p-PKC\u03b1 to RACK1: Implications for inhibition of nucleocytoplasmic trafficking and suppression of the innate immune response."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39602452%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1c0569986f257567a210eeb19a90588cb19c877a3dddc6beccefb5ee9dd095e0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39602452"
+    }
+  ]
+}

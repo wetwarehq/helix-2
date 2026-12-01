@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34313226",
+  "root": "27d6e53b61974d9dc7b4c8c097ab43f291b504732f0dbb31b8b52f04e11cb8ea",
+  "receipt": {
+    "success": true,
+    "transaction": "27d6e53b61974d9dc7b4c8c097ab43f291b504732f0dbb31b8b52f04e11cb8ea",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aa9cb9019ff483dbb9cb9e5bbff19375b1f6d16f83366be67959cf42ecf49b49",
+            "id": "pmid:34313226",
+            "root": "27d6e53b61974d9dc7b4c8c097ab43f291b504732f0dbb31b8b52f04e11cb8ea",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T00:46:12.926Z"
+          },
+          "sig": "M4ZV7gV6AnfWB4phwKyQAH2nUFaiYgyM3XAphxO78H9VcAiHQ3bJDXyGIkivTj5GklCBvIQQLJJhnRRiRO3DDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RTN3 inhibits RIG-I-mediated antiviral responses by impairing TRIM25-mediated K63-linked polyubiquitination."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34313226%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0f11e6ca2328dfea958b08fe76924f9bd1b8630d06ee6be9609ee7b422d3c9ce"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34313226"
+    }
+  ]
+}
