@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37917202",
+  "root": "37c371035c32c9d9d17922c1ce0cb33abb1ede3d57ef8e1f47e58225053f7c56",
+  "receipt": {
+    "success": true,
+    "transaction": "37c371035c32c9d9d17922c1ce0cb33abb1ede3d57ef8e1f47e58225053f7c56",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "487690bdcf14b625c52245abb28fae8d07707c668bb6ba4f49a4f98e6b61ab12",
+            "id": "pmid:37917202",
+            "root": "37c371035c32c9d9d17922c1ce0cb33abb1ede3d57ef8e1f47e58225053f7c56",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:41:07.510Z"
+          },
+          "sig": "mhZvHk4q1x5cAP6iiHdAfvUNBoGHUhsnGuk-ZbTY8dwom6uGSPuISmcBT9w4MoLg296ZzwGkBcPc3vfY0WfqDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CDKL5 regulates p62-mediated selective autophagy and confers protection against neurotropic viruses."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37917202%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:189a622eb979c4aa7b14c5cb6f585ac3e5e29f9ba1e0d1cc3ccceb49728262b8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37917202"
+    }
+  ]
+}
