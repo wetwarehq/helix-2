@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35365663",
+  "root": "8b52523d5a22d2282f3e3dba661f62133d4744525c13ef1144fef3382968dda5",
+  "receipt": {
+    "success": true,
+    "transaction": "8b52523d5a22d2282f3e3dba661f62133d4744525c13ef1144fef3382968dda5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "16e54d639416618b863c17dbe64624b48357524bef89be2c61ed99555055b866",
+            "id": "pmid:35365663",
+            "root": "8b52523d5a22d2282f3e3dba661f62133d4744525c13ef1144fef3382968dda5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:40:59.058Z"
+          },
+          "sig": "h2S8BWmHTzIxEbt_XowcgY5Add0nxdRttRV4drIPM3UkMI0qxP1Uo84EnUsbHOtWPBvesMKYI-XzgAaG0h2IAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Quantitative phosphoproteomic analyses identify STK11IP as a lysosome-specific substrate of mTORC1 that regulates lysosomal acidification."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35365663%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c542b0e3db71ca595be578d06fd9c062bf9cb3421eb6ebf8e425be8875ad179c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35365663"
+    }
+  ]
+}
