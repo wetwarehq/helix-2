@@ -1,0 +1,175 @@
+{
+  "page": "uniprot:Q8N815",
+  "root": "cb837442093fb15159e469e74c5cf8693e093f406ebac45bdce269ced7062e0c",
+  "receipt": {
+    "success": true,
+    "transaction": "cb837442093fb15159e469e74c5cf8693e093f406ebac45bdce269ced7062e0c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "192edc295099d5cdc2ac21a88d4472bc75d068486ecd8bf54ba19edfb86580fd",
+            "id": "uniprot:Q8N815",
+            "root": "cb837442093fb15159e469e74c5cf8693e093f406ebac45bdce269ced7062e0c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:46:59.432Z"
+          },
+          "sig": "hhdj-_MtuyG61BBBTzcfiGrSx5UCW_SX2b8SNgS1Rn37JOEpm1thoYraxz-epGKXWTQC80uWl4vKMa4X0F3tAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cyclin N-terminal domain-containing protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8N815.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:17725b4f3d3ea60b314509101ceb05c9628d047af93c4707282c51bc6891e793"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N815"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "330"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8N815.json",
+        "field": "/sequence/length",
+        "digest": "sha256:5426d2ca50f244fb43fe9eafc82da08f33f3b4f8d9140802bd0102e780b629d6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N815"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P24941"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32640224%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a526d7947aa8c63110f17f5cbb36c524b90bec6762dcc69f6c87dd972c9bb487"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N815",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zt8WXymd3TN-Ifb_yQ0bHCpl95xpF6kpvj-NiE8621R50K6B3yOsBR1QhoSQjZz4UXglC0deR_sIcsLVOMFBBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P11802"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32640224%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a526d7947aa8c63110f17f5cbb36c524b90bec6762dcc69f6c87dd972c9bb487"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N815",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "dz5WfSWJP837xw0cI8wBuxicXn2xKeyhN3JYIqAeBjlO3vA3uFtPOtAmWkrq4unyrC7Gh3Svk-kWf7RqyCW_Cg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P40938"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32640224%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a526d7947aa8c63110f17f5cbb36c524b90bec6762dcc69f6c87dd972c9bb487"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N815",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ZJW9xRcazNB4AevGShy2J6jHEl7V1edxPUiIg6bLXZKIWVq680LOeG7MzGRbg7poanzWjzf7VyVdf6xMbX0nCw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P35249"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32640224%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a526d7947aa8c63110f17f5cbb36c524b90bec6762dcc69f6c87dd972c9bb487"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N815",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "IAq8IhWXGoLy3-uNViRCMjhDTQ36_UxYfv96bnTX1iCdBsZjLmDhz1Q3PBCxdTo6jvybMPjfpenc-4KomR-DAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32640224"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32640224%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a526d7947aa8c63110f17f5cbb36c524b90bec6762dcc69f6c87dd972c9bb487"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N815",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "NkeNuTO-3gy2u-px5wVMZzqUdX7CVSi7EY65T8M3Daes-cEi0DxHm6c1Jz0aoIfY9XR8p8p48vOWH4-yVA3JBA"
+        }
+      ]
+    }
+  ]
+}
