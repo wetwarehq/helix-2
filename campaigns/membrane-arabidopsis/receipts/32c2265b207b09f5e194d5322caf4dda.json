@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37928947",
+  "root": "33c95150ed8dfdeb36dd4ba9d769281a756ec72855b7ed1a3a8dc6451328252f",
+  "receipt": {
+    "success": true,
+    "transaction": "33c95150ed8dfdeb36dd4ba9d769281a756ec72855b7ed1a3a8dc6451328252f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "286a3e9a13eb4fd6077be6c3b2009a2fa221cc5aab8cbb11672d5ebd5506cd29",
+            "id": "pmid:37928947",
+            "root": "33c95150ed8dfdeb36dd4ba9d769281a756ec72855b7ed1a3a8dc6451328252f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:30:08.546Z"
+          },
+          "sig": "AfVVxW-4IeYv8BUbekGNzqWRpLjRVEjMnZcAWOOsO09KRsvri9gkZakzXX1MJfzCQ-qh54bReCZisaWT0N1VBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Comprehensive computational analysis of the SRK-SP11 molecular interaction underlying self-incompatibility in Brassicaceae using improved structure prediction for cysteine-rich proteins."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37928947%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f6f999f041a75cbc8499ab8f6ab9850e15b7075b6c9fe37700291c242abbf2fa"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37928947"
+    }
+  ]
+}
