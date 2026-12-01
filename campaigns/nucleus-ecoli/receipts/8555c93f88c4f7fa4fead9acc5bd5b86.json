@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40678414",
+  "root": "44779ecd4ec7b8a0ef0965fc881bcf3d3a846746d3b80fea81fc12df1453099c",
+  "receipt": {
+    "success": true,
+    "transaction": "44779ecd4ec7b8a0ef0965fc881bcf3d3a846746d3b80fea81fc12df1453099c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e68e63b836ab570c835db264d5e6a18fce6253b0cd205c01613b5a807a8d11c7",
+            "id": "pmid:40678414",
+            "root": "44779ecd4ec7b8a0ef0965fc881bcf3d3a846746d3b80fea81fc12df1453099c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:43:03.058Z"
+          },
+          "sig": "cx5FVbKibpTlALvjxCw75AO-QkJDskwf39mQpTQzT7Po-ovXEfzX_ye6ReoQvraanJFLoh1HeXqajC_WPLgpDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Insights into therapeutic discovery through the Kelch domain structure of Keap1 at ambient temperature."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40678414%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e7a3810c58a5b625ea65aa3634ab199777e013bd131b0b542e0c73653eb43693"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40678414"
+    }
+  ]
+}
