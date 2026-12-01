@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37602401",
+  "root": "c42e93ef67b1959da93da96d257c8479a7b2d71871a45bab0c44caac8b3086d7",
+  "receipt": {
+    "success": true,
+    "transaction": "c42e93ef67b1959da93da96d257c8479a7b2d71871a45bab0c44caac8b3086d7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ffa9ef5d82c9e6412a4f5f6dbd0c26a11679e3e6503e4e5940344031aad23e12",
+            "id": "pmid:37602401",
+            "root": "c42e93ef67b1959da93da96d257c8479a7b2d71871a45bab0c44caac8b3086d7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:43:10.414Z"
+          },
+          "sig": "zhA55mRZ0-wBrx0HPdX6aIPwJQvkqTqhpuaGpDkg0Lj5Po84kNxPrVW3YsoErVFBlbEMDSlOJ-2bo6-v6PhqBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Physical interaction between MSL2 and CLAMP assures direct cooperativity and prevents competition at composite binding sites."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37602401%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:780ce7402c0989c945305e988d9d2dad777524810fa10dd099dac550a6ad906c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37602401"
+    }
+  ]
+}
