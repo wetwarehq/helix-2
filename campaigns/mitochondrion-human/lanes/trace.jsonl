@@ -601,3 +601,43 @@
 {"kind": "verdict", "object": "uniprot:Q9BRG2", "ok": true, "paper": "PPR816738", "sentence": "Furthermore, the co-immunoprecipitation (Co-IP) results showed that NSP1 bound to STAT2, especially in the presence of CQ, and this binding was independent of IFN-\u03b2 treatment ( Fig. 3J ; Fig. S2F ).", "subject": "uniprot:P52630", "t": "2026-12-01T03:29:21Z", "trail": [["cheap", "NSP1", true], ["cheap", "ACTB", false], ["cheap", "ALB", false], ["panel_a", "NSP1", true], ["panel_b", "NSP1", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
 {"kind": "post_error", "page": "uniprot:P52630", "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\n[DOMException [TimeoutError]: The operation was aborted due to timeout]\n\nNode.js v24.22.2\n", "t": "2026-12-01T03:29:57Z"}
 {"candidates": 3, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.7809, "t": "2026-12-01T03:31:24Z"}
+{"kind": "skip", "paper": "PPR866920", "t": "2026-12-01T03:32:45Z", "why": "no cue window"}
+{"chars": 785, "kind": "distil", "n": 2, "paper": "PPR1221340", "t": "2026-12-01T03:32:47Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR1221340", "partner": "LysoRhonox-1", "t": "2026-12-01T03:32:51Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR1221340", "partner": "PhenGreen FL", "t": "2026-12-01T03:32:52Z"}
+{"kind": "skip", "paper": "PPR1015367", "t": "2026-12-01T03:32:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR813752", "t": "2026-12-01T03:32:52Z", "why": "no cue window"}
+{"chars": 4429, "kind": "distil", "n": 4, "paper": "PPR413052", "t": "2026-12-01T03:32:55Z"}
+{"kind": "skip", "paper": "PPR701149", "t": "2026-12-01T03:33:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1059874", "t": "2026-12-01T03:33:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1029504", "t": "2026-12-01T03:33:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR986227", "t": "2026-12-01T03:33:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR996067", "t": "2026-12-01T03:33:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1096893", "t": "2026-12-01T03:33:06Z", "why": "no cue window"}
+{"chars": 402, "kind": "distil", "n": 1, "paper": "PPR890150", "t": "2026-12-01T03:33:08Z"}
+{"code": "unresolved", "gene": "ANXA5", "kind": "refuse", "paper": "PPR890150", "partner": "phosphatidylserine", "t": "2026-12-01T03:33:08Z"}
+{"chars": 1062, "kind": "distil", "n": 0, "paper": "PPR650740", "t": "2026-12-01T03:33:09Z"}
+{"kind": "skip", "paper": "PPR984125", "t": "2026-12-01T03:33:09Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR997885", "t": "2026-12-01T03:33:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR683619", "t": "2026-12-01T03:33:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR808306", "t": "2026-12-01T03:33:09Z", "why": "no cue window"}
+{"chars": 1362, "kind": "distil", "n": 0, "paper": "PPR513317", "t": "2026-12-01T03:33:10Z"}
+{"kind": "skip", "paper": "PPR758256", "t": "2026-12-01T03:33:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR846624", "t": "2026-12-01T03:33:10Z", "why": "no cue window"}
+{"chars": 687, "kind": "distil", "n": 0, "paper": "PPR655570", "t": "2026-12-01T03:33:11Z"}
+{"kind": "skip", "paper": "PPR410524", "t": "2026-12-01T03:33:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR871482", "t": "2026-12-01T03:33:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR787207", "t": "2026-12-01T03:33:11Z", "why": "no cue window"}
+{"chars": 1129, "kind": "distil", "n": 1, "paper": "PPR777564", "t": "2026-12-01T03:33:12Z"}
+{"kind": "skip", "paper": "PPR445424", "t": "2026-12-01T03:33:14Z", "why": "no cue window"}
+{"chars": 614, "kind": "distil", "n": 0, "paper": "PPR99591", "t": "2026-12-01T03:33:15Z"}
+{"kind": "skip", "paper": "PPR600283", "t": "2026-12-01T03:33:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR501717", "t": "2026-12-01T03:33:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR433913", "t": "2026-12-01T03:33:15Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P62258", "ok": true, "paper": "PPR413052", "sentence": "These data together suggest that RNA virus infection increases the interaction of 14\u20133-3\u03b5 with UFL1, which then interacts with activated, K63-ubiquitinated RIG-I to promote downstream signaling.", "subject": "uniprot:O94874", "t": "2026-12-01T03:33:20Z", "trail": [["cheap", "14\u20133-3\u03b5 (YWHAE)", true], ["cheap", "CALM1", false], ["cheap", "APOA1", false], ["panel_a", "14\u20133-3\u03b5 (YWHAE)", true], ["panel_b", "14\u20133-3\u03b5 (YWHAE)", true], ["panel_a", "CRP", false], ["panel_b", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:O95786", "ok": true, "paper": "PPR413052", "sentence": "The interaction of UFL1 with RIG-I was significantly impaired by each of these mutations, suggesting that UFL1 regulates RIG-I function after it binds RNA and becomes ubiquitinated ( Fig. 4 E ).", "subject": "uniprot:O94874", "t": "2026-12-01T03:33:25Z", "trail": [["cheap", "RIG-I (DDX58)", true], ["cheap", "CRP", false], ["cheap", "LEP", false], ["panel_a", "RIG-I (DDX58)", true], ["panel_b", "RIG-I (DDX58)", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:O95786", "ok": false, "paper": "PPR413052", "sentence": "As this is the same step of activation at which 14\u20133-3\u03b5 binds to RIG-I to promote its translocation to intracellular membranes ( 7 ), we next tested the ability of UFL1 to promote RIG-I signaling in conjunction with the RIG-I regulatory factors Riplet and 14\u20133-3\u03b5 ( 6 , 7 ).", "subject": "uniprot:P62258", "t": "2026-12-01T03:33:26Z", "trail": [["cheap", "RIG-I (DDX58)", false]]}
+{"kind": "verdict", "object": "uniprot:P29965", "ok": false, "paper": "PPR777564", "sentence": "SLE also had the highest expression of CD40LG and CD40 interaction between platelets and B cells compared to other diseases ( Figure 8 D).", "subject": "uniprot:P25942", "t": "2026-12-01T03:33:27Z", "trail": [["cheap", "CD40LG", false]]}
+{"kind": "post_error", "page": "uniprot:O94874", "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\n[DOMException [TimeoutError]: The operation was aborted due to timeout]\n\nNode.js v24.22.2\n", "t": "2026-12-01T03:33:58Z"}
+{"kind": "post_error", "page": "uniprot:O94874", "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\n[DOMException [TimeoutError]: The operation was aborted due to timeout]\n\nNode.js v24.22.2\n", "t": "2026-12-01T03:34:55Z"}
+{"candidates": 4, "kind": "turn", "papers": 30, "released": 2, "sealed": 1, "spent": 6.0581, "t": "2026-12-01T03:34:57Z"}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35394863",
+  "root": "7ad6ec9ebbd1454ba80cb1b595e002ee5271c226dafd0ab19f3c7e9a292e0c5f",
+  "receipt": {
+    "success": true,
+    "transaction": "7ad6ec9ebbd1454ba80cb1b595e002ee5271c226dafd0ab19f3c7e9a292e0c5f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "79defde6ec85e6d6af13ed888657a444abf8d7d44bcaeaab040db460dfac9a34",
+            "id": "pmid:35394863",
+            "root": "7ad6ec9ebbd1454ba80cb1b595e002ee5271c226dafd0ab19f3c7e9a292e0c5f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T03:34:57.279Z"
+          },
+          "sig": "5vqo4-mjrnRptOQ8G-npA6Ffh9UFDKsunzd-mCg7r82Xo2ZNYd5cSOfVpOY-lyypI6jZenRqdiKFgO3neFmdAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Signaling from the RNA sensor RIG-I is regulated by ufmylation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35394863%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d89c09cf942263fa827c21b1ef380bd407934b869570aef8ea427eb9897bd20f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35394863"
+    }
+  ]
+}
