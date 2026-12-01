@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35765818",
+  "root": "eb09d1b40e433cb7da15612d08ff2b150bfde02d200987ab49361990742eb9f6",
+  "receipt": {
+    "success": true,
+    "transaction": "eb09d1b40e433cb7da15612d08ff2b150bfde02d200987ab49361990742eb9f6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "374d21e277ad60954cb8770a7bfc2a2a7a521f30f92275af357ae6151f28261d",
+            "id": "pmid:35765818",
+            "root": "eb09d1b40e433cb7da15612d08ff2b150bfde02d200987ab49361990742eb9f6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:51:07.249Z"
+          },
+          "sig": "cQyOEho8ChollRf9nnQaTK7XQYUPVwc27aaysbfZZiJP7fiQBlFN1JqvWGCA8rW9QeXlyV0b9oiW9n0EWuq7Bw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cell cycle-dependent binding between Cyclin B1 and Cdk1 revealed by time-resolved fluorescence correlation spectroscopy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35765818%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:04b9d08d9b28af91cc8ca918323031b7aabc9cd49af62263769167bd43e365f3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35765818"
+    }
+  ]
+}
