@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36017701",
+  "root": "40ff531cb85becbf55f9f370263a0f63b5e0585471b5b11611012176d19b970b",
+  "receipt": {
+    "success": true,
+    "transaction": "40ff531cb85becbf55f9f370263a0f63b5e0585471b5b11611012176d19b970b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cf592cdf1c00f87305d38cfb294c53ce359a99ec64429abc5e26756e9ac70b1a",
+            "id": "pmid:36017701",
+            "root": "40ff531cb85becbf55f9f370263a0f63b5e0585471b5b11611012176d19b970b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:24:26.223Z"
+          },
+          "sig": "yPO9LKK74b2i0MaBXuJrFPzvRUTXz3MfHb7aw_A0NRNw1m86dkwUZmciW2Tpzuh4UluaswsWaqgu63at8zJiDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "AMPK promotes Arf6 activation in a kinase-independent manner upon glucose starvation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36017701%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f4d5eb9a7130be4681fe6f70d811bffeb11dc2bed30b9a1bd014c91ea32f7139"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36017701"
+    }
+  ]
+}
