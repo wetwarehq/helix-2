@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q96QZ7",
+  "root": "8b74a09966d3fb0ceadeb728bba890f1e5d3a80457922b6b9a127202aebd95e6",
+  "receipt": {
+    "success": true,
+    "transaction": "8b74a09966d3fb0ceadeb728bba890f1e5d3a80457922b6b9a127202aebd95e6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ae433da6105f38f1bd0f129776d9507d465e55cdfa73774b5c5f3ede1e9ba11c",
+            "id": "uniprot:Q96QZ7",
+            "root": "8b74a09966d3fb0ceadeb728bba890f1e5d3a80457922b6b9a127202aebd95e6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:31:47.029Z"
+          },
+          "sig": "81wk46E7MsFWQnyq8Fzr1CSk-gb7oPGTwaemIBy_inSDqClSI_2MP4e_fcyGfkrb8UJXmrpyH-uBUYab9NO0Aw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Membrane-associated guanylate kinase, WW and PDZ domain-containing protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96QZ7.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7a3201872bdd0226978048373820ce4f5d9ca0bfc8e9cd71384fc064c97523dc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96QZ7"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1491"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96QZ7.json",
+        "field": "/sequence/length",
+        "digest": "sha256:4cf3ab13ec4367b7b740f2b7f3d477a8a32de23f8e8f399f63b3ed6976a19b12"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96QZ7"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8IXJ9"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37556531%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c09dd7c7580d2d8bd13954f7acf1f69ebad6a9c64a81592979d00c99bcc41f25"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96QZ7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "YfT-x267VTpZI_mAXtgG3q6X22AxnjoXP-IIYzwLHkHFzm_fZBl2WMZZ82VLPUJcXyQ7zJBXXSPAtlRRBQuGDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37556531"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37556531%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c09dd7c7580d2d8bd13954f7acf1f69ebad6a9c64a81592979d00c99bcc41f25"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96QZ7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HEQOZ6QLDdDrZJpAaKNw4gPjtj4nW0A60rTNSVc4_aDuUJ2ZgnNJhlBuG-F5lCu0igYJ3IIzgH2v-8xq5v0EDw"
+        }
+      ]
+    }
+  ]
+}
