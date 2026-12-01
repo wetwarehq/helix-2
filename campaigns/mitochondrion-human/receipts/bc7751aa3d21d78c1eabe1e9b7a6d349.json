@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9BPX6",
+  "root": "64ea5cd12f725c96939dae5d3120bf30bd0930f12f679ea3c8436cb5c3e9448c",
+  "receipt": {
+    "success": true,
+    "transaction": "64ea5cd12f725c96939dae5d3120bf30bd0930f12f679ea3c8436cb5c3e9448c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9756147cfc9153445500eff99bceaf8a745757240661c9cd9ec30ef20aae92b1",
+            "id": "uniprot:Q9BPX6",
+            "root": "64ea5cd12f725c96939dae5d3120bf30bd0930f12f679ea3c8436cb5c3e9448c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:57:33.932Z"
+          },
+          "sig": "02_VC7xZiUYtOz39rOo6WpFXBKwruxDdB64BnapkuOZbh0K0DfxWKQhBt3FAfIpSkBqIWb0tAn945xEu73DYBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Calcium uptake protein 1, mitochondrial"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BPX6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f151f6464da9ced22b0e323a916887669f66179a7c96f02f00fce6223501539c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BPX6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "476"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BPX6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:e73cb135243c08ab2c2adc333b150b9237093315f6b38e3361f07caf2bfb4d6b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BPX6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9H4I9"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39863104%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:482a7b84a650d7fbb750713097898de0069241c051a284926c4dc0fb177644e4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BPX6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "LQnf5gZ-CTpDheAeCnp6A-WB65KErp_M0S4WbpGq8XyAXyhHBd7yJF3WilIvkOQ-brkHoMC6Gv7nT5CXvaHMCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39863104"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39863104%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:482a7b84a650d7fbb750713097898de0069241c051a284926c4dc0fb177644e4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BPX6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "bGnq0zvQ42KuKEXB7MjMtqsQuBZnpObpMfOa1WzvtIYYTHrX5BLV4_pniMqFJdg1M2n5ugdyDCPXdmyT699jCg"
+        }
+      ]
+    }
+  ]
+}
