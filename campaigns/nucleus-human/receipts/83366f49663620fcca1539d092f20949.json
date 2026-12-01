@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q9BXP5",
+  "root": "76a6a8380f1a8e9da531e4ae0ae7b4d596a6a9280c89ae50b016ab3a1dfde44c",
+  "receipt": {
+    "success": true,
+    "transaction": "76a6a8380f1a8e9da531e4ae0ae7b4d596a6a9280c89ae50b016ab3a1dfde44c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b1229a7b0193f95e054db1827aa6554828177dedf3bb2f7011c2a4a4e6bdca97",
+            "id": "uniprot:Q9BXP5",
+            "root": "76a6a8380f1a8e9da531e4ae0ae7b4d596a6a9280c89ae50b016ab3a1dfde44c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:32:40.263Z"
+          },
+          "sig": "IvdRq5kqi0oxUZg5jCs4fdDqk_F_6XWPF7WomvnRAXC_wUaKiXFXVvN7MCpP-EDXoPcNfHxWYIrMkLiJkL1nBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Serrate RNA effector molecule homolog"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BXP5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c0cb800648dfa1facc071c05aa67c84c33a114636853d2ff5be1c07808d3dd3b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BXP5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "876"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BXP5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a73ab888363736220eb589458721088241ee10059b1f5898a13fe9c2e14fcd8c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BXP5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q92900"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35104878%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:511d6929d6989a33fc40b00dc6e13d1e4cca134408eeff5f673b4b912417c712"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BXP5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Y-ctDIvZS8p9WbLtrk34Nmth9KqCidqhTbwqlVuYC__JIJYFopCCqj8acsdPIN4Ye2MFrSwRM6GuXm60v3WeAg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q09161"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35104878%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:511d6929d6989a33fc40b00dc6e13d1e4cca134408eeff5f673b4b912417c712"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BXP5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "FylorpyPFRzJc8mA7xwKobPpD-nCYvjwU6xcnkwb96iHwu0UjiDXFs9RkG2s77E6RlhqW0cWFlX1VJOB8KOTDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35104878"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35104878%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:511d6929d6989a33fc40b00dc6e13d1e4cca134408eeff5f673b4b912417c712"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BXP5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9mLl5SUcTVNgED0Uz8484MDCsjAuhE4RmU_KP9TYd2Ur_JU-gviNSRtMi5pFWo7XkgRVC-eIhuN-p1TbjO-tCg"
+        }
+      ]
+    }
+  ]
+}
