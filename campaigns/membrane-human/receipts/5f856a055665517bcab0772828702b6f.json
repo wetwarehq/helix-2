@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40549918",
+  "root": "eb83fe3ac4587437b069cd14e045424350c05392bd38c2f9f486c7f98b833dad",
+  "receipt": {
+    "success": true,
+    "transaction": "eb83fe3ac4587437b069cd14e045424350c05392bd38c2f9f486c7f98b833dad",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "55407fd0d09e7e555e199025c03eaf563512a0b5d6874c652a28a96bed7d307e",
+            "id": "pmid:40549918",
+            "root": "eb83fe3ac4587437b069cd14e045424350c05392bd38c2f9f486c7f98b833dad",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:45:15.528Z"
+          },
+          "sig": "Z2yuJ3NDkz7od04iN-utHCLLHP8rq_YLNRQlKpsPek-Ea6IBzoNwO9vY1TP5olQzXlndWJ66l9cINYVm3RmlCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural mechanism for the recognition of E2F1 by the ubiquitin ligase adaptor Cyclin F."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40549918%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f01e13bbcf491540f09185f3c45200b1296806ed6b7a6d4ac8f108f04fa6b0f2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40549918"
+    }
+  ]
+}
