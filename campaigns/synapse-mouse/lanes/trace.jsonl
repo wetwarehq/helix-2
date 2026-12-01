@@ -497,3 +497,43 @@
 {"body": "{\"code\":\"unavailable\",\"id\":\"pmid:39183237\"}", "kind": "refused", "page": "pmid:39183237", "status": 503, "t": "2026-12-01T02:31:57Z"}
 {"body": "{\"code\":\"unavailable\",\"id\":\"pmid:40208794\"}", "kind": "refused", "page": "pmid:40208794", "status": 503, "t": "2026-12-01T02:32:36Z"}
 {"candidates": 6, "kind": "turn", "papers": 30, "released": 4, "sealed": 8, "spent": 5.8512, "t": "2026-12-01T02:32:46Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5319, "t": "2026-12-01T02:37:58Z"}
+{"chars": 1375, "kind": "distil", "n": 2, "paper": "PPR593958", "t": "2026-12-01T02:47:32Z"}
+{"code": "unresolved", "gene": "ZNF555", "kind": "refuse", "paper": "PPR593958", "partner": "BSR", "t": "2026-12-01T02:47:38Z"}
+{"chars": 2777, "kind": "distil", "n": 1, "paper": "PPR749993", "t": "2026-12-01T02:47:42Z"}
+{"code": "unresolved", "gene": "TEAD1", "kind": "refuse", "paper": "PPR749993", "partner": "FOXN2", "t": "2026-12-01T02:47:44Z"}
+{"chars": 1436, "kind": "distil", "n": 0, "paper": "PPR210743", "t": "2026-12-01T02:47:45Z"}
+{"kind": "skip", "paper": "PPR976821", "t": "2026-12-01T02:47:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR887220", "t": "2026-12-01T02:47:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR773087", "t": "2026-12-01T02:47:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR629874", "t": "2026-12-01T02:47:45Z", "why": "no cue window"}
+{"chars": 469, "kind": "distil", "n": 0, "paper": "PPR586710", "t": "2026-12-01T02:47:46Z"}
+{"kind": "skip", "paper": "PPR975952", "t": "2026-12-01T02:47:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1057864", "t": "2026-12-01T02:47:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR537090", "t": "2026-12-01T02:47:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR846689", "t": "2026-12-01T02:47:46Z", "why": "no cue window"}
+{"chars": 791, "kind": "distil", "n": 2, "paper": "PPR592832", "t": "2026-12-01T02:47:47Z"}
+{"kind": "skip", "paper": "PPR855720", "t": "2026-12-01T02:47:49Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR832478", "t": "2026-12-01T02:47:49Z", "why": "no cue window"}
+{"chars": 567, "kind": "distil", "n": 1, "paper": "PPR803623", "t": "2026-12-01T02:47:50Z"}
+{"code": "unresolved", "gene": "NiV-F", "kind": "refuse", "paper": "PPR803623", "partner": "Ap2m1", "t": "2026-12-01T02:47:52Z"}
+{"kind": "skip", "paper": "PPR841061", "t": "2026-12-01T02:47:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR844854", "t": "2026-12-01T02:47:52Z", "why": "no cue window"}
+{"chars": 2566, "kind": "distil", "n": 2, "paper": "PPR442368", "t": "2026-12-01T02:47:53Z"}
+{"chars": 802, "kind": "distil", "n": 0, "paper": "PPR1231402", "t": "2026-12-01T02:47:56Z"}
+{"chars": 841, "kind": "distil", "n": 0, "paper": "PPR933896", "t": "2026-12-01T02:47:57Z"}
+{"chars": 2438, "kind": "distil", "n": 1, "paper": "PPR115073", "t": "2026-12-01T02:47:58Z"}
+{"code": "unresolved", "gene": "Ighm", "kind": "refuse", "paper": "PPR115073", "partner": "NP-BSA", "t": "2026-12-01T02:48:01Z"}
+{"kind": "skip", "paper": "PPR285129", "t": "2026-12-01T02:48:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR853777", "t": "2026-12-01T02:48:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR629199", "t": "2026-12-01T02:48:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR775932", "t": "2026-12-01T02:48:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR753690", "t": "2026-12-01T02:48:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR840084", "t": "2026-12-01T02:48:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR729654", "t": "2026-12-01T02:48:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR910891", "t": "2026-12-01T02:48:01Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P41274", "ok": false, "paper": "PPR593958", "sentence": "Within this pathway, the adapter protein TRAF1 and the TNFSF9, a ligand for TNF-receptor TNFRSF9, emerged as key components (Fig. 7E ) (Zapata et al, 2018 ).", "subject": "uniprot:P39428", "t": "2026-12-01T02:48:02Z", "trail": [["cheap", "the TNFSF9, a ligand for TNF-receptor TNFRSF9 (TNFSF9)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9CZ52", "ok": true, "paper": "PPR592832", "sentence": "The presence of ATR and MDC1 with the INO80-immunoprecipitated samples ( Fig 4H ) and the detection of INO80 in MDC1- and ATR-immunoprecipitated samples ( S4A Fig ) supports the physical interaction between INO80 and DSBR factors ATR and MDC1.", "subject": "uniprot:Q6ZPV2", "t": "2026-12-01T02:48:07Z", "trail": [["cheap", "Atr", true], ["cheap", "HBB", false], ["cheap", "APOA1", false], ["panel_a", "Atr", false], ["panel_b", "Atr", true], ["strong", "Atr", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:Q5PSV9", "ok": true, "paper": "PPR592832", "sentence": "The presence of ATR and MDC1 with the INO80-immunoprecipitated samples ( Fig 4H ) and the detection of INO80 in MDC1- and ATR-immunoprecipitated samples ( S4A Fig ) supports the physical interaction between INO80 and DSBR factors ATR and MDC1.", "subject": "uniprot:Q6ZPV2", "t": "2026-12-01T02:48:14Z", "trail": [["cheap", "Mdc1", true], ["cheap", "TTR", false], ["cheap", "GCG", false], ["panel_a", "Mdc1", true], ["panel_b", "Mdc1", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:Q8R554", "ok": true, "paper": "PPR442368", "sentence": "OTUD7A binds to Ankyrin-G and Ankyrin-B, and shares a common PPI network For biological validation, we focused on Ankyrin-G ( ANK3 ), as it showed high abundance, high significance ( Supplementary Table 3 ) and its interaction with OTUD7A was affected by patient mutations ( Supplementary Table 6 and Fig. 3e ).", "subject": "uniprot:G5E8K5", "t": "2026-12-01T02:48:18Z", "trail": [["cheap", "OTUD7A", true], ["cheap", "CRP", false], ["cheap", "GCG", false], ["panel_a", "OTUD7A", true], ["panel_b", "OTUD7A", true], ["panel_a", "GAPDH", false], ["panel_b", "GAPDH", false]]}
+{"candidates": 4, "kind": "turn", "papers": 30, "released": 3, "sealed": 4, "spent": 5.9556, "t": "2026-12-01T02:48:56Z"}
