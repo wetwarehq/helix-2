@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39863104",
+  "root": "84501d6270bbddc05fd0452f99ad411b486a3fc875ca7b96287d00bcea541b90",
+  "receipt": {
+    "success": true,
+    "transaction": "84501d6270bbddc05fd0452f99ad411b486a3fc875ca7b96287d00bcea541b90",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a14819907fe1ff2cb44f2c5cb12e2de12b7d8d570911b807831e58a3b7cfcb30",
+            "id": "pmid:39863104",
+            "root": "84501d6270bbddc05fd0452f99ad411b486a3fc875ca7b96287d00bcea541b90",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:57:57.960Z"
+          },
+          "sig": "ztjhV9Pp8TSSALhky2Gv5sxF03oKZvwP7nEPsJw7aNqh_vtza3IyRdb6biPIdxpjFJfFVWHIthNLKktGM-9fAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mechanisms of dual modulatory effects of spermine on the mitochondrial calcium uniporter complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39863104%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ad218d845c288f82a3a7d6deba2c00346d9a4b72560c38c64e4c381ced7c5254"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39863104"
+    }
+  ]
+}
