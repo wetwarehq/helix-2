@@ -327,3 +327,39 @@
 {"kind": "verdict", "object": "chebi:15351", "ok": false, "paper": "PPR347898", "sentence": "Loss of aromatic residues affecting interaction with the acetyl moiety of acetyl-CoA (double variant Y326A F330A and W331L) led to slight or substantial increase of PanK activity.", "subject": "uniprot:Q04430", "t": "2026-12-01T04:39:48Z", "trail": [["cheap", "acetyl-CoA", false]]}
 {"kind": "verdict", "object": "chebi:15361", "ok": false, "paper": "PPR432562", "sentence": "Interestingly, all inhibitors share three closely spaced (< 2.95 \u00c5) hydrogen bond acceptor groups ( Figure 4 C\u2013G, groups III, IV, V), also present in the substrate pyruvate ( Figure 4 A,B and G), suggesting that the inhibitors bind into the MPC substrate-binding pocket in a similar way as pyruvate.", "subject": "uniprot:P38857", "t": "2026-12-01T04:39:49Z", "trail": [["cheap", "pyruvate", false]]}
 {"candidates": 2, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 6.0826, "t": "2026-12-01T04:39:49Z"}
+{"kind": "skip", "paper": "PPR56464", "t": "2026-12-01T09:40:37Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR112785", "t": "2026-12-01T09:40:37Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR184950", "t": "2026-12-01T09:40:37Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR855506", "t": "2026-12-01T09:40:37Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR76344", "t": "2026-12-01T09:40:37Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR337154", "t": "2026-12-01T09:40:37Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR425127", "t": "2026-12-01T09:40:37Z", "why": "no cue window"}
+{"chars": 442, "kind": "distil", "n": 1, "paper": "PPR340505", "t": "2026-12-01T09:40:38Z"}
+{"code": "unresolved", "gene": "ATP2", "kind": "refuse", "paper": "PPR340505", "partner": "ATP2", "t": "2026-12-01T09:40:39Z"}
+{"kind": "skip", "paper": "PPR452439", "t": "2026-12-01T09:40:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR367581", "t": "2026-12-01T09:40:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR469136", "t": "2026-12-01T09:40:39Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR86809", "t": "2026-12-01T09:40:39Z", "why": "no full text"}
+{"chars": 1126, "kind": "distil", "n": 3, "paper": "PPR160813", "t": "2026-12-01T09:40:41Z"}
+{"code": "unresolved", "gene": "WHI8", "kind": "refuse", "paper": "PPR160813", "partner": "CDC28", "t": "2026-12-01T09:40:42Z"}
+{"code": "unresolved", "gene": "WHI8", "kind": "refuse", "paper": "PPR160813", "partner": "WHI3", "t": "2026-12-01T10:34:43Z"}
+{"code": "unresolved", "gene": "WHI8", "kind": "refuse", "paper": "PPR160813", "partner": "PUB1", "t": "2026-12-01T10:34:43Z"}
+{"kind": "skip", "paper": "PPR469017", "t": "2026-12-01T10:34:43Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR635764", "t": "2026-12-01T10:34:43Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR594921", "t": "2026-12-01T10:34:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR545767", "t": "2026-12-01T10:34:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR243661", "t": "2026-12-01T10:34:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR61624", "t": "2026-12-01T10:34:43Z", "why": "no cue window"}
+{"chars": 642, "kind": "distil", "n": 0, "paper": "PPR373052", "t": "2026-12-01T10:34:44Z"}
+{"kind": "skip", "paper": "PPR23134", "t": "2026-12-01T10:34:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR81036", "t": "2026-12-01T10:34:44Z", "why": "no cue window"}
+{"chars": 1449, "kind": "distil", "n": 0, "paper": "PPR479971", "t": "2026-12-01T10:34:45Z"}
+{"kind": "skip", "paper": "PPR433061", "t": "2026-12-01T10:34:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR156453", "t": "2026-12-01T10:34:45Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR564519", "t": "2026-12-01T10:34:45Z", "why": "no full text"}
+{"chars": 2279, "kind": "distil", "n": 1, "paper": "PPR139637", "t": "2026-12-01T10:34:47Z"}
+{"kind": "skip", "paper": "PPR107796", "t": "2026-12-01T10:34:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR481226", "t": "2026-12-01T10:34:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR150924", "t": "2026-12-01T10:34:48Z", "why": "no full text"}
+{"kind": "verdict", "object": "uniprot:P32387", "ok": false, "paper": "PPR139637", "sentence": "The new locus on Chromosome XIV was delimited to 2 genes, one of which was SAL1 , encoding a mitochondrial ADP/ATP transporter that physically interacts with Mrp20 ( Singh et al. 2020 ).", "subject": "uniprot:D6W196", "t": "2026-12-01T10:34:49Z", "trail": [["cheap", "MRP20", false]]}
+{"candidates": 1, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 6.2074, "t": "2026-12-01T10:34:49Z"}

@@ -1,0 +1,120 @@
+{
+  "page": "uniprot:Q9H1K6",
+  "root": "377b060ba6be8fac7b056af90d9d8028404ed8cb68f090b6d82ea0d3c8a13d59",
+  "receipt": {
+    "success": true,
+    "transaction": "377b060ba6be8fac7b056af90d9d8028404ed8cb68f090b6d82ea0d3c8a13d59",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f4f32fe1c59dc948ac76a5713ab46fd8a41d808be645b15cf91bffba50041492",
+            "id": "uniprot:Q9H1K6",
+            "root": "377b060ba6be8fac7b056af90d9d8028404ed8cb68f090b6d82ea0d3c8a13d59",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T09:40:35.750Z"
+          },
+          "sig": "Cm6RXwJsRyU2EEUSh1grVB1glzaiIf4c6MDkns_sCAaRf8h_dBGiVpTdaRYveAjO-X9UBKcLn1WHzHcn2eW2DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q7Z5R6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34264272%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ab13336daeb89d1031d496bb975169d696116a5c0b25f8a2130c5bddcffb4f72"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H1K6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "heDTd3dfeq1HrBkna_2RRtmKHqWSXC6OEu9Q-gAeC-3oL8UlECNmRL8hTuo3mCxhQ3J-dJSnVneeVZaQT-W2DA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q14678"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34264272%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ab13336daeb89d1031d496bb975169d696116a5c0b25f8a2130c5bddcffb4f72"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H1K6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "fRBuHVmcfXk-WW9mgqlz8rtj40Bnnmvk7bAWtSNbZkRZ9v7742VnM4CdVN7zpgb5SGXmn47RWSmLyNulPnBrAw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P60709"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34264272%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ab13336daeb89d1031d496bb975169d696116a5c0b25f8a2130c5bddcffb4f72"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H1K6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9tghjwdNVONgGViMYd3giaaTblKo5DqHro_c5BMPQIbpCJO6nZ5-WR4_iRcgtRp1uiDp7PBNsUguXieREDc_AA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34264272"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34264272%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ab13336daeb89d1031d496bb975169d696116a5c0b25f8a2130c5bddcffb4f72"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H1K6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "exv2LUVqZJAIj1OHbZlNq6rLMp6Tjp-soVb6iPDuti9HUAP5LX4160xmc3dZ9AzKkbzNsp9kii_lN0CyzQ-6AQ"
+        }
+      ]
+    }
+  ]
+}

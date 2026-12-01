@@ -126,3 +126,22 @@
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5246, "t": "2026-12-01T02:27:16Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5285, "t": "2026-12-01T02:29:48Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5323, "t": "2026-12-01T02:44:03Z"}
+{"kind": "skip", "paper": "PPR706089", "t": "2026-12-01T09:36:45Z", "why": "no cue window"}
+{"chars": 3329, "kind": "distil", "n": 4, "paper": "PPR164999", "t": "2026-12-01T09:36:48Z"}
+{"chars": 6466, "kind": "distil", "n": 4, "paper": "PPR274492", "t": "2026-12-01T09:36:52Z"}
+{"code": "unresolved", "gene": "BILBO1", "kind": "refuse", "paper": "PPR274492", "partner": "BILBO2", "t": "2026-12-01T09:36:54Z"}
+{"code": "unresolved", "gene": "BILBO2", "kind": "refuse", "paper": "PPR274492", "partner": "FPC4", "t": "2026-12-01T09:36:55Z"}
+{"code": "unresolved", "gene": "BILBO2", "kind": "refuse", "paper": "PPR274492", "partner": "BILBO1", "t": "2026-12-01T09:36:55Z"}
+{"code": "unresolved", "gene": "FPC4", "kind": "refuse", "paper": "PPR274492", "partner": "BILBO1", "t": "2026-12-01T09:36:55Z"}
+{"chars": 652, "kind": "distil", "n": 2, "paper": "PPR706409", "t": "2026-12-01T09:36:56Z"}
+{"code": "unresolved", "gene": "RBD_Raf1", "kind": "refuse", "paper": "PPR706409", "partner": "RasG", "t": "2026-12-01T09:36:57Z"}
+{"code": "unresolved", "gene": "RBD_Raf1", "kind": "refuse", "paper": "PPR706409", "partner": "RasC", "t": "2026-12-01T09:36:58Z"}
+{"kind": "skip", "paper": "PPR664530", "t": "2026-12-01T09:36:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR999324", "t": "2026-12-01T09:36:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR917468", "t": "2026-12-01T09:36:58Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR920467", "t": "2026-12-01T09:36:58Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1021456", "t": "2026-12-01T09:36:58Z", "why": "no full text"}
+{"kind": "verdict", "object": "uniprot:Q7Z5R6", "ok": true, "paper": "PPR164999", "sentence": "TLNRD1-4H bound to RIAM with similar affinity ( K d 0.59 \u00b5M; Fig. 3 C ), confirming the RIAM interaction is mediated by the four-helix domain.", "subject": "uniprot:Q9H1K6", "t": "2026-12-01T09:37:02Z", "trail": [["cheap", "RIAM (residues 4\u201330) (RIAM)", true], ["cheap", "APOA1", false], ["cheap", "GCG", false], ["panel_a", "RIAM (residues 4\u201330) (RIAM)", true], ["panel_b", "RIAM (residues 4\u201330) (RIAM)", true], ["panel_a", "HBB", false], ["panel_b", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:Q14678", "ok": true, "paper": "PPR164999", "sentence": "The KANK1 \u201cKN domain\u201d LD motif (residues 30\u201360) bound to TLNRD1-FL ( K d 11.6 \u00b5M; Fig. 3 E ), albeit with substantially lower affinity than talin R7R8 ( K d 0.35 \u00b5M; Fig. 3 G ).", "subject": "uniprot:Q9H1K6", "t": "2026-12-01T09:37:18Z", "trail": [["cheap", "The KANK1 \u201cKN domain\u201d LD motif (residues 30\u201360) (KANK1)", true], ["cheap", "APOA1", false], ["cheap", "LEP", false], ["panel_a", "The KANK1 \u201cKN domain\u201d LD motif (residues 30\u201360) (KANK1)", true], ["panel_b", "The KANK1 \u201cKN domain\u201d LD motif (residues 30\u201360) (KANK1)", true], ["panel_a", "HBB", false], ["panel_b", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:P60709", "ok": true, "paper": "PPR164999", "sentence": "Given the discovery that TLNRD1-4H can bind actin filaments ( Fig. 3 I ), we tested the ability of TLNRD1-4H to bundle actin, and surprisingly, we found that the four-helix domain alone is an effective actin bundler ( Fig. 4 C and Fig. S2 E ).", "subject": "uniprot:Q9H1K6", "t": "2026-12-01T09:37:23Z", "trail": [["cheap", "actin filaments (ACTB)", true], ["cheap", "CRP", false], ["cheap", "LEP", false], ["panel_a", "actin filaments (ACTB)", true], ["panel_b", "actin filaments (ACTB)", true], ["panel_a", "HBB", false], ["panel_b", "HBB", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9H1K6\"}", "kind": "refused", "page": "uniprot:Q9H1K6", "status": 503, "t": "2026-12-01T09:40:00Z"}

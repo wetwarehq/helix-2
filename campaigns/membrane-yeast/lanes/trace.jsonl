@@ -458,3 +458,40 @@
 {"candidates": 7, "kind": "turn", "papers": 30, "released": 6, "sealed": 7, "spent": 5.9036, "t": "2026-12-01T02:43:44Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5362, "t": "2026-12-01T02:52:28Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 6.289, "t": "2026-12-01T08:38:49Z"}
+{"chars": 1033, "kind": "distil", "n": 1, "paper": "PPR259092", "t": "2026-12-01T09:40:26Z"}
+{"kind": "skip", "paper": "PPR657329", "t": "2026-12-01T09:40:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR390562", "t": "2026-12-01T09:40:27Z", "why": "no full text"}
+{"chars": 2169, "kind": "distil", "n": 1, "paper": "PPR405124", "t": "2026-12-01T09:40:29Z"}
+{"code": "unresolved", "gene": "CDVC", "kind": "refuse", "paper": "PPR405124", "partner": "CDVB1", "t": "2026-12-01T09:40:30Z"}
+{"kind": "skip", "paper": "PPR840154", "t": "2026-12-01T09:40:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR717874", "t": "2026-12-01T09:40:30Z", "why": "no full text"}
+{"chars": 896, "kind": "distil", "n": 0, "paper": "PPR991462", "t": "2026-12-01T09:40:31Z"}
+{"kind": "skip", "paper": "PPR811412", "t": "2026-12-01T09:40:31Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR344569", "t": "2026-12-01T09:40:31Z", "why": "no full text"}
+{"chars": 3607, "kind": "distil", "n": 4, "paper": "PPR744747", "t": "2026-12-01T09:40:34Z"}
+{"code": "unresolved", "gene": "AME1", "kind": "refuse", "paper": "PPR744747", "partner": "FGTAD3", "t": "2026-12-01T09:40:35Z"}
+{"code": "unresolved", "gene": "AME1", "kind": "refuse", "paper": "PPR744747", "partner": "FGTAD3", "t": "2026-12-01T09:40:35Z"}
+{"code": "unresolved", "gene": "AME1", "kind": "refuse", "paper": "PPR744747", "partner": "SSTAD3", "t": "2026-12-01T09:40:36Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR744747", "t": "2026-12-01T09:40:36Z"}
+{"chars": 1058, "kind": "distil", "n": 1, "paper": "PPR285209", "t": "2026-12-01T09:40:37Z"}
+{"kind": "skip", "paper": "PPR951358", "t": "2026-12-01T09:40:38Z", "why": "no cue window"}
+{"chars": 5374, "kind": "distil", "n": 4, "paper": "PPR416539", "t": "2026-12-01T09:40:41Z"}
+{"kind": "skip", "paper": "PPR962195", "t": "2026-12-01T09:40:42Z", "why": "no cue window"}
+{"chars": 2606, "kind": "distil", "n": 1, "paper": "PPR575777", "t": "2026-12-01T10:34:46Z"}
+{"chars": 5999, "kind": "distil", "n": 3, "paper": "PPR305651", "t": "2026-12-01T10:34:50Z"}
+{"chars": 6624, "kind": "distil", "n": 4, "paper": "PPR546515", "t": "2026-12-01T10:34:52Z"}
+{"kind": "skip", "paper": "PPR550698", "t": "2026-12-01T10:34:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR941237", "t": "2026-12-01T10:34:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR102022", "t": "2026-12-01T10:34:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR553443", "t": "2026-12-01T10:34:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR655497", "t": "2026-12-01T10:34:53Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1220403", "t": "2026-12-01T10:34:53Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P12753", "ok": false, "paper": "PPR259092", "sentence": "Since the MRX complex binds to DNA ends and telomeres ( Oh and Symington, 2018 ), and Rif2 is known to interact with both Rad50 and Xrs2 ( Hirano et al., 2009 ; Hailemariam et al., 2019 ; Roisn\u00e9-Hamelin et al., 2021 ), Rif2 recruitment to tlc1-tm telomeres might require the MRX complex.", "subject": "uniprot:Q06208", "t": "2026-12-01T10:34:54Z", "trail": [["cheap", "RAD50", false]]}
+{"kind": "verdict", "object": "uniprot:P18759", "ok": false, "paper": "PPR285209", "sentence": "Rapid fusion needs Sec17 and Sec18 in addition to HOPS and SNAREs ( Song et al., 2017 ).", "subject": "uniprot:P32602", "t": "2026-12-01T10:34:54Z", "trail": [["cheap", "SEC18", false]]}
+{"kind": "verdict", "object": "uniprot:Q9FQ09", "ok": true, "paper": "PPR416539", "sentence": "Rif1 and several other telomeric proteins were tested in yeast-two-hybrid (Y2H) assay, which revealed two Rif1-interacting partners: Ku80 and Stn1 ( Figure 5A ).", "subject": "uniprot:Q66GP9", "t": "2026-12-01T10:34:59Z", "trail": [["cheap", "KU80", true], ["cheap", "MB", false], ["cheap", "LEP", false], ["panel_a", "KU80", true], ["panel_b", "KU80", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:P38960", "ok": false, "paper": "PPR416539", "sentence": "Rif1 and several other telomeric proteins were tested in yeast-two-hybrid (Y2H) assay, which revealed two Rif1-interacting partners: Ku80 and Stn1 ( Figure 5A ).", "subject": "uniprot:P29539", "t": "2026-12-01T10:34:59Z", "trail": [["cheap", "STN1", false]]}
+{"kind": "verdict", "object": "uniprot:Q04002", "ok": true, "paper": "PPR575777", "sentence": "This salt bridge suggested that the K113 residue directly contributed to Scc2p's stimulation of cohesin's ATPase by facilitating Scc2p binding to the cohesin head.", "subject": "uniprot:P47037", "t": "2026-12-01T10:35:06Z", "trail": [["cheap", "Scc2p (SCC2)", true], ["cheap", "APOA1", false], ["cheap", "HBB", false], ["panel_a", "Scc2p (SCC2)", false], ["panel_b", "Scc2p (SCC2)", true], ["strong", "Scc2p (SCC2)", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:Q06208", "ok": true, "paper": "PPR305651", "sentence": "The ability of Rif2 to interact with Rad50, which is at least partly dependent on the MIN motif, and the requirement of the MIN motif to stimulate the Rad50 ATPase activity, suggest that Rif2 inactivates the multiple functions of MRX by triggering non-productive ATP hydrolysis by the MRX complex, and hence enforcing ATP-dependent conformational changes of the complex.", "subject": "uniprot:P12753", "t": "2026-12-01T10:35:09Z", "trail": [["cheap", "RIF2", true], ["cheap", "LEP", false], ["cheap", "GCG", false], ["panel_a", "RIF2", true], ["panel_b", "RIF2", true], ["panel_a", "GAPDH", false], ["panel_b", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:P15873", "ok": true, "paper": "PPR546515", "sentence": "In vitro glutathione S -transferase (GST) pulldown using GST fused with the last 18 amino acids of Scc2 containing the potential PIP revealed that this peptide does indeed interact with PCNA (yeast Pol30), whereas mutated PIP fails to do so (Fig. 2c ).", "subject": "uniprot:Q04002", "t": "2026-12-01T10:35:14Z", "trail": [["cheap", "PCNA (yeast Pol30) (POL30)", true], ["cheap", "CRP", false], ["cheap", "HBB", false], ["panel_a", "PCNA (yeast Pol30) (POL30)", true], ["panel_b", "PCNA (yeast Pol30) (POL30)", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:P12004", "ok": true, "paper": "PPR546515", "sentence": "To this end, we performed co-immunoprecipitation experiments, revealing that NIPBL indeed interacts with PCNA in human TK6 cells as well as in chicken DT40 cells (Fig. 5a and Extended Data Fig. 8a ).", "subject": "uniprot:Q6KC79", "t": "2026-12-01T10:35:20Z", "trail": [["cheap", "PCNA", true], ["cheap", "ALB", false], ["cheap", "ACTB", false], ["panel_a", "PCNA", true], ["panel_b", "PCNA", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P12753\"}", "kind": "refused", "page": "uniprot:P12753", "status": 503, "t": "2026-12-01T10:35:58Z"}
