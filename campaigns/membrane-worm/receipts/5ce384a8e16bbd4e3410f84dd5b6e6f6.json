@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32640224",
+  "root": "5992e6a7450d50ab9d2d12ed666eabda9962fe7c5e31360643ea7afb10653ec3",
+  "receipt": {
+    "success": true,
+    "transaction": "5992e6a7450d50ab9d2d12ed666eabda9962fe7c5e31360643ea7afb10653ec3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3adb04b05669bcfd28b6a7e296c221561fe73bc7b79a3f4f18dc26a496a95de8",
+            "id": "pmid:32640224",
+            "root": "5992e6a7450d50ab9d2d12ed666eabda9962fe7c5e31360643ea7afb10653ec3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:47:23.508Z"
+          },
+          "sig": "tAUCycFEm2AtdJNT8tFNhog8OjVnp4Xtaw_hkN7KjjQYAZWcY0aSsTGqphMGhJsJTuToPd24kaRk0neOHHyLAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cyclin N-Terminal Domain-Containing-1 Coordinates Meiotic Crossover Formation with Cell-Cycle Progression in a Cyclin-Independent Manner."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32640224%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:62487a276ed07d54a884e0f6394819d332664dcf5f99f242aaa52ec035eed8ea"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32640224"
+    }
+  ]
+}
