@@ -1,0 +1,44 @@
+{
+  "page": "pmid:28883039",
+  "root": "9835c0d12e42619613fd9afcc5ed6b855f5429e16872ca1ec24824236209b03a",
+  "receipt": {
+    "success": true,
+    "transaction": "9835c0d12e42619613fd9afcc5ed6b855f5429e16872ca1ec24824236209b03a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1f99700e6bd6ac754951e358a2d373794b6aa27bc95b11ca9a5d6b41a248c65e",
+            "id": "pmid:28883039",
+            "root": "9835c0d12e42619613fd9afcc5ed6b855f5429e16872ca1ec24824236209b03a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:42:46.640Z"
+          },
+          "sig": "LrHIyCP1HTWsM7BY3LLeZD_kV4IC6PgBX_G0Gr0d7PN3HWx1Fv5zyuYgBd0O4s9ho5FX5yf9f3BgJGYN1VMYDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Disease-associated mutations in human BICD2 hyperactivate motility of dynein-dynactin."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28883039%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:282055f53d8b180472b8d22153b962fd18d142b84baf925a46ae5baf0a63711f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:28883039"
+    }
+  ]
+}
