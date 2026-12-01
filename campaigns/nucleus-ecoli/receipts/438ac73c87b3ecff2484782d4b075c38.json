@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P50613",
+  "root": "2123a1bb47b03b3a750d401cd9fcfd57f512b5495022d6d268d47b0e36263eb8",
+  "receipt": {
+    "success": true,
+    "transaction": "2123a1bb47b03b3a750d401cd9fcfd57f512b5495022d6d268d47b0e36263eb8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0b026b249fd81449ac9b98136c3770db89bdaef4dc12c91fadf1751ee2e17fbd",
+            "id": "uniprot:P50613",
+            "root": "2123a1bb47b03b3a750d401cd9fcfd57f512b5495022d6d268d47b0e36263eb8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:42:36.807Z"
+          },
+          "sig": "eL90LjJ_3H8VR6HKMvL5ebRleAKtucu11B7vJzxbU_6zf4yqggkcay0qmCTFq8MnmfdPC1Sqlcdg1fLfL5x7Dg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cyclin-dependent kinase 7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P50613.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c432d66fafe4bb4c9c3aa7914856b198773a3bb7b13cb64e1950d6e3960eaba8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P50613"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "346"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P50613.json",
+        "field": "/sequence/length",
+        "digest": "sha256:6aac0cf87a32e631536122c3f2f9a2df215f56f28792a43a8658b0593f2e5255"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P50613"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P51948"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39097586%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1ce5a5c417d29cbad039ce11e1cb3502376d1f5b1146dbee8cf80a33ebfed3b3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P50613",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rUoD-Yp9GYK9AuekciCN3TNdbiaxMxkixERAfZ4Xn2dMJsuv84MFGRXpYqxIK-yMqB0sOqBpm4ha_-Uh_vKIBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39097586"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39097586%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1ce5a5c417d29cbad039ce11e1cb3502376d1f5b1146dbee8cf80a33ebfed3b3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P50613",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "p2GosG8WVBWcsO0687ncRq-HI_aRtYDwTEErvCEIbRQYmysbwxEXw9Pec23Gpvbb6HaVZw085b8j_EsTTz4xAw"
+        }
+      ]
+    }
+  ]
+}
