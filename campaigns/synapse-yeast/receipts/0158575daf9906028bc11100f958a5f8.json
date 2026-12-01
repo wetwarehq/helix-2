@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q00535",
+  "root": "6723448cdfbdb4c6182d9c12877ba5ad2762cbc0e0cbbaeae6f1ca7f760ad8a7",
+  "receipt": {
+    "success": true,
+    "transaction": "6723448cdfbdb4c6182d9c12877ba5ad2762cbc0e0cbbaeae6f1ca7f760ad8a7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bd960685f9bcd679c95e1807f19ed97b6578b3986af122b9f93666cdd20e666b",
+            "id": "uniprot:Q00535",
+            "root": "6723448cdfbdb4c6182d9c12877ba5ad2762cbc0e0cbbaeae6f1ca7f760ad8a7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:26:13.861Z"
+          },
+          "sig": "BltvLifJkJZEjG2RY0-SgrW3et2U1hS1lq3JcQlBzMr6MlPGOlikS2yI5cXQmNNFaQ337dQ62W-zutaLRxTQAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cyclin-dependent kinase 5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q00535.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:eafe31d40b809b60c6674b9ad62c33fc40c2d5ccc39f94e7a733d3319d58b16e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q00535"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "292"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q00535.json",
+        "field": "/sequence/length",
+        "digest": "sha256:6db6eb4af1e18ab81d3878e44672185d60ca8c988c9e2f7783de220735534c33"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q00535"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O15055"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31687929%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:01aa2393d6a9cae351c1d3fd4a9b31fe89f8f6385d9c5ff2ba7714fdd84e2ba3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q00535",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1wOhkC_FYDpfOVT80EAevmdDbS1e4qboCABBtL_NrqfNsXsLtWZNiKj3kVWMYvPMyzyA2bhxehtthQdVQHNNAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31687929"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31687929%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:01aa2393d6a9cae351c1d3fd4a9b31fe89f8f6385d9c5ff2ba7714fdd84e2ba3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q00535",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "qvy_tHRSZFX1hqS9mhUO2RrNZFVRNXT3gYhC6_m7e_UJ-BwpcDOP7MArArgaP1Omo8wOxppvOjrdwXj13GMkCw"
+        }
+      ]
+    }
+  ]
+}

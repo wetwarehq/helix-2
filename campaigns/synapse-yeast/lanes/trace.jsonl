@@ -83,3 +83,9 @@
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.496, "t": "2026-12-01T01:47:16Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.7018, "t": "2026-12-01T02:04:46Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5173, "t": "2026-12-01T02:07:56Z"}
+{"chars": 2083, "kind": "distil", "n": 1, "paper": "PPR101327", "t": "2026-12-01T02:25:31Z"}
+{"code": "unresolved", "gene": "Zcwpw1", "kind": "refuse", "paper": "PPR101327", "partner": "H3K4me3", "t": "2026-12-01T02:25:39Z"}
+{"chars": 1912, "kind": "distil", "n": 2, "paper": "PPR88394", "t": "2026-12-01T02:25:40Z"}
+{"kind": "verdict", "object": "uniprot:Q00535", "ok": false, "paper": "PPR88394", "sentence": "Total extracts of SCN tissue at ZT0, 4, 8, 12, 16 and 20 were prepared and immunoprecipitation with an anti-CDK5 antibody pulled down PER2 at ZT8, 12, and 16, with the strongest signals at ZT12 and ZT16 ( Figure 4D ).", "subject": "uniprot:O15055", "t": "2026-12-01T02:25:43Z", "trail": [["cheap", "CDK5", false]]}
+{"kind": "verdict", "object": "uniprot:O15055", "ok": true, "paper": "PPR88394", "sentence": "A pull-down assay with these proteins showed that the C-terminal but not the N-terminal half of the PER2 protein was pulled-down by CDK5, suggesting that CDK5 binds to the C-terminal part of PER2 ( Figure 4G ).", "subject": "uniprot:Q00535", "t": "2026-12-01T02:25:48Z", "trail": [["cheap", "PER2", true], ["cheap", "GAPDH", false], ["cheap", "TTR", false], ["panel_a", "PER2", true], ["panel_b", "PER2", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
+{"candidates": 2, "kind": "turn", "papers": 2, "released": 1, "sealed": 2, "spent": 5.818, "t": "2026-12-01T02:26:26Z"}
