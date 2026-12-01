@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P40472",
+  "root": "33663aa5ba23d14f7f127a33d4c2fdec7043f58dd1abcc67bfdd773b38f924bc",
+  "receipt": {
+    "success": true,
+    "transaction": "33663aa5ba23d14f7f127a33d4c2fdec7043f58dd1abcc67bfdd773b38f924bc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b76ffaa6e524caae8bd7a9b1b0359a0d33b9d0ae58e55749c986668967e463b2",
+            "id": "uniprot:P40472",
+            "root": "33663aa5ba23d14f7f127a33d4c2fdec7043f58dd1abcc67bfdd773b38f924bc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:39:37.025Z"
+          },
+          "sig": "7xyl2v6Spl0qJkC5VQhOH1BpkX_c73-jcir_VZ885j0-8-6QERylg2C72nLmPwG3M-7AEUi6p7_7JS8HAv5aCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Probable secreted beta-glucosidase SIM1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40472.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e3adf0110380789f2f1c8a44e61f96f9b204fa8f70871c74b3ce34384811e5be"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40472"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "476"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40472.json",
+        "field": "/sequence/length",
+        "digest": "sha256:e73cb135243c08ab2c2adc333b150b9237093315f6b38e3361f07caf2bfb4d6b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40472"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:2676"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42694444%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:57d1db01b34540fbb4e9150e784f1accc80c005f0e1247188ac2241e52268e42"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40472",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "pHFxijZmO1Y0Y_lIEkTbAE2SpVUns1TKwKyt224_qcwMRBM-NdHeuK-Wh1jqHCkWk6soerG0w_wuxHyep-PoDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42694444"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42694444%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:57d1db01b34540fbb4e9150e784f1accc80c005f0e1247188ac2241e52268e42"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40472",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2tNtG4eyEaCdFTCjnQfkqLIUaZqQ3wAClzAr91Rou8UQAVMFct8qCxe6xICGZ-0VK8bubTs0yW3vt02vm5_9Dg"
+        }
+      ]
+    }
+  ]
+}
