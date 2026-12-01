@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P12755",
+  "root": "6fb932989a58a262376b573be947e8089b68ebf88c3a47fbfbfe9cc175f508be",
+  "receipt": {
+    "success": true,
+    "transaction": "6fb932989a58a262376b573be947e8089b68ebf88c3a47fbfbfe9cc175f508be",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fa92d69b560ba0db38e21b87b92f626d41f3c7afe4408778ff2b3ec3b46a13b7",
+            "id": "uniprot:P12755",
+            "root": "6fb932989a58a262376b573be947e8089b68ebf88c3a47fbfbfe9cc175f508be",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:30:07.174Z"
+          },
+          "sig": "NNikoLTWe2zEBD93U0mSoB9QZ_LqCMLrP7IGSPmQ_3DnfKAeXbWLWVGXoecmefaXFtqfQjL0xZsv2OZMOHxNAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ski oncogene"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P12755.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:5c9dc5470dedced138b0b479bf14c09fef2c9ef1c19d4916b920bc9d0eb2fd8c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P12755"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "728"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P12755.json",
+        "field": "/sequence/length",
+        "digest": "sha256:7c3d90003d7d645be0b5f3782533c198a5d5dee06870420b4d594976ed857fc3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P12755"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q15796"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33416497%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9f8ba43ffed79433382a681645008d2d4546a2c306fa1f99d5f98eaafcc88528"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P12755",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "75BC1hB69ZvNRBL-WTY8CSHaKVdyK65uvWI0h6nzPG-36LaVTsZ4YbMUHeaNjBCotQgqAjtITv5THTC3VIV1CQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33416497"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33416497%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9f8ba43ffed79433382a681645008d2d4546a2c306fa1f99d5f98eaafcc88528"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P12755",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "z6CfIpEPQODqdBuAvwg_kwzSVsgymDz22K95Px8ezhHc1pc0-0YhzSotjJChtJIhRhG28faCi1R_DJRShVZDBA"
+        }
+      ]
+    }
+  ]
+}
