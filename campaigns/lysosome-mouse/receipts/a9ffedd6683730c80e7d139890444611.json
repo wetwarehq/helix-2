@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38528004",
+  "root": "341a0771489b326896c4ae2dec89a71793fa44615e20b37109c9a3309c8eaef2",
+  "receipt": {
+    "success": true,
+    "transaction": "341a0771489b326896c4ae2dec89a71793fa44615e20b37109c9a3309c8eaef2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8548ecb2e96f7e546b735b81677bfe8fe503a8230dd6a7eb06191386c756a027",
+            "id": "pmid:38528004",
+            "root": "341a0771489b326896c4ae2dec89a71793fa44615e20b37109c9a3309c8eaef2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:41:28.824Z"
+          },
+          "sig": "7oRGf4eDE7POmRRNqfZ__CBbR9AdY3NP7-K22FPQRdB8s6NAszz5nFoflG-49R-BeKRDo49mKFFKIiKstawJDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "SKA2 regulated hyperactive secretory autophagy drives neuroinflammation-induced neurodegeneration."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38528004%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:17c3842e0221c5b4a1f2673ba6b425e14a7dca3786f41250d875993700c65d4e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38528004"
+    }
+  ]
+}
