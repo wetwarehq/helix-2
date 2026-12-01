@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37431882",
+  "root": "9cdd8af7452f003f0bdc6d36760f2d9080abf0c1bc2743950891f3037e21d777",
+  "receipt": {
+    "success": true,
+    "transaction": "9cdd8af7452f003f0bdc6d36760f2d9080abf0c1bc2743950891f3037e21d777",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b07572965eb2e5afe822a228d2e064579fed6175c76f9d8c5bf08974f5c90026",
+            "id": "pmid:37431882",
+            "root": "9cdd8af7452f003f0bdc6d36760f2d9080abf0c1bc2743950891f3037e21d777",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:29:15.183Z"
+          },
+          "sig": "fbcS7F85a-c1W9wzepRr63EDr-B6_LzAsGzKdq2ZTW-IDeIKFf3APlUBnunUOx3DclGNRnOA5hsD9eXndpVHAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Huntingtin recruits KIF1A to transport synaptic vesicle precursors along the mouse axon to support synaptic transmission and motor skill learning."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37431882%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0f7cdeb29ed983fb5a4b525c6835dc23537f80e281a95acd09fd4ebf39403f13"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37431882"
+    }
+  ]
+}
