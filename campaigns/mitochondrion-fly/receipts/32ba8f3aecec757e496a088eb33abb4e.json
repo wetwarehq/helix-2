@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33640490",
+  "root": "3a55a7f394c331585b2f06cc34cdd261d976a0b536a3bfcc41594ad88645a469",
+  "receipt": {
+    "success": true,
+    "transaction": "3a55a7f394c331585b2f06cc34cdd261d976a0b536a3bfcc41594ad88645a469",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e19b13ca4e8b243cd114e61acf15087410d13bd7f77a219127fa26ef0185a6f1",
+            "id": "pmid:33640490",
+            "root": "3a55a7f394c331585b2f06cc34cdd261d976a0b536a3bfcc41594ad88645a469",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:50:17.528Z"
+          },
+          "sig": "uEWsfMrwHvWLIAJInYsk2Iv2JJ_BV_zgZm-h3ADwUPM4PupQj7Exf9LGs0ud3HLrUYcQkEDghgYurKP9YbhoCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Stable Isotope Labeling of Amino Acids in Flies (SILAF) Reveals Differential Phosphorylation of Mitochondrial Proteins Upon Loss of OXPHOS Subunits."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33640490%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f6004ea6b4c56ff14fe2c8949fada0ea7776f5464f340109149da1e3c897130f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33640490"
+    }
+  ]
+}
