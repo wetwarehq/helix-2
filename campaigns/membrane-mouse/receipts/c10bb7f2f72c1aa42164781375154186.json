@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41615799",
+  "root": "760cd0660e78e15cd2af665eb3c200c95b55353e05b91cabb935fe62b986c3bc",
+  "receipt": {
+    "success": true,
+    "transaction": "760cd0660e78e15cd2af665eb3c200c95b55353e05b91cabb935fe62b986c3bc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3d61dd0c6773a4c505e3aa680a08f307be363cc634e5b08d1b93670d25053981",
+            "id": "pmid:41615799",
+            "root": "760cd0660e78e15cd2af665eb3c200c95b55353e05b91cabb935fe62b986c3bc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T00:01:14.903Z"
+          },
+          "sig": "bR7x_Z9IjISvaAFSWrGMRG2GAi-i3EWNE9C8pocDn5dUYFM-ANanlKvgwj30LoEWI2toKj1f5EE2HdygHedhDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Vaccine elicitation of HIV-1 neutralizing antibodies against both V2 apex and fusion peptide in rhesus macaques."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41615799%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:eaa091499f229960e208fec4371b6a0b9ab20b7e6c50e2af344374b202efc15a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41615799"
+    }
+  ]
+}
