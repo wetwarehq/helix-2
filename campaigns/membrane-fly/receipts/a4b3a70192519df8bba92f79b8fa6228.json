@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41340476",
+  "root": "aea70c00f0054544a115459aae6415708eaf86fd4770d37d79ae89cf3f1c8cdf",
+  "receipt": {
+    "success": true,
+    "transaction": "aea70c00f0054544a115459aae6415708eaf86fd4770d37d79ae89cf3f1c8cdf",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "76ba7ba85ba043b90aa5328a7b56a65832802cfa557fbebba53020e1c1831060",
+            "id": "pmid:41340476",
+            "root": "aea70c00f0054544a115459aae6415708eaf86fd4770d37d79ae89cf3f1c8cdf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:54:50.044Z"
+          },
+          "sig": "YiIA7w37Lglun3iwMga51Zhm-QP1WAmYAdCWbXzVp77usZqCp0PCif9f7AVsPmmTpsipbq4xLbF_a248XnKbBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Myocyte enhancer factor 2A orchestrates vascular redox homeostasis via direct transcriptional activation of SIRT1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41340476%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d992e15c8241de5d19f5e558ef0fc8ddb61df4dbde86198dd9d7e58c1a251eb5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41340476"
+    }
+  ]
+}
