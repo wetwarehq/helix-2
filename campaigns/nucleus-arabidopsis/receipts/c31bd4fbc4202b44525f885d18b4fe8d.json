@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P42224",
+  "root": "4012ae547704de62980d3b121577b0e57a02712457905b0dd92da0aecfa1483e",
+  "receipt": {
+    "success": true,
+    "transaction": "4012ae547704de62980d3b121577b0e57a02712457905b0dd92da0aecfa1483e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "38e2729286e4e7efc327c7a9b6b9dada67c0af44d407801a735f92f6cdbe7596",
+            "id": "uniprot:P42224",
+            "root": "4012ae547704de62980d3b121577b0e57a02712457905b0dd92da0aecfa1483e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:57:49.188Z"
+          },
+          "sig": "-Tz2o6BoJmiz9Hvuk6Js931QgUBSzDslBq-lBNJjoKUV0Q__y_FiNXMhVdZ9PlnbDwZwC4zXOTxnNTBqAAzYCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Signal transducer and activator of transcription 1-alpha/beta"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P42224.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0a914e8e6092edf21105119abd00ecd5c6c05fc3a26144c290483be97a50a7bc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42224"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "750"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P42224.json",
+        "field": "/sequence/length",
+        "digest": "sha256:64d095f2fecfdeb907dae5403b10966c4ae755b7598aa078cb932e345bd0b5d0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42224"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P40763"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37853017%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b7ab0049047f27c79953959b8c973b7dbf2576896dd919e385bfe28feb3be4eb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42224",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "8mz9qBLdX0lzyxK0B159yd6j1sYLjL5hbYGlnVRJESiz5neMJKJez02JlIXhUr2JMVtk29w2pT9_qRCFstNSAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37853017"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37853017%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b7ab0049047f27c79953959b8c973b7dbf2576896dd919e385bfe28feb3be4eb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42224",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "TB3t2XYkIPPqsv6Dt19Q27MWey2yxk26pBoyqraIMGSDvSi5zHxegN18zMTZIv6jtU8RBGhwRb8xpGYc2CXmCw"
+        }
+      ]
+    }
+  ]
+}
