@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31253769",
+  "root": "a87ef9a716dd29091615d684bffa2e3d6e8cacb1333001444d7902f828890a22",
+  "receipt": {
+    "success": true,
+    "transaction": "a87ef9a716dd29091615d684bffa2e3d6e8cacb1333001444d7902f828890a22",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "db8dc5596271e0b21b830ccc1322485cd37538a8edc65dbfc1a01bee83798216",
+            "id": "pmid:31253769",
+            "root": "a87ef9a716dd29091615d684bffa2e3d6e8cacb1333001444d7902f828890a22",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T09:40:18.357Z"
+          },
+          "sig": "YkzRJhltIBgBPZQcNtIDyIXWg1ltPq9GxIA1P1_9K3uA2meHVqY8SKRxQUBDe33x_7zN6IHFkiXmtMHOsKQcCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis of TFIIH activation for nucleotide excision repair."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31253769%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e5f5cc0942b33eef64ec9fef4d5112fcca653def4ce2d3637f4cccba5eea65d6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31253769"
+    }
+  ]
+}
