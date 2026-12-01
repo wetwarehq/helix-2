@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33986276",
+  "root": "e24f2dd63f2a3fd8dc891a198627d4aa76c1a8bc9d80a795e01186fcc8a39c59",
+  "receipt": {
+    "success": true,
+    "transaction": "e24f2dd63f2a3fd8dc891a198627d4aa76c1a8bc9d80a795e01186fcc8a39c59",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "29fad6eb39461c48b7ac295de09e48dc06e39e849fedc5e21e971d55ef551a8d",
+            "id": "pmid:33986276",
+            "root": "e24f2dd63f2a3fd8dc891a198627d4aa76c1a8bc9d80a795e01186fcc8a39c59",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:37:32.046Z"
+          },
+          "sig": "hg47MBtFiRDbx8xuqIIBUD6aUaTRv_OgpSReHRb9ObShi-w_e-D7V-PSJCK6jJ0uRY5deXqPQbkOZ7k9hZHTDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Plant DNA polymerases \u03b1 and \u03b4 mediate replication of geminiviruses."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33986276%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b44ebfe53c9558156ddf0d546cd5a92cb86eba42078d00e94870f28b8296f427"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33986276"
+    }
+  ]
+}
