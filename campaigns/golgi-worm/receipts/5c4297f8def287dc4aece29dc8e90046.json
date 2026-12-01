@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32986702",
+  "root": "b3db0e1d760a9e11e71c4a31803334afbfd26dccb31caad9997c216c558f50ab",
+  "receipt": {
+    "success": true,
+    "transaction": "b3db0e1d760a9e11e71c4a31803334afbfd26dccb31caad9997c216c558f50ab",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eda4ce686e829c88a478fb2b318e9963292f885c5784f3e00178f09fcb5ce021",
+            "id": "pmid:32986702",
+            "root": "b3db0e1d760a9e11e71c4a31803334afbfd26dccb31caad9997c216c558f50ab",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:56:50.937Z"
+          },
+          "sig": "Vd_SgY6e0prxEOO_louGdwCOlJgP_UrYy7qonTfBPrUsSJonKk5rWFMgxfPdJ7PTDeUrHVMlnIjWabh8sxtLCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Alleviating chronic ER stress by p38-Ire1-Xbp1\u00a0pathway and insulin-associated autophagy in C. elegans neurons."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32986702%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:393841361612b12b388e93f3f0261eeb6deb5497b181d1de53ffec92bb517f08"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32986702"
+    }
+  ]
+}
