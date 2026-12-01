@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O00483",
+  "root": "835a377678b2dbfdd2dc2c6318560b30974c431d25681bf08214f5dc5526be8d",
+  "receipt": {
+    "success": true,
+    "transaction": "835a377678b2dbfdd2dc2c6318560b30974c431d25681bf08214f5dc5526be8d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "570ae0fbe5120b306b162765952c40315d22da964b0d50c34e66f760c15a80c2",
+            "id": "uniprot:O00483",
+            "root": "835a377678b2dbfdd2dc2c6318560b30974c431d25681bf08214f5dc5526be8d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:49:48.142Z"
+          },
+          "sig": "EKx3GjIXXKSoHOIZmYWFr5qNFv7Faazqkz9WizmaAuRDgmOfhq3hdnBYo6EnCmJOU01gmvbXPJSv1gF8zjo2Cw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cytochrome c oxidase subunit FA4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O00483.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2d5fe2fe1c358d1872ce1446bd0eff284ae0198171f30ef74d283fb279d290e2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O00483"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "81"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O00483.json",
+        "field": "/sequence/length",
+        "digest": "sha256:5316ca1c5ddca8e6ceccfce58f3b8540e540ee22f6180fb89492904051b3d531"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O00483"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P23219"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33640490%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c041aa96630420e00ac7010be0807fcd0d627ffebdf2f143212dd9af79d1238c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O00483",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "56P9rZCHkaPsk_o5xZS-zYCNSE5LIgv7Sfi7E-uRxtBL-Dr6-FJ4hH4dW3auEr_73Bpz23cEyeUfryJffqybAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33640490"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33640490%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c041aa96630420e00ac7010be0807fcd0d627ffebdf2f143212dd9af79d1238c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O00483",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "LvOzw30PzIZ5Am8YK0YZ1hvN4gnTbYKoZKzLvMYJL9UzmgBWR6aiRET9eOZxx7PunrfuSgr8s_8XSjiIA3uoAw"
+        }
+      ]
+    }
+  ]
+}

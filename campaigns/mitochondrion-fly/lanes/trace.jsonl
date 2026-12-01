@@ -180,3 +180,48 @@
 {"kind": "skip", "paper": "PPR671363", "t": "2026-12-01T01:24:15Z", "why": "no full text"}
 {"kind": "skip", "paper": "PPR88084", "t": "2026-12-01T01:24:15Z", "why": "no full text"}
 {"candidates": 0, "kind": "turn", "papers": 13, "released": 0, "sealed": 0, "spent": 5.4638, "t": "2026-12-01T01:24:15Z"}
+{"kind": "skip", "paper": "PPR504277", "t": "2026-12-01T01:48:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR748072", "t": "2026-12-01T01:48:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR880278", "t": "2026-12-01T01:48:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR619111", "t": "2026-12-01T01:48:46Z", "why": "no cue window"}
+{"chars": 1980, "kind": "distil", "n": 0, "paper": "PPR363898", "t": "2026-12-01T01:48:47Z"}
+{"kind": "skip", "paper": "PPR932284", "t": "2026-12-01T01:48:47Z", "why": "no cue window"}
+{"chars": 865, "kind": "distil", "n": 0, "paper": "PPR191936", "t": "2026-12-01T01:48:48Z"}
+{"kind": "skip", "paper": "PPR846434", "t": "2026-12-01T01:48:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR747058", "t": "2026-12-01T01:48:48Z", "why": "no cue window"}
+{"chars": 792, "kind": "distil", "n": 0, "paper": "PPR552185", "t": "2026-12-01T01:48:49Z"}
+{"kind": "skip", "paper": "PPR426282", "t": "2026-12-01T01:48:49Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR718656", "t": "2026-12-01T01:48:49Z", "why": "no cue window"}
+{"chars": 1244, "kind": "distil", "n": 1, "paper": "PPR428497", "t": "2026-12-01T01:48:50Z"}
+{"code": "unresolved", "gene": "Abf2", "kind": "refuse", "paper": "PPR428497", "partner": "mtDNA", "t": "2026-12-01T01:48:52Z"}
+{"kind": "skip", "paper": "PPR499500", "t": "2026-12-01T01:48:52Z", "why": "no cue window"}
+{"chars": 800, "kind": "distil", "n": 4, "paper": "PPR841070", "t": "2026-12-01T01:48:55Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR841070", "t": "2026-12-01T01:48:55Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR841070", "t": "2026-12-01T01:48:55Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR841070", "t": "2026-12-01T01:48:55Z"}
+{"kind": "skip", "paper": "PPR659973", "t": "2026-12-01T01:48:57Z", "why": "no cue window"}
+{"chars": 1741, "kind": "distil", "n": 1, "paper": "PPR219251", "t": "2026-12-01T01:48:58Z"}
+{"code": "unresolved", "gene": "IRP1A", "kind": "refuse", "paper": "PPR219251", "partner": "dCasFX", "t": "2026-12-01T01:48:59Z"}
+{"kind": "skip", "paper": "PPR553276", "t": "2026-12-01T01:48:59Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR264281", "t": "2026-12-01T01:48:59Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR810581", "t": "2026-12-01T01:48:59Z", "why": "no cue window"}
+{"chars": 411, "kind": "distil", "n": 1, "paper": "PPR587997", "t": "2026-12-01T01:49:00Z"}
+{"kind": "skip", "paper": "PPR171319", "t": "2026-12-01T01:49:02Z", "why": "no cue window"}
+{"chars": 1722, "kind": "distil", "n": 2, "paper": "PPR460681", "t": "2026-12-01T01:49:03Z"}
+{"code": "unresolved", "gene": "Parkin", "kind": "refuse", "paper": "PPR460681", "partner": "PRK8", "t": "2026-12-01T01:49:05Z"}
+{"kind": "skip", "paper": "PPR575303", "t": "2026-12-01T01:49:05Z", "why": "no cue window"}
+{"chars": 524, "kind": "distil", "n": 0, "paper": "PPR256253", "t": "2026-12-01T01:49:08Z"}
+{"chars": 446, "kind": "distil", "n": 2, "paper": "PPR74769", "t": "2026-12-01T01:49:10Z"}
+{"chars": 996, "kind": "distil", "n": 1, "paper": "PPR850800", "t": "2026-12-01T01:49:13Z"}
+{"chars": 418, "kind": "distil", "n": 2, "paper": "PPR438781", "t": "2026-12-01T01:49:15Z"}
+{"kind": "skip", "paper": "PPR928789", "t": "2026-12-01T01:49:17Z", "why": "no cue window"}
+{"chars": 308, "kind": "distil", "n": 0, "paper": "PPR355161", "t": "2026-12-01T01:49:18Z"}
+{"kind": "verdict", "object": "uniprot:P03891", "ok": false, "paper": "PPR841070", "sentence": "Moreover, X. malinche and X. cortezi have nearly identical amino acid sequences at the mitochondrially enc", "subject": "uniprot:Q9P0J0", "t": "2026-12-01T01:49:18Z", "trail": [["cheap", "ndufa13", false]]}
+{"kind": "verdict", "object": "chebi:22676", "ok": true, "paper": "PPR587997", "sentence": "Upon auxin feeding, auxin binds Gal80 and causes its degradation, thus permitting Gal4 activity and transgene expression.", "subject": "uniprot:P04387", "t": "2026-12-01T01:49:23Z", "trail": [["cheap", "auxin", true], ["cheap", "cholesterol", false], ["cheap", "serotonin", false], ["panel_a", "auxin", true], ["panel_b", "auxin", true], ["panel_a", "glucose", false], ["panel_b", "glucose", false]]}
+{"kind": "verdict", "object": "uniprot:Q0KHV6", "ok": false, "paper": "PPR460681", "sentence": "Although mutations in the Ubl at the corresponding interface also activate Parkin in vitro (I44A, H68A, etc.) ( Kumar et al, 2015 ), these mutants are likely to interfere with PINK1 phosphorylation ( Wauer et al, 2015 ; Rasool et al, 2018 ), and were avoided.", "subject": "uniprot:Q7KTX7", "t": "2026-12-01T01:49:23Z", "trail": [["cheap", "PINK1", false]]}
+{"kind": "verdict", "object": "uniprot:P23219", "ok": true, "paper": "PPR74769", "sentence": "While its N terminus interacts with mtDNA-encoded COX1 and COX3, NDUFA4-S66 is situated on the C-terminal tail in the intermembrane space ( Fig. 4 D ).", "subject": "uniprot:O00483", "t": "2026-12-01T01:49:31Z", "trail": [["cheap", "mtDNA-encoded COX1 (COX1)", true], ["cheap", "APOA1", false], ["cheap", "LEP", false], ["panel_a", "mtDNA-encoded COX1 (COX1)", true], ["panel_b", "mtDNA-encoded COX1 (COX1)", false], ["strong", "mtDNA-encoded COX1 (COX1)", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:Q9MIY4", "ok": true, "paper": "PPR74769", "sentence": "While its N terminus interacts with mtDNA-encoded COX1 and COX3, NDUFA4-S66 is situated on the C-terminal tail in the intermembrane space ( Fig. 4 D ).", "subject": "uniprot:Q6PBH5", "t": "2026-12-01T01:49:38Z", "trail": [["cheap", "COX3", true], ["cheap", "GCG", false], ["cheap", "HBB", false], ["panel_a", "COX3", false], ["panel_b", "COX3", false], ["strong", "COX3", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:Q16236", "ok": false, "paper": "PPR850800", "sentence": "Under physiological conditions, cytosolic NRF2 is bound to KEAP1, allowing NRF2 to be ubiquitinated for proteasomal degradation.", "subject": "uniprot:Q14145", "t": "2026-12-01T01:49:39Z", "trail": [["cheap", "Nrf2", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NYY8", "ok": false, "paper": "PPR438781", "sentence": "Furthermore, HSD17B10 associates with FASTKD2 and DHX30 in human mitochondria ( Figure 6I ).", "subject": "uniprot:Q99714", "t": "2026-12-01T01:49:43Z", "trail": [["cheap", "FASTKD2", true], ["cheap", "CALM1", false], ["cheap", "APOA1", false], ["panel_a", "FASTKD2", true], ["panel_b", "FASTKD2", false], ["strong", "FASTKD2", false]]}
+{"kind": "verdict", "object": "uniprot:Q7L2E3", "ok": false, "paper": "PPR438781", "sentence": "Furthermore, HSD17B10 associates with FASTKD2 and DHX30 in human mitochondria ( Figure 6I ).", "subject": "uniprot:Q99714", "t": "2026-12-01T01:49:44Z", "trail": [["cheap", "DHX30", false]]}
+{"candidates": 8, "kind": "turn", "papers": 30, "released": 3, "sealed": 5, "spent": 5.6027, "t": "2026-12-01T01:50:34Z"}
