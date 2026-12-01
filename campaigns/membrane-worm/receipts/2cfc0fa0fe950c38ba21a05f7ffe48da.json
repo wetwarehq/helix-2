@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O43520",
+  "root": "9c6f9e8d8ad22b6fab31640d4285d8d8a26425d8e791cf89a0f641d1585428b4",
+  "receipt": {
+    "success": true,
+    "transaction": "9c6f9e8d8ad22b6fab31640d4285d8d8a26425d8e791cf89a0f641d1585428b4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9c9db8b042bec2caf6e7f3534d35947c6418e699bc68e61da0cb0c1f81ca7e0b",
+            "id": "uniprot:O43520",
+            "root": "9c6f9e8d8ad22b6fab31640d4285d8d8a26425d8e791cf89a0f641d1585428b4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:36:53.896Z"
+          },
+          "sig": "akUcEcN7q334JvRlmtKeRpjRLImYTkVc5rVm0YWZkXxyjWQaR1XXWzmuMQc_oeaZ6eZPXdBstFSz0FY81yP8DQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Phospholipid-transporting ATPase IC"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O43520.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:53e642d0633da7c88be05b999476a995b0599163760c676dbcac917309215b3d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43520"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1251"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O43520.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ea80b523f4585374b7c94e7b9b420166e845e318f0efb4bafd6f51d3e8b1f72a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43520"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9NV96"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35416773%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:797eff9556248bc8aede4db2ba48e522b282ea667ce94610eda1030206ab61b3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43520",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "wfRv_CeYXKJU3dsOBq-ST_mG3ihybgb66sbCkx5AWpmajR1aJtx79SJ-pHrW_ou6GoWLd2leOD5fOwQVmj7cAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35416773"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35416773%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:797eff9556248bc8aede4db2ba48e522b282ea667ce94610eda1030206ab61b3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43520",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "WFffqfPkhuOn_qGBy_55lPsJyGxba_aLb27sgIQ9PeDgb0PrKm82-q9EPYpEWsudmWcHKTHlQ47U4t7Uy4vCCw"
+        }
+      ]
+    }
+  ]
+}
