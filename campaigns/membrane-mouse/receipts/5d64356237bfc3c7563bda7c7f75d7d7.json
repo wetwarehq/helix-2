@@ -1,0 +1,44 @@
+{
+  "page": "ppr:PPR1026036",
+  "root": "b9e76838d0600d344db7c098a02132d78d41d6cd0a398395ee45040acf104f0a",
+  "receipt": {
+    "success": true,
+    "transaction": "b9e76838d0600d344db7c098a02132d78d41d6cd0a398395ee45040acf104f0a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dd844ced74d44901fb8e96e2681207ac9fccfd0954ceee66c724e9fd2b4b0c32",
+            "id": "ppr:PPR1026036",
+            "root": "b9e76838d0600d344db7c098a02132d78d41d6cd0a398395ee45040acf104f0a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:57:26.274Z"
+          },
+          "sig": "vYu5aLhLriaKolCmk3Jmt2IVp6UiMWwCTQRy3wI2h_cg5POwETXmP_MU65yD8W6UX43pSb3uxeTKtKJFHrbNDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A Proteolytic Switch: USP5 controls SDE2 function via UBL-directed cleavage"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1026036%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:aa13cdf927993b7df670b4a0667e474a3300aaef5294dca5863883d27fa66804"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "ppr:PPR1026036"
+    }
+  ]
+}
