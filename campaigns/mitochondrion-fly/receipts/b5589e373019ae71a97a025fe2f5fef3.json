@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q960V3",
+  "root": "5684dcea648bdacbc92137dee7331935b853b42aa42913176b4318de990c0057",
+  "receipt": {
+    "success": true,
+    "transaction": "5684dcea648bdacbc92137dee7331935b853b42aa42913176b4318de990c0057",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "34ccdf72ee1be16a3b7f6db279a3d2fafdb24fec4be46f94cec078a18e222676",
+            "id": "uniprot:Q960V3",
+            "root": "5684dcea648bdacbc92137dee7331935b853b42aa42913176b4318de990c0057",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:46:34.307Z"
+          },
+          "sig": "UKhs6ahX-LUk8_3pPzRNuxGACZpbSMfPZ-WmjdtbQzXE3KkRvC76FCbtKrJN6qdb07M2q_otGMU7_exoDGKaBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Trafficking kinesin-binding protein milt"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q960V3.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a357afbed73da6eaee519cec32c5e58c4847e358d595303f2573aedd0c2f51cf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q960V3"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1122"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q960V3.json",
+        "field": "/sequence/length",
+        "digest": "sha256:b3282a2f2a28757b3a18ab833de16a9c54518c0b0cf493e3f0a7cf09386f326a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q960V3"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P17210"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32561740%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6aaf6f0a6968f7ea1868667f290cdbe6e272ee3260e1564a6c6bcd284681de84"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q960V3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "nXwI2qMua_nyKBhVOZvEAVkYGNf0AvouM_Nx25lxFu-Qq1V1F_2d7jfLLb3CXTZAyNFiqthGBd-lKOyKzbjqDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32561740"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32561740%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6aaf6f0a6968f7ea1868667f290cdbe6e272ee3260e1564a6c6bcd284681de84"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q960V3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "f_fIUzDPaCccEwuO2VoH4pSB-TCVNM8PpjrZJiK33ODYZWEPyGvI3EKJP-CegP9_hGPAYrQAgtYN3ZjZWEEeDw"
+        }
+      ]
+    }
+  ]
+}
