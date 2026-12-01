@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9SIU2",
+  "root": "96a3ee8785ab5be9bb1ff18f7c69a167a4a33328819f63ec23d381d088784d02",
+  "receipt": {
+    "success": true,
+    "transaction": "96a3ee8785ab5be9bb1ff18f7c69a167a4a33328819f63ec23d381d088784d02",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ae5d9e7815cfaad09160b1eda5b591bd9ba7e72cda913ee63e046f4a8efb8ce0",
+            "id": "uniprot:Q9SIU2",
+            "root": "96a3ee8785ab5be9bb1ff18f7c69a167a4a33328819f63ec23d381d088784d02",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:32:57.944Z"
+          },
+          "sig": "EyEWQA98BRAEt60GUaBmLAN8ra5FWvFOtbrLBjpk0DA52gGJY7o00PUpe5wb1gc8WuuVPGIsbbwaGct28VRwBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nuclear cap-binding protein subunit 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9SIU2.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e738db89fc29e1a80c32a6d6d16f74b1810a38d2410e0208d45a043183008133"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9SIU2"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "848"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9SIU2.json",
+        "field": "/sequence/length",
+        "digest": "sha256:de498b9901677f58da56b38a515db0a6a3b93840bde5fd0b74437502163e9fb1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9SIU2"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9SE43"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30239828%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:34fb636c352a32989fa62adfb40b7829955a5dd1ef12a1d2fb52b546afbb8357"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9SIU2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "4utkcNp5OvDi9wSxC96g7VVEiminCXkYxGA09zeZAgnJi9eb_jvhasAZDSjboxtdN6yxAg5s-lwr4TD2dJOnDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:30239828"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30239828%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:34fb636c352a32989fa62adfb40b7829955a5dd1ef12a1d2fb52b546afbb8357"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9SIU2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "JTYiw30Kz34WXVKRRauDa5Od8uFaX5QdL2_g2PVQy3BFZiz19hhKWmtfmfw-aXsG5WJ_5eYofcF177kX0Th_Ag"
+        }
+      ]
+    }
+  ]
+}
