@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35013187",
+  "root": "34381a01caf532b1a618e3112a4757d4246cd845552d87a7afe5ff31a77e342f",
+  "receipt": {
+    "success": true,
+    "transaction": "34381a01caf532b1a618e3112a4757d4246cd845552d87a7afe5ff31a77e342f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8919f3e814910847eef856edddeca4e8b11a29d0769cbc047c7a4a137a47ebf6",
+            "id": "pmid:35013187",
+            "root": "34381a01caf532b1a618e3112a4757d4246cd845552d87a7afe5ff31a77e342f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:44:37.969Z"
+          },
+          "sig": "9tkq3QJwLr0FL4ozjrr6oOdK8SBQgeUaoVDk1d6I6j6TRmQ2sTenmFRCcyIbPAEG0lWs1g08PlQjNdfoA7FUCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TASOR epigenetic repressor cooperates with a CNOT1 RNA degradation pathway to repress HIV."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35013187%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8bcce3d07495f20b13384b172530c52c5eb14cc0e6f77390a425bee2cbe26a88"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35013187"
+    }
+  ]
+}
