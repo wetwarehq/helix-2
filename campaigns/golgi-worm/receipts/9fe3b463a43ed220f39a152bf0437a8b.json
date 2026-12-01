@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30262884",
+  "root": "2e298e6f00466f3629bf991fd6b59828072f14df8b6b60526a2a52064d9cfeef",
+  "receipt": {
+    "success": true,
+    "transaction": "2e298e6f00466f3629bf991fd6b59828072f14df8b6b60526a2a52064d9cfeef",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e96ff09bd4c0c5fcd6db43088c75996c7e3f5fe15912ef80c0a08d236b660fb2",
+            "id": "pmid:30262884",
+            "root": "2e298e6f00466f3629bf991fd6b59828072f14df8b6b60526a2a52064d9cfeef",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:56:05.247Z"
+          },
+          "sig": "LanW3j_j1Sq2xuSsLenFmhOMYpP-3u5U6bOBlwkOTU0_4tPVN5LxK63LqWCUcy1ooXg5d3mzp04XbnoUxg0hCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "AP-4 vesicles contribute to spatial control of autophagy via RUSC-dependent peripheral delivery of ATG9A."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30262884%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3158c53ab43723510d729765f68c7306ad34dd7142383c861e7dca7b59ac15fa"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30262884"
+    }
+  ]
+}
