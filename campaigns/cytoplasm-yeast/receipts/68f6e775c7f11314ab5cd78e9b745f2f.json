@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32513655",
+  "root": "5e739f68c23f6cc1061f9f22af14137935e58b495e241e4d892df9148306582b",
+  "receipt": {
+    "success": true,
+    "transaction": "5e739f68c23f6cc1061f9f22af14137935e58b495e241e4d892df9148306582b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "235605e1ee682d6aea7c604320744a0a666071c3ccb943ac47e4186916d47f5e",
+            "id": "pmid:32513655",
+            "root": "5e739f68c23f6cc1061f9f22af14137935e58b495e241e4d892df9148306582b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:02:19.482Z"
+          },
+          "sig": "m0C7JVUYxTriDMXruHP0F307QSBYhYUN7QYzT7HUv4WmQ0xXq2Tp2egWr5aQgs8cxUwDRjvjHKiZB7neu9xrDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Pdc2/Pat1 increases the range of decay factors and RNA bound by the Lsm1-7 complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32513655%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c51369af5f179882a46fea2cd95df7e18be1cf782f28ada65c378383a7d1b2b4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32513655"
+    }
+  ]
+}
