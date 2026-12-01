@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P46645",
+  "root": "04331818f07c97d9563c5bac1f3daba5162eaae727eb6e8845b8fee617136b60",
+  "receipt": {
+    "success": true,
+    "transaction": "04331818f07c97d9563c5bac1f3daba5162eaae727eb6e8845b8fee617136b60",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b384e3da191bfea2462d71d107956cb71fc7be4e04ce85608161c687c78a2155",
+            "id": "uniprot:P46645",
+            "root": "04331818f07c97d9563c5bac1f3daba5162eaae727eb6e8845b8fee617136b60",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:59:25.059Z"
+          },
+          "sig": "5g6_zNsny6uz5u2setMOq0UVEJcw69X4cQYwQUOrKvxJkzg3KhsYtbae6LbvA4KmIzOW1a36KANKinnsNeHkAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Aspartate aminotransferase, cytoplasmic isozyme 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P46645.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:d472051b0f4bb7161956f56e7f7b8cf1b91cafb08de44aaedaad5989b5891322"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46645"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "405"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P46645.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a73b320dc0d3a57c03f897eb28ca91e623c5ee635db59476ba3178c90b94019f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46645"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9LZM8"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35621265%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:56bbf9e05b386304109e5a20ff3654a793d6ae13e5774e0055eca3cdaba8ce74"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46645",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zu8hID3CDywqT3C0hWWOhcxTh7-IzAhQ4Be8WWkWdjAJGr3a-5gVxFQvA-SFldANm-scZkBH95n_wNgX2W27CQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35621265"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35621265%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:56bbf9e05b386304109e5a20ff3654a793d6ae13e5774e0055eca3cdaba8ce74"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46645",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "TIYceujCxJo8eKuVObUtTvCBDR3a4-on5X0_-VJRT0s5dI6mrjHZIXh9xxy54Lr3C7UhtmlscOdAa8CZyrSzCg"
+        }
+      ]
+    }
+  ]
+}
