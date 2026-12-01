@@ -1,0 +1,44 @@
+{
+  "page": "ppr:PPR1264862",
+  "root": "c798cb25b651f13e50fa2c912e7cbd5aaedcda4627f44c6364b0f33dbab527e4",
+  "receipt": {
+    "success": true,
+    "transaction": "c798cb25b651f13e50fa2c912e7cbd5aaedcda4627f44c6364b0f33dbab527e4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "05d3f712853a27d6e947ea9fe6af34fd7dced4c2f98090bec4b9a70d438362c9",
+            "id": "ppr:PPR1264862",
+            "root": "c798cb25b651f13e50fa2c912e7cbd5aaedcda4627f44c6364b0f33dbab527e4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:36:04.844Z"
+          },
+          "sig": "d_Yhyj-YpqT0yCKF8X49B9kF4E6tevLOy5W8QE1cLNkXF2hY2Eoj0jPWVx8UV1N5-iLTNgqV6eEKOltf1PCQCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Genetic determinants of cytokine production in activated human monocytes"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1264862%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:de3048c058022c83c2ccc4ad821964098192c2ab297888398e8dbb84c5325142"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "ppr:PPR1264862"
+    }
+  ]
+}
