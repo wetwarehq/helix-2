@@ -1,0 +1,44 @@
+{
+  "page": "pmid:29507115",
+  "root": "65ebf07c17f89fabd65b252b97ec1cb73ea00d9b10e3f22e2db674ba26157e7a",
+  "receipt": {
+    "success": true,
+    "transaction": "65ebf07c17f89fabd65b252b97ec1cb73ea00d9b10e3f22e2db674ba26157e7a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f22c4ce5ce2cd429051fa9deaa4712efda87910254484fd137cd9fe6bf664172",
+            "id": "pmid:29507115",
+            "root": "65ebf07c17f89fabd65b252b97ec1cb73ea00d9b10e3f22e2db674ba26157e7a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:10:24.873Z"
+          },
+          "sig": "SHXgZ_EafjS7q8lO-5WKvVxVCrWeSW1xuRCh-WQctp78srIXwEPswN9SfdCS07qhxDyDw8Y9xqHJE0zXoFsdCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Neurochondrin interacts with the SMN protein suggesting a novel mechanism for spinal muscular atrophy pathology."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29507115%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8e5884623f86efe585af541c325b24a68172645f44e92e802dbdcab534b79b94"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:29507115"
+    }
+  ]
+}
