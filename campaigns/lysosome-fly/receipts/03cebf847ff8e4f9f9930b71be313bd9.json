@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P22681",
+  "root": "05681bade731663e98020449aecf082e66c743ccad9b5fdcf7c6f8cf6591a1f9",
+  "receipt": {
+    "success": true,
+    "transaction": "05681bade731663e98020449aecf082e66c743ccad9b5fdcf7c6f8cf6591a1f9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cb1808aa1810e843644a97f99769477da661560ad5a3b7d8ffd904bc246f9940",
+            "id": "uniprot:P22681",
+            "root": "05681bade731663e98020449aecf082e66c743ccad9b5fdcf7c6f8cf6591a1f9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:54:49.767Z"
+          },
+          "sig": "hboBIspS9LGaOESOzNNBnEo9bFxyyjg9242Z6ZDflhpe8on9BtKUmxqF2FCT3U5v2EICWI_FFDn_BeOMutw8Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "E3 ubiquitin-protein ligase CBL"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P22681.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:dd9c6c44dcfff5a728459201c3c514633812adb19df16389ad0611f73b1528f3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22681"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "906"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P22681.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2f84035610deb9378036cb7a5498b885486cf8e0acfde755081b3484bcff8eed"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22681"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P61077"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32145025%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:de0e1956e7ddac4bfdece0db17c358c162847cbfc50eda4eb8e92cbfd1e7dfec"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22681",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "gAoBeKdtYZ0oa95zJN1eWdveliFhplnsRqpxSFYi_awFIDiJ8lCVhhn66WOnMzNaOz7GDMsp0T6k5NqfoHjkAw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P16234"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32145025%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:de0e1956e7ddac4bfdece0db17c358c162847cbfc50eda4eb8e92cbfd1e7dfec"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22681",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Jeglygye-VIBbbGxlCErCrqXrJzJ1AeiOMe0SLEOL531ZDJsyBsMKS0qnB3VjyFgoaFT26A75RhREb9Z8mT3CA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32145025"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32145025%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:de0e1956e7ddac4bfdece0db17c358c162847cbfc50eda4eb8e92cbfd1e7dfec"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22681",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "JCgxkzjGOuUF2eTpR4Rq_QHR6vayVX33IX-zr8bKfjjZccuRpeIG8igEAGHIvQUpuslwoSZ-TGUzrWYfzmi9AQ"
+        }
+      ]
+    }
+  ]
+}
