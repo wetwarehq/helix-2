@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39412992",
+  "root": "cc71f860c23a9b5192b7465a5d0f93284b4b36377d8ab3e8163c3d3f7189b77f",
+  "receipt": {
+    "success": true,
+    "transaction": "cc71f860c23a9b5192b7465a5d0f93284b4b36377d8ab3e8163c3d3f7189b77f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4c407641b4b3fecbe445d5e9ef558400bfd9d0228ceba81ac5d76f04ac337b72",
+            "id": "pmid:39412992",
+            "root": "cc71f860c23a9b5192b7465a5d0f93284b4b36377d8ab3e8163c3d3f7189b77f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:43:27.647Z"
+          },
+          "sig": "BJANi9bU7rSF_fdiIxoNYmGBFZi2JdP8TtAFUZJN8KOZjN_2Sb71p49OV71Gxg5zRjtOB1kVABk5PnHGYsEzCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Activity-assembled nBAF complex mediates rapid immediate early gene transcription by regulating RNA polymerase II productive elongation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39412992%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:20cb4a0b38f6e20c7f580b87f71138d53dcaed076ec211eb562d109ed95461df"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39412992"
+    }
+  ]
+}
