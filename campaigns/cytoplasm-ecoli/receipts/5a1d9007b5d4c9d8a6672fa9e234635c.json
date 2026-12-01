@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P31697",
+  "root": "a3f9dbee3c9570a3631a26a1c52c7dbc2a30381de7bc43668348040f4a77b87e",
+  "receipt": {
+    "success": true,
+    "transaction": "a3f9dbee3c9570a3631a26a1c52c7dbc2a30381de7bc43668348040f4a77b87e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d923b639e509d79724388d9911ba7a2755e1d429d44b03132d1e4542d10e0430",
+            "id": "uniprot:P31697",
+            "root": "a3f9dbee3c9570a3631a26a1c52c7dbc2a30381de7bc43668348040f4a77b87e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:42:49.140Z"
+          },
+          "sig": "sjTzS47jMAtagS4solIwsk-SI1pRNwUraqH8YNAS_iFykqjWnPt9Y_C5HQpLYR-GV2lhT7zST_XfG5jCU5s7CA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Chaperone protein FimC"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P31697.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:aad0eed69a09366099ed0684d5567b2a3cc43e07f1e644b7ea65893dccda20cf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31697"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "241"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P31697.json",
+        "field": "/sequence/length",
+        "digest": "sha256:749fc650cacb0f06547520d53c31505c8156e0a3be07073eddb2ef3ad9e383ba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31697"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P39264"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38001074%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:4f063bcacb3dd95d8cb064a1db3c6ecd7c1f330c7a4e5183d4ef18e7b663f410"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31697",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "GDdlREio2WplGpabTdNReAPrAuyjnaPj8TLKqQJNzx0yycmBccCvCkfMmwcMUJ_FuCE8yiWz6EmNfZyf7xrkCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38001074"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38001074%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:4f063bcacb3dd95d8cb064a1db3c6ecd7c1f330c7a4e5183d4ef18e7b663f410"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31697",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_hSkbzy0YhTRik3UutGUKMOjAhFthR-J9ZyH23PWtX8USft1-K8U9KbFS9azcy6PB0UKcLMZKl7X524FKnNTBw"
+        }
+      ]
+    }
+  ]
+}
