@@ -168,3 +168,49 @@
 {"kind": "verdict", "object": "uniprot:P38418", "ok": true, "paper": "PPR17155", "sentence": "LOX2 and AOC2 (which was present as a trimer) both interacted with AOS, with little or no direct interaction between the two of them.", "subject": "uniprot:Q96242", "t": "2026-12-01T02:14:37Z", "trail": [["cheap", "LOX2", true], ["cheap", "CALM1", false], ["cheap", "HBB", false], ["panel_a", "LOX2", true], ["panel_b", "LOX2", true], ["panel_a", "APOA1", false], ["panel_b", "APOA1", false]]}
 {"kind": "verdict", "object": "uniprot:Q9LS02", "ok": true, "paper": "PPR17155", "sentence": "LOX2 and AOC2 (which was present as a trimer) both interacted with AOS, with little or no direct interaction between the two of them.", "subject": "uniprot:Q96242", "t": "2026-12-01T02:14:43Z", "trail": [["cheap", "AOC2", true], ["cheap", "MB", false], ["cheap", "APOA1", false], ["panel_a", "AOC2", true], ["panel_b", "AOC2", true], ["panel_a", "HBB", false], ["panel_b", "HBB", false]]}
 {"candidates": 2, "kind": "turn", "papers": 30, "released": 2, "sealed": 2, "spent": 5.7475, "t": "2026-12-01T02:14:57Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5246, "t": "2026-12-01T02:27:09Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5319, "t": "2026-12-01T02:36:13Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5319, "t": "2026-12-01T02:36:22Z"}
+{"chars": 3481, "kind": "distil", "n": 1, "paper": "PPR377815", "t": "2026-12-01T02:36:54Z"}
+{"chars": 235, "kind": "distil", "n": 1, "paper": "PPR57892", "t": "2026-12-01T02:36:58Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR57892", "partner": null, "t": "2026-12-01T02:36:58Z"}
+{"kind": "skip", "paper": "PPR419897", "t": "2026-12-01T02:36:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR208072", "t": "2026-12-01T02:36:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR219045", "t": "2026-12-01T02:36:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR238388", "t": "2026-12-01T02:36:58Z", "why": "no cue window"}
+{"chars": 530, "kind": "distil", "n": 1, "paper": "PPR79975", "t": "2026-12-01T02:36:59Z"}
+{"kind": "skip", "paper": "PPR528712", "t": "2026-12-01T02:37:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR220712", "t": "2026-12-01T02:37:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR550771", "t": "2026-12-01T02:37:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR419861", "t": "2026-12-01T02:37:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR116400", "t": "2026-12-01T02:37:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR110241", "t": "2026-12-01T02:37:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR72478", "t": "2026-12-01T02:37:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR363903", "t": "2026-12-01T02:37:00Z", "why": "no cue window"}
+{"chars": 3128, "kind": "distil", "n": 2, "paper": "PPR18598", "t": "2026-12-01T02:37:02Z"}
+{"code": "unresolved", "gene": "SfIAP", "kind": "refuse", "paper": "PPR18598", "partner": "SlySBP8b", "t": "2026-12-01T02:37:04Z"}
+{"code": "unresolved", "gene": "SfIAP", "kind": "refuse", "paper": "PPR18598", "partner": "SlySBP12a", "t": "2026-12-01T02:37:04Z"}
+{"chars": 655, "kind": "distil", "n": 0, "paper": "PPR63483", "t": "2026-12-01T02:37:05Z"}
+{"chars": 1461, "kind": "distil", "n": 0, "paper": "PPR186645", "t": "2026-12-01T02:37:06Z"}
+{"kind": "skip", "paper": "PPR248102", "t": "2026-12-01T02:37:06Z", "why": "no cue window"}
+{"chars": 1824, "kind": "distil", "n": 1, "paper": "PPR73785", "t": "2026-12-01T02:37:08Z"}
+{"code": "unresolved", "gene": "SDG2", "kind": "refuse", "paper": "PPR73785", "partner": "S2Lb", "t": "2026-12-01T02:37:09Z"}
+{"chars": 552, "kind": "distil", "n": 0, "paper": "PPR46436", "t": "2026-12-01T02:37:10Z"}
+{"kind": "skip", "paper": "PPR85183", "t": "2026-12-01T02:37:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR67274", "t": "2026-12-01T02:37:10Z", "why": "no cue window"}
+{"chars": 2229, "kind": "distil", "n": 1, "paper": "PPR182685", "t": "2026-12-01T02:37:11Z"}
+{"code": "unresolved", "gene": "DEH", "kind": "refuse", "paper": "PPR182685", "partner": "FAE", "t": "2026-12-01T02:37:13Z"}
+{"kind": "skip", "paper": "PPR86862", "t": "2026-12-01T02:37:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR213508", "t": "2026-12-01T02:37:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR584795", "t": "2026-12-01T02:37:13Z", "why": "no cue window"}
+{"chars": 1352, "kind": "distil", "n": 1, "paper": "PPR196494", "t": "2026-12-01T02:37:14Z"}
+{"chars": 529, "kind": "distil", "n": 1, "paper": "PPR345308", "t": "2026-12-01T02:37:18Z"}
+{"code": "unresolved", "gene": "NCA-2", "kind": "refuse", "paper": "PPR345308", "partner": "CSP-6", "t": "2026-12-01T02:37:19Z"}
+{"kind": "skip", "paper": "PPR413860", "t": "2026-12-01T02:37:19Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:F4K1Z0", "ok": true, "paper": "PPR377815", "sentence": "We also observed that ECT2 and ECT3 mRNAs contain m 6 A sites in seedlings according to published data sets ( Shen et al., 2016 ; Parker et al., 2020 ), and that their protein products target their own and each other\u2019s transcripts ( Figure 2\u2014figure supplement 2 ), indicating that autoregulatory feedback may contribute to control their expression.", "subject": "uniprot:Q9LJE5", "t": "2026-12-01T02:37:24Z", "trail": [["cheap", "each other's transcripts (ECT3)", true], ["cheap", "CALM1", false], ["cheap", "TTR", false], ["panel_a", "each other's transcripts (ECT3)", true], ["panel_b", "each other's transcripts (ECT3)", true], ["panel_a", "MB", false], ["panel_b", "MB", false]]}
+{"kind": "verdict", "object": "uniprot:Q8S307", "ok": true, "paper": "PPR79975", "sentence": "In agreement, ChIP coupled with qPCR confirmed the BZR1-CFP binding to the promoter of PILS2 ( Figure 3 A).", "subject": "uniprot:Q9C999", "t": "2026-12-01T02:37:28Z", "trail": [["cheap", "BZR1-CFP (BZR1)", true], ["cheap", "GCG", false], ["cheap", "ALB", false], ["panel_a", "BZR1-CFP (BZR1)", true], ["panel_b", "BZR1-CFP (BZR1)", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"kind": "verdict", "object": "chebi:16914", "ok": true, "paper": "PPR196494", "sentence": "The phytohormone SA binds to NPR proteins, modulating the transcription of the PR-1 defense gene; significantly higher levels of SA were accumulated in Ca Las-infected leaves than in control leaves during the second (270 d, F = 10.4, df = 5, P = 0.006) and fourth (360 d, P = 0.049) instances of detection compared to the initial time (120 d) when Ca Las was detected in this treatment (Fig. 1 M).", "subject": "uniprot:P93002", "t": "2026-12-01T02:37:34Z", "trail": [["cheap", "SA (salicylic acid)", true], ["cheap", "zinc", false], ["cheap", "heparin", false], ["panel_a", "SA (salicylic acid)", false], ["panel_b", "SA (salicylic acid)", false], ["strong", "SA (salicylic acid)", true], ["panel_a", "dopamine", false], ["panel_b", "dopamine", false]]}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5319, "t": "2026-12-01T02:37:47Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P93002\"}", "kind": "refused", "page": "uniprot:P93002", "status": 503, "t": "2026-12-01T02:37:56Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P93002\"}", "kind": "refused", "page": "uniprot:P93002", "status": 503, "t": "2026-12-01T02:38:27Z"}
+{"candidates": 3, "kind": "turn", "papers": 30, "released": 3, "sealed": 5, "spent": 5.8978, "t": "2026-12-01T02:39:47Z"}
