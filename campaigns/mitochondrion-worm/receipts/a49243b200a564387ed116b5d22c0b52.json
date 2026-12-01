@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30078731",
+  "root": "a07948ef28b4c18753b12e77c1552d17650711ea58df4de943ff40e1f704d94f",
+  "receipt": {
+    "success": true,
+    "transaction": "a07948ef28b4c18753b12e77c1552d17650711ea58df4de943ff40e1f704d94f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7fe10be1b8af19c8a3a647e7acec67521ca8294bced3d4d0a6cc4fb1cd030107",
+            "id": "pmid:30078731",
+            "root": "a07948ef28b4c18753b12e77c1552d17650711ea58df4de943ff40e1f704d94f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:08:46.894Z"
+          },
+          "sig": "n858hWKQu7Y0rdOXki4p8b60LR0yUiJHIWnl3-QTuJjhg0tMKvKH23NiOx8HZa1agESvVxUiMTeRjMYWjLeHDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "FACT Sets a Barrier for Cell Fate Reprogramming in Caenorhabditis elegans and Human Cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30078731%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9bbc2b833d3834b16cf44a72e8392b4dd5928acd957774725d6d2ba2df997026"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30078731"
+    }
+  ]
+}
