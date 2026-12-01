@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30673607",
+  "root": "3ae0b1d9a4f57f0f6d45f25bca1f64d3af7512fecd8e1d8ce5a4584f0ce85ef7",
+  "receipt": {
+    "success": true,
+    "transaction": "3ae0b1d9a4f57f0f6d45f25bca1f64d3af7512fecd8e1d8ce5a4584f0ce85ef7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e8dd40c6ff12863544ef37b6b988a8d5065f86fb406a195605f7444a70c2cd1b",
+            "id": "pmid:30673607",
+            "root": "3ae0b1d9a4f57f0f6d45f25bca1f64d3af7512fecd8e1d8ce5a4584f0ce85ef7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:20:56.514Z"
+          },
+          "sig": "ko7dQLNqj7ad8Sz3e8JTW9WrnPwQEbM9d0JIuA-_Sg2yqs-U5N9LA_DbVuCV44ZUX0zsUlWVjKmxeKl5EVCkBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural and Functional Studies of the RBPJ-SHARP Complex Reveal a Conserved Corepressor Binding Site."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30673607%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9150f32edaf1fd3bf4c12a320a9522d2f3f0c9c48a44a724ee224b3294257b66"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30673607"
+    }
+  ]
+}
