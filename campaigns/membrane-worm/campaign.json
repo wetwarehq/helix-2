@@ -12,7 +12,7 @@
   },
   "gate": {
     "read": "fulltext-claim-checked",
-    "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
+    "rule": "cheap: 1 cand + 2 decoys; panel (2 strict readers): 1 cand + 1 decoy, any disagreement re-read by strong; all must agree"
   },
   "cursor": {
     "(\"membrane\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:PPR AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:\"cc by\" AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\" AND HAS_PUBLISHED_VERSION:Y": "AoIIP9BX8Sg0MjY1MDE4NA==",
@@ -23,6 +23,7 @@
     "(\"membrane\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"CAMK2B\" OR \"FKBP4\" OR \"NR3C1\" OR \"PAK6\" OR \"RAC1\" OR \"RAE1\" OR \"Rnf43\" OR \"XRCC1\" OR \"Znrf3\" OR \"cheY\" OR \"melB\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIP9nA0Cg0OTA5MTU1MA==",
     "(\"membrane\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"APE1\" OR \"BASP1\" OR \"CAMK2B\" OR \"Cdh2\" OR \"FKBP4\" OR \"IQGAP1\" OR \"NR3C1\" OR \"PAK6\" OR \"RAC1\" OR \"RAE1\" OR \"RPA1\" OR \"Rnf43\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIP7ciaSg0NjcxNjE0MQ==",
     "(\"membrane\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"APE1\" OR \"BASP1\" OR \"CAMK2B\" OR \"CFTR\" OR \"Cdh2\" OR \"FKBP4\" OR \"HSF2BP\" OR \"IQGAP1\" OR \"Ifitm3\" OR \"MG53\" OR \"NR3C1\" OR \"PAK6\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIPx8mRCg0MjM3NDI5Mg==",
-    "(\"membrane\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"APE1\" OR \"Atp6v0c\" OR \"BASP1\" OR \"CAMK2B\" OR \"CEP1\" OR \"CEP4\" OR \"CFTR\" OR \"Cdh2\" OR \"DDA1\" OR \"EPAC1\" OR \"FAM53C\" OR \"FKBP4\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIPzQ/tSgzNTQ0ODM4Ng=="
+    "(\"membrane\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"APE1\" OR \"Atp6v0c\" OR \"BASP1\" OR \"CAMK2B\" OR \"CEP1\" OR \"CEP4\" OR \"CFTR\" OR \"Cdh2\" OR \"DDA1\" OR \"EPAC1\" OR \"FAM53C\" OR \"FKBP4\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIPzQ/tSgzNTQ0ODM4Ng==",
+    "(\"membrane\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:\"cc by\" AND SRC:PPR AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\"": "AoIIQBw2/ig1MjE4NTM0MA=="
   }
 }

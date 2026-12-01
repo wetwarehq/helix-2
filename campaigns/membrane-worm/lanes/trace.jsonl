@@ -659,3 +659,37 @@
 {"kind": "skip", "paper": "PPR92355", "t": "2026-11-30T23:54:08Z", "why": "no cue window"}
 {"kind": "skip", "paper": "PPR110190", "t": "2026-11-30T23:54:08Z", "why": "no cue window"}
 {"candidates": 0, "kind": "turn", "papers": 4, "released": 0, "sealed": 0, "spent": 5.1048, "t": "2026-11-30T23:54:08Z"}
+{"chars": 1585, "kind": "distil", "n": 0, "paper": "PPR1252272", "t": "2026-12-01T01:20:56Z"}
+{"kind": "skip", "paper": "PPR1248308", "t": "2026-12-01T01:20:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1264050", "t": "2026-12-01T01:20:56Z", "why": "no cue window"}
+{"chars": 1475, "kind": "distil", "n": 0, "paper": "PPR1226001", "t": "2026-12-01T01:20:59Z"}
+{"kind": "skip", "paper": "PPR1218074", "t": "2026-12-01T01:20:59Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1218888", "t": "2026-12-01T01:20:59Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1220819", "t": "2026-12-01T01:20:59Z", "why": "no cue window"}
+{"chars": 537, "kind": "distil", "n": 0, "paper": "PPR1210306", "t": "2026-12-01T01:21:00Z"}
+{"chars": 1012, "kind": "distil", "n": 1, "paper": "PPR1228614", "t": "2026-12-01T01:21:01Z"}
+{"kind": "skip", "paper": "PPR1222496", "t": "2026-12-01T01:21:03Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1080870", "t": "2026-12-01T01:21:03Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1280820", "t": "2026-12-01T01:21:03Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR905792", "t": "2026-12-01T01:21:03Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR924153", "t": "2026-12-01T01:21:03Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1037570", "t": "2026-12-01T01:21:03Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR786371", "t": "2026-12-01T01:21:03Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1106386", "t": "2026-12-01T01:21:03Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1230188", "t": "2026-12-01T01:21:03Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1222198", "t": "2026-12-01T01:21:03Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR521560", "t": "2026-12-01T01:21:03Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR970536", "t": "2026-12-01T01:21:03Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR876352", "t": "2026-12-01T01:21:03Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR811121", "t": "2026-12-01T01:21:03Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR627868", "t": "2026-12-01T01:21:03Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1110713", "t": "2026-12-01T01:21:03Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR706795", "t": "2026-12-01T01:21:03Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR856727", "t": "2026-12-01T01:21:03Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR888524", "t": "2026-12-01T01:21:03Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR589741", "t": "2026-12-01T01:21:03Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR618713", "t": "2026-12-01T01:21:03Z", "why": "no full text"}
+{"kind": "verdict", "object": "uniprot:P23258", "ok": true, "paper": "PPR1228614", "sentence": "Quantitative analysis of RNA eluted from TTC5 pulldowns showed significant enrichment of TUBG1 and TUBB mRNAs following CA4 treatment ( Fig. 2E ), indicating that TTC5 can recognise and bind to \u03b3-tubulin nascent chains emerging from the ribosomes.", "subject": "uniprot:Q8N0Z6", "t": "2026-12-01T01:21:08Z", "trail": [["cheap", "\u03b3-tubulin nascent chains emerging from the ribosomes (TUBG1)", true], ["cheap", "APOA1", false], ["cheap", "GAPDH", false], ["panel_a", "\u03b3-tubulin nascent chains emerging from the ribosomes (TUBG1)", true], ["panel_b", "\u03b3-tubulin nascent chains emerging from the ribosomes (TUBG1)", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"kind": "post_error", "page": "ppr:PPR1228614", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:21:36Z"}
+{"kind": "post_error", "page": "ppr:PPR1228614", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:21:36Z"}
+{"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 5.4626, "t": "2026-12-01T01:21:36Z"}
