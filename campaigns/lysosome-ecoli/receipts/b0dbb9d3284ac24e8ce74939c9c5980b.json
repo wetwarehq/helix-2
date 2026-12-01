@@ -1,0 +1,44 @@
+{
+  "page": "pmid:28931724",
+  "root": "1103ca16de22d212b9380b5f79cfbda7aa664b97f9f6f38062200282b0d065e8",
+  "receipt": {
+    "success": true,
+    "transaction": "1103ca16de22d212b9380b5f79cfbda7aa664b97f9f6f38062200282b0d065e8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0ec2832a863639b611cc546227e2a5085959b9686613c6d91cd41b378b49eda2",
+            "id": "pmid:28931724",
+            "root": "1103ca16de22d212b9380b5f79cfbda7aa664b97f9f6f38062200282b0d065e8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:38:58.640Z"
+          },
+          "sig": "yaU8EJ-98VJWSW-vNLnJTMI0Lr5dyVLShWx_rs55HMf3_LodJ_W8aIDCa_yWr_dLowclSryWNDvBAS4y_ceuDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "VPS18 recruits VPS41 to the human HOPS complex via a RING-RING interaction."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28931724%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9414fe547c0bc78b974ac908a91b632068fbdbbdb3374395375bbf17f113d9ff"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:28931724"
+    }
+  ]
+}
