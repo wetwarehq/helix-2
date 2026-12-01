@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34103506",
+  "root": "70d0bbf0c635ddc3840cac0846a185920a312a8f8bd09f26a9a3dbb6253f23ef",
+  "receipt": {
+    "success": true,
+    "transaction": "70d0bbf0c635ddc3840cac0846a185920a312a8f8bd09f26a9a3dbb6253f23ef",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "def56cab409b5b3bd65ad03968917f02ea733aabea9947d24c9022f94315b9b9",
+            "id": "pmid:34103506",
+            "root": "70d0bbf0c635ddc3840cac0846a185920a312a8f8bd09f26a9a3dbb6253f23ef",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:24:17.445Z"
+          },
+          "sig": "X2-Gu10oyouvqpLhZPS5Bs55qSn814TKGJAO6TuqaF2tIxiuNw_NORF5s_lY7oYLeSHM8Vd-o-KKzJX6xq05BQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis for SARS-CoV-2 envelope protein recognition of human cell junction protein PALS1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34103506%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1a4b47554ced60c5ec8e77185c35ea70b9234fc96a27d12b362a638e48e7e31f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34103506"
+    }
+  ]
+}
