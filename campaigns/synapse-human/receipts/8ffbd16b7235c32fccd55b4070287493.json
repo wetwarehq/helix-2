@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39426682",
+  "root": "7f0df6b07108cb7a932960c743fbcd5e9feba73c157972c3783585c2e44f57b0",
+  "receipt": {
+    "success": true,
+    "transaction": "7f0df6b07108cb7a932960c743fbcd5e9feba73c157972c3783585c2e44f57b0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "08bda14028efe19a9cea8a5bc948dafeed4b781d0f1652de9c20295857a0df17",
+            "id": "pmid:39426682",
+            "root": "7f0df6b07108cb7a932960c743fbcd5e9feba73c157972c3783585c2e44f57b0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:44:54.636Z"
+          },
+          "sig": "sNpQNO-ViUno8_heKmZ8Zkwk1exjAIzlY0R2hhhTO4SuiHPik9b5xVEKLjZjVMs5DPtu67dRi5ZC8nnx1SJpBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Is FAM19A5 an adipokine? Peripheral FAM19A5 in wild-type, FAM19A5 knockout, and LacZ knockin mice."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39426682%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b4abf175fe4d0424a4a22495d1920e4424716bcbf9e5289386a55197edb917fc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39426682"
+    }
+  ]
+}
