@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30742613",
+  "root": "03f9cfa1e5dea283afd31227a0dedeb09c26d1ad62927d339bd0888970f6fec2",
+  "receipt": {
+    "success": true,
+    "transaction": "03f9cfa1e5dea283afd31227a0dedeb09c26d1ad62927d339bd0888970f6fec2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "245610b75169e1a099474ea3f523f7bfd6f88dd6e62af20b1e20a77271ca679b",
+            "id": "pmid:30742613",
+            "root": "03f9cfa1e5dea283afd31227a0dedeb09c26d1ad62927d339bd0888970f6fec2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:54:26.220Z"
+          },
+          "sig": "Ph5fbU1UzD5a2qSQWPrlo3wpJmWrgyetGH_wkC4CDZvh3C1ZlhZddEgULmTdyuSMVPDPPNGfpO2z-8fK4_1NAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The AGC protein kinase UNICORN controls planar growth by attenuating PDK1 in Arabidopsis thaliana."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30742613%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:647651cfa67ec94d5580df4cc17bf7313ed6dc672806fc7a67c9b06362c4dd1f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30742613"
+    }
+  ]
+}
