@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39759075",
+  "root": "67db9f8bc9fb7365797effed8b6f25be0ddab61cb83c9977c4561e9ce1943354",
+  "receipt": {
+    "success": true,
+    "transaction": "67db9f8bc9fb7365797effed8b6f25be0ddab61cb83c9977c4561e9ce1943354",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8d75800226cb4ade795a7d9622a257429e0258e71f0a63fe5f33929d3021e335",
+            "id": "pmid:39759075",
+            "root": "67db9f8bc9fb7365797effed8b6f25be0ddab61cb83c9977c4561e9ce1943354",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:16:58.139Z"
+          },
+          "sig": "ouDJtFFqlXfSVrErRgd7E3IKKC8hS4DWbH6Vn3EolnS02yV3Mr_Rh3z0jB3aM6BKYp4Y7ThwjKqOTUMRY7K7CA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Disrupting the transmembrane domain interface between PMP22 and MPZ causes peripheral neuropathy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39759075%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0530ae73f9afddf391950c96d4e60c68aec5c967e3c339ed30083eee0d43919d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39759075"
+    }
+  ]
+}
