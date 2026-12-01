@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32145025",
+  "root": "18ac57ebade9057ae9460c3eed1bf676f2b358c017dbcbede0cd1ed3ca206f4c",
+  "receipt": {
+    "success": true,
+    "transaction": "18ac57ebade9057ae9460c3eed1bf676f2b358c017dbcbede0cd1ed3ca206f4c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "19011d37597e1f844cc257f7e7556df92d2e05416ae0a833e889bf47bd7f1b6a",
+            "id": "pmid:32145025",
+            "root": "18ac57ebade9057ae9460c3eed1bf676f2b358c017dbcbede0cd1ed3ca206f4c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:54:51.763Z"
+          },
+          "sig": "w8ZRcM7XfsHe1XLKAbsXognFJdNQxNbRgle3u2yWZ0fP8iiz74qV6v8exhtWPjQQeQkdMLSDLGRB6vsf8BIfAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Evolution of an Amniote-Specific Mechanism for Modulating Ubiquitin Signaling via Phosphoregulation of the E2 Enzyme UBE2D3."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32145025%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e10ff488f57069a6530eb2f2f1b8de161898a1a9f0fb26ef9dfda585adaca656"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32145025"
+    }
+  ]
+}
