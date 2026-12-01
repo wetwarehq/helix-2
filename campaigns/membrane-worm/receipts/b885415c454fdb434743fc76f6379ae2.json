@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P38086",
+  "root": "20e1cefa38dfd372476e5aa2f29762d36f104c3910cf1a1781ca80a8cfafd155",
+  "receipt": {
+    "success": true,
+    "transaction": "20e1cefa38dfd372476e5aa2f29762d36f104c3910cf1a1781ca80a8cfafd155",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3ec452f4200935fccaccdef77d2b0155f34ba25c27c316a4ab68cb588fdd9bbd",
+            "id": "uniprot:P38086",
+            "root": "20e1cefa38dfd372476e5aa2f29762d36f104c3910cf1a1781ca80a8cfafd155",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:37:40.518Z"
+          },
+          "sig": "iXn-U7ApQ2QAnIXEmG6ic4jls86XXqvVORTURSKZJeJNSy49Gbt8Gji0WZbInv7arjo7IZ3f5UfaSi1qRwrOBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA repair and recombination protein RDH54"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P38086.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:d7c65a21644ce6a6edfb37ce067549220d3c2166239606a75a515b62f202d3f4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38086"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "958"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P38086.json",
+        "field": "/sequence/length",
+        "digest": "sha256:debc96817a3523d6f3cde58b00abaf6480477744625d0b1f4e406e644ae1763b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38086"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P22216"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37850655%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:af4afe539ffb0b1e3d6fd749f0753da66f0dbc3a53f363b6550a4b6204cbc681"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38086",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "jfW7pZfeMIV-rrkfBtHwH-HRqVYBwkzluqQXMiJ7dTgfQuR4McfTUbqt10-BEe4_VlAsVSMRBLRHjEf9mzwRDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37850655"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37850655%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:af4afe539ffb0b1e3d6fd749f0753da66f0dbc3a53f363b6550a4b6204cbc681"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38086",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "JvOBTe406G3deqMcMPzOYb65QR006yJ6N2yx7-Qdp_5kGM-5UN5TuBgfGWcbzMnPmaWrzkbx5i_ROOJHyl6EAw"
+        }
+      ]
+    }
+  ]
+}
