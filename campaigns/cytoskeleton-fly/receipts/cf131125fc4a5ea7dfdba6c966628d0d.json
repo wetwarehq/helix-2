@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31786060",
+  "root": "0241acb58cae13cf6ecca5b2c368bc050998054ee0bafea2d579d446700592a7",
+  "receipt": {
+    "success": true,
+    "transaction": "0241acb58cae13cf6ecca5b2c368bc050998054ee0bafea2d579d446700592a7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "376a776fd32de154002fe404556581ddd087fa5f6e9da9d0e98816aee0323cec",
+            "id": "pmid:31786060",
+            "root": "0241acb58cae13cf6ecca5b2c368bc050998054ee0bafea2d579d446700592a7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:50:49.244Z"
+          },
+          "sig": "LfVF99yA21iptmnb_hwBFiwg_Pbc4yTesmiInbHQjtMskoEemyYjp-mJ2uOm8no2b1aunms9mpf7Axy6mIurDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "WASP Restricts Active Rac to Maintain Cells' Front-Rear Polarization."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31786060%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6dc7b2655c9c2a01fd5a0e177e95e122ee636621a2e09697c7daee44bde1f39b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31786060"
+    }
+  ]
+}
