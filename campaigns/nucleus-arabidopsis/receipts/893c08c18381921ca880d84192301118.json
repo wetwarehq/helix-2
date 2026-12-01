@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34821217",
+  "root": "6a5e7c2bd76795df18cb193681ae05eb6eaa295eb57b4749e5df93336a6768cd",
+  "receipt": {
+    "success": true,
+    "transaction": "6a5e7c2bd76795df18cb193681ae05eb6eaa295eb57b4749e5df93336a6768cd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d1faa45ef6ace4d04190625cb87bfb60a206323ed986414a0c204b18a6b9c051",
+            "id": "pmid:34821217",
+            "root": "6a5e7c2bd76795df18cb193681ae05eb6eaa295eb57b4749e5df93336a6768cd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T09:35:17.778Z"
+          },
+          "sig": "ESFIZKdJky3P81fN74dhJpRHkKkDTvw7jMZkrWXwXGZGe75i6xn57AIpuqQ5WwZpIbvjmaEnbsw8AsUzOXM1Bw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Reversible phosphorylation of cyclin T1 promotes assembly and stability of P-TEFb."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34821217%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5ae6f6017a5f9ff51a427439127bb40eae57831a81d55b47df94a7fb2f913850"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34821217"
+    }
+  ]
+}
