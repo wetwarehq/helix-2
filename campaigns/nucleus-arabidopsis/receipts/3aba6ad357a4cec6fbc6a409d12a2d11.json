@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O65554",
+  "root": "459d6df66921121069c80e2606de1440ea91625faf2ac790fe06727908c02d15",
+  "receipt": {
+    "success": true,
+    "transaction": "459d6df66921121069c80e2606de1440ea91625faf2ac790fe06727908c02d15",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "02ab2ee13b68e778fab2ad50dc0841eaa152d3e06c3c7d01c29a81e06d0c552b",
+            "id": "uniprot:O65554",
+            "root": "459d6df66921121069c80e2606de1440ea91625faf2ac790fe06727908c02d15",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:32:21.445Z"
+          },
+          "sig": "ujvokHyO4w1twr3eWD-Pt4k_XOEVJdUSE7Zbl5cV-6MYllMjTs1vzqJQAlGMgqwCa-NQIr2wQkgZlbn8YmepDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CBL-interacting serine/threonine-protein kinase 6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O65554.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:356f927c9921625eb6e6d96491386f0ad3657e84d00abad9259c0a55cbe51827"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O65554"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "441"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O65554.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2dfe70c43208f52b9ef4ea7e134705283947116491e81fbac05f0aedc25c5956"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O65554"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9FMF5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36972404%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:796f0c87d61cd6c3cb1d40c1167856e2efd26b036675dc5d104b9bf53caba68b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O65554",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "gL47hyXzJGjHTELwHxNj8vq_zzqpyMtqGI2sKSe0mBFOTwJSLku5mYsAew8DzQ_VwWf9EKxf-BTbmtXJnTA-Dw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36972404"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36972404%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:796f0c87d61cd6c3cb1d40c1167856e2efd26b036675dc5d104b9bf53caba68b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O65554",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "LCtiehqDl5kh-aeLC7SBs-QSf2-2B-vGy5wRFNOHh4W-eUwnrZB9tOCgrt49orYTFC0ZgQKrGa6MkZA6TiX_CA"
+        }
+      ]
+    }
+  ]
+}
