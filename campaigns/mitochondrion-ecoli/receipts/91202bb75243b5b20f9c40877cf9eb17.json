@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P57744",
+  "root": "54b359e5dfbb2cb6584d97598d35160b2f0a478afc7df1550feb12550585e446",
+  "receipt": {
+    "success": true,
+    "transaction": "54b359e5dfbb2cb6584d97598d35160b2f0a478afc7df1550feb12550585e446",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2bbcbe823df636f4cc2b7381929f7608287b38f3886e28a05a7c1616533b8a16",
+            "id": "uniprot:P57744",
+            "root": "54b359e5dfbb2cb6584d97598d35160b2f0a478afc7df1550feb12550585e446",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:31:02.158Z"
+          },
+          "sig": "9BfcnTXGr0DZ6zFWXZL2euhNb_o5Mg_BghoFr0EKiEpFVDw5FIdXGItobpOCOfebbZgxCgo5scFf0CZXVSaXDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mitochondrial import inner membrane translocase subunit TIM8"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P57744.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:9147bfbfd5710fb4c4c88ff486c3e7ff2eaf1e413e3e1e8b4b46c61ea3e10559"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P57744"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "87"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P57744.json",
+        "field": "/sequence/length",
+        "digest": "sha256:bdd2d3af3a5a1213497d4f1f7bfcda898274fe9cb5401bbc0190885664708fc2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P57744"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P32897"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33355130%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:922a7bb4ec8c96d642718ad60062dd3911dfcfc39d4f15e34d3a838fee6f871d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P57744",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "yi1O_IesHYJZEeeBrj1orKJZ10g97Lm1LGICcWZycYOk4T_hd6Y12VaP84pmr91PZUad3Q5VkJkdq7DULBMJBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33355130"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33355130%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:922a7bb4ec8c96d642718ad60062dd3911dfcfc39d4f15e34d3a838fee6f871d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P57744",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "VrM7pdXg60Ps6lqjA0h_FG1eYKEOm8gWRXWeilCxwUyXay4meNvVoAE-8j1XFZw40pMWsn7jhULoZhNeF03sCg"
+        }
+      ]
+    }
+  ]
+}
