@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35147499",
+  "root": "be9d1898c553e4eea0d8239e6082eebc74eefc6000c2d456591533b8dce0e0b1",
+  "receipt": {
+    "success": true,
+    "transaction": "be9d1898c553e4eea0d8239e6082eebc74eefc6000c2d456591533b8dce0e0b1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fc92c260f5aeca5bd88131fe88d49357c2af8ce7c39ea9fdb3a031d211b6e9c4",
+            "id": "pmid:35147499",
+            "root": "be9d1898c553e4eea0d8239e6082eebc74eefc6000c2d456591533b8dce0e0b1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T09:40:16.306Z"
+          },
+          "sig": "d5E5ucBocH105IzVdDGazoBet8Spnvt8Rwd7teTh-y66DQU4-zCacKyGnHmqBzF3t6GzOJdFncOcMEevYrF1Bw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The MIDAS domain of AAA mechanoenzyme Mdn1 forms catch bonds with two different substrates."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35147499%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:80a32726321597e25325031d02b1a75dac941d767934ec384642babc2a44dfc6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35147499"
+    }
+  ]
+}
