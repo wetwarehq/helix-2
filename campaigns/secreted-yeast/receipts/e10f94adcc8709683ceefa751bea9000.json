@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q8VZ42",
+  "root": "768a8f714a2596c6b92b8acf2c4a61d81fe3e4880b8dd6875b8d6c4498d651da",
+  "receipt": {
+    "success": true,
+    "transaction": "768a8f714a2596c6b92b8acf2c4a61d81fe3e4880b8dd6875b8d6c4498d651da",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a52f30f127a681da75a5fb95a5b246efecb14dca5aa4767742c34e71f756b5ff",
+            "id": "uniprot:Q8VZ42",
+            "root": "768a8f714a2596c6b92b8acf2c4a61d81fe3e4880b8dd6875b8d6c4498d651da",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:48:28.490Z"
+          },
+          "sig": "ZWmMD6JFIODigTEH89RE9tJZVbaTe0mpMHYuRZolw1cu2Lp4oBjvobD4Sxe09AN_dd-xq1BaU4lOrK5g6aU5Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Zinc finger AN1 and C2H2 domain-containing stress-associated protein 11"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8VZ42.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:9442d72be1eb735d59778015b3c6eb7c704bf4b79f8800c21eece0d0fb642b5e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8VZ42"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "279"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8VZ42.json",
+        "field": "/sequence/length",
+        "digest": "sha256:efd96aedf377e20afd95285a7c751a864260bd6a149656a4040c5b7757bdbbb6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8VZ42"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:A1YKT1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31557268%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f028885c17aca5d96ba07fd26db25df2b5bb211ee70787110cc7433933465cb2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8VZ42",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "i38fEROatzoWmanQJRF_XwIWCUY5fq56GOkCgevo9dNc5fBoZFOolp1W1gDWSr9vsW9d00Lu5k11TH9SlWYYBw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:A0AQW4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31557268%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f028885c17aca5d96ba07fd26db25df2b5bb211ee70787110cc7433933465cb2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8VZ42",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1xw3Wn_5Lri_edo3zKa3ybpEJRvnB3CpqkwBlFjB72dQgTwt_qyT3qSFvS-QTEkSvrTjC__alh6bKb75xgxLDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31557268"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31557268%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f028885c17aca5d96ba07fd26db25df2b5bb211ee70787110cc7433933465cb2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8VZ42",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "TGCv7pjG213VPiHGYeo9Z7mjcbJ2wicL2ZapjXo--WwoktvkMP1pCskbylzxxRL7ChxqhPkLuy0wVWV6ktuQCw"
+        }
+      ]
+    }
+  ]
+}
