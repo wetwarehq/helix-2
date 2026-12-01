@@ -1,0 +1,44 @@
+{
+  "page": "pmid:29695607",
+  "root": "e6f2f28bcc1ae9fd13d7b28aa2844d6e19645fcb46709842058c63288039fc31",
+  "receipt": {
+    "success": true,
+    "transaction": "e6f2f28bcc1ae9fd13d7b28aa2844d6e19645fcb46709842058c63288039fc31",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ce0b02e3cd961b808c13fa039d664d130a43ab3a9131153eb2ef4c0ba8f52ec0",
+            "id": "pmid:29695607",
+            "root": "e6f2f28bcc1ae9fd13d7b28aa2844d6e19645fcb46709842058c63288039fc31",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:48:32.525Z"
+          },
+          "sig": "ueCGxouOC5Cq9P5uqGgFjXdkW8ifkQVnm38K4rJNfjNuKJrE4FjWkGZqRu7SfmxgA-QwLez3k7550QOcv2eIBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Timing of gene expression in a cell-fate decision\u00a0system."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29695607%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1088f14e2762fde53e04321e4de616814098be2c6fbcdc296fc8fbad31daddd4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:29695607"
+    }
+  ]
+}
