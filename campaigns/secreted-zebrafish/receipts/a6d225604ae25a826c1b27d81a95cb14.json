@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33236989",
+  "root": "ee1b8c32ccf266f4dcf90221ed7f4a5501891ec6b3b852d8f10c20a8af68e1ac",
+  "receipt": {
+    "success": true,
+    "transaction": "ee1b8c32ccf266f4dcf90221ed7f4a5501891ec6b3b852d8f10c20a8af68e1ac",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "765ad0b9f374927c922ef4c709665ae10cd9b902aee315e43ceb399bb152b323",
+            "id": "pmid:33236989",
+            "root": "ee1b8c32ccf266f4dcf90221ed7f4a5501891ec6b3b852d8f10c20a8af68e1ac",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:19:06.628Z"
+          },
+          "sig": "WVDnifsVxk7rHpve22je8qaDJRA1AFUAJlKuyG57QA1HJBKHAw3z0KVvMLLkz31keblx2sLSdniX8RnTyFHzCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Wnt3 distribution in the zebrafish brain is determined by expression, diffusion and multiple molecular interactions."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33236989%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8c4c4bcd093e6b897b1f4e8d58ccedb2dd8652b27c82248e93e9cd0ff5129ae0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33236989"
+    }
+  ]
+}
