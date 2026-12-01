@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36844491",
+  "root": "28d8dc8fe07b47a15628cd6291d7b3f99fd73044ba1c6331940451718abd6cf5",
+  "receipt": {
+    "success": true,
+    "transaction": "28d8dc8fe07b47a15628cd6291d7b3f99fd73044ba1c6331940451718abd6cf5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "96e043e0d8fc22b6399123721de2b4025ce843de8ed56be2aa5f594ff100d4fd",
+            "id": "pmid:36844491",
+            "root": "28d8dc8fe07b47a15628cd6291d7b3f99fd73044ba1c6331940451718abd6cf5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:21:44.263Z"
+          },
+          "sig": "f_oZPr0b-NbDN1U2bUbf2MxVPHHTY2XH28JoslpDVaqc4scYQYVoD_BK_kesWO_OqBFTozhospxrh4OdLT5zDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Dose-Dependent Nuclear Delivery and Transcriptional Repression with a Cell-Penetrant MeCP2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36844491%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9c0c90ef12615068ba6406346228627d072382e4e4bbc58126487e219ea05cf5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36844491"
+    }
+  ]
+}
