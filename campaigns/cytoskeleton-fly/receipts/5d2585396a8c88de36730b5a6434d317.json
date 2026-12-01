@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P33241",
+  "root": "4963c964ebd58759c10084a813820723e1f72121fe74d963325c1c59d77a99c0",
+  "receipt": {
+    "success": true,
+    "transaction": "4963c964ebd58759c10084a813820723e1f72121fe74d963325c1c59d77a99c0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7bb4d1361219408719b9e5a0724b84f109347cfde1f147c7f215426b96d6d2ff",
+            "id": "uniprot:P33241",
+            "root": "4963c964ebd58759c10084a813820723e1f72121fe74d963325c1c59d77a99c0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:47:19.830Z"
+          },
+          "sig": "orm9QHCH8h7fhpQYzQ1GXRE0m6wommquCu7s8Fi_6WxxpfOjV6-N30gXCwl5Ggm8LH4mjoyGbXQCukZ9uQNoAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Lymphocyte-specific protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P33241.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:adcf23c4d4cfe100b3b5f9450397141d40594d74c95a90a7e93c2b62873599fe"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P33241"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "339"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P33241.json",
+        "field": "/sequence/length",
+        "digest": "sha256:fc95ce176603e9e1d1ffee39023b31dd856e00ad030526902604ed2a68a12c4b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P33241"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q12965"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33470457%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:52591a3f813b9177849911b6c1796daae65d51d552151c414b9bbae2e3e0fd3e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P33241",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1zHyFll7SZzt9civ12pF8kgk4q8HZLLoX40ydWK_YKGEEyOG45ub7FipwkeTwMIKbVI4XHLB9kpTtgppKFcPBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33470457"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33470457%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:52591a3f813b9177849911b6c1796daae65d51d552151c414b9bbae2e3e0fd3e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P33241",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "AbOlAtWwIvJ7xoJGuEKa1bGEtDmCdkn3Q6U0tFWnuWEKwCnPIIgcJfvaMXyQYIAhAyQ9sESvcSGv7Olxu7t9CA"
+        }
+      ]
+    }
+  ]
+}
