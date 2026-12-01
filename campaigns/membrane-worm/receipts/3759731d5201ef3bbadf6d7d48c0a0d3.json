@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38622112",
+  "root": "d3bb7ee85eefec0ab5974875f222aa97140dfef88e8ad12a5f36ae9ab06357d7",
+  "receipt": {
+    "success": true,
+    "transaction": "d3bb7ee85eefec0ab5974875f222aa97140dfef88e8ad12a5f36ae9ab06357d7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1e34b675f9ccaa8a47f0fa79ee3b4733342e4a6007e11023767748aaa14380ba",
+            "id": "pmid:38622112",
+            "root": "d3bb7ee85eefec0ab5974875f222aa97140dfef88e8ad12a5f36ae9ab06357d7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:02:02.290Z"
+          },
+          "sig": "5e0oUC1swW-Gcde97V0o2iSfYbEOtQga4yu8Vd2Pzi1T9HRIsbCWEjmxFWjm1Td21N15OHbVQ5gLN2FYq-nLAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Dynamic inter-domain transformations mediate the allosteric regulation of human 5, 10-methylenetetrahydrofolate reductase."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38622112%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:adf53efe445c0d131c1f305ab697138371825ff42e8781719713b9b95fc9ed0e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38622112"
+    }
+  ]
+}
