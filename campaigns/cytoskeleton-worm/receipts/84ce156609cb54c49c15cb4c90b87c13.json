@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P40424",
+  "root": "6211ea7de73d57658148298234cd8ae69e5e937dcd63bcd2c16f0489a89010f2",
+  "receipt": {
+    "success": true,
+    "transaction": "6211ea7de73d57658148298234cd8ae69e5e937dcd63bcd2c16f0489a89010f2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c9863d711ff0537a9ed199fb5777f8052579c3e5ed9a41fa1d7fd39271f3cc3b",
+            "id": "uniprot:P40424",
+            "root": "6211ea7de73d57658148298234cd8ae69e5e937dcd63bcd2c16f0489a89010f2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T07:47:55.402Z"
+          },
+          "sig": "cvRqUslBYTmZQ14VrS-ceHrNwyCORlYuBblca0XhsGbFwcEBMdo8JPXa2ylxYVhyP1oVfpbrXmguKV3zcbGfDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Pre-B-cell leukemia transcription factor 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40424.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e05ddf0976f34d601c64faf126c53f66ef88934a443d2e0f3ae2073242eee4d0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40424"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "430"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40424.json",
+        "field": "/sequence/length",
+        "digest": "sha256:fed88b40aba63cac05eadd5db0088c036005ec235c7be6fd87d656946b733332"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40424"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9H9S0"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30217220%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:de5b5305e8e81c8a978a98ffa0505fcd89738c30327ae6bce0b8cf643d077364"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40424",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HeGNw-A3CffZ7W-47Ak1otW4CR_rXSkV-QTsJoWXSfzCpWrooQERw9uDnSD6SOfsLvq5LQ8Hv5Ld2ldF3uIyCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:30217220"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30217220%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:de5b5305e8e81c8a978a98ffa0505fcd89738c30327ae6bce0b8cf643d077364"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40424",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "CInbdrlyDcaTaiXnh43PquOod8TvWQKYhnUTbSEKDtwjodkq3dCbIafzA13Unh-jpHRiBPRnrpD0vn5cUK1_DA"
+        }
+      ]
+    }
+  ]
+}

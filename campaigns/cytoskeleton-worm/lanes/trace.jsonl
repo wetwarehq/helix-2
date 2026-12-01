@@ -382,3 +382,45 @@
 {"kind": "post_error", "page": "pmid:31289196", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:83\n  if (res.status !== 200) throw new Error(`${url}: ${res.status}`);\n                                ^\n\nError: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31289196%20AND%20SRC:MED&format=json&resultType=core: 503\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:83:33)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:127:28\n\nNode.js v24.22.2\n", "t": "2026-12-01T04:14:35Z"}
 {"kind": "post_error", "page": "pmid:31289196", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:83\n  if (res.status !== 200) throw new Error(`${url}: ${res.status}`);\n                                ^\n\nError: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31289196%20AND%20SRC:MED&format=json&resultType=core: 503\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:83:33)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:127:28\n\nNode.js v24.22.2\n", "t": "2026-12-01T04:14:36Z"}
 {"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 0, "spent": 6.0681, "t": "2026-12-01T04:14:36Z"}
+{"chars": 469, "kind": "distil", "n": 1, "paper": "PPR190926", "t": "2026-12-01T07:41:44Z"}
+{"code": "unresolved", "gene": "NAE1", "kind": "refuse", "paper": "PPR190926", "partner": "MLN4924", "t": "2026-12-01T07:41:46Z"}
+{"kind": "skip", "paper": "PPR111723", "t": "2026-12-01T07:41:46Z", "why": "no cue window"}
+{"chars": 416, "kind": "distil", "n": 1, "paper": "PPR93437", "t": "2026-12-01T07:41:47Z"}
+{"code": "unresolved", "gene": "pav", "kind": "refuse", "paper": "PPR93437", "partner": "ywhaz", "t": "2026-12-01T07:41:48Z"}
+{"kind": "skip", "paper": "PPR59580", "t": "2026-12-01T07:41:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR79893", "t": "2026-12-01T07:41:48Z", "why": "no cue window"}
+{"chars": 1885, "kind": "distil", "n": 4, "paper": "PPR71873", "t": "2026-12-01T07:41:51Z"}
+{"code": "unresolved", "gene": "Rbpms", "kind": "refuse", "paper": "PPR71873", "partner": "RNA", "t": "2026-12-01T07:41:52Z"}
+{"code": "unresolved", "gene": "Rbpms", "kind": "refuse", "paper": "PPR71873", "partner": "RNA", "t": "2026-12-01T07:41:52Z"}
+{"code": "unresolved", "gene": "Rbpms", "kind": "refuse", "paper": "PPR71873", "partner": "RNA", "t": "2026-12-01T07:41:52Z"}
+{"code": "unresolved", "gene": "Rbpms", "kind": "refuse", "paper": "PPR71873", "partner": "RNA", "t": "2026-12-01T07:41:52Z"}
+{"kind": "skip", "paper": "PPR90817", "t": "2026-12-01T07:41:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR115469", "t": "2026-12-01T07:41:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR12233", "t": "2026-12-01T07:41:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR11112", "t": "2026-12-01T07:41:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR398388", "t": "2026-12-01T07:41:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR448748", "t": "2026-12-01T07:41:52Z", "why": "no cue window"}
+{"chars": 553, "kind": "distil", "n": 1, "paper": "PPR66176", "t": "2026-12-01T07:41:54Z"}
+{"code": "unresolved", "gene": "MARK2", "kind": "refuse", "paper": "PPR66176", "partner": "PAR1B", "t": "2026-12-01T07:41:55Z"}
+{"kind": "skip", "paper": "PPR30057", "t": "2026-12-01T07:41:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR103590", "t": "2026-12-01T07:41:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR18528", "t": "2026-12-01T07:41:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR22430", "t": "2026-12-01T07:41:55Z", "why": "no cue window"}
+{"chars": 1643, "kind": "distil", "n": 1, "paper": "PPR455086", "t": "2026-12-01T07:41:56Z"}
+{"code": "unresolved", "gene": "sas-6", "kind": "refuse", "paper": "PPR455086", "partner": "ana-2", "t": "2026-12-01T07:41:58Z"}
+{"kind": "skip", "paper": "PPR207659", "t": "2026-12-01T07:41:58Z", "why": "no cue window"}
+{"chars": 383, "kind": "distil", "n": 0, "paper": "PPR54845", "t": "2026-12-01T07:41:59Z"}
+{"chars": 970, "kind": "distil", "n": 1, "paper": "PPR25342", "t": "2026-12-01T07:42:00Z"}
+{"kind": "skip", "paper": "PPR57424", "t": "2026-12-01T07:42:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR103268", "t": "2026-12-01T07:42:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR32374", "t": "2026-12-01T07:42:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR8503", "t": "2026-12-01T07:42:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR80530", "t": "2026-12-01T07:42:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR190913", "t": "2026-12-01T07:42:01Z", "why": "no cue window"}
+{"chars": 456, "kind": "distil", "n": 0, "paper": "PPR46490", "t": "2026-12-01T07:42:02Z"}
+{"kind": "skip", "paper": "PPR18928", "t": "2026-12-01T07:42:02Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q9H9S0", "ok": true, "paper": "PPR25342", "sentence": "We first confirmed that PBX1b also binds to the promoter of NANOG at the same region where PBX1a binds to and the binding signals (ChIP-PCR) were high in the differentiated cells but very low in H1 stem cells (Fig. 6c i and Additional file 1 : Figure S10F i).", "subject": "uniprot:P40424", "t": "2026-12-01T07:42:06Z", "trail": [["cheap", "NANOG", true], ["cheap", "CRP", false], ["cheap", "TTR", false], ["panel_a", "NANOG", true], ["panel_b", "NANOG", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P40424\"}", "kind": "refused", "page": "uniprot:P40424", "status": 503, "t": "2026-12-01T07:43:34Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P40424\"}", "kind": "refused", "page": "uniprot:P40424", "status": 503, "t": "2026-12-01T07:44:17Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P40424\"}", "kind": "refused", "page": "uniprot:P40424", "status": 503, "t": "2026-12-01T07:45:38Z"}
+{"candidates": 1, "kind": "turn", "papers": 29, "released": 1, "sealed": 2, "spent": 6.2783, "t": "2026-12-01T07:47:57Z"}
