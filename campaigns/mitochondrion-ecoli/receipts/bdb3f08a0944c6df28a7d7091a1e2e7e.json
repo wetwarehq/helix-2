@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37453661",
+  "root": "594483e7de1f6440e9c326497646f5f088a9620a73acf65a90f556393f5fcbbd",
+  "receipt": {
+    "success": true,
+    "transaction": "594483e7de1f6440e9c326497646f5f088a9620a73acf65a90f556393f5fcbbd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5e4f9fe160745bfad9c23f3a7b674bb1f46d25679fcbcf565b3c143962eba0ef",
+            "id": "pmid:37453661",
+            "root": "594483e7de1f6440e9c326497646f5f088a9620a73acf65a90f556393f5fcbbd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:43:54.725Z"
+          },
+          "sig": "l2pXSM-l3Al55uWaqxXgyN3zczPUiWGITIc2Ite2rB4V2hwfTd7e1UGL7V5kTsY4oXJGgO3SANcwyHRYxtv8Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "FDX1 regulates cellular protein lipoylation through direct binding to LIAS."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37453661%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:96ac67c5d30b66b112d987dd69509c6fc33668a52aead056917703015328a05c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37453661"
+    }
+  ]
+}
