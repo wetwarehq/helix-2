@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33137813",
+  "root": "e1c01f3da3c5d47e649a9100b2799cbdf957e74de8be59b4f0b609bd78fd19c7",
+  "receipt": {
+    "success": true,
+    "transaction": "e1c01f3da3c5d47e649a9100b2799cbdf957e74de8be59b4f0b609bd78fd19c7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6c0a19214b4cc3ea83ce47d161695628af0c5855ad4199b4515cb1f5857cf772",
+            "id": "pmid:33137813",
+            "root": "e1c01f3da3c5d47e649a9100b2799cbdf957e74de8be59b4f0b609bd78fd19c7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:22:20.246Z"
+          },
+          "sig": "hEKfg1qasL5AxC6bQuITxNpo326ZL_ggLWD7dfBawoTtJa1XxhqE3JHVP2Proc7FmMTZnqpgjhBLyFcq_k3xCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cyclin B3 activates the Anaphase-Promoting Complex/Cyclosome in meiosis and mitosis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33137813%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6aa87f43d78d855a12c3054d8b41eb66a1c488e419d3eb577a86ae5885e1770b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33137813"
+    }
+  ]
+}
