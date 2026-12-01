@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32985545",
+  "root": "7f7067fdc3a464d76f319b5cc3a8f84ea31492deb2e6f334f2e2b6aa220b53e6",
+  "receipt": {
+    "success": true,
+    "transaction": "7f7067fdc3a464d76f319b5cc3a8f84ea31492deb2e6f334f2e2b6aa220b53e6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5d14d00afcd25285ec5ad530598ae8678f65eca62f5779ca9139147a663b1184",
+            "id": "pmid:32985545",
+            "root": "7f7067fdc3a464d76f319b5cc3a8f84ea31492deb2e6f334f2e2b6aa220b53e6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T03:29:35.539Z"
+          },
+          "sig": "sWWHISl3zx1zPilsaP-f1mb9Hgs2iSMjbDBtn3uwLmwLxhOdG_o4PJr21yirjt3x4DqVw-WaCVJY-BDNL3ydBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The E3 ubiquitin-protein ligase MDM2 is a novel interactor of the von Hippel-Lindau tumor suppressor."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32985545%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:fe7b84d4bc016e8fd864b299e5029eefd24479fdc21873a4820a83f41a29d5ea"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32985545"
+    }
+  ]
+}
