@@ -64,3 +64,36 @@
 {"chars": 363, "kind": "distil", "n": 0, "paper": "PPR222178", "t": "2026-12-01T02:05:46Z"}
 {"candidates": 0, "kind": "turn", "papers": 4, "released": 0, "sealed": 0, "spent": 5.7034, "t": "2026-12-01T02:05:46Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5173, "t": "2026-12-01T02:08:14Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.8166, "t": "2026-12-01T02:25:38Z"}
+{"kind": "skip", "paper": "PPR236705", "t": "2026-12-01T02:38:04Z", "why": "no cue window"}
+{"chars": 1733, "kind": "distil", "n": 0, "paper": "PPR186363", "t": "2026-12-01T02:38:06Z"}
+{"chars": 587, "kind": "distil", "n": 0, "paper": "PPR513415", "t": "2026-12-01T02:38:08Z"}
+{"chars": 1818, "kind": "distil", "n": 1, "paper": "PPR87447", "t": "2026-12-01T02:38:09Z"}
+{"kind": "skip", "paper": "PPR181064", "t": "2026-12-01T02:38:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR17013", "t": "2026-12-01T02:38:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR248126", "t": "2026-12-01T02:38:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR103683", "t": "2026-12-01T02:38:09Z", "why": "no cue window"}
+{"chars": 501, "kind": "distil", "n": 1, "paper": "PPR55940", "t": "2026-12-01T02:38:11Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR55940", "t": "2026-12-01T02:38:11Z"}
+{"kind": "skip", "paper": "PPR88422", "t": "2026-12-01T02:38:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR28546", "t": "2026-12-01T02:38:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR46069", "t": "2026-12-01T02:38:11Z", "why": "no cue window"}
+{"chars": 2827, "kind": "distil", "n": 1, "paper": "PPR70431", "t": "2026-12-01T02:38:12Z"}
+{"kind": "skip", "paper": "PPR364423", "t": "2026-12-01T02:38:15Z", "why": "no cue window"}
+{"chars": 520, "kind": "distil", "n": 0, "paper": "PPR157826", "t": "2026-12-01T02:38:15Z"}
+{"kind": "skip", "paper": "PPR91983", "t": "2026-12-01T02:38:15Z", "why": "no cue window"}
+{"chars": 689, "kind": "distil", "n": 0, "paper": "PPR98608", "t": "2026-12-01T02:38:17Z"}
+{"kind": "skip", "paper": "PPR73346", "t": "2026-12-01T02:38:17Z", "why": "no cue window"}
+{"chars": 547, "kind": "distil", "n": 0, "paper": "PPR273494", "t": "2026-12-01T02:38:17Z"}
+{"kind": "skip", "paper": "PPR164391", "t": "2026-12-01T02:38:17Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR201220", "t": "2026-12-01T02:38:17Z", "why": "no cue window"}
+{"chars": 625, "kind": "distil", "n": 1, "paper": "PPR28913", "t": "2026-12-01T02:38:19Z"}
+{"chars": 655, "kind": "distil", "n": 1, "paper": "PPR10660", "t": "2026-12-01T02:38:21Z"}
+{"kind": "skip", "paper": "PPR65380", "t": "2026-12-01T02:38:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR79339", "t": "2026-12-01T02:38:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR13916", "t": "2026-12-01T02:38:22Z", "why": "no cue window"}
+{"kind": "verdict", "object": "chebi:7625", "ok": true, "paper": "PPR87447", "sentence": "To provide additional evidence that NDGA directly binds to p300 in cells, we used a cellular thermal shift assay (CETSA) that uniquely allows monitoring of drug engagement inside cells.", "subject": "uniprot:Q09472", "t": "2026-12-01T02:38:26Z", "trail": [["cheap", "NDGA (nordihydroguaiaretic acid)", true], ["cheap", "biotin", false], ["cheap", "calcium", false], ["panel_a", "NDGA (nordihydroguaiaretic acid)", true], ["panel_b", "NDGA (nordihydroguaiaretic acid)", true], ["panel_a", "cholesterol", false], ["panel_b", "cholesterol", false]]}
+{"kind": "verdict", "object": "uniprot:P33897", "ok": true, "paper": "PPR70431", "sentence": "Endogenous ABCD1 coimmunoprecipitated with mApple-M1 Spastin (M1) but not with mApple FP ( Fig. 5 C , lanes 4 and 5; and Fig. 5 D ).", "subject": "uniprot:Q9UBP0", "t": "2026-12-01T02:38:30Z", "trail": [["cheap", "ABCD1", true], ["cheap", "ACTB", false], ["cheap", "HBB", false], ["panel_a", "ABCD1", true], ["panel_b", "ABCD1", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:P60880", "ok": false, "paper": "PPR28913", "sentence": "Indeed, we observed miRNA exocytosis mediated by SNARE assembly, because soluble VAMP-2 or no SNARE proteins in plasma membrane-mimicking liposomes completely inhibited miRNA exocytosis ( Fig. 3b ).", "subject": "uniprot:P63027", "t": "2026-12-01T02:38:31Z", "trail": [["cheap", "plasma membrane-mimicking liposomes (SNAP25)", false]]}
+{"kind": "verdict", "object": "uniprot:Q8NBP7", "ok": true, "paper": "PPR10660", "sentence": "SURF4 localizes to the early secretory pathway where it physically interacts with PCSK9 HEK293T cells were engineered to stably express SURF4 with an N-terminal FLAG epitope tag.", "subject": "uniprot:O15260", "t": "2026-12-01T02:38:35Z", "trail": [["cheap", "PCSK9", true], ["cheap", "HBB", false], ["cheap", "INS", false], ["panel_a", "PCSK9", true], ["panel_b", "PCSK9", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"candidates": 4, "kind": "turn", "papers": 26, "released": 3, "sealed": 6, "spent": 5.9001, "t": "2026-12-01T02:40:30Z"}

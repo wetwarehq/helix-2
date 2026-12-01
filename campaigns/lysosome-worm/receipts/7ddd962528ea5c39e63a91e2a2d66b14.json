@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O15260",
+  "root": "b4d1116c828ce9c7e2ee6ef8d081b58431ee0f2bde79a855cfa6dacda258e1a6",
+  "receipt": {
+    "success": true,
+    "transaction": "b4d1116c828ce9c7e2ee6ef8d081b58431ee0f2bde79a855cfa6dacda258e1a6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "732ff59944f226727aa294229002a73af9ff6139b3f37e93bd6795915324df0d",
+            "id": "uniprot:O15260",
+            "root": "b4d1116c828ce9c7e2ee6ef8d081b58431ee0f2bde79a855cfa6dacda258e1a6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:38:38.673Z"
+          },
+          "sig": "jUlYRzM7TjtRlgtGbzuZspQ6DFxWDXHZJhRKk3MC0HcDUR5mh8f_rxydEJsySKEv7Swj1zaIwmX_ZybLfitKBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Surfeit locus protein 4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O15260.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:32547067d885f28a1c41c65cea739ccb67d85af35a2a36f1bc4454b49b4fe1b8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O15260"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "269"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O15260.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f747870ae666c39b589f577856a0f7198b3b81269cb0326de86d8046f2cf72db"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O15260"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8NBP7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30251625%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:866d3ebb4cffb6cfcf2a7dd4b824d3c63b8fe81785e04fe93300f8ad020cfc7d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O15260",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "M7hhzxRsGVFEqAkeFaC93ERq6fB99MhLQNhGpLkt8gv_G55-lrr-nsPFtuTPLVxZqcelvYEmn0giIhHO2JfjDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:30251625"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30251625%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:866d3ebb4cffb6cfcf2a7dd4b824d3c63b8fe81785e04fe93300f8ad020cfc7d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O15260",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5FafOd7-iKYinDpVuw2GMO8VL6k411aITwr1Jdmx4kNj37Dis7X8vmW2Ujouk7AqoGwmFPyhn6kNHkb7cfaIDA"
+        }
+      ]
+    }
+  ]
+}
