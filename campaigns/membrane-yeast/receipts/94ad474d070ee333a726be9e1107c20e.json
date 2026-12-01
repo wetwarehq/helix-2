@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P38630",
+  "root": "5a873745f1770164f701e1a71c04a03857b7c140dd41647b826d93c558556d2e",
+  "receipt": {
+    "success": true,
+    "transaction": "5a873745f1770164f701e1a71c04a03857b7c140dd41647b826d93c558556d2e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "13c2f5d651f2a9a145f79ab020d5b46abfdc1fee8009bc7ee9dcd11c2550244a",
+            "id": "uniprot:P38630",
+            "root": "5a873745f1770164f701e1a71c04a03857b7c140dd41647b826d93c558556d2e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:42:24.747Z"
+          },
+          "sig": "2VgbY6YrMQemF_AF2l8PP84KQQOzncVMiRYS35EUale1tgOEZLSvo3wj6gNAdGUjGdXaCht__xH7yCOBW1WGAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Replication factor C subunit 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P38630.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:cb583730eb0cfa39d0eea78663ef9db27aa6b576c702693d64557442f8a063e5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38630"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "861"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P38630.json",
+        "field": "/sequence/length",
+        "digest": "sha256:eb0c9cdc0862653468dacc6a876a0c40e9d642c50f798bae1162fe27f18d482c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38630"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P15873"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35939393%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:dd5bd2239d3cddf268b0f8037e6efbb0ec5d1c4edc2ca4646a9d7b15acc87742"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38630",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "PilI3FSS7vEUGH-YzZobxM_eMu2bt9JOpkNCjCOwqG9Y-ypsSKBj2GCJ7bTteFX6ypRfH-vZTgzwVDuCsuT3BA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35939393"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35939393%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:dd5bd2239d3cddf268b0f8037e6efbb0ec5d1c4edc2ca4646a9d7b15acc87742"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38630",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "W5gozkn21QNR51Cu4VAeKEBF1rac-s2KDAv1Nky2e0awM5Yw5Pllkfdz-YgiQr_-XNK6ncFUBeVghTjlmodYDA"
+        }
+      ]
+    }
+  ]
+}
