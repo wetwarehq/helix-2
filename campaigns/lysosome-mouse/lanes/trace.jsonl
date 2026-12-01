@@ -328,3 +328,54 @@
 {"kind": "post_error", "page": "ppr:PPR1249008", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:39:26Z"}
 {"kind": "post_error", "page": "ppr:PPR1249008", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:39:26Z"}
 {"candidates": 3, "kind": "turn", "papers": 30, "released": 3, "sealed": 3, "spent": 5.4917, "t": "2026-12-01T01:39:26Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.4918, "t": "2026-12-01T01:42:31Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.496, "t": "2026-12-01T01:46:58Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5173, "t": "2026-12-01T02:08:07Z"}
+{"kind": "skip", "paper": "PPR994599", "t": "2026-12-01T02:16:14Z", "why": "no cue window"}
+{"chars": 344, "kind": "distil", "n": 0, "paper": "PPR1064584", "t": "2026-12-01T02:16:15Z"}
+{"chars": 1990, "kind": "distil", "n": 0, "paper": "PPR856879", "t": "2026-12-01T02:16:16Z"}
+{"kind": "skip", "paper": "PPR890471", "t": "2026-12-01T02:16:16Z", "why": "no cue window"}
+{"chars": 1623, "kind": "distil", "n": 1, "paper": "PPR826613", "t": "2026-12-01T02:16:17Z"}
+{"kind": "skip", "paper": "PPR830871", "t": "2026-12-01T02:16:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1023954", "t": "2026-12-01T02:16:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1008654", "t": "2026-12-01T02:16:18Z", "why": "no cue window"}
+{"chars": 540, "kind": "distil", "n": 0, "paper": "PPR887842", "t": "2026-12-01T02:16:19Z"}
+{"chars": 1870, "kind": "distil", "n": 1, "paper": "PPR860757", "t": "2026-12-01T02:16:20Z"}
+{"kind": "skip", "paper": "PPR1056967", "t": "2026-12-01T02:16:22Z", "why": "no cue window"}
+{"chars": 6082, "kind": "distil", "n": 3, "paper": "PPR502534", "t": "2026-12-01T02:16:24Z"}
+{"code": "unresolved", "gene": "Mecp2", "kind": "refuse", "paper": "PPR502534", "partner": "methylated DNA", "t": "2026-12-01T02:16:26Z"}
+{"chars": 917, "kind": "distil", "n": 0, "paper": "PPR906886", "t": "2026-12-01T02:16:28Z"}
+{"kind": "skip", "paper": "PPR649431", "t": "2026-12-01T02:16:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1050802", "t": "2026-12-01T02:16:28Z", "why": "no cue window"}
+{"chars": 852, "kind": "distil", "n": 1, "paper": "PPR615670", "t": "2026-12-01T02:16:29Z"}
+{"kind": "skip", "paper": "PPR917063", "t": "2026-12-01T02:16:31Z", "why": "no cue window"}
+{"chars": 1620, "kind": "distil", "n": 1, "paper": "PPR767764", "t": "2026-12-01T02:16:32Z"}
+{"chars": 623, "kind": "distil", "n": 1, "paper": "PPR508268", "t": "2026-12-01T02:16:35Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR508268", "t": "2026-12-01T02:16:35Z"}
+{"chars": 1830, "kind": "distil", "n": 2, "paper": "PPR724701", "t": "2026-12-01T02:16:37Z"}
+{"kind": "skip", "paper": "PPR931148", "t": "2026-12-01T02:16:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR969646", "t": "2026-12-01T02:16:39Z", "why": "no cue window"}
+{"chars": 797, "kind": "distil", "n": 0, "paper": "PPR648034", "t": "2026-12-01T02:16:39Z"}
+{"chars": 4530, "kind": "distil", "n": 0, "paper": "PPR705029", "t": "2026-12-01T02:16:40Z"}
+{"kind": "skip", "paper": "PPR812630", "t": "2026-12-01T02:16:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR770690", "t": "2026-12-01T02:16:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR689311", "t": "2026-12-01T02:16:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR998860", "t": "2026-12-01T02:16:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR813690", "t": "2026-12-01T02:16:40Z", "why": "no cue window"}
+{"chars": 3943, "kind": "distil", "n": 1, "paper": "PPR542734", "t": "2026-12-01T02:16:42Z"}
+{"code": "unresolved", "gene": "VPS39", "kind": "refuse", "paper": "PPR542734", "partner": "CP204L", "t": "2026-12-01T02:16:43Z"}
+{"kind": "verdict", "object": "uniprot:P16858", "ok": false, "paper": "PPR826613", "sentence": "Finally, since nutrient deprivation commonly induces CMA in mammals [ 26 ] and higher lamp2a gene expression was found in starved RT ( Figure 2A\u2013D ), we investigated the effects of starvation on GAPDH uptake by RT CMA+ lysosomes.", "subject": "uniprot:P63017", "t": "2026-12-01T02:16:44Z", "trail": [["cheap", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:P0C6B2", "ok": true, "paper": "PPR860757", "sentence": "CMS, a functional adaptor that binds to the human pT\u03b1 cytoplasmic domain and is critical for pre-TCR activation 48 .", "subject": "uniprot:Q9JLQ0", "t": "2026-12-01T02:16:51Z", "trail": [["cheap", "human pT\u03b1 cytoplasmic domain (PTCRA)", true], ["cheap", "CALM1", false], ["cheap", "APOA1", false], ["panel_a", "human pT\u03b1 cytoplasmic domain (PTCRA)", true], ["panel_b", "human pT\u03b1 cytoplasmic domain (PTCRA)", false], ["strong", "human pT\u03b1 cytoplasmic domain (PTCRA)", true], ["panel_a", "INS", false], ["panel_b", "INS", false]]}
+{"kind": "verdict", "object": "uniprot:O88895", "ok": true, "paper": "PPR502534", "sentence": "These blots revealed that t MeCP2, ZF- t MeCP2, and Tat- t MeCP2 remain intact after an overnight incubation with lysates at 4 \u00b0C and effectively sequester HDAC3, TBL1/TBLR1, NCoR1 from NIH3T3 nuclear cell lysates.", "subject": "uniprot:Q9Z2D6", "t": "2026-12-01T02:16:56Z", "trail": [["cheap", "Hdac3", true], ["cheap", "HBB", false], ["cheap", "CRP", false], ["panel_a", "Hdac3", true], ["panel_b", "Hdac3", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:Q60974", "ok": true, "paper": "PPR502534", "sentence": "These blots revealed that t MeCP2, ZF- t MeCP2, and Tat- t MeCP2 remain intact after an overnight incubation with lysates at 4 \u00b0C and effectively sequester HDAC3, TBL1/TBLR1, NCoR1 from NIH3T3 nuclear cell lysates.", "subject": "uniprot:Q9Z2D6", "t": "2026-12-01T02:17:00Z", "trail": [["cheap", "Ncor1", true], ["cheap", "CALM1", false], ["cheap", "APOA1", false], ["panel_a", "Ncor1", true], ["panel_b", "Ncor1", true], ["panel_a", "MB", false], ["panel_b", "MB", false]]}
+{"kind": "verdict", "object": "uniprot:Q3TLR7", "ok": true, "paper": "PPR615670", "sentence": "We found Myc\u2013Cdt2 in the eluates, indicating the VMP1\u2013Cdt2 interaction ( Figure 6 c).", "subject": "uniprot:Q99KU0", "t": "2026-12-01T02:17:05Z", "trail": [["cheap", "Cdt2", true], ["cheap", "TTR", false], ["cheap", "ACTB", false], ["panel_a", "Cdt2", true], ["panel_b", "Cdt2", true], ["panel_a", "MB", false], ["panel_b", "MB", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Z2F7", "ok": false, "paper": "PPR767764", "sentence": "After observing an increased assembly of LC3B and Nix-positive puncta, along with enhanced autophagic flux, we focused on the protein GABARAP since Nix binds specifically to GABARAP.", "subject": "uniprot:Q9DCD6", "t": "2026-12-01T02:17:10Z", "trail": [["cheap", "NIX", true], ["cheap", "GAPDH", false], ["cheap", "CRP", false], ["panel_a", "NIX", true], ["panel_b", "NIX", false], ["strong", "NIX", false]]}
+{"kind": "verdict", "object": "uniprot:P54818", "ok": true, "paper": "PPR724701", "sentence": "TMEM106B physically interacts with GALC To examine the mechanisms by which TMEM106B deficiency affects myelin lipid metabolism, we next sought to identify protein interaction partners of TMEM106B in the brain by using immunoprecipitation (IP) and liquid chromatography tandem mass spectrometry (LC-MS/MS) procedure (Fig. 4a ).", "subject": "uniprot:Q80X71", "t": "2026-12-01T02:17:14Z", "trail": [["cheap", "Galc", true], ["cheap", "LEP", false], ["cheap", "HBB", false], ["panel_a", "Galc", true], ["panel_b", "Galc", true], ["panel_a", "CRP", false], ["panel_b", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:P18242", "ok": true, "paper": "PPR724701", "sentence": "We also confirmed interaction between TMEM106B and cathepsin D using co-IP using HEK293T cells transfected with TMEM106B and cathepsin D (Supplementary Fig. 1b, c ).", "subject": "uniprot:Q80X71", "t": "2026-12-01T02:17:18Z", "trail": [["cheap", "cathepsin D (Ctsd)", true], ["cheap", "CRP", false], ["cheap", "TTR", false], ["panel_a", "cathepsin D (Ctsd)", true], ["panel_b", "cathepsin D (Ctsd)", true], ["panel_a", "GAPDH", false], ["panel_b", "GAPDH", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q99KU0\"}", "kind": "refused", "page": "uniprot:Q99KU0", "status": 503, "t": "2026-12-01T02:18:46Z"}
+{"kind": "post_error", "page": "uniprot:Q99KU0", "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\n[DOMException [TimeoutError]: The operation was aborted due to timeout]\n\nNode.js v24.22.2\n", "t": "2026-12-01T02:19:17Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9JLQ0\"}", "kind": "refused", "page": "uniprot:Q9JLQ0", "status": 503, "t": "2026-12-01T02:20:04Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9Z2D6\"}", "kind": "refused", "page": "uniprot:Q9Z2D6", "status": 503, "t": "2026-12-01T02:20:55Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9Z2D6\"}", "kind": "refused", "page": "uniprot:Q9Z2D6", "status": 503, "t": "2026-12-01T02:21:23Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:39237682\"}", "kind": "refused", "page": "pmid:39237682", "status": 503, "t": "2026-12-01T02:22:16Z"}
+{"candidates": 8, "kind": "turn", "papers": 30, "released": 6, "sealed": 6, "spent": 5.8164, "t": "2026-12-01T02:22:53Z"}

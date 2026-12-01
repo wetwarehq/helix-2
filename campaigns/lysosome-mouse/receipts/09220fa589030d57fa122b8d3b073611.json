@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q80X71",
+  "root": "a4d38597bd1fee49820dafcd58a1c8123dd560c952e8429a528d7bb5caee054a",
+  "receipt": {
+    "success": true,
+    "transaction": "a4d38597bd1fee49820dafcd58a1c8123dd560c952e8429a528d7bb5caee054a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "472c9d26efea43f15708058d9483f55132cc4e716ea523c8598e6ba9eca49eae",
+            "id": "uniprot:Q80X71",
+            "root": "a4d38597bd1fee49820dafcd58a1c8123dd560c952e8429a528d7bb5caee054a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:18:09.100Z"
+          },
+          "sig": "FOYGCZCiw0eysGkCi0uqYPGAVPSjzPPhMyMw0jtOY5ekf9TcX_LRYiniEtJp8mieeQVC25bjFnG-dc_AQ6CNAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Transmembrane protein 106B"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q80X71.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7fad7ed5981d4db4ce6da58f4f6b14967454c9f408482ab3b1e0249b374826af"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q80X71"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "275"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q80X71.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3a1dfb05d7257530e6349233688c3e121945c5de50f1273a7620537755d61e45"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q80X71"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P54818"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39237682%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:62fd567b8e037042b0c77b73a7f3dc0a3597d21598ac640eb241206e21b60d44"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q80X71",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "I5AYLpJYUDU4Cd6SCfMjLnsd6fQRhCoyppXhQaumz5nWYFN0j1KcGgqkuMfHZOCvFybf-qbLwO1PZB7g-6ElCA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P18242"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39237682%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:62fd567b8e037042b0c77b73a7f3dc0a3597d21598ac640eb241206e21b60d44"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q80X71",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "OrSgm_A8CUsO-k6niFhjTa_eebZt1GTY64pdw48KCHYawFeGuX0IQpOQvJgTHwRPG_WJNjhr-wAu-1JcEmU-Cw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39237682"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39237682%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:62fd567b8e037042b0c77b73a7f3dc0a3597d21598ac640eb241206e21b60d44"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q80X71",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "MRlwU0trD41WKWoREpeSGkWHVv9Uss_NIPo_dHW2MtJ6GZTI7bz8G81lekL4n-QAkPzh4cCaZFbJBaIHH_oRDQ"
+        }
+      ]
+    }
+  ]
+}
