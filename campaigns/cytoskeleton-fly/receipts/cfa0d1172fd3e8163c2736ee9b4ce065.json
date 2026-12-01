@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30988001",
+  "root": "317cdc04ed7de984997bc834d75dbbb1a92ab56ed7f3ade330c92ad72393d133",
+  "receipt": {
+    "success": true,
+    "transaction": "317cdc04ed7de984997bc834d75dbbb1a92ab56ed7f3ade330c92ad72393d133",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6e865c5c3a19e3e70b5037a223318c48e353e1cbf52c79351aeb328c11882e46",
+            "id": "pmid:30988001",
+            "root": "317cdc04ed7de984997bc834d75dbbb1a92ab56ed7f3ade330c92ad72393d133",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:50:36.194Z"
+          },
+          "sig": "dSvgYN7Lp2rHnkFBOLpYEIrCn-deEplEr8gLMT9SrCiclXxcP3ERvxWCGnPN13DuE2Ct0A4g08FVrlKzIp9GBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Rap1 binding and a lipid-dependent helix in talin F1 domain promote integrin activation in tandem."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30988001%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0a28e1721ae15e502d41566b4bb975719b5e9e7d4c5750970cbfce8f73c0944f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30988001"
+    }
+  ]
+}
