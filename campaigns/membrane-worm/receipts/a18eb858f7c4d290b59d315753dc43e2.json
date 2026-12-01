@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34207997",
+  "root": "4e90b751cf23dd31cd49bbafed91eeddf82c77adfc0930e349a4060b1d5d3d0a",
+  "receipt": {
+    "success": true,
+    "transaction": "4e90b751cf23dd31cd49bbafed91eeddf82c77adfc0930e349a4060b1d5d3d0a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "87b3ddb23a8cea8fd4b73d977cb384d60aecb3addd187fc6f8675f21450f1357",
+            "id": "pmid:34207997",
+            "root": "4e90b751cf23dd31cd49bbafed91eeddf82c77adfc0930e349a4060b1d5d3d0a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:47:29.699Z"
+          },
+          "sig": "otgDC1ANUbplXhO9gRaZRCKlm-FqH-0IxTiAwouVXHyajhmbOzanvPYZ9ASxKegnzr2UerKNo7N54iq8PKvgDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Rad52 Oligomeric N-Terminal Domain Stabilizes Rad51 Nucleoprotein Filaments and Contributes to Their Protection against Srs2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34207997%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d14f01f09ef065976092c16bdce7283c3a6654761bae569b89ad408bb6439bb1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34207997"
+    }
+  ]
+}
