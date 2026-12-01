@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P43487",
+  "root": "fd9ca159ba6e563771203a2a19b8aeff6ee36f4ce04e3b431b1ef81fda36be23",
+  "receipt": {
+    "success": true,
+    "transaction": "fd9ca159ba6e563771203a2a19b8aeff6ee36f4ce04e3b431b1ef81fda36be23",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "018598ab0350f459c714e992ad392d0fed401ef407b01e7771b3c5b87efb6d72",
+            "id": "uniprot:P43487",
+            "root": "fd9ca159ba6e563771203a2a19b8aeff6ee36f4ce04e3b431b1ef81fda36be23",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:55:32.394Z"
+          },
+          "sig": "hKVpdB0yHxWbHxY2HejHRr8GNk9evgwsI_Yv-zqwMV7gkRTZOtch58kjibXwCbjWiz-lfAgEHj_y14NvnqSCDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ran-specific GTPase-activating protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P43487.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:8b854a11ec2d238a7cd336ee48d13e0bd9e4604f18f80076ccea1a6867995765"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P43487"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "201"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P43487.json",
+        "field": "/sequence/length",
+        "digest": "sha256:43974ed74066b207c30ffd0fed5146762e6c60745ac977004bc14507c7c42b50"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P43487"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O14980"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31021318%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:081920fcb8200b8d514dee82c52a4cbdbbd240186bf2eeec695b9f1a968a7b78"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P43487",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "n62Gld_a0IAgTMslvjRdwTGF1HigvEM4CJZixV7v6g2qaRtAnHpUmfNMOe6d3eGokUDkrrM-3ARUUFRQOITBBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31021318"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31021318%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:081920fcb8200b8d514dee82c52a4cbdbbd240186bf2eeec695b9f1a968a7b78"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P43487",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "p0X7ZX7KXzO_8bVusyUNSdDCtADEHRgNUGUC-rhLgC__IS23JcmDpEmviAyQOaavLtiWRsNEXOApxyQS9dHPBQ"
+        }
+      ]
+    }
+  ]
+}
