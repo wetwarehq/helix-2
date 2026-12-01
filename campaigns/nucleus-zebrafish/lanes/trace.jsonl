@@ -292,3 +292,43 @@
 {"kind": "skip", "paper": "PPR967740", "t": "2026-12-01T01:27:13Z", "why": "no full text"}
 {"kind": "skip", "paper": "PPR786295", "t": "2026-12-01T01:27:13Z", "why": "no full text"}
 {"candidates": 0, "kind": "turn", "papers": 12, "released": 0, "sealed": 0, "spent": 5.4703, "t": "2026-12-01T01:27:13Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5042, "t": "2026-12-01T01:54:23Z"}
+{"chars": 796, "kind": "distil", "n": 1, "paper": "PPR349183", "t": "2026-12-01T01:54:33Z"}
+{"chars": 404, "kind": "distil", "n": 0, "paper": "PPR462630", "t": "2026-12-01T01:54:36Z"}
+{"kind": "skip", "paper": "PPR340571", "t": "2026-12-01T01:54:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR235081", "t": "2026-12-01T01:54:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR699079", "t": "2026-12-01T01:54:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR350473", "t": "2026-12-01T01:54:36Z", "why": "no cue window"}
+{"chars": 5408, "kind": "distil", "n": 4, "paper": "PPR14926", "t": "2026-12-01T01:54:39Z"}
+{"kind": "skip", "paper": "PPR418789", "t": "2026-12-01T01:54:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR551498", "t": "2026-12-01T01:54:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR523054", "t": "2026-12-01T01:54:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR680583", "t": "2026-12-01T01:54:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR553793", "t": "2026-12-01T01:54:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR720153", "t": "2026-12-01T01:54:41Z", "why": "no cue window"}
+{"chars": 611, "kind": "distil", "n": 1, "paper": "PPR569435", "t": "2026-12-01T01:54:42Z"}
+{"code": "unresolved", "gene": "dBrd4", "kind": "refuse", "paper": "PPR569435", "partner": "Zld", "t": "2026-12-01T01:54:44Z"}
+{"kind": "skip", "paper": "PPR625902", "t": "2026-12-01T01:54:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR877237", "t": "2026-12-01T01:54:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR847293", "t": "2026-12-01T01:54:44Z", "why": "no cue window"}
+{"chars": 2203, "kind": "distil", "n": 0, "paper": "PPR177749", "t": "2026-12-01T01:54:45Z"}
+{"kind": "skip", "paper": "PPR695918", "t": "2026-12-01T01:54:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR107336", "t": "2026-12-01T01:54:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR648105", "t": "2026-12-01T01:54:45Z", "why": "no cue window"}
+{"chars": 872, "kind": "distil", "n": 1, "paper": "PPR231139", "t": "2026-12-01T01:54:46Z"}
+{"chars": 435, "kind": "distil", "n": 0, "paper": "PPR619844", "t": "2026-12-01T01:54:47Z"}
+{"kind": "skip", "paper": "PPR878029", "t": "2026-12-01T01:54:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR26168", "t": "2026-12-01T01:54:47Z", "why": "no cue window"}
+{"chars": 3955, "kind": "distil", "n": 2, "paper": "PPR467963", "t": "2026-12-01T01:54:50Z"}
+{"code": "unresolved", "gene": "SFPQ", "kind": "refuse", "paper": "PPR467963", "partner": "zinc", "t": "2026-12-01T01:54:51Z"}
+{"code": "unresolved", "gene": "SFPQ", "kind": "refuse", "paper": "PPR467963", "partner": "Zn(II)", "t": "2026-12-01T01:54:52Z"}
+{"kind": "skip", "paper": "PPR489454", "t": "2026-12-01T01:54:52Z", "why": "no cue window"}
+{"chars": 507, "kind": "distil", "n": 0, "paper": "PPR21255", "t": "2026-12-01T01:54:53Z"}
+{"chars": 2201, "kind": "distil", "n": 1, "paper": "PPR153301", "t": "2026-12-01T01:54:54Z"}
+{"kind": "skip", "paper": "PPR472946", "t": "2026-12-01T01:54:55Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q14683", "ok": false, "paper": "PPR349183", "sentence": "Finally, RAD21 and USP32 are linked through a high-confidence Protein\u2013Protein interaction between USP32 and SMC1A 26 (SMC1A is part of the cohesin complex with RAD21).", "subject": "uniprot:Q8NFA0", "t": "2026-12-01T01:54:56Z", "trail": [["cheap", "SMC1A", false]]}
+{"kind": "verdict", "object": "uniprot:O14980", "ok": true, "paper": "PPR14926", "sentence": "Surprisingly, both NESmut and \u0394C lost binding to hCRM1 completely, in either low or high RanGTP concentration ( Figure 1C ).", "subject": "uniprot:P43487", "t": "2026-12-01T01:55:02Z", "trail": [["cheap", "hCRM1 (CRM1)", true], ["cheap", "CRP", false], ["cheap", "ALB", false], ["panel_a", "hCRM1 (CRM1)", true], ["panel_b", "hCRM1 (CRM1)", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:P62826", "ok": false, "paper": "PPR14926", "sentence": "Since \u0394C forms an extremely tight complex with RanGTP ( Figure 1C ), we hypothesized that when RanGTP is excessive, mRanBP1 binds to one RanGTP through its RBD and binds to hCRM1 through its NES, while hCRM1 simultaneously binds to another RanGTP, forming a tetrameric complex (RanGTP-mRanBP1)-hCRM1-RanGTP ( Figure 4A ).", "subject": "uniprot:P43487", "t": "2026-12-01T01:55:03Z", "trail": [["cheap", "mRanBP1 (RANBP1)", false]]}
+{"kind": "verdict", "object": "uniprot:O60674", "ok": true, "paper": "PPR231139", "sentence": "Specifically, we first tested whether JAK2 physically interacts with STAT3.", "subject": "uniprot:P40763", "t": "2026-12-01T01:55:08Z", "trail": [["cheap", "JAK2", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["panel_a", "JAK2", true], ["panel_b", "JAK2", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:P35222", "ok": false, "paper": "PPR153301", "sentence": "This suggests that TBX3 interacts with the DNA in these locations via affinity to the Wnt/\u03b2-catenin co-factors rather than via direct contact with DNA.", "subject": "uniprot:O15119", "t": "2026-12-01T01:55:08Z", "trail": [["cheap", "tbx3", false]]}
+{"candidates": 5, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 5.6513, "t": "2026-12-01T01:55:45Z"}
