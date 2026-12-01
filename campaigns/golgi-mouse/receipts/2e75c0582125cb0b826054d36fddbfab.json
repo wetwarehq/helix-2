@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36314723",
+  "root": "202419b663f269f6a15f67d8dc843e9613449a0e0ffa78ef2536f9d5080cce60",
+  "receipt": {
+    "success": true,
+    "transaction": "202419b663f269f6a15f67d8dc843e9613449a0e0ffa78ef2536f9d5080cce60",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ab542da9bdeac29d53da0eb64013fae48324f28f62363b5e4660423a85bf6828",
+            "id": "pmid:36314723",
+            "root": "202419b663f269f6a15f67d8dc843e9613449a0e0ffa78ef2536f9d5080cce60",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:35:51.039Z"
+          },
+          "sig": "Ha0AOo0FMU4br1X7_xDNvbew7SHiQKFCX0IfiHh9KSNmFt9hVRfG_T1mRIKCYD3G7CMSxNjil7EOUttmAzkCAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Intramembrane client recognition potentiates the chaperone functions of calnexin."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36314723%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f038bf5614513e1096d720b02a3a5e9a5fcc02633ed25a1b54b6905a259f9b0a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36314723"
+    }
+  ]
+}
