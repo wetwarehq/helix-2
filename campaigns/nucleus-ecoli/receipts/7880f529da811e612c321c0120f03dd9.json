@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39097586",
+  "root": "cb96313a2d8bb0145cfd6d7916a7136f95a84bf1806c744fedc743fb75334d61",
+  "receipt": {
+    "success": true,
+    "transaction": "cb96313a2d8bb0145cfd6d7916a7136f95a84bf1806c744fedc743fb75334d61",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c5d04e54aaf7734db11e9a8fb3eca73a6feed5ef5444e95f061d65061c68b0f8",
+            "id": "pmid:39097586",
+            "root": "cb96313a2d8bb0145cfd6d7916a7136f95a84bf1806c744fedc743fb75334d61",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:42:59.669Z"
+          },
+          "sig": "30xXXl1OniztFN5T5mSSzsTdVo47-6gdg3rsSE_UtFCgkBI_U8dWu2WfyRW0tvUWwkevlc6JcxQv6mcxP11QAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis of Cdk7 activation by dual T-loop phosphorylation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39097586%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ce9d5bfdcb27761c253f9e5a3329168bffe2a565a1cff85aeb78d021840ad8aa"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39097586"
+    }
+  ]
+}
