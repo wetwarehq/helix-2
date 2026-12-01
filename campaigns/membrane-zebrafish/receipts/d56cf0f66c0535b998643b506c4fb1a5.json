@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36416224",
+  "root": "db01871d8a24a1c5955cb4e09c85f5fa53afda7291793b5b9b26dee886cbe447",
+  "receipt": {
+    "success": true,
+    "transaction": "db01871d8a24a1c5955cb4e09c85f5fa53afda7291793b5b9b26dee886cbe447",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7fdb90dc442e2b657e270b5ede02ceba343104d76bf9dd93bcaeee3d771b098e",
+            "id": "pmid:36416224",
+            "root": "db01871d8a24a1c5955cb4e09c85f5fa53afda7291793b5b9b26dee886cbe447",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:51:31.909Z"
+          },
+          "sig": "99s2v9mAQNiwu5CvL6Ii_759cPYrqDRSLs0zdZipN5eXwXrJpr22wghv5Sn4xPatm_VRNGZmSdbfR4XTv4a3DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Multivalency, autoinhibition, and protein disorder in the regulation of interactions of dynein intermediate chain with dynactin and the nuclear distribution protein."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36416224%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3fc4f090388501362d9fc96bd295e551ace2dd3ce0c215de968f1e791943da5a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36416224"
+    }
+  ]
+}
