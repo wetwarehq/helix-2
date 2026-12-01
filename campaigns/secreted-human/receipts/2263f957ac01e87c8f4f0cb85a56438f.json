@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P01857",
+  "root": "d35acb43096a552a28a44e43e3aa70a930e200e58e084887ba844f28a7544d20",
+  "receipt": {
+    "success": true,
+    "transaction": "d35acb43096a552a28a44e43e3aa70a930e200e58e084887ba844f28a7544d20",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2ca6f7194f68dfc859884a6179853cf00abd4d1316e6f7d56496bcba561b652e",
+            "id": "uniprot:P01857",
+            "root": "d35acb43096a552a28a44e43e3aa70a930e200e58e084887ba844f28a7544d20",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:48:43.770Z"
+          },
+          "sig": "rjh87n_R-I-JUXZ6_8x9SVFBCoWn9AtnfK-pCrlg7NSIKeHW3yj5YMS5TfU0EUkVMPweAUSbArj0NPFURc6MCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Immunoglobulin heavy constant gamma 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P01857.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2ac896c67fbfab34c0ac790c6586504eac46e5552bb55f36379373578c4405a1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P01857"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "399"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P01857.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0f78540965a86402578f8188c826c1cb6c7ddcb608ae3a3201e532c7cacb6ce3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P01857"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P31994"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41405856%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6d1ddeac82b01bef95cabf4a4c0ec136733eb6c3771d691b17ae3831bc2bb432"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P01857",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "3Bko67bGUEHHHuBRT5R7OYQUuAJEWfsZrSMam52w_nxp45Ppb_g9QGmrJqulZSuWYYbhyRMv4zDYoopsuBJpCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41405856"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41405856%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6d1ddeac82b01bef95cabf4a4c0ec136733eb6c3771d691b17ae3831bc2bb432"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P01857",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "GIvV7Ta_Ivb3BiIeGPh6DayoMFluy2kFaKjla4Jr4P38VEh_mxNnPDs7NDTWbOimDsaun6Ec4NKsLo37mg63CA"
+        }
+      ]
+    }
+  ]
+}
