@@ -211,3 +211,40 @@
 {"kind": "skip", "paper": "PPR654497", "t": "2026-12-01T02:03:39Z", "why": "no full text"}
 {"kind": "skip", "paper": "PPR598418", "t": "2026-12-01T02:03:39Z", "why": "no full text"}
 {"candidates": 0, "kind": "turn", "papers": 3, "released": 0, "sealed": 0, "spent": 5.5132, "t": "2026-12-01T02:03:39Z"}
+{"chars": 5057, "kind": "distil", "n": 4, "paper": "PPR1271825", "t": "2026-12-01T02:35:02Z"}
+{"code": "unresolved", "gene": "SERPINC1", "kind": "refuse", "paper": "PPR1271825", "partner": "heparin", "t": "2026-12-01T02:35:03Z"}
+{"code": "unresolved", "gene": "ITIH1", "kind": "refuse", "paper": "PPR1271825", "partner": "heparin", "t": "2026-12-01T02:35:04Z"}
+{"code": "unresolved", "gene": "SLIT2", "kind": "refuse", "paper": "PPR1271825", "partner": "heparin", "t": "2026-12-01T02:35:04Z"}
+{"code": "unresolved", "gene": "CD44", "kind": "refuse", "paper": "PPR1271825", "partner": "hyaluronan", "t": "2026-12-01T02:35:06Z"}
+{"chars": 683, "kind": "distil", "n": 2, "paper": "PPR1264862", "t": "2026-12-01T02:35:08Z"}
+{"kind": "skip", "paper": "PPR1251729", "t": "2026-12-01T02:35:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1211587", "t": "2026-12-01T02:35:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1211027", "t": "2026-12-01T02:35:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1235834", "t": "2026-12-01T02:35:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1078996", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1096246", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR911415", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR600879", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR976041", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR771727", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1072140", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1012346", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR586205", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR613342", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR472802", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR567977", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR517568", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR629998", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR785313", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR766354", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR571865", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR766244", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR612438", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR584783", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR721544", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR497024", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR732870", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR560331", "t": "2026-12-01T02:35:10Z", "why": "no full text"}
+{"kind": "verdict", "object": "uniprot:P51681", "ok": false, "paper": "PPR1264862", "sentence": "The CCR5 receptor binds the chemokines MIP-1\u03b2 (encoded by CCL4 ) and RANTES (encoded by CCL5 ), and the secretion of both chemokines is affected by rs113010081 genotype in a stimulation-specific manner ( Table S12 ).", "subject": "uniprot:P13236", "t": "2026-12-01T02:35:11Z", "trail": [["cheap", "The CCR5 receptor (CCR5)", false]]}
+{"kind": "verdict", "object": "uniprot:P51681", "ok": true, "paper": "PPR1264862", "sentence": "The CCR5 receptor binds the chemokines MIP-1\u03b2 (encoded by CCL4 ) and RANTES (encoded by CCL5 ), and the secretion of both chemokines is affected by rs113010081 genotype in a stimulation-specific manner ( Table S12 ).", "subject": "uniprot:P13501", "t": "2026-12-01T02:35:17Z", "trail": [["cheap", "The CCR5 receptor (CCR5)", true], ["cheap", "CALM1", false], ["cheap", "INS", false], ["panel_a", "The CCR5 receptor (CCR5)", false], ["panel_b", "The CCR5 receptor (CCR5)", false], ["strong", "The CCR5 receptor (CCR5)", true], ["panel_a", "CRP", false], ["panel_b", "CRP", false]]}
+{"candidates": 2, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.5319, "t": "2026-12-01T02:36:04Z"}
