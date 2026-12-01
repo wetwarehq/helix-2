@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9BU20",
+  "root": "3260a85979e6052d495fcadbea1a21afb46c0a93815e87172f7e50fd902138be",
+  "receipt": {
+    "success": true,
+    "transaction": "3260a85979e6052d495fcadbea1a21afb46c0a93815e87172f7e50fd902138be",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ac53741030f22f6b1e6c3b14ea765fe5802d704af9900fe62ee45ae94edd24df",
+            "id": "uniprot:Q9BU20",
+            "root": "3260a85979e6052d495fcadbea1a21afb46c0a93815e87172f7e50fd902138be",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:33:21.441Z"
+          },
+          "sig": "2oKzmM6992g3EmZSSn-dRk3mtDRG8G14y2m4sGj29ae4PrUlrtpxopMCNuNlgAklkFuvvIK7XiiEOXFExbhSCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ciliogenesis and planar polarity effector 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BU20.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:06b65adbb239942b34516acc3c1cb25b0cc5c5025ae286c88a95133570cc6602"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BU20"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "258"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BU20.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a30f4ef42176d28f0e2293533c5f532e9c9c5696c68813b35315d17edc44f6b1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BU20"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:A1XBS5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40593758%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e199d3a37f4b687c2ccb23843f1d11c6dedb5090459d4a207746eabb7d06788c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BU20",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "qV0_MDF4Rh9JOJj49MPXqhhe8jLaHhxUHE5rQNYxx0sudbxxTpTjRYqBa2sUhP4Df5r6I9Ih3KqVrfcG0ARGBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40593758"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40593758%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e199d3a37f4b687c2ccb23843f1d11c6dedb5090459d4a207746eabb7d06788c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BU20",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "xnkV0P76RjIRKTslloAZs-IVrIK82ss1iyFNVqTh6W-t-Tiz09vBLQ9pH0nU7CBDf_jyU3VeXq0QBVeuch4xDQ"
+        }
+      ]
+    }
+  ]
+}
