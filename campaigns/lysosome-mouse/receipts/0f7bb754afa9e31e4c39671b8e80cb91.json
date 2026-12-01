@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40890517",
+  "root": "3d3e4f8112aa0d25cf2550da9c6da50b7bb04ebf6944e60e871cac21c39a83f9",
+  "receipt": {
+    "success": true,
+    "transaction": "3d3e4f8112aa0d25cf2550da9c6da50b7bb04ebf6944e60e871cac21c39a83f9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "86006458cd9c895aa4303058da25d60e66af963880159b1dad821a3f81c98125",
+            "id": "pmid:40890517",
+            "root": "3d3e4f8112aa0d25cf2550da9c6da50b7bb04ebf6944e60e871cac21c39a83f9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:22:53.156Z"
+          },
+          "sig": "rKr0mD4eT-gFdYa--cG3OFygT2RdyAcdCciv9VC0vqxDO7ZTZxKthB3jCccqItIgBjRkLJof6r4N5RXlLs9ODg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Pre-TCR-targeted immunotherapy for T cell acute lymphoblastic leukemia."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40890517%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:671804e0dfa1a1b7c8a4ebff5de588c116b4bdfff22b0f7ce745fd5765d6045f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40890517"
+    }
+  ]
+}
