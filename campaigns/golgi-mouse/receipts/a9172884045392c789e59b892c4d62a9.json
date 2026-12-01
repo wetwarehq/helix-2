@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8R3R8",
+  "root": "a7b6bcd06470fc7e7879873a0d219ebe301e3eb52a24f46c498b7eca3ea5a846",
+  "receipt": {
+    "success": true,
+    "transaction": "a7b6bcd06470fc7e7879873a0d219ebe301e3eb52a24f46c498b7eca3ea5a846",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c7e870ca0df7063040fa5639bb9bc16e2d07cbf241327a30174cf283c0b1b1c6",
+            "id": "uniprot:Q8R3R8",
+            "root": "a7b6bcd06470fc7e7879873a0d219ebe301e3eb52a24f46c498b7eca3ea5a846",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:22:26.742Z"
+          },
+          "sig": "3zO1p_Mseilgr0kydkSvR7NFY82P1yVVfcU1sEZXygHMBJFqJPiUbmtH2Y7_HrpxWOYhRR6Imujm3pZ0DnNvAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Gamma-aminobutyric acid receptor-associated protein-like 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8R3R8.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:6970a1b0d770f90cbe924e50857785c6c593aa03c8ec67bb72c26aef32f4334e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8R3R8"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "117"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8R3R8.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2ac878b0e2180616993b4b6aa71e61166fdc86c28d47e359d0ee537eb11d46d3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8R3R8"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q6P4T0"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR994037%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:61ed2c26252e2ce3c6905672abd1b4414b0b941e6eff66be09eb31e449d2d99e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8R3R8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "yFwrgu6KPwJ9VArt9SyNSjccmaI6O11djXGkGVjlLzXmZqhNPySJ8VZTDo9X3XU45EcQeBnd-czWwTrsTiLmDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR994037"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR994037%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:61ed2c26252e2ce3c6905672abd1b4414b0b941e6eff66be09eb31e449d2d99e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8R3R8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "cr79ClwKkvCUg5xSja2Sje93Viw6uWg-a0LTBOyaTGDkjESEjBiWwVuY0O3ftHu5Hfy5lqI1WDwyKWw_cFNMAA"
+        }
+      ]
+    }
+  ]
+}
