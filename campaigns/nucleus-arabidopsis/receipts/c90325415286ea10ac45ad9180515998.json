@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37862096",
+  "root": "649d5a6706a0f8097701bcde06c868d164d334096153dbe6f37abe7b439de8a1",
+  "receipt": {
+    "success": true,
+    "transaction": "649d5a6706a0f8097701bcde06c868d164d334096153dbe6f37abe7b439de8a1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "daf65f50476bf9c10c4f7c208099cc42f37662bda80b8b2f2d63ab5a6b8f01ea",
+            "id": "pmid:37862096",
+            "root": "649d5a6706a0f8097701bcde06c868d164d334096153dbe6f37abe7b439de8a1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:02:45.702Z"
+          },
+          "sig": "JHeEZtfFCuK-dWUnjzW9ViSnPmqOoEwT-g__MtmmJa38Y9LEpvv96bKQvYB2-aS7HStyvtxVKHCPOh5K-w8kCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The Arabidopsis SHORTROOT network coordinates shoot apical meristem development with auxin-dependent lateral organ initiation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37862096%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0e742d8d9e19bd683b8a6e5d01cf73c6626ea8601a8edc09f4c0db4e28942400"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37862096"
+    }
+  ]
+}
