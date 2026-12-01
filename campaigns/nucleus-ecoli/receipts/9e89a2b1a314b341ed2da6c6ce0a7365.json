@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32286328",
+  "root": "9029b983905e26a2cdc8560b213651fb117834d954f05c3eb7a6db042fe2d348",
+  "receipt": {
+    "success": true,
+    "transaction": "9029b983905e26a2cdc8560b213651fb117834d954f05c3eb7a6db042fe2d348",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "45a23357da5ae901f5f6aedf06c136385b4e5375ce0903cff5e304f7f6e53dd6",
+            "id": "pmid:32286328",
+            "root": "9029b983905e26a2cdc8560b213651fb117834d954f05c3eb7a6db042fe2d348",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:33:53.156Z"
+          },
+          "sig": "hu5mecsFigzXYSYj3R21pwFTe-0AGXXdI7ASW3KTNrPrOxZ_jJAx98w4Y2IofwIIlFGIBe5HHhQcd--JzzBaAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Proper chromosome alignment depends on BRCA2 phosphorylation by PLK1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32286328%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7efbbb45e5532a674a7054b0b9b67b2018ea3fa5a2d95bd55458064c80a0f856"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32286328"
+    }
+  ]
+}
