@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38279024",
+  "root": "fb711bc47a12837665d96cf855100780b79507eea44a5f0189b8ff79e604efe9",
+  "receipt": {
+    "success": true,
+    "transaction": "fb711bc47a12837665d96cf855100780b79507eea44a5f0189b8ff79e604efe9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d6cde3d5d3230707def56efe1fc3a6fcabc3ae798b1a6a8cd445ccef1deeda33",
+            "id": "pmid:38279024",
+            "root": "fb711bc47a12837665d96cf855100780b79507eea44a5f0189b8ff79e604efe9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:49:45.192Z"
+          },
+          "sig": "iZQ3jasOJYY7v4wbczHo6dFhVeoCYvBwKwXreQna6JeyubSgVddpsbHqxsM1zTVv5Lj935D0LtuZ1EA_I1aHBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Hypoxia-driven deSUMOylation of EXOSC10 promotes adaptive changes in the transcriptome profile."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38279024%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d6e070456b505969d19d87521c217506d03692dc795cbe1eddd69f6ec89c2b09"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38279024"
+    }
+  ]
+}
