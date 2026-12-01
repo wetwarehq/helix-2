@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P0ADN0",
+  "root": "3847351da5b1137fb9fa10732d8501a715769c2ebf76a45e91bb1c07e7acd594",
+  "receipt": {
+    "success": true,
+    "transaction": "3847351da5b1137fb9fa10732d8501a715769c2ebf76a45e91bb1c07e7acd594",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "80bd774bd58e712a268d90728799b2690e93fc53d75a7500092658d4c7f4f68c",
+            "id": "uniprot:P0ADN0",
+            "root": "3847351da5b1137fb9fa10732d8501a715769c2ebf76a45e91bb1c07e7acd594",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:45:42.669Z"
+          },
+          "sig": "9yg791-gNeQkeV8K8QQFkkFBrHvJaWlK1QftM3achqBQfvKkykbZ7h1rxf0V97C0DvhHZJDetl0uqIJNiGObAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Regulatory protein ViaA"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P0ADN0.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e9bca931393b871758c62fbb70db621f166f87df66ded4c75e9035e81dc1f3c9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0ADN0"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "483"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P0ADN0.json",
+        "field": "/sequence/length",
+        "digest": "sha256:48ce32e8ec7741594c8786e445fbed501f5a735a49522314b8e24878e2544b9e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0ADN0"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P31473"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36127320%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:96308694a922172ccd171e9304fe3d06c6de8fabe1d6fcee2e78bfd020c2aaa7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0ADN0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "xEwP1a4bukO-_PQBbOf3GzKw1npp_5YyNI-ZoAPMBpl8sBSrwDtrkE-G9OOYhYk3-L9iE77yf5GgqtDE9eB5Aw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36127320"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36127320%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:96308694a922172ccd171e9304fe3d06c6de8fabe1d6fcee2e78bfd020c2aaa7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0ADN0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ThdRMSGQezB-4inEm1z-zEmAoaT3Jnb5nngvgwbUtj5pMzHr28GGSC4wc8Gs4x2nv15uF7hTf-DuEY5WpUVNBw"
+        }
+      ]
+    }
+  ]
+}
