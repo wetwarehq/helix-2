@@ -922,3 +922,54 @@
 {"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q8VZS8\"}", "kind": "refused", "page": "uniprot:Q8VZS8", "status": 503, "t": "2026-12-01T06:48:17Z"}
 {"kind": "post_error", "page": "uniprot:Q94CL8", "stderr": "transcribe timed out", "t": "2026-12-01T07:34:35Z"}
 {"body": "{\"code\":\"unavailable\",\"id\":\"pmid:29608566\"}", "kind": "refused", "page": "pmid:29608566", "status": 503, "t": "2026-12-01T07:35:12Z"}
+{"kind": "skip", "paper": "PPR232288", "t": "2026-12-01T07:37:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR215282", "t": "2026-12-01T07:37:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR245940", "t": "2026-12-01T07:37:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR396347", "t": "2026-12-01T07:37:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR63597", "t": "2026-12-01T07:37:41Z", "why": "no cue window"}
+{"chars": 749, "kind": "distil", "n": 0, "paper": "PPR76828", "t": "2026-12-01T07:37:42Z"}
+{"chars": 2983, "kind": "distil", "n": 4, "paper": "PPR76577", "t": "2026-12-01T07:37:44Z"}
+{"chars": 746, "kind": "distil", "n": 0, "paper": "PPR138771", "t": "2026-12-01T07:37:48Z"}
+{"kind": "skip", "paper": "PPR114210", "t": "2026-12-01T07:37:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR77719", "t": "2026-12-01T07:37:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR472011", "t": "2026-12-01T07:37:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR163401", "t": "2026-12-01T07:37:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR285080", "t": "2026-12-01T07:37:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR113284", "t": "2026-12-01T07:37:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR226113", "t": "2026-12-01T07:37:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR9097", "t": "2026-12-01T07:37:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR384731", "t": "2026-12-01T07:37:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR509618", "t": "2026-12-01T07:37:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR335012", "t": "2026-12-01T07:37:48Z", "why": "no cue window"}
+{"chars": 4051, "kind": "distil", "n": 4, "paper": "PPR347982", "t": "2026-12-01T07:37:50Z"}
+{"kind": "skip", "paper": "PPR203886", "t": "2026-12-01T07:37:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR276101", "t": "2026-12-01T07:37:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR89983", "t": "2026-12-01T07:37:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR565138", "t": "2026-12-01T07:37:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR102869", "t": "2026-12-01T07:37:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR11651", "t": "2026-12-01T07:37:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR200197", "t": "2026-12-01T07:37:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR164476", "t": "2026-12-01T07:37:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR514309", "t": "2026-12-01T07:37:52Z", "why": "no cue window"}
+{"chars": 3668, "kind": "distil", "n": 1, "paper": "PPR61296", "t": "2026-12-01T07:37:53Z"}
+{"kind": "verdict", "object": "uniprot:Q9FPT1", "ok": true, "paper": "PPR76577", "sentence": "We next tested the interaction between GI and UBP12 and UBP13 in planta via bimolecular fluorescence complementation (BiFC) in Arabidopsis protoplasts (Fig. 1b ).", "subject": "uniprot:Q9SQI2", "t": "2026-12-01T07:38:00Z", "trail": [["cheap", "UBP12", true], ["cheap", "TTR", false], ["cheap", "APOA1", false], ["panel_a", "UBP12", true], ["panel_b", "UBP12", true], ["panel_a", "GAPDH", false], ["panel_b", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:Q84WU2", "ok": true, "paper": "PPR76577", "sentence": "GI, UBP12, and UBP13 are localized in the cytoplasm and nucleus 18 , 24 , and our BiFC results show that UBP12 and UBP13 interact with GI in both compartments with strong signal in the nucleus and weaker but detectable signal in the cytoplasm.", "subject": "uniprot:Q9SQI2", "t": "2026-12-01T07:38:07Z", "trail": [["cheap", "UBP13", true], ["cheap", "GCG", false], ["cheap", "HBB", false], ["panel_a", "UBP13", true], ["panel_b", "UBP13", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:Q9FPT1", "ok": false, "paper": "PPR76577", "sentence": "Altogether these results suggest that the GI protein physically bridges the interaction between UBP12 or UBP13 and ZTL in vivo.", "subject": "uniprot:Q94BT6", "t": "2026-12-01T07:38:08Z", "trail": [["cheap", "UBP12", false]]}
+{"kind": "verdict", "object": "uniprot:Q84WU2", "ok": false, "paper": "PPR76577", "sentence": "These assays support our previous results (Fig. 1a\u2013d ) and show that a trimeric complex between full-length ZTL, GI, and UBP12 or UBP13 can form in vivo (Fig. 1f ).", "subject": "uniprot:Q94BT6", "t": "2026-12-01T07:38:09Z", "trail": [["cheap", "UBP13", false]]}
+{"kind": "verdict", "object": "uniprot:P50750", "ok": true, "paper": "PPR347982", "sentence": "Similarly, interactions between mutant CycT1T3A and CDK9 proteins were significantly decreased ( Figure 1D , panel 1, compare lane 6 to lane 3, ~7.8-fold reduction).", "subject": "uniprot:O60563", "t": "2026-12-01T07:38:13Z", "trail": [["cheap", "CDK9", true], ["cheap", "ALB", false], ["cheap", "LEP", false], ["panel_a", "CDK9", true], ["panel_b", "CDK9", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:O60563", "ok": true, "paper": "PPR347982", "sentence": "We conclude that PKC\u03b1 and PKC\u03b2 not only bind to but phosphorylate Thr143 and Thr149 in CycT1.", "subject": "uniprot:P17252", "t": "2026-12-01T07:38:19Z", "trail": [["cheap", "CycT1 (CCNT1)", true], ["cheap", "CRP", false], ["cheap", "CALM1", false], ["panel_a", "CycT1 (CCNT1)", true], ["panel_b", "CycT1 (CCNT1)", true], ["panel_a", "GAPDH", false], ["panel_b", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:Q38830", "ok": false, "paper": "PPR61296", "sentence": "In this line, a stabilised (and therefore dominant) version of the AUX/IAA BODENLOS/IAA12 which interacts with ARF5/MP is expressed as a GR fusion in the meristem.", "subject": "uniprot:P93024", "t": "2026-12-01T07:38:20Z", "trail": [["cheap", "BODENLOS/IAA12 (BDL)", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O60563\"}", "kind": "refused", "page": "uniprot:O60563", "status": 503, "t": "2026-12-01T07:39:10Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O60563\"}", "kind": "refused", "page": "uniprot:O60563", "status": 503, "t": "2026-12-01T07:39:23Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O60563\"}", "kind": "refused", "page": "uniprot:O60563", "status": 503, "t": "2026-12-01T07:40:44Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O60563\"}", "kind": "refused", "page": "uniprot:O60563", "status": 503, "t": "2026-12-01T07:42:41Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9SQI2\"}", "kind": "refused", "page": "uniprot:Q9SQI2", "status": 503, "t": "2026-12-01T07:45:06Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9SQI2\"}", "kind": "refused", "page": "uniprot:Q9SQI2", "status": 503, "t": "2026-12-01T07:46:54Z"}
+{"kind": "post_error", "page": "uniprot:Q9SQI2", "stderr": "transcribe timed out", "t": "2026-12-01T08:34:36Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9SQI2\"}", "kind": "refused", "page": "uniprot:Q9SQI2", "status": 503, "t": "2026-12-01T08:36:21Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:31434902\"}", "kind": "refused", "page": "pmid:31434902", "status": 503, "t": "2026-12-01T08:36:46Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:31434902\"}", "kind": "refused", "page": "pmid:31434902", "status": 503, "t": "2026-12-01T08:37:11Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:31434902\"}", "kind": "refused", "page": "pmid:31434902", "status": 503, "t": "2026-12-01T08:38:10Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:31434902\"}", "kind": "refused", "page": "pmid:31434902", "status": 503, "t": "2026-12-01T08:40:40Z"}
+{"kind": "post_error", "page": "pmid:34821217", "stderr": "transcribe timed out", "t": "2026-12-01T09:34:39Z"}
+{"candidates": 7, "kind": "turn", "papers": 30, "released": 4, "sealed": 2, "spent": 6.3028, "t": "2026-12-01T09:35:17Z"}
