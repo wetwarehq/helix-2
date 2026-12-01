@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41488776",
+  "root": "3f86751f4b29734cebf1500b2d1227ca9340d325a5175ff33e5b1c84e3e568b9",
+  "receipt": {
+    "success": true,
+    "transaction": "3f86751f4b29734cebf1500b2d1227ca9340d325a5175ff33e5b1c84e3e568b9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "60584f48c8ae40d435be1b2a847dac0f3a3512e352eb8b8d945603eb4be2397f",
+            "id": "pmid:41488776",
+            "root": "3f86751f4b29734cebf1500b2d1227ca9340d325a5175ff33e5b1c84e3e568b9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:18:05.914Z"
+          },
+          "sig": "jaUnBTtMbsttmHSI3Js8r3k8vrgel2nqIfd1FlO18XQKz0rlNtjDwHMcHyv02NJ--B_sZk43bNGZA9t2l8vQCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CaMKK\u03b2 regulates transcription factor Elf2 gene methylation to maintain endothelial junctional barrier integrity."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41488776%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c3287d65de829204fe68f0e8c8e06433bed021ae48a0124b21d58c208f1b76fd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41488776"
+    }
+  ]
+}
