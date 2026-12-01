@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35536217",
+  "root": "ac32269e6ea56a36220259cdf600ac64da6cae937ee16ef3505d00c2dd9acfa3",
+  "receipt": {
+    "success": true,
+    "transaction": "ac32269e6ea56a36220259cdf600ac64da6cae937ee16ef3505d00c2dd9acfa3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1ad4eb25a5d81f45a22d14ae0ade6841d5fa851a5d357e1374373dc46e97b63d",
+            "id": "pmid:35536217",
+            "root": "ac32269e6ea56a36220259cdf600ac64da6cae937ee16ef3505d00c2dd9acfa3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:01:38.295Z"
+          },
+          "sig": "O02z00vlRzlifNpNeqfKiKzjPBFbt1m_PWu9UYyiqLYAQ2hAQPOek53knp0ayxQ10pGtNRJVjq__C4yPYjLFAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Genetic analysis suggests a surface of PAT-4 (ILK) that interacts with UNC-112 (kindlin)."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35536217%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f51ea7877292796dd65be1b79a14a03d56b60e9356176d8998fcf591c2eb198d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35536217"
+    }
+  ]
+}
