@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39264698",
+  "root": "d1edbed7998d844b99863977e887eb98c0d2a356b753c3d189842fd2aad26b81",
+  "receipt": {
+    "success": true,
+    "transaction": "d1edbed7998d844b99863977e887eb98c0d2a356b753c3d189842fd2aad26b81",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "24a65845e7a05220e854b16a3ca100acca497ab4e1c57e59a802e35516102cc1",
+            "id": "pmid:39264698",
+            "root": "d1edbed7998d844b99863977e887eb98c0d2a356b753c3d189842fd2aad26b81",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:34:31.140Z"
+          },
+          "sig": "bCBTHIH-ANN21yKcZ77-_3qqqdZwt-BKEiCgQrg5CD-HumwLBDSWMi3qdC6ux0WBIvpTwvIJ_TPfg9zfLLEoDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Upregulated expression of ubiquitin ligase TRIM21 promotes PKM2 nuclear translocation and astrocyte activation in experimental autoimmune encephalomyelitis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39264698%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:79963ace944fb119dc941c248725166239cfb61aa1156b4622707fc2d3dbc981"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39264698"
+    }
+  ]
+}
