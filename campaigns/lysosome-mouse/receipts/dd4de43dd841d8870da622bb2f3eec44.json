@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38175205",
+  "root": "7ed38747072f4197dbe56e8115289a47baf15718a90c0189ae676e94277e980b",
+  "receipt": {
+    "success": true,
+    "transaction": "7ed38747072f4197dbe56e8115289a47baf15718a90c0189ae676e94277e980b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9475e3ed9ab10778dfa8f02dc797d89f085db48712fd0c44fadb83ccfe71e76c",
+            "id": "pmid:38175205",
+            "root": "7ed38747072f4197dbe56e8115289a47baf15718a90c0189ae676e94277e980b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:41:16.255Z"
+          },
+          "sig": "31i9Xo1s386v2urTCkAyuPgzxSJ2JfKVySWBkzklFZ5goFdzolv2TttyKqqvUWrBb_LE6vbckBznR1R-09iIAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Human colorectal cancer: upregulation of the adaptor protein Rai in TILs leads to cell dysfunction by sustaining GSK-3 activation and PD-1 expression."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38175205%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8e61d8f29e686b811c155bfd7ddd4e111e0456e7b762ed934ff24bc664e64b94"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38175205"
+    }
+  ]
+}
