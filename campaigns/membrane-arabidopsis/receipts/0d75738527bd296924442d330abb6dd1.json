@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q94547",
+  "root": "eba23f2b7e0e9505d224827f6f439654bb395b2ac5cec0b7f7e85cd0347cd91b",
+  "receipt": {
+    "success": true,
+    "transaction": "eba23f2b7e0e9505d224827f6f439654bb395b2ac5cec0b7f7e85cd0347cd91b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f0d2f09d5bf3eb0f9de2e49b19324b321b42159b8cb72a5d9f0e6cd30e3935ce",
+            "id": "uniprot:Q94547",
+            "root": "eba23f2b7e0e9505d224827f6f439654bb395b2ac5cec0b7f7e85cd0347cd91b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:42:42.768Z"
+          },
+          "sig": "mMKv2MnMDrz_tC0m8g8DdJrWOm7MJNVmOoCuShvl91tPYigaUMjaZzaCV0zIOdCo-a-B7eXaXGo8_TVChxOoDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Regulator of gene activity"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q94547.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:b3b2f563014ee8c610257bb35bb2f08d2825d7739d842eb18d061d3f8a1a9a94"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q94547"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "585"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q94547.json",
+        "field": "/sequence/length",
+        "digest": "sha256:c403741c4121989ac12c0829be88b8bec6f27b270f3cf8a7be3fe72cba473897"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q94547"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P84051"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39227587%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:05fee7f5348574ed94a9e86a6b05549240f739ad0b657f9455c27d5a0d9ddc91"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q94547",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "KNjV-dyy-Ei-MQ7QCaDkhmfRxbUavIo_lZiZRWYsiCbDiFpMm3Wr4qCkIDbTspcalMBNmykOuQpiRuvcqUSlCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39227587"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39227587%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:05fee7f5348574ed94a9e86a6b05549240f739ad0b657f9455c27d5a0d9ddc91"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q94547",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "6pPuUw2u0Uf1qr9ks1Aj0K6diGnLbHARYrg8o88rchUtmxw5eJrbtmulh4RgO6Qm0Ea4KLfiLnzPpVfYfVi3DA"
+        }
+      ]
+    }
+  ]
+}
