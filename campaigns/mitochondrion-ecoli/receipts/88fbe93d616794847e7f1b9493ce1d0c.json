@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37334967",
+  "root": "80db0c821e9d937a099f3d0699b8b63176b6ce87840cb210e451e9177c916f1f",
+  "receipt": {
+    "success": true,
+    "transaction": "80db0c821e9d937a099f3d0699b8b63176b6ce87840cb210e451e9177c916f1f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7b909bb4e970a8ae4f15c62bbabae242b745f1b38b55bb1adb6254345f0b293c",
+            "id": "pmid:37334967",
+            "root": "80db0c821e9d937a099f3d0699b8b63176b6ce87840cb210e451e9177c916f1f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:36:02.033Z"
+          },
+          "sig": "FQPQQu6Jow7S-DLDmvPThiuWGT9iLItK_IHG8nPDMo3bmPGAr0hu1ZxET5SRoagBcqQuB2f0XXqns16_l_ZtDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Biallelic variants in &lt;i&gt;MAD2L1BP&lt;/i&gt; (&lt;i&gt;p31&lt;sup&gt;comet&lt;/sup&gt;&lt;/i&gt;) cause female infertility characterized by oocyte maturation arrest."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37334967%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6e9cf585eccc7c5c792ecb0ff9d826338ca52e6d64c60352d99a32c5f2972fb8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37334967"
+    }
+  ]
+}
