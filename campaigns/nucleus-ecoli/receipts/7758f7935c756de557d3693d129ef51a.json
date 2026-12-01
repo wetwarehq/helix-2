@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36930708",
+  "root": "11aa481c6940f95ffbe7df661f268175a2141237d3400e60e1a8cb8f4122f20c",
+  "receipt": {
+    "success": true,
+    "transaction": "11aa481c6940f95ffbe7df661f268175a2141237d3400e60e1a8cb8f4122f20c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a2204ada8b7adbac00343bb8542a2ebb79757e62fc93277ccb0113c80fe92909",
+            "id": "pmid:36930708",
+            "root": "11aa481c6940f95ffbe7df661f268175a2141237d3400e60e1a8cb8f4122f20c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:40:48.002Z"
+          },
+          "sig": "KdYbhTXTZeq2MAn5Lv7q5VK8Bybdopw8bgKh0VB0bEabg2AIWPTcHF7m7tWxW3FkL-O2M3IEiLJPv225--hsAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural insights into the assembly of gp130 family cytokine signaling complexes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36930708%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9badb3c69726eea024952a53f55004a38801cb9e3e2a3fc181b7e94792907503"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36930708"
+    }
+  ]
+}
