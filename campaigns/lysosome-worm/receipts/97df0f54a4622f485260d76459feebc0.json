@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31227594",
+  "root": "cc082f981518a94931ab70050a1218434d5cabdd61eeca2e0e1aa9bcfa2c4ad3",
+  "receipt": {
+    "success": true,
+    "transaction": "cc082f981518a94931ab70050a1218434d5cabdd61eeca2e0e1aa9bcfa2c4ad3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a4f3d3046fcf86761182e0773e434f6a1b4a4e90fb171d231276c957d6e46fd4",
+            "id": "pmid:31227594",
+            "root": "cc082f981518a94931ab70050a1218434d5cabdd61eeca2e0e1aa9bcfa2c4ad3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:40:22.689Z"
+          },
+          "sig": "hSS3Uf2V5uiNSGuOddRyuz-Vox2k3Z3i7T_LKYgunIFdkT77XYyHES8JamfURrIBIsJN_oeh10EbyQdth4NoAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Spastin tethers lipid droplets to peroxisomes and directs fatty acid trafficking through ESCRT-III."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31227594%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a8d0f18f5ba1e8b65b175361489765326eb9d3f6e87085eebb902facb3070e7c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31227594"
+    }
+  ]
+}
