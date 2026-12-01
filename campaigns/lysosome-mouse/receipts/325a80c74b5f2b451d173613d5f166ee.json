@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33174843",
+  "root": "4d2e48b090972fac76281d276149b902f8001e8fc39f8414cac943bdc061b19c",
+  "receipt": {
+    "success": true,
+    "transaction": "4d2e48b090972fac76281d276149b902f8001e8fc39f8414cac943bdc061b19c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9e2b78fe152cfa9e397aee619f6dcc8b427885f9b6fdee8c7808cbcfb07ce208",
+            "id": "pmid:33174843",
+            "root": "4d2e48b090972fac76281d276149b902f8001e8fc39f8414cac943bdc061b19c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:47:13.799Z"
+          },
+          "sig": "ozgKoEiFOnWV2ZT4Awc6YxWqQGGdviYckASHWLhWutdoam8--mVXWaHSvvkZSlondI1_1C6DpiGehSV7gU6pDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Optimized Vivid-derived Magnets photodimerizers for subcellular optogenetics in mammalian cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33174843%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6d52f5579e472fafaa130a5c5a2fdca4997bcf917ba6ba245c9a01aad5ad18ae"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33174843"
+    }
+  ]
+}
