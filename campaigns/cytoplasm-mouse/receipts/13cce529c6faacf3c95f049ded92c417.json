@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32661310",
+  "root": "d75ff9758cb67992b31fcfd3566e3072e82bb965c0e9d7e7d684398d04f30c4d",
+  "receipt": {
+    "success": true,
+    "transaction": "d75ff9758cb67992b31fcfd3566e3072e82bb965c0e9d7e7d684398d04f30c4d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ce0b688af89e25f4fa6ac707441e03742630c9b004f669b63f39c93b66f089d9",
+            "id": "pmid:32661310",
+            "root": "d75ff9758cb67992b31fcfd3566e3072e82bb965c0e9d7e7d684398d04f30c4d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:49:23.612Z"
+          },
+          "sig": "9LXzNBANQzvJQwv4MLgW9_bt0Per_h0Tcj5KIYx8PrIoSoYPiEE50Z3Ka7pnliiRc3MgXssbSBEBM_-eoEbKCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Rab27a co-ordinates actin-dependent transport by controlling organelle-associated motors and track assembly proteins."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32661310%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cf0e9ace76b40350f5bf7bab3fca731600a093faf10ca0fd9d9fe0d8326fc841"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32661310"
+    }
+  ]
+}
