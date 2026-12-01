@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33398020",
+  "root": "34c27b85a9def5ecaa905b0ffd4e6ef764263415c2105b57c29a88b888ae01a7",
+  "receipt": {
+    "success": true,
+    "transaction": "34c27b85a9def5ecaa905b0ffd4e6ef764263415c2105b57c29a88b888ae01a7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c7fd23aa0467382c649b5c5204840f37d3445bae6f2339b2c48cfe71d4652f9c",
+            "id": "pmid:33398020",
+            "root": "34c27b85a9def5ecaa905b0ffd4e6ef764263415c2105b57c29a88b888ae01a7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:01:13.713Z"
+          },
+          "sig": "mHdlXMtKkp7LL17bzUmHzysPGhcsSPXBzG3AUFk_dwGiU5daJw7vp8Toi6QOpEXm8wAishhR481cvuqt4ei9Bg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural insights into photoactivation of plant Cryptochrome-2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33398020%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0313350526630937e0f0bea3970af8bc7d75a67dcfc641b57479459be4e6420f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33398020"
+    }
+  ]
+}
