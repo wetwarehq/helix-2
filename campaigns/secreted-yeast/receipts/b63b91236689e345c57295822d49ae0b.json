@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32780017",
+  "root": "da5505286b95b0015bdd9ae219702b3f82dd55c69d8f6b21b9e4df310e9e81a0",
+  "receipt": {
+    "success": true,
+    "transaction": "da5505286b95b0015bdd9ae219702b3f82dd55c69d8f6b21b9e4df310e9e81a0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fee498364033bb4e8048a03402dc8fba3ad07228fd361e80a24253377a86ee74",
+            "id": "pmid:32780017",
+            "root": "da5505286b95b0015bdd9ae219702b3f82dd55c69d8f6b21b9e4df310e9e81a0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:43:44.219Z"
+          },
+          "sig": "zvHqyCx1TLnadcfl_Ev3BXp9dCQ9hrX8OSQqel2b_y0e5n_2zMjTHTx4E6Mr8xSN80x8THPegyBsPRCIw3uICA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A Sec14-like phosphatidylinositol transfer protein paralog defines a novel class of heme-binding proteins."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32780017%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ad0e81c406222110e37a730247cba1784fa78f1943d3ed3ec20d95d37fc6e3b0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32780017"
+    }
+  ]
+}
