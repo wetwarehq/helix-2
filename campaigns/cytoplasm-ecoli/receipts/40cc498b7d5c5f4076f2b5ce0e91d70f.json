@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9VIW7",
+  "root": "9e912a4ad74cf062c89bf65d3e5e566ee771993287cfb5a46de933c30ba22e11",
+  "receipt": {
+    "success": true,
+    "transaction": "9e912a4ad74cf062c89bf65d3e5e566ee771993287cfb5a46de933c30ba22e11",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aee3385058161774c79b48cb78d3f6ce70a93d1cc6a5ad59efc9a56b33319034",
+            "id": "uniprot:Q9VIW7",
+            "root": "9e912a4ad74cf062c89bf65d3e5e566ee771993287cfb5a46de933c30ba22e11",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T07:43:30.059Z"
+          },
+          "sig": "d9lMOnUCwg8qD_zRLEJnAUTyGm5VimPjF96bq8Dwi6P_vcfTyAZHye2HpSA2HImrexG8iIIln-DUuX7l4MEKAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RNA-splicing ligase RtcB"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9VIW7.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:347dfdc05d5a576689e95926d8f3c33b3910c07f41c6cfe925b5bdc494b76b21"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9VIW7"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "506"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9VIW7.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a2075145d3cc47b2b56aeec5e9c78fe7e0055169961b6823629772c96f1f0319"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9VIW7"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9VD92"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38493148%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b4d8675bdd8bd29c09fb82850d9377b1aec88fd28e16025de0ba3d7966b612a4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9VIW7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "SA_pha3Rf01wutNXzeM0_Eb5p97uYVIqIwkfEEnOTLwsRrU_fcV_0lv-Z2WrbmX78cD_G_Ij9i2OKLXc5S_UAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38493148"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38493148%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b4d8675bdd8bd29c09fb82850d9377b1aec88fd28e16025de0ba3d7966b612a4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9VIW7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9qotZr08J2otSaoYTXAwp_AdqzwKW7xaK9BMZAOgTDtItxH-rn6Im_oZMii7JjRCd2kj3kzXIn5saNgOLwpFAA"
+        }
+      ]
+    }
+  ]
+}
