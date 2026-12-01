@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P35279",
+  "root": "e5f588ca9b4f7a677fedd3110fc7ee4bb56de740c1c15ae86d9bb634731cd662",
+  "receipt": {
+    "success": true,
+    "transaction": "e5f588ca9b4f7a677fedd3110fc7ee4bb56de740c1c15ae86d9bb634731cd662",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f75a9834e766d2d82408f9412365e45e9c965499e5e99d1e8cb50357f7ce0159",
+            "id": "uniprot:P35279",
+            "root": "e5f588ca9b4f7a677fedd3110fc7ee4bb56de740c1c15ae86d9bb634731cd662",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:20:00.963Z"
+          },
+          "sig": "Yrg9_ImS5hHwfcwZQNroJvhW8eliNT1YEEV0a6s3XEUzpt55Vo1e_cSBmkwjDauNX8MZLul9dQp3yt2rphH9Aw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ras-related protein Rab-6A"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P35279.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:bbf9ca3f2c526d69884569e073e7ca9e10f3e7fbb9d8fd6592856ea640004669"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35279"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "208"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P35279.json",
+        "field": "/sequence/length",
+        "digest": "sha256:8df66f64b57424391d363fd6b811fed3c430c77597da265025728bd637bad804"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35279"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q921C5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1253371%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:a44b500b7ae5f07a2ff4d7eb080bbe80ba8f6b7ba576106e5b0b696fe4771783"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35279",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1TssDsDXsVQnAYQBA6P9v5SqZ9PufaKmJDIjulkxyXaILXXFVdRD8eUwSmKBFplQuPGflNYAwgHGRmq8AcpIAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1253371"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1253371%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:a44b500b7ae5f07a2ff4d7eb080bbe80ba8f6b7ba576106e5b0b696fe4771783"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35279",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "BXqSW2R9kDBvjBaydQ4to_XVzUWu9HiImv5PHHNOSrDw-dIX1mCbozNCUyUTAXxmiyoXjefzGK38pbStBsQJDQ"
+        }
+      ]
+    }
+  ]
+}

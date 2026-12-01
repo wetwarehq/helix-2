@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q02242",
+  "root": "47853eed1c6d2c0dfee6eb80167201d495e7123c4d69eaa4112f9d3a2ae46732",
+  "receipt": {
+    "success": true,
+    "transaction": "47853eed1c6d2c0dfee6eb80167201d495e7123c4d69eaa4112f9d3a2ae46732",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f294de8d97d1d102167b2d38d2867fc8f6db8b534d6c280eae2c0946f0d64831",
+            "id": "uniprot:Q02242",
+            "root": "47853eed1c6d2c0dfee6eb80167201d495e7123c4d69eaa4112f9d3a2ae46732",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:20:46.411Z"
+          },
+          "sig": "uCtm-h6HiwgYkb0CTK4LAr60gNgeS9Dk_PKLvv9qkH8mGYzxKmAqwqQGLw5BjHtd6GEfOAphNQxiD7MuHWmjDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Programmed cell death protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q02242.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:fb9b8ffd32e881006acf547b002f0e6f0f01d06ad302c3dcaa44e0c4c9853e09"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q02242"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "288"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q02242.json",
+        "field": "/sequence/length",
+        "digest": "sha256:23c657f2efda7731a3c1990b25f318fa2eb1332208f97ab9cc2a7eac70ab5a76"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q02242"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9EP73"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1232484%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:79abb12d3115513e9f7bfcfba09deb9fa5640a012021b9ca928ba03987730bb9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q02242",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "X5kdLbyFTZXsETRvaxVu-GlMs6pQW_xs8wAJAdXFzMg2gFUG4YJmUOqTBZHlEV-UMfI7-VZWA1E2Bx6ywi7ACw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1232484"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1232484%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:79abb12d3115513e9f7bfcfba09deb9fa5640a012021b9ca928ba03987730bb9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q02242",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "L_rrjRe5HTx0-5kVJ89IVW2Ku2J0IJ4Ni0zaBILzsxoreomZPBFbCw4yssrSXF5XtBbwy0zBOyo6WMkU53xAAQ"
+        }
+      ]
+    }
+  ]
+}

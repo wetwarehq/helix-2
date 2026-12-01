@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9Z0V1",
+  "root": "bf14796d0c8ed4a1e46caf83f8212d85982f70cfc47159e4d47ff0d8b766b420",
+  "receipt": {
+    "success": true,
+    "transaction": "bf14796d0c8ed4a1e46caf83f8212d85982f70cfc47159e4d47ff0d8b766b420",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6fa87f13b5615cf3f31aef60b578cafbb4c7a127a0230536ccb595d6ee40a92d",
+            "id": "uniprot:Q9Z0V1",
+            "root": "bf14796d0c8ed4a1e46caf83f8212d85982f70cfc47159e4d47ff0d8b766b420",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:21:52.721Z"
+          },
+          "sig": "K9pD5QtJioetOcCJKeLXyUh7yLRZDrKT7ICWlflvsJWHF--lRNRDMmi7mvhp3OmI8K9RJq_GifAw9rG5vv7FDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A-type voltage-gated potassium channel KCND3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Z0V1.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:253996aa90e17e72049ede9a8ee282533d7d71257f2b1464ce6d7ad08ce72bc5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Z0V1"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "655"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Z0V1.json",
+        "field": "/sequence/length",
+        "digest": "sha256:9f6cb78c09b22a1a10564f6be4a1784327a42ff11a10a31d355435db59f44710"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Z0V1"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8VDZ4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1272002%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:cd1b50180526b8c53ab6c4194b2c1a3ad9aa3d20d18a0da76f404be0159d071a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Z0V1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "YgXJwTBQrj5HBtRU8YIH0YX-XCzPs1qVdpN0VyVXCREGeQCuK_4wwqrJJ97Su67R2tHCUZOaEKUw16YkommxBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1272002"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1272002%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:cd1b50180526b8c53ab6c4194b2c1a3ad9aa3d20d18a0da76f404be0159d071a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Z0V1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "8eILBqDA_zHbmJxZ37yimE13ccfQ1VvPDOABJX0-rxd2gIRsH6Ia_ocP1XlGsuU9D6NS7VjwsbGYXiHPKHZJBA"
+        }
+      ]
+    }
+  ]
+}
