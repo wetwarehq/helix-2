@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P35913",
+  "root": "7295dd013106ad713b1ba16b4a93aa88c2e00749bcba569d6286e4375a51b90c",
+  "receipt": {
+    "success": true,
+    "transaction": "7295dd013106ad713b1ba16b4a93aa88c2e00749bcba569d6286e4375a51b90c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b5d04472a8ec31c2c0a9d8dd68b9d75ef37d8a73e3ff8e2753d5154c757b5ef6",
+            "id": "uniprot:P35913",
+            "root": "7295dd013106ad713b1ba16b4a93aa88c2e00749bcba569d6286e4375a51b90c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:17:18.282Z"
+          },
+          "sig": "5ZmMTMjjz75GUwjqk70uR-XxDIY7fgvvrIXTTt6qr1F0PMmFKjfTy29poDrKGiEEt6aQJ5KoY2UV1yAxFPadAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Rod cGMP-specific 3',5'-cyclic phosphodiesterase subunit beta"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P35913.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2869316567d31edf9b3e5c5474bedbe9aa5bccd6525f1062bde21d337966f706"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35913"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "854"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P35913.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f0cbba2470c7c8706fe77e8d88e947ed8c33100409ffb51ae1af99af7d3077a8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35913"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:15996"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35501424%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:912733f635288360509f20b6a767913fbdbf52e1631920d70d3c660e2cbb3aaf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35913",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "JcOgNRyJAgWws_vcV-KRaG4ZLbkOogPFdIfaFVOLGhprlBqkYt_UGrgkiUHUHmi9_eVC-5o-vQB-s4KVuee7Bg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35501424"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35501424%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:912733f635288360509f20b6a767913fbdbf52e1631920d70d3c660e2cbb3aaf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35913",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "DuzkAADG6TMr0J-zLzHD8O-jTHhdIup4Xgh4l7cvr1Qa0CkjxOK4u9B6T07APRWlkZI4zMPSbeRBWUFGMbE-DA"
+        }
+      ]
+    }
+  ]
+}
