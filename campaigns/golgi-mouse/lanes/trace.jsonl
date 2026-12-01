@@ -767,3 +767,47 @@
 {"kind": "verdict", "object": "uniprot:P12968", "ok": true, "paper": "PPR493571", "sentence": "By performing affinity analysis using K d model of fit, the SORLA ectodomain was shown to interact with all three forms of IAPP ( Figure 5 C).", "subject": "uniprot:O88307", "t": "2026-12-01T06:37:26Z", "trail": [["cheap", "mature IAPP (IAPP)", true], ["cheap", "GCG", false], ["cheap", "MB", false], ["panel_a", "mature IAPP (IAPP)", true], ["panel_b", "mature IAPP (IAPP)", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
 {"kind": "verdict", "object": "uniprot:P01872", "ok": true, "paper": "PPR573669", "sentence": "The C\u03bc4-B chain of the IgM subunit (grey in Fig. 4b ) contains a central hub of residues (Asn465-Glu468) for Fc\u03bcR binding, which interacts with all three CDR loops on Fc\u03bcR ( Fig. 4b ) including CDR1 (Arg45), CDR2 (Thr60/Ser63/Thr65) and CDR3 (Thr110/Asp111).", "subject": "uniprot:A1KXC4", "t": "2026-12-01T06:37:31Z", "trail": [["cheap", "C\u03bc4-B chain of the IgM subunit (Ighm)", true], ["cheap", "CRP", false], ["cheap", "TTR", false], ["panel_a", "C\u03bc4-B chain of the IgM subunit (Ighm)", true], ["panel_b", "C\u03bc4-B chain of the IgM subunit (Ighm)", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
 {"kind": "verdict", "object": "uniprot:P00813", "ok": false, "paper": "PPR728990", "sentence": "However, ADA1 has a relatively low affinity for CD26 (K d = 1.8 \u22128 M) 44 ; thus, we conducted assessments to determine the efficacy of ADA1-CD26 binding, specifically by measuring the presence of ADA1 on the surface of CD26-positive Jurkat T cells.", "subject": "uniprot:P27487", "t": "2026-12-01T06:37:37Z", "trail": [["cheap", "ADA1", true], ["cheap", "TTR", false], ["cheap", "GAPDH", false], ["panel_a", "ADA1", true], ["panel_b", "ADA1", false], ["strong", "ADA1", false]]}
+{"chars": 1998, "kind": "distil", "n": 1, "paper": "PPR545397", "t": "2026-12-01T06:42:13Z"}
+{"code": "unresolved", "gene": "NTD", "kind": "refuse", "paper": "PPR545397", "partner": "9-O-acetyl \u03b12\u20138-linked disialic acid", "t": "2026-12-01T06:42:14Z"}
+{"kind": "skip", "paper": "PPR973252", "t": "2026-12-01T06:42:14Z", "why": "no cue window"}
+{"chars": 3417, "kind": "distil", "n": 2, "paper": "PPR395400", "t": "2026-12-01T06:42:16Z"}
+{"kind": "skip", "paper": "PPR904524", "t": "2026-12-01T06:42:18Z", "why": "no cue window"}
+{"chars": 575, "kind": "distil", "n": 0, "paper": "PPR799918", "t": "2026-12-01T06:42:18Z"}
+{"kind": "skip", "paper": "PPR962195", "t": "2026-12-01T06:42:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR813232", "t": "2026-12-01T06:42:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1220283", "t": "2026-12-01T06:42:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR668735", "t": "2026-12-01T06:42:18Z", "why": "no cue window"}
+{"chars": 1116, "kind": "distil", "n": 0, "paper": "PPR978935", "t": "2026-12-01T06:42:19Z"}
+{"chars": 2505, "kind": "distil", "n": 2, "paper": "PPR175492", "t": "2026-12-01T06:42:21Z"}
+{"code": "unresolved", "gene": "MSPL", "kind": "refuse", "paper": "PPR175492", "partner": "decanoyl\u2013RVKR\u2013cmk", "t": "2026-12-01T06:42:22Z"}
+{"code": "unresolved", "gene": "MSPL", "kind": "refuse", "paper": "PPR175492", "partner": "decanoyl\u2013RVKR\u2013cmk", "t": "2026-12-01T06:42:22Z"}
+{"kind": "skip", "paper": "PPR993629", "t": "2026-12-01T06:42:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR896892", "t": "2026-12-01T06:42:22Z", "why": "no cue window"}
+{"chars": 2397, "kind": "distil", "n": 2, "paper": "PPR443063", "t": "2026-12-01T06:42:24Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR443063", "t": "2026-12-01T06:42:24Z"}
+{"code": "unresolved", "gene": "AAVR", "kind": "refuse", "paper": "PPR443063", "partner": "AAV5", "t": "2026-12-01T06:42:25Z"}
+{"chars": 2627, "kind": "distil", "n": 1, "paper": "PPR562104", "t": "2026-12-01T06:42:27Z"}
+{"code": "unresolved", "gene": "HSV-1 gC", "kind": "refuse", "paper": "PPR562104", "partner": "heparan sulfate", "t": "2026-12-01T06:42:28Z"}
+{"kind": "skip", "paper": "PPR660664", "t": "2026-12-01T06:42:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1059663", "t": "2026-12-01T06:42:28Z", "why": "no cue window"}
+{"chars": 678, "kind": "distil", "n": 0, "paper": "PPR735308", "t": "2026-12-01T06:42:29Z"}
+{"kind": "skip", "paper": "PPR949977", "t": "2026-12-01T06:42:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR899612", "t": "2026-12-01T06:42:29Z", "why": "no cue window"}
+{"chars": 646, "kind": "distil", "n": 1, "paper": "PPR824899", "t": "2026-12-01T06:42:30Z"}
+{"code": "unresolved", "gene": "GFP", "kind": "refuse", "paper": "PPR824899", "partner": "Nup96", "t": "2026-12-01T06:42:32Z"}
+{"chars": 439, "kind": "distil", "n": 0, "paper": "PPR807737", "t": "2026-12-01T06:42:32Z"}
+{"kind": "skip", "paper": "PPR760213", "t": "2026-12-01T06:42:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR911554", "t": "2026-12-01T06:42:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1120330", "t": "2026-12-01T06:42:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR984933", "t": "2026-12-01T06:42:32Z", "why": "no cue window"}
+{"chars": 652, "kind": "distil", "n": 0, "paper": "PPR262373", "t": "2026-12-01T06:42:34Z"}
+{"chars": 709, "kind": "distil", "n": 2, "paper": "PPR743030", "t": "2026-12-01T06:42:35Z"}
+{"code": "unresolved", "gene": "Vdac1", "kind": "refuse", "paper": "PPR743030", "partner": "TF-Spa", "t": "2026-12-01T06:42:38Z"}
+{"code": "unresolved", "gene": "Vdac1", "kind": "refuse", "paper": "PPR743030", "partner": "TF-Sph", "t": "2026-12-01T06:42:40Z"}
+{"kind": "skip", "paper": "PPR898300", "t": "2026-12-01T06:42:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR303405", "t": "2026-12-01T06:42:40Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q8R2E9", "ok": true, "paper": "PPR395400", "sentence": "Thus, we asked whether EROS interacts directly with gp91 phox .", "subject": "uniprot:Q61093", "t": "2026-12-01T06:42:44Z", "trail": [["cheap", "EROS (Ero1lb)", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["panel_a", "EROS (Ero1lb)", true], ["panel_b", "EROS (Ero1lb)", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:Q8R2E9", "ok": true, "paper": "PPR395400", "sentence": "Furthermore, NanoBiT analysis using a LgBiT-EROS and P2X7-SmBiT pair constructs in HEK293 resulted in luminescence production, showing that the interaction between P2X7 and EROS was direct ( Figure 5H ).", "subject": "uniprot:Q9Z1M0", "t": "2026-12-01T06:42:48Z", "trail": [["cheap", "EROS (Ero1lb)", true], ["cheap", "CALM1", false], ["cheap", "TTR", false], ["panel_a", "EROS (Ero1lb)", true], ["panel_b", "EROS (Ero1lb)", true], ["panel_a", "GAPDH", false], ["panel_b", "GAPDH", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9Z1M0\"}", "kind": "refused", "page": "uniprot:Q9Z1M0", "status": 503, "t": "2026-12-01T06:43:59Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:36421765\"}", "kind": "refused", "page": "pmid:36421765", "status": 503, "t": "2026-12-01T06:44:48Z"}
+{"candidates": 2, "kind": "turn", "papers": 30, "released": 2, "sealed": 3, "spent": 6.2041, "t": "2026-12-01T06:45:07Z"}
