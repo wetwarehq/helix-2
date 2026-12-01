@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36174678",
+  "root": "15c34cfb4040cb0b44aba8867ad621ba86e1bd56edb3ffdd3d9e29b40c659bed",
+  "receipt": {
+    "success": true,
+    "transaction": "15c34cfb4040cb0b44aba8867ad621ba86e1bd56edb3ffdd3d9e29b40c659bed",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dd65063113f925f70fe98b2cee8f1376996badb1e34cd1b2f06c3ec17f248f86",
+            "id": "pmid:36174678",
+            "root": "15c34cfb4040cb0b44aba8867ad621ba86e1bd56edb3ffdd3d9e29b40c659bed",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:24:45.315Z"
+          },
+          "sig": "NTMAEt_x8JLl38VBjWo9H5GdR_pHI5GM87uD6bM2zPKGv-T7ZerfR8OlJUudXALFbRuADxbguN6HsiZfM87VCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Improved mammalian retromer cryo-EM structures reveal a new assembly interface."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36174678%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bc8e191ddf4e10e702729247bc16f3eaa16875c781ae13b33a9883b58e3efdc3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36174678"
+    }
+  ]
+}
