@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P42898",
+  "root": "e52fcf95cd121083721995e606c4f1f51fa7a35555633095b17092c1751e774c",
+  "receipt": {
+    "success": true,
+    "transaction": "e52fcf95cd121083721995e606c4f1f51fa7a35555633095b17092c1751e774c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8d4f01d4f199784b66006b17c64ab6474d3d222a47f349889d8003fd088acf32",
+            "id": "uniprot:P42898",
+            "root": "e52fcf95cd121083721995e606c4f1f51fa7a35555633095b17092c1751e774c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:59:04.862Z"
+          },
+          "sig": "1ZiBKBWtGdCitMv8VCpdiwkgJPIrHADZ9RCRhKqAskZfbQDXu_h9ozi6q70jOpqSXvbp_6TlLkw18w-pqxPbCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Methylenetetrahydrofolate reductase (NADPH)"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P42898.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7b42086dd0772c89fc4286c44bbf21b524ac8ff6d0d06a71221440034cdb95e3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42898"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "656"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P42898.json",
+        "field": "/sequence/length",
+        "digest": "sha256:d62a7b3da232bd0ac1f7520a3b5bb57b171aec57f960f55b47b1987d4e398f68"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42898"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:24040"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38622112%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:125f12b2c644f1b78c2f27f1c45047f4f917a16b2b49b553a8bd9d51940edab5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42898",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "OvyryZYxG_YaZFG-ww5OmMR3kfVktu2fS8l2FWLMgBHWJJSGTT9c714Q0td32SKS_ZGzgWB7pun7Yx22ERMvAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38622112"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38622112%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:125f12b2c644f1b78c2f27f1c45047f4f917a16b2b49b553a8bd9d51940edab5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42898",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2CXO0am-y1AfWLWvOpbQ9ka6IWAx-zsrV0TkVf3Iq59f89zC2WH4odsbYGPI9oIemHFoiwhAD-rln4_9Mg1XDw"
+        }
+      ]
+    }
+  ]
+}
