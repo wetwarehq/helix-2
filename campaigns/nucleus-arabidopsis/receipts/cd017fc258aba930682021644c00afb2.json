@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9BTE3",
+  "root": "1e2135236851a4759b6d463022ddc30911548da0445100247fa0f60abb751ee5",
+  "receipt": {
+    "success": true,
+    "transaction": "1e2135236851a4759b6d463022ddc30911548da0445100247fa0f60abb751ee5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cc34da1a384df4955a9d8a9871dde5e23537ea86770ac221928f2ce4b47435d3",
+            "id": "uniprot:Q9BTE3",
+            "root": "1e2135236851a4759b6d463022ddc30911548da0445100247fa0f60abb751ee5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:43:54.735Z"
+          },
+          "sig": "5C9PmHWHb3N70-Q1kxuLgq_ub8Sqp3lurptJfRrs9mR6Vb6ZLcgjuwHc-t_CnqYy8FKGAFLcWk7uH1E0Ge12CA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mini-chromosome maintenance complex-binding protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BTE3.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0eff33997d38935686b27b07f7525f86bf5fd81a96364df6dfda531c2fa2bed4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BTE3"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "642"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BTE3.json",
+        "field": "/sequence/length",
+        "digest": "sha256:68fcd1eb684859a314bbf7f7c99037cead480f5bb209ccd4725bd319423e832f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BTE3"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P33991"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35438632%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:92b4f57344794fdd9fe3690caf1c5c06b559c47d1567f177175f14338b2d25dc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BTE3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_jBENIX1sJr-AYxRX0K__NqRrz_msIzbAffukjE3-iWd2ePtn6_bjFLberpFKymln9Gfu2u8XkaeHhXl4i37AA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35438632"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35438632%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:92b4f57344794fdd9fe3690caf1c5c06b559c47d1567f177175f14338b2d25dc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BTE3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "LunofDZpHxyOVIWcGLPwaVK4CsycYQyvNs_7aGcSFpq0RQc6eIWIpPN-2xN0guhQZRw1yxsmmv2aZHL4UBSsBA"
+        }
+      ]
+    }
+  ]
+}
