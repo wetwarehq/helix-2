@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40781223",
+  "root": "6fb168c43175bbb8bda9451f2b7333e1da1856596729274e635615e69de23b37",
+  "receipt": {
+    "success": true,
+    "transaction": "6fb168c43175bbb8bda9451f2b7333e1da1856596729274e635615e69de23b37",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "39dea7c01e857837e84df58c3fb03f2f575613f5ee5afe6eaeea667a30799333",
+            "id": "pmid:40781223",
+            "root": "6fb168c43175bbb8bda9451f2b7333e1da1856596729274e635615e69de23b37",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:37:21.021Z"
+          },
+          "sig": "FJocLpWbKkzJW9fHfR7krbm89AHKh91byyIDop7t-lLFIlpEivXj1DWrU2bDAQ1nNYxZUA-pE-0siNLWq_VvBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Glial reactivity and cognitive decline follow chronic heterochromatin loss in neurons."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40781223%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a12d5487c829117fc67b0688f11f5fee2b8ad2d4d95e169118adfef069a56f58"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40781223"
+    }
+  ]
+}
