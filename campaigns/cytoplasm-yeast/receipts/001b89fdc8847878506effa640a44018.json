@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34489436",
+  "root": "70c34b8329a147435be26ae689cb80519f4be99a2708190787b59fa35d3835c3",
+  "receipt": {
+    "success": true,
+    "transaction": "70c34b8329a147435be26ae689cb80519f4be99a2708190787b59fa35d3835c3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a5a831a87969af68c163ab0f25e60b2a51d283855cb905fee3c9c0a2d6ee9081",
+            "id": "pmid:34489436",
+            "root": "70c34b8329a147435be26ae689cb80519f4be99a2708190787b59fa35d3835c3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:03:17.934Z"
+          },
+          "sig": "FoSZ17n5V2Shq-vH3ptEfV4wjWgCiIKSuZODHDtIaU5jUBwvG6YuzFd9MxByOyMmShILeJJqwAU7yJdHac4oAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structure and efflux mechanism of the yeast pleiotropic drug resistance transporter Pdr5."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34489436%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bb18ad5dc6773be2d8d5647656260d8113ac1639807f92fb68bb74220390fc38"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34489436"
+    }
+  ]
+}
