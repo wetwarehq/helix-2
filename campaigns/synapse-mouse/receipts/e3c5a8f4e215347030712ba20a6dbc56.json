@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q14982",
+  "root": "3e6248f3527d5652014af1910fce1afd5454f6560c4a89826ca78f7d25a68e2c",
+  "receipt": {
+    "success": true,
+    "transaction": "3e6248f3527d5652014af1910fce1afd5454f6560c4a89826ca78f7d25a68e2c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "52031fa6cb12d1c2ed8849bcc6f6d843d2bdc7e10a6bdfd120a3b2402f416383",
+            "id": "uniprot:Q14982",
+            "root": "3e6248f3527d5652014af1910fce1afd5454f6560c4a89826ca78f7d25a68e2c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:55:02.728Z"
+          },
+          "sig": "wEMIqP1Jf7OCLihQb4BBQAmyRo4DO8LJG3KLaVbeLQQyrItQDYmugp154dLxp3xjC0Lorzx8Jc2HCfnPOprPDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Opioid-binding protein/cell adhesion molecule"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14982.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:748aba5fde7f32caf104627c9dacaecde7406b8e35fd48cac4bb9f14d7227b73"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14982"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "345"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14982.json",
+        "field": "/sequence/length",
+        "digest": "sha256:da70dfa4d9f95ac979f921e8e623358236313f334afcd06cddf8a5621cf6a1e9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14982"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P42262"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41248277%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:afd4f11e1fb670ae27f6047f703de1b1dffb8d022cef51f662ed4e8d922ee3fc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14982",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "dR-nmiJk8CKQOZpYv20H6HshtwT4HM8Oc3kyYECSbG9xu6XULJtW9FNAMx_2M8ubYsdiN7ozqN-6r4lsr9GxBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41248277"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41248277%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:afd4f11e1fb670ae27f6047f703de1b1dffb8d022cef51f662ed4e8d922ee3fc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14982",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "OiI5Vh11nl6Rmquh6CPxqb6H3V4Z6LRUxdsUlTxShLj2ZvMhSkKCG5RsJqA6KBo-KNjZuaILU6mxiC9CzSoADA"
+        }
+      ]
+    }
+  ]
+}
