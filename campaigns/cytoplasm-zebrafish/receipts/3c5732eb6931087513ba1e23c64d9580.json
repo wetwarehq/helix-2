@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32946136",
+  "root": "bf1a6dea7a1157b9e939ccc479b66541e3c9aab2e8e97d555fc75250e92425d8",
+  "receipt": {
+    "success": true,
+    "transaction": "bf1a6dea7a1157b9e939ccc479b66541e3c9aab2e8e97d555fc75250e92425d8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5561667561cdf5f00e1154a2a93c55034ae29721cba2a7f294ff1ed8f77c32c0",
+            "id": "pmid:32946136",
+            "root": "bf1a6dea7a1157b9e939ccc479b66541e3c9aab2e8e97d555fc75250e92425d8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:40:03.966Z"
+          },
+          "sig": "bZZ59ATtTMewAIilo0TzIVwHnVsjfXEWMFYP3CmfPDhdLycYqWAYI_Ge0KqOBmIWpEgliR3Ig8v2JrTp78p4AA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RNA localization and co-translational interactions control RAB13 GTPase function and cell migration."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32946136%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:33ce607f2824cf8dbc5cdf091b568b7b1935dde4457a8862b2bc1d5b271c7210"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32946136"
+    }
+  ]
+}
