@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P14618",
+  "root": "e835d038106737f42357b5a78c5806a9a45755c56e6f3d82ce591c5e2c2c6c39",
+  "receipt": {
+    "success": true,
+    "transaction": "e835d038106737f42357b5a78c5806a9a45755c56e6f3d82ce591c5e2c2c6c39",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "97d0fddbc632792d32de94fa997cf0f16eada4220c6a91038f69d12f744f8983",
+            "id": "uniprot:P14618",
+            "root": "e835d038106737f42357b5a78c5806a9a45755c56e6f3d82ce591c5e2c2c6c39",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:31:20.718Z"
+          },
+          "sig": "w3OLfbN31SNthj9q6UYjaufiN6SqxGWsusCdS-370uS4DT9VgEJaDzKoJk8h7guzHFR3EoNm3Gr30gOQF-eoAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Pyruvate kinase PKM"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P14618.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:19055a57c9623cd236f20807505fa3a02fc3ac01a00b147d4a771f72f0d2d831"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P14618"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "531"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P14618.json",
+        "field": "/sequence/length",
+        "digest": "sha256:891d46993a36d78392247c642138cede01d9841daab1d945709755b5194597c4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P14618"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q04206"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39264698%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1ad532421ae34d94b25947d41f1192b3cabbdd1b4b97fa6181671c57b8fb9315"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P14618",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "4EMtBsyGGxnqf0mK8o4od_Qhg5bSdVsztYFcImiY_LBuQ5xZbba_yoe7hxWj4SKTSqknVIHx2iUfhm8QhUXODw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P40763"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39264698%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1ad532421ae34d94b25947d41f1192b3cabbdd1b4b97fa6181671c57b8fb9315"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P14618",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1qijIw5mNtHtHF0RDUT3WohIIEqJogMJ9zLuUH_SFdqHRHL8qec6xB-vH38VQTGPGaeIktKwFYQfZEs1piTYBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39264698"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39264698%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1ad532421ae34d94b25947d41f1192b3cabbdd1b4b97fa6181671c57b8fb9315"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P14618",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Blkc7kIg0e7eU9toibvNdqKyl2nALLzG414FgSEjl0ItSFulL8BZpIMxfSppAS2qqWHeQYuHE3tcWCbU8elDDA"
+        }
+      ]
+    }
+  ]
+}
