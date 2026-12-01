@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32315567",
+  "root": "099f9fc82cf7fbd57767163e9aaa6a5afe1a3d1f1211df26b329ed673011acf7",
+  "receipt": {
+    "success": true,
+    "transaction": "099f9fc82cf7fbd57767163e9aaa6a5afe1a3d1f1211df26b329ed673011acf7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "667eeb9da2887bca1da4a9e725054627d879cabfc59f43708e3fe5cff1f682bd",
+            "id": "pmid:32315567",
+            "root": "099f9fc82cf7fbd57767163e9aaa6a5afe1a3d1f1211df26b329ed673011acf7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:29:26.903Z"
+          },
+          "sig": "DqJATsSgGSoYK-i3BvpwFD8LER1i0EjV22Dg5yvTB_JMg8mM9fG6J25TocHmtOxiIcN2-Ww1HK5ybByoctwOCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Zinc-\u03b12-glycoprotein as an inhibitor of amine oxidase copper-containing 3."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32315567%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c85e6248e0f89d55f25a082b379c42ea47cea7ac28b5cd739ecf28a10e114e09"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32315567"
+    }
+  ]
+}
