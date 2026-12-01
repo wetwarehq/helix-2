@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30858340",
+  "root": "fd223f0d8878da83d2e0ba2f742ac71f1668095efd48818ae020271bf9cca82e",
+  "receipt": {
+    "success": true,
+    "transaction": "fd223f0d8878da83d2e0ba2f742ac71f1668095efd48818ae020271bf9cca82e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9767d16fe4d70c0cf9209b80f448eb8c07d264bf1d2e2517d1d4aacdb4dbde16",
+            "id": "pmid:30858340",
+            "root": "fd223f0d8878da83d2e0ba2f742ac71f1668095efd48818ae020271bf9cca82e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:46:38.487Z"
+          },
+          "sig": "UMjITWjLToLAGO9PDJ8pDQUkiwWurm35B1VtAfRRWP5Wn7w6JoOxqWr6mREe2C0fdkYi8_1ZfHhfVz_xJnv2Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "KMT1 family methyltransferases regulate heterochromatin-nuclear periphery tethering via histone and non-histone protein methylation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30858340%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:309b3afcf71d60aae4005244fdcfa12e02c19ae3ab19bf8fef2db83a51329a54"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30858340"
+    }
+  ]
+}
