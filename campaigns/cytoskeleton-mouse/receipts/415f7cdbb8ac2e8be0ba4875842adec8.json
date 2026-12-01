@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q7M759",
+  "root": "9ca876869e97c002a54127be5e8f15e700085a123436ed4d2b945edffdd54561",
+  "receipt": {
+    "success": true,
+    "transaction": "9ca876869e97c002a54127be5e8f15e700085a123436ed4d2b945edffdd54561",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5cc8578a0c789371ba2999008dc9543bc82c193ee1bf5c4fda5fcd26a9f8a5e6",
+            "id": "uniprot:Q7M759",
+            "root": "9ca876869e97c002a54127be5e8f15e700085a123436ed4d2b945edffdd54561",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:16:40.906Z"
+          },
+          "sig": "RvGrMPUua26M83PtFeP4VJTegt-fqxdsJoeaVsCj30PwtXsOWDuDxW5s-uIHOZ9Q7gAOXrG59Mp2jKz8ZBp2Dg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Alpha/beta hydrolase domain-containing protein 17B"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q7M759.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:5917f46664ae725e2a1c1ceb55a853b7e197d39be9a642c5d74e7913035af53c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7M759"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "288"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q7M759.json",
+        "field": "/sequence/length",
+        "digest": "sha256:23c657f2efda7731a3c1990b25f318fa2eb1332208f97ab9cc2a7eac70ab5a76"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7M759"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P46735"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40025044%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2c7df32b89d3f88bd2c119ea019b5500ce6079684e4eaf45bf8b3594a536d144"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7M759",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "OC89wOvz0KTBEmQ92pBztUpoEALz4mQgnFzw_DFYIdQ9z_a47E08NjYiBsyZeMcrtFiqSu3JrlCB_TdoxIUFDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40025044"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40025044%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2c7df32b89d3f88bd2c119ea019b5500ce6079684e4eaf45bf8b3594a536d144"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7M759",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "BQae3OH8lfUMCmm1Rm8F6LkE8L3JPduVf_i_wT9IsQ2hLJd2t9ZJ8exBqjl4TfZn_EN0d1ce_UPkyDyCdbilDA"
+        }
+      ]
+    }
+  ]
+}
