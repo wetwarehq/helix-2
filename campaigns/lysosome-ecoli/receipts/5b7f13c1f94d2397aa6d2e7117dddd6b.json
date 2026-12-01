@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9P253",
+  "root": "0e4c156563ec69329750ccbe99ad995353078a4ab72079610f29ac871b82faa8",
+  "receipt": {
+    "success": true,
+    "transaction": "0e4c156563ec69329750ccbe99ad995353078a4ab72079610f29ac871b82faa8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e1a3dd753f4ce9b4b5ae802708b1f71da07bee61fbee301994923bd69f649067",
+            "id": "uniprot:Q9P253",
+            "root": "0e4c156563ec69329750ccbe99ad995353078a4ab72079610f29ac871b82faa8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:38:28.888Z"
+          },
+          "sig": "y522JyLnqTy2EdH2ZA-XMUnLOvFTMvoph7UysU1AH_kudMMVhi4SFgn324eYRA-ER9HkArOQ-uSGPf3cvK82CA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Vacuolar protein sorting-associated protein 18 homolog"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9P253.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:fe32beab4acd0a92c57e2f8b94f512f18d98ac333722ff473cebb04e4bc842ec"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9P253"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "973"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9P253.json",
+        "field": "/sequence/length",
+        "digest": "sha256:c24cf8d31cf7e596ba052b7ed00f169b1c2bafb941b01e277910a1c8263c3e89"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9P253"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P49754"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28931724%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e039bdda65e456ae80e64318c68d273042469098c1e1d6c1206ef8c7f14fa06b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9P253",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "gNetDWj4qu_TCjst_fhbKoDZY934kAF82Lvfaf_kH2MgozoLA874LrkVjyfDG7qbPhlMbYbZLQCeleNsEnvUBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:28931724"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28931724%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e039bdda65e456ae80e64318c68d273042469098c1e1d6c1206ef8c7f14fa06b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9P253",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "t1cHuFKB6ruCVYvBy2GCjZiSVfTrWmR9r2zlGyO9FI2sDqGAFj_wBVNZ0yMQpFugEa0kVCOMljNEU-1rMJySAQ"
+        }
+      ]
+    }
+  ]
+}
