@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q6ZPV2",
+  "root": "f86352c1f2dcf6691b802bb687aac5e9ed14fd86f1a1d961f8b72aa468d255bb",
+  "receipt": {
+    "success": true,
+    "transaction": "f86352c1f2dcf6691b802bb687aac5e9ed14fd86f1a1d961f8b72aa468d255bb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bd44c48ef40309939bfac6496890f1e150d6ad4dc4011591fd7f771a81d79abb",
+            "id": "uniprot:Q6ZPV2",
+            "root": "f86352c1f2dcf6691b802bb687aac5e9ed14fd86f1a1d961f8b72aa468d255bb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:48:42.976Z"
+          },
+          "sig": "gofIQ2CSHDsS7md80PwaAcyOe8HbhKAhqmsJTr3w7UIKijvYWe9EcKTdrFU48AFDO-6S28j8Qr1RY4ueNNRQCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Chromatin-remodeling ATPase INO80"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6ZPV2.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:8304f926c4714a6f07b8d01e28796fd8e5c032f6dac302f4057b175980543ab5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6ZPV2"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1559"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6ZPV2.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1e797595727addd0e2663019e48d48a6f1dd555174ab126d482d40a5c752988b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6ZPV2"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9CZ52"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39405305%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b1772ae04e9b5e81cdb80846c5043441c141f60675add33d4351483aab82e8a6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6ZPV2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "-WT0v5RzQ9edI2j-YFL0_obphs0xtR8xYZNlE4SYSnUcE-0E5NReIdggMCHygv2GGKlYg9QlGX2lOTWM1LL_BA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q5PSV9"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39405305%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b1772ae04e9b5e81cdb80846c5043441c141f60675add33d4351483aab82e8a6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6ZPV2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "TVCCqNgq_YjKWv32nMAHDHgukAYPPu4zPKAZ-PjVXC-PV5KuKBmHiUpEsfzfeZ_wIDfKQBwd7F1_h6GRlcWpCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39405305"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39405305%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b1772ae04e9b5e81cdb80846c5043441c141f60675add33d4351483aab82e8a6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6ZPV2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "PfjNNvJ07V8KsOIxSJojX7qvj_Tk8Q0oW0aBu0bstDMKkDe4LQmI7EkpDa2zp6-T8EwzVyFcWynPJ2VbrFHdBA"
+        }
+      ]
+    }
+  ]
+}
