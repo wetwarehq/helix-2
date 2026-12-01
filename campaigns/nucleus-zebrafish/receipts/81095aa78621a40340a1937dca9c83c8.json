@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34542605",
+  "root": "06f6c848d5a0cf824272e0d7d6a057abade82a3e8c1b63a308af712bae38c505",
+  "receipt": {
+    "success": true,
+    "transaction": "06f6c848d5a0cf824272e0d7d6a057abade82a3e8c1b63a308af712bae38c505",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c5a418b57cc3f205e8e071d06d3b2dec5cc2ef9ceb64194efde61c1d9b87beb1",
+            "id": "pmid:34542605",
+            "root": "06f6c848d5a0cf824272e0d7d6a057abade82a3e8c1b63a308af712bae38c505",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:55:45.619Z"
+          },
+          "sig": "83Sfc235hzjuLmYnmT80mJY66bQNKkVpGaI04dH5M0GwVCkz6PU6kJE2IfRVB1N27LxE8nSP7Nh_-YbUHTmZBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Suppressing STAT3 activity protects the endothelial barrier from VEGF-mediated vascular permeability."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34542605%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f43146bd3dc2367f605325be5b225282c1b8b7a7d6b573c33d437ebf43818781"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34542605"
+    }
+  ]
+}
