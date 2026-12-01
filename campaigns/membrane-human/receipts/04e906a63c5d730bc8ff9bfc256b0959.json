@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P49366",
+  "root": "5a0160d98afa516cc51708ab57fd2e5d45c6d07dd357ecc91bcbb5af38c0144d",
+  "receipt": {
+    "success": true,
+    "transaction": "5a0160d98afa516cc51708ab57fd2e5d45c6d07dd357ecc91bcbb5af38c0144d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d53ab0d0efb6ad6ea77b039ea07f68f901828f8ee9bcbae4959468342be91c3a",
+            "id": "uniprot:P49366",
+            "root": "5a0160d98afa516cc51708ab57fd2e5d45c6d07dd357ecc91bcbb5af38c0144d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:44:03.151Z"
+          },
+          "sig": "MGUnIRMPpbiZRSQgvGqP59s-HOgRyjUz_ngGTKslmQARjkGazhYH0XLzri-hp-BziMcckXxI7GXcY4ENF9QEDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Deoxyhypusine synthase"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P49366.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c444aa7a9808c006d70995592e0e4965de9d2afce10f3dd31cf23332fa373e6b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P49366"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "369"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P49366.json",
+        "field": "/sequence/length",
+        "digest": "sha256:5f193b350c8aba4883dedf97367ef3080821470661d0a2e1faf420a300cb5ca8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P49366"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:9332"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42694444%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:57d1db01b34540fbb4e9150e784f1accc80c005f0e1247188ac2241e52268e42"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P49366",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "MNZQBKrWekO5lonwHhXVdzdNyivdZMoBu7lozYEipRRoOlJIBEKMWvBEBfcpTlGvDXjMEOTcFhcYuCDrokluBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42694444"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42694444%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:57d1db01b34540fbb4e9150e784f1accc80c005f0e1247188ac2241e52268e42"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P49366",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "dplT8Bst7ZQN5EntqQBeVbS46iJzzaSzTh3zth9c0jqwhw2aTe_uTJMitVluuVGh_y6lGkwMhdsC9jPMDVrQCA"
+        }
+      ]
+    }
+  ]
+}
