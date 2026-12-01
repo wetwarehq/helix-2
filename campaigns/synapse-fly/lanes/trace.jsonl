@@ -234,3 +234,39 @@
 {"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P34082\"}", "kind": "refused", "page": "uniprot:P34082", "status": 503, "t": "2026-12-01T02:39:10Z"}
 {"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P34082\"}", "kind": "refused", "page": "uniprot:P34082", "status": 503, "t": "2026-12-01T02:39:54Z"}
 {"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 5.8978, "t": "2026-12-01T02:40:05Z"}
+{"kind": "skip", "paper": "PPR643453", "t": "2026-12-01T02:53:03Z", "why": "no cue window"}
+{"chars": 1222, "kind": "distil", "n": 0, "paper": "PPR278287", "t": "2026-12-01T02:53:04Z"}
+{"kind": "skip", "paper": "PPR765232", "t": "2026-12-01T02:53:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR588595", "t": "2026-12-01T02:53:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR402769", "t": "2026-12-01T02:53:04Z", "why": "no cue window"}
+{"chars": 2077, "kind": "distil", "n": 1, "paper": "PPR80028", "t": "2026-12-01T02:53:05Z"}
+{"kind": "skip", "paper": "PPR468247", "t": "2026-12-01T02:53:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR85301", "t": "2026-12-01T02:53:06Z", "why": "no cue window"}
+{"chars": 2041, "kind": "distil", "n": 0, "paper": "PPR416285", "t": "2026-12-01T02:53:07Z"}
+{"chars": 715, "kind": "distil", "n": 0, "paper": "PPR154501", "t": "2026-12-01T02:53:08Z"}
+{"chars": 1107, "kind": "distil", "n": 0, "paper": "PPR294704", "t": "2026-12-01T02:53:09Z"}
+{"chars": 696, "kind": "distil", "n": 0, "paper": "PPR358138", "t": "2026-12-01T02:53:10Z"}
+{"kind": "skip", "paper": "PPR734630", "t": "2026-12-01T02:53:10Z", "why": "no cue window"}
+{"chars": 779, "kind": "distil", "n": 0, "paper": "PPR363921", "t": "2026-12-01T02:53:11Z"}
+{"kind": "skip", "paper": "PPR78546", "t": "2026-12-01T02:53:11Z", "why": "no full text"}
+{"chars": 1322, "kind": "distil", "n": 0, "paper": "PPR715496", "t": "2026-12-01T02:53:13Z"}
+{"kind": "skip", "paper": "PPR583186", "t": "2026-12-01T02:53:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR404736", "t": "2026-12-01T02:53:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR224985", "t": "2026-12-01T02:53:13Z", "why": "no cue window"}
+{"chars": 1092, "kind": "distil", "n": 1, "paper": "PPR99060", "t": "2026-12-01T02:53:14Z"}
+{"code": "unresolved", "gene": "Tkv", "kind": "refuse", "paper": "PPR99060", "partner": "Mad", "t": "2026-12-01T02:53:15Z"}
+{"kind": "skip", "paper": "PPR357512", "t": "2026-12-01T02:53:15Z", "why": "no cue window"}
+{"chars": 1223, "kind": "distil", "n": 0, "paper": "PPR608407", "t": "2026-12-01T02:53:15Z"}
+{"chars": 882, "kind": "distil", "n": 0, "paper": "PPR351150", "t": "2026-12-01T02:53:16Z"}
+{"kind": "skip", "paper": "PPR8482", "t": "2026-12-01T02:53:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR874845", "t": "2026-12-01T02:53:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR554423", "t": "2026-12-01T02:53:16Z", "why": "no cue window"}
+{"chars": 1226, "kind": "distil", "n": 0, "paper": "PPR171961", "t": "2026-12-01T02:53:17Z"}
+{"chars": 1211, "kind": "distil", "n": 1, "paper": "PPR404891", "t": "2026-12-01T02:53:18Z"}
+{"code": "unresolved", "gene": "D400", "kind": "refuse", "paper": "PPR404891", "partner": "Na+", "t": "2026-12-01T02:53:20Z"}
+{"chars": 2319, "kind": "distil", "n": 1, "paper": "PPR358522", "t": "2026-12-01T02:53:21Z"}
+{"code": "unresolved", "gene": "PI31", "kind": "refuse", "paper": "PPR358522", "partner": "c20S", "t": "2026-12-01T02:53:23Z"}
+{"kind": "skip", "paper": "PPR725996", "t": "2026-12-01T02:53:23Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P10636", "ok": true, "paper": "PPR80028", "sentence": "Immunoblotting of BIN1-SH3-GST pull-downs with an antibody against tau confirmed that the BIN1-SH3 domain binds human 2N4R tau ( Supplementary Fig. 3A and Fig. 4A and B ).", "subject": "uniprot:O00499", "t": "2026-12-01T02:53:26Z", "trail": [["cheap", "human 2N4R tau (MAPT)", true], ["cheap", "ACTB", false], ["cheap", "MB", false], ["panel_a", "human 2N4R tau (MAPT)", true], ["panel_b", "human 2N4R tau (MAPT)", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O00499\"}", "kind": "refused", "page": "uniprot:O00499", "status": 503, "t": "2026-12-01T02:53:47Z"}
+{"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.9818, "t": "2026-12-01T02:54:06Z"}

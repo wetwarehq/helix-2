@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O00499",
+  "root": "a60f87f27fe397eddc5e87ed53aa79d207aa55e0da29a3e00eaf894dab59af1b",
+  "receipt": {
+    "success": true,
+    "transaction": "a60f87f27fe397eddc5e87ed53aa79d207aa55e0da29a3e00eaf894dab59af1b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "79ff39ed1c730d71f66c77d08e5c1ab8845057c40fe9d09e15c1744c7f5abd23",
+            "id": "uniprot:O00499",
+            "root": "a60f87f27fe397eddc5e87ed53aa79d207aa55e0da29a3e00eaf894dab59af1b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:53:57.571Z"
+          },
+          "sig": "l0vw3139pOGkHYzb-gCtrbW25GREXZ7_f7uTh7NsAttVlhowz8ZUzauZ6Mpi6r9djsZ2l7OQMGnNhVY1XXfYBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Myc box-dependent-interacting protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O00499.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ea51fb3a4b1aaf1508259210390b5c373b87c54a49f5e88b4e49526e62f2e0a7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O00499"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "593"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O00499.json",
+        "field": "/sequence/length",
+        "digest": "sha256:d4e33e2934280979f580a63f992daa7d0de2cd64a145d5c403a75c3dc5c0004e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O00499"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P10636"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32500121%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:49f891bb24b3a64a53a0ce34750e4be5289826866779bd1b8cbcbe53380b73d3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O00499",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "adG8VKmW5l04-g_0HXbSFSy3IcmMwGQ1W-GqV2HTOnzvBL5oQfKIAZHRelmheGtFwSLIKKdX1ImuWdO0WnF9Dg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32500121"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32500121%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:49f891bb24b3a64a53a0ce34750e4be5289826866779bd1b8cbcbe53380b73d3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O00499",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2PvAfhPW4dQTsHsoXgH7BnPqSJ4ErX3pHCNzZsPT0gv5NEmMvjv3ze5svKZu-6-xPvD6z6Zo8JrPKGZSgAWdAg"
+        }
+      ]
+    }
+  ]
+}
