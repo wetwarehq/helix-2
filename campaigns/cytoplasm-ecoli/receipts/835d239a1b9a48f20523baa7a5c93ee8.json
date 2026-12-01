@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36127320",
+  "root": "a43e348399b8000dbed3004283ddc7b9b99d2dcec00c2c98f2c21c01b4a7c259",
+  "receipt": {
+    "success": true,
+    "transaction": "a43e348399b8000dbed3004283ddc7b9b99d2dcec00c2c98f2c21c01b4a7c259",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5d7e0af8f3b7e9e80c55c821a3f3557e8f3f0c039618756b5de732b801a1e235",
+            "id": "pmid:36127320",
+            "root": "a43e348399b8000dbed3004283ddc7b9b99d2dcec00c2c98f2c21c01b4a7c259",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:48:41.187Z"
+          },
+          "sig": "o0j6XbngWwQzfrfsBXiU4XqR8Wcc-I0ZqjuQs7gKGpiGgS9J2JFh6rvp5TGNgWKU3upXYwOOh0pHUS3ZficKBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The AAA+\u00a0ATPase RavA and its binding partner ViaA modulate E. coli aminoglycoside sensitivity through interaction with the inner membrane."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36127320%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3da1a95d98fdbf28adfcafa7eec5b63a85437ed278f6fade4d8ba6f30ffee7b0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36127320"
+    }
+  ]
+}
