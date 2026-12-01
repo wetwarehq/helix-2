@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P51587",
+  "root": "a9e5070b5e5272514d3539791428982b90244493cb2a8d4bb71fdcdd4b1bd965",
+  "receipt": {
+    "success": true,
+    "transaction": "a9e5070b5e5272514d3539791428982b90244493cb2a8d4bb71fdcdd4b1bd965",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c538e6821f2cfa5304f582885ac9ae70c3a9784126138f5154837371afd9f524",
+            "id": "uniprot:P51587",
+            "root": "a9e5070b5e5272514d3539791428982b90244493cb2a8d4bb71fdcdd4b1bd965",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:31:13.531Z"
+          },
+          "sig": "m39oBEjvoOawbrcJDGp40Y-e7F-f_624VABdTfvGZrqG4GSINvy2vp3GmGZQ0wHYb9DlIY8J-EpjP7KpPuCNCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Breast cancer type 2 susceptibility protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P51587.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:4fc1f9d390423971536ebd6dd5b09ad03f5d8ee14082c181e91caf59fa1cff6b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P51587"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "3418"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P51587.json",
+        "field": "/sequence/length",
+        "digest": "sha256:cab3c9da252d39d384da572a2f04ad33c30cc92f166c33adaaac2533ebd385c9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P51587"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P53350"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32286328%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0d9c73ac5f1137736e4083c93b885bcaaa90fd7d5cd22999ddd42e15a6b1c279"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P51587",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9ey_P0IBuYKjzudWfe4FM1QZ5xQx5M-DBGg7A37vIKHB23LcvB0vOiGs9S_ftUMqOg6m0ezg56cncJ45QUx9Bw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32286328"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32286328%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0d9c73ac5f1137736e4083c93b885bcaaa90fd7d5cd22999ddd42e15a6b1c279"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P51587",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "7hYbpLGHkHHVrK2Vt9GIHgqGoKytUNKIyFAXIxl9FuOBv9hKwccu2qLjrloXSos1XAqGnGDfMFqfz6PRoWkbAA"
+        }
+      ]
+    }
+  ]
+}
