@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:O82230",
+  "root": "c75c5a192fbec3639c817c9f6a833eea401f82bbfa3efc8c1018d58394bdea94",
+  "receipt": {
+    "success": true,
+    "transaction": "c75c5a192fbec3639c817c9f6a833eea401f82bbfa3efc8c1018d58394bdea94",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "10c804a4885d11ac8aa7a8b2f494bfe9ba1ad11b243d98f2d8547007e1cf060c",
+            "id": "uniprot:O82230",
+            "root": "c75c5a192fbec3639c817c9f6a833eea401f82bbfa3efc8c1018d58394bdea94",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:29:27.749Z"
+          },
+          "sig": "7MHCVVji3HVR_AwJSxWq5MI_19D6VecH-JyDi607Nj_hMzfg2zlD1-Mg5ycNxkjOlrchTs5uaiJtkvFUHdfGDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nucleoid-associated protein At2g24020, chloroplastic"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O82230.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1a6ee30c13ca54d9939d373670afc8f16606c7c08be909e286d5ba2b934a35cc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O82230"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "182"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O82230.json",
+        "field": "/sequence/length",
+        "digest": "sha256:bfa7634640c53da7cb5e9c39031128c4e583399f936896f27f999f1d58d7b37e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O82230"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9FYL3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39192033%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2d2fe8a4fae3c53b4cc3185868a96b0a088e3e733f7b990f7d59592a7e1ea595"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O82230",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "PcRX_JfDUrNddAuj_m9lxIyhq9CfCikaHEaqbovlkxM866hu6gnMBGhGyGHVH2q5JpINC22YlVklqKnIm9a2Cg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8LBP4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39192033%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2d2fe8a4fae3c53b4cc3185868a96b0a088e3e733f7b990f7d59592a7e1ea595"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O82230",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9Bi6jBcS6vcbppkhFnqhGVBVSLgW2X8oB_boCANXw99qPxHB-cc0JprnwlfmSjlWECLMPDfndqvjK5rSbvZ9CA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39192033"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39192033%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2d2fe8a4fae3c53b4cc3185868a96b0a088e3e733f7b990f7d59592a7e1ea595"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O82230",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "UQFbaWd2poDmBNPXxXzLYkbDlc-tOgWfR6enVTOR32683rsljTE3_1G4IA2EN8UXaPPIsecUiUj0FKL1hCrVCQ"
+        }
+      ]
+    }
+  ]
+}
