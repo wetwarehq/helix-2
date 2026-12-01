@@ -843,3 +843,85 @@
 {"body": "{\"code\":\"unavailable\",\"id\":\"pmid:27881437\"}", "kind": "refused", "page": "pmid:27881437", "status": 503, "t": "2026-12-01T02:28:50Z"}
 {"body": "{\"code\":\"unavailable\",\"id\":\"pmid:27881437\"}", "kind": "refused", "page": "pmid:27881437", "status": 503, "t": "2026-12-01T02:29:10Z"}
 {"candidates": 3, "kind": "turn", "papers": 8, "released": 3, "sealed": 4, "spent": 5.8349, "t": "2026-12-01T02:29:15Z"}
+{"kind": "skip", "paper": "PPR882444", "t": "2026-12-01T02:34:55Z", "why": "no cue window"}
+{"chars": 4011, "kind": "distil", "n": 4, "paper": "PPR85456", "t": "2026-12-01T02:34:58Z"}
+{"chars": 621, "kind": "distil", "n": 0, "paper": "PPR428790", "t": "2026-12-01T02:35:01Z"}
+{"kind": "skip", "paper": "PPR645649", "t": "2026-12-01T02:35:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR99382", "t": "2026-12-01T02:35:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR790127", "t": "2026-12-01T02:35:01Z", "why": "no cue window"}
+{"chars": 627, "kind": "distil", "n": 0, "paper": "PPR551451", "t": "2026-12-01T02:35:02Z"}
+{"kind": "skip", "paper": "PPR436155", "t": "2026-12-01T02:35:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR881116", "t": "2026-12-01T02:35:02Z", "why": "no cue window"}
+{"chars": 2676, "kind": "distil", "n": 0, "paper": "PPR790176", "t": "2026-12-01T02:35:03Z"}
+{"chars": 519, "kind": "distil", "n": 0, "paper": "PPR440131", "t": "2026-12-01T02:35:04Z"}
+{"kind": "skip", "paper": "PPR496437", "t": "2026-12-01T02:35:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR841843", "t": "2026-12-01T02:35:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR284334", "t": "2026-12-01T02:35:04Z", "why": "no cue window"}
+{"chars": 1541, "kind": "distil", "n": 1, "paper": "PPR429739", "t": "2026-12-01T02:35:05Z"}
+{"kind": "skip", "paper": "PPR508472", "t": "2026-12-01T02:35:07Z", "why": "no cue window"}
+{"chars": 309, "kind": "distil", "n": 1, "paper": "PPR59880", "t": "2026-12-01T02:35:08Z"}
+{"chars": 1936, "kind": "distil", "n": 2, "paper": "PPR415512", "t": "2026-12-01T02:35:11Z"}
+{"code": "unresolved", "gene": "ATP8B1", "kind": "refuse", "paper": "PPR415512", "partner": "F596", "t": "2026-12-01T02:35:12Z"}
+{"chars": 3955, "kind": "distil", "n": 1, "paper": "PPR660662", "t": "2026-12-01T02:35:14Z"}
+{"kind": "skip", "paper": "PPR398010", "t": "2026-12-01T02:35:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR467691", "t": "2026-12-01T02:35:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR416620", "t": "2026-12-01T02:35:15Z", "why": "no cue window"}
+{"chars": 2248, "kind": "distil", "n": 0, "paper": "PPR667260", "t": "2026-12-01T02:35:16Z"}
+{"kind": "skip", "paper": "PPR626576", "t": "2026-12-01T02:35:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR512305", "t": "2026-12-01T02:35:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR831462", "t": "2026-12-01T02:35:16Z", "why": "no cue window"}
+{"chars": 1629, "kind": "distil", "n": 0, "paper": "PPR393386", "t": "2026-12-01T02:35:18Z"}
+{"kind": "skip", "paper": "PPR537251", "t": "2026-12-01T02:35:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR513619", "t": "2026-12-01T02:35:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR756954", "t": "2026-12-01T02:35:18Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P04117", "ok": true, "paper": "PPR85456", "sentence": "To narrow down which domain of NECAP binds phosphorylated AP2, we performed in vitro pulldown assays using NECAP truncations and phosphorylated AP2 cores lacking appendages (phosphoAP2; rodent; boxed in Figure 1A ).", "subject": "uniprot:Q9D1J1", "t": "2026-12-01T02:35:23Z", "trail": [["cheap", "phosphorylated AP2 (AP2)", true], ["cheap", "CRP", false], ["cheap", "MB", false], ["panel_a", "phosphorylated AP2 (AP2)", true], ["panel_b", "phosphorylated AP2 (AP2)", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:O43264", "ok": true, "paper": "PPR429739", "sentence": "Specifically, residues 850\u2013980, 1,050\u20131,090, and 1,135\u20131,400 of ROD\u2010A interact with ZW10\u2010A, ZW10\u2010B, and ZW10\u2010A, respectively.", "subject": "uniprot:P50748", "t": "2026-12-01T02:35:28Z", "trail": [["cheap", "ZW10\u2010A (ZW10)", true], ["cheap", "APOA1", false], ["cheap", "HBB", false], ["panel_a", "ZW10\u2010A (ZW10)", true], ["panel_b", "ZW10\u2010A (ZW10)", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:Q19266", "ok": false, "paper": "PPR59880", "sentence": "How trimeric complexes consisting of PAR-3, PAR-6 and PKC-3 actually form is not fully understood.", "subject": "uniprot:Q9NAN2", "t": "2026-12-01T02:35:37Z", "trail": [["cheap", "pkc-3", true], ["cheap", "HBB", false], ["cheap", "GAPDH", false], ["panel_a", "pkc-3", false], ["panel_b", "pkc-3", false], ["strong", "pkc-3", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NV96", "ok": true, "paper": "PPR415512", "sentence": "Noteworthy, insertion of the 3 C protease cleavage sites did not alter the interaction between ATP8B1 and CDC50A, as shown by immunoblotting of the fraction collected upon incubation of streptavidin beads with 3 C and TEV ( Figure 4\u2014figure supplement 2 ).", "subject": "uniprot:O43520", "t": "2026-12-01T02:35:42Z", "trail": [["cheap", "CDC50A", true], ["cheap", "TTR", false], ["cheap", "LEP", false], ["panel_a", "CDC50A", true], ["panel_b", "CDC50A", true], ["panel_a", "HBB", false], ["panel_b", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:P22216", "ok": true, "paper": "PPR660662", "sentence": "From these data we conclude that Rdh54 and Rad53 form an interaction that is independent of Rad53 phosphorylation.", "subject": "uniprot:P38086", "t": "2026-12-01T02:35:46Z", "trail": [["cheap", "RAD53", true], ["cheap", "GCG", false], ["cheap", "GAPDH", false], ["panel_a", "RAD53", true], ["panel_b", "RAD53", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O43520\"}", "kind": "refused", "page": "uniprot:O43520", "status": 503, "t": "2026-12-01T02:36:12Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P38086\"}", "kind": "refused", "page": "uniprot:P38086", "status": 503, "t": "2026-12-01T02:37:25Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P50748\"}", "kind": "refused", "page": "uniprot:P50748", "status": 503, "t": "2026-12-01T02:38:03Z"}
+{"kind": "skip", "paper": "PPR882444", "t": "2026-12-01T02:38:11Z", "why": "no cue window"}
+{"chars": 4011, "kind": "distil", "n": 4, "paper": "PPR85456", "t": "2026-12-01T02:38:14Z"}
+{"chars": 621, "kind": "distil", "n": 0, "paper": "PPR428790", "t": "2026-12-01T02:38:15Z"}
+{"kind": "skip", "paper": "PPR645649", "t": "2026-12-01T02:38:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR99382", "t": "2026-12-01T02:38:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR790127", "t": "2026-12-01T02:38:15Z", "why": "no cue window"}
+{"chars": 627, "kind": "distil", "n": 0, "paper": "PPR551451", "t": "2026-12-01T02:38:16Z"}
+{"kind": "skip", "paper": "PPR436155", "t": "2026-12-01T02:38:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR881116", "t": "2026-12-01T02:38:16Z", "why": "no cue window"}
+{"chars": 2676, "kind": "distil", "n": 0, "paper": "PPR790176", "t": "2026-12-01T02:38:17Z"}
+{"chars": 519, "kind": "distil", "n": 0, "paper": "PPR440131", "t": "2026-12-01T02:38:18Z"}
+{"kind": "skip", "paper": "PPR496437", "t": "2026-12-01T02:38:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR841843", "t": "2026-12-01T02:38:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR284334", "t": "2026-12-01T02:38:18Z", "why": "no cue window"}
+{"chars": 1541, "kind": "distil", "n": 2, "paper": "PPR429739", "t": "2026-12-01T02:38:20Z"}
+{"code": "unresolved", "gene": "ROD", "kind": "refuse", "paper": "PPR429739", "partner": "ROD", "t": "2026-12-01T02:38:21Z"}
+{"kind": "skip", "paper": "PPR508472", "t": "2026-12-01T02:38:21Z", "why": "no cue window"}
+{"chars": 309, "kind": "distil", "n": 0, "paper": "PPR59880", "t": "2026-12-01T02:38:22Z"}
+{"chars": 1936, "kind": "distil", "n": 4, "paper": "PPR415512", "t": "2026-12-01T02:38:25Z"}
+{"code": "unresolved", "gene": "ATP8B1", "kind": "refuse", "paper": "PPR415512", "partner": "F596", "t": "2026-12-01T02:38:27Z"}
+{"code": "unresolved", "gene": "ATP8B1", "kind": "refuse", "paper": "PPR415512", "partner": "ATP8B1", "t": "2026-12-01T02:38:27Z"}
+{"chars": 3955, "kind": "distil", "n": 3, "paper": "PPR660662", "t": "2026-12-01T02:38:31Z"}
+{"code": "unresolved", "gene": "RDH54", "kind": "refuse", "paper": "PPR660662", "partner": "RDH54", "t": "2026-12-01T02:38:32Z"}
+{"code": "unresolved", "gene": "RDH54", "kind": "refuse", "paper": "PPR660662", "partner": "RDH54", "t": "2026-12-01T02:38:32Z"}
+{"kind": "skip", "paper": "PPR398010", "t": "2026-12-01T02:38:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR467691", "t": "2026-12-01T02:38:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR416620", "t": "2026-12-01T02:38:32Z", "why": "no cue window"}
+{"chars": 2248, "kind": "distil", "n": 0, "paper": "PPR667260", "t": "2026-12-01T02:38:33Z"}
+{"kind": "skip", "paper": "PPR626576", "t": "2026-12-01T02:38:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR512305", "t": "2026-12-01T02:38:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR831462", "t": "2026-12-01T02:38:33Z", "why": "no cue window"}
+{"chars": 1629, "kind": "distil", "n": 0, "paper": "PPR393386", "t": "2026-12-01T02:38:34Z"}
+{"kind": "skip", "paper": "PPR537251", "t": "2026-12-01T02:38:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR513619", "t": "2026-12-01T02:38:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR756954", "t": "2026-12-01T02:38:34Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P04117", "ok": true, "paper": "PPR85456", "sentence": "To narrow down which domain of NECAP binds phosphorylated AP2, we performed in vitro pulldown assays using NECAP truncations and phosphorylated AP2 cores lacking appendages (phosphoAP2; rodent; boxed in Figure 1A ).", "subject": "uniprot:Q9D1J1", "t": "2026-12-01T02:38:40Z", "trail": [["cheap", "phosphorylated AP2 (AP2)", true], ["cheap", "CRP", false], ["cheap", "HBB", false], ["panel_a", "phosphorylated AP2 (AP2)", true], ["panel_b", "phosphorylated AP2 (AP2)", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:P50748", "ok": true, "paper": "PPR429739", "sentence": "Specifically, residues 850\u2013980, 1,050\u20131,090, and 1,135\u20131,400 of ROD\u2010A interact with ZW10\u2010A, ZW10\u2010B, and ZW10\u2010A, respectively.", "subject": "uniprot:O43264", "t": "2026-12-01T02:38:44Z", "trail": [["cheap", "ROD\u2010A (ROD)", true], ["cheap", "APOA1", false], ["cheap", "CALM1", false], ["panel_a", "ROD\u2010A (ROD)", true], ["panel_b", "ROD\u2010A (ROD)", true], ["panel_a", "CRP", false], ["panel_b", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NV96", "ok": true, "paper": "PPR415512", "sentence": "Noteworthy, insertion of the 3 C protease cleavage sites did not alter the interaction between ATP8B1 and CDC50A, as shown by immunoblotting of the fraction collected upon incubation of streptavidin beads with 3 C and TEV ( Figure 4\u2014figure supplement 2 ).", "subject": "uniprot:O43520", "t": "2026-12-01T02:38:48Z", "trail": [["cheap", "CDC50A", true], ["cheap", "HBB", false], ["cheap", "CALM1", false], ["panel_a", "CDC50A", true], ["panel_b", "CDC50A", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "chebi:64482", "ok": false, "paper": "PPR415512", "sentence": "Removal of the N-terminus and/or the C-terminus was not sufficient to stimulate ATP8B1-CDC50A ATPase activity in the presence of its transport substrate PC, suggesting an additional regulatory mechanism ( Figure 4B ).", "subject": "uniprot:O43520", "t": "2026-12-01T02:38:48Z", "trail": [["cheap", "its transport substrate PC (Phosphatidylcholine)", false]]}
+{"kind": "verdict", "object": "uniprot:P22216", "ok": true, "paper": "PPR660662", "sentence": "From these data we conclude that Rdh54 and Rad53 form an interaction that is independent of Rad53 phosphorylation.", "subject": "uniprot:P38086", "t": "2026-12-01T02:38:53Z", "trail": [["cheap", "RAD53", true], ["cheap", "TTR", false], ["cheap", "MB", false], ["panel_a", "RAD53", true], ["panel_b", "RAD53", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9D1J1\"}", "kind": "refused", "page": "uniprot:Q9D1J1", "status": 503, "t": "2026-12-01T02:39:04Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:35373361\"}", "kind": "refused", "page": "pmid:35373361", "status": 503, "t": "2026-12-01T02:39:11Z"}
+{"candidates": 5, "kind": "turn", "papers": 30, "released": 4, "sealed": 5, "spent": 5.8955, "t": "2026-12-01T02:39:14Z"}

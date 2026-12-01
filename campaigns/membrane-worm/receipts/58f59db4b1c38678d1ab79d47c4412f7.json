@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O43264",
+  "root": "cbed4fd7fd73ceef27085bfc7bc0426afc2f7990b8ab175c26a070d735833dee",
+  "receipt": {
+    "success": true,
+    "transaction": "cbed4fd7fd73ceef27085bfc7bc0426afc2f7990b8ab175c26a070d735833dee",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "556352d9de8fc9a3a976234f807280d4c51d834b98d4e56302c17f233975c452",
+            "id": "uniprot:O43264",
+            "root": "cbed4fd7fd73ceef27085bfc7bc0426afc2f7990b8ab175c26a070d735833dee",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:38:55.803Z"
+          },
+          "sig": "tcFoiYYnYMtcUt7P394sWx3DhINtB75-nlkqeE3ZdkV3IzOBZXZiMqhJ0xpYttDYCqZW_PSL7TkLNxtOxMuNBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Centromere/kinetochore protein zw10 homolog"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O43264.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2fb0e7a063e42f3a0c7110063904e5a4ec9d37f4d9753a14fdc605e78b8ee961"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43264"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "779"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O43264.json",
+        "field": "/sequence/length",
+        "digest": "sha256:87a4a78ecb6deb2dee9ddd0678d03800141864a049c99b072e1e6e7904018db7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43264"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P50748"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35373361%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c18d85bd531613565d4d86bbe5287d56b863f872896fbc4c66ca8c9099105064"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43264",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "n5ZjRCL8ri6qs6UyNf973LnXcd7yQesLN1Sn_3SII4euqhB4Zz_45dYo_KcRx5CKQWhPW3E9FouaKOeLJtluAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35373361"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35373361%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c18d85bd531613565d4d86bbe5287d56b863f872896fbc4c66ca8c9099105064"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43264",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_oZOllKkHwsZugHLbT_plH7E68wXvdEu2NzTvIHz8ZZZRKSAk79Z0TXrVThZCLaJR8HMisqa7YIf8S2IidSjDw"
+        }
+      ]
+    }
+  ]
+}
