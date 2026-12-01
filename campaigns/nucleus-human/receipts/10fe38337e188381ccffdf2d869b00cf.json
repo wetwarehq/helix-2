@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40368961",
+  "root": "aa94fb0ae0dcd27dea69f577dba4048f157dfc8a17980649fb52d2bb5f2f3007",
+  "receipt": {
+    "success": true,
+    "transaction": "aa94fb0ae0dcd27dea69f577dba4048f157dfc8a17980649fb52d2bb5f2f3007",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "98645019a8d3588784a30a03d38d10737bfb20c064d3916288528325244e015c",
+            "id": "pmid:40368961",
+            "root": "aa94fb0ae0dcd27dea69f577dba4048f157dfc8a17980649fb52d2bb5f2f3007",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T03:31:03.405Z"
+          },
+          "sig": "WjpZiam891WNFz-FFLsj3zuh3BJfWYW1_PVgxPOvvsETbvnQ6jon9PsDlHGVf8bhJEtWFWgYBJ5BzHsxZQBcDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular mechanism of thyroxine transport by monocarboxylate transporters."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40368961%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:35af97133cdeed19e83d491a293628a9bf45d310fc99ce967800db9e61c6b5f1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40368961"
+    }
+  ]
+}
