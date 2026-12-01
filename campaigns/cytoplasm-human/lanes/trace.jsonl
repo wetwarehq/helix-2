@@ -461,3 +461,49 @@
 {"kind": "verdict", "object": "uniprot:P25106", "ok": false, "paper": "PPR934550", "sentence": "ACKR3 requires phosphorylation by GRKs to engage \u03b2-arrestins in response to CXCL12 5 , 6 , 55 , while a constitutively-active arrestin can interact with unmodified apo-ACKR3 in vitro 34 .", "subject": "uniprot:P49407", "t": "2026-12-01T00:00:56Z", "trail": [["cheap", "apo-ACKR3 (ACKR3)", false]]}
 {"kind": "verdict", "object": "chebi:16411", "ok": false, "paper": "PPR996557", "sentence": "Several crystal structures of hKYAT1 have been resolved in complex with the co-factors PLP (PDB codes 1W7L [ 24 ], 3FVS [ 22 ], and 4WLH [ 23 ]), or pyridoxamine 5\u2032-phosphate (PMP, 1W7N [ 24 ]), as well as substrates like l -Phe (1W7M [ 24 ]), and inhibitors including indole-3-acetic acid (3FVU [ 22 ]).", "subject": "uniprot:Q16773", "t": "2026-12-01T00:00:57Z", "trail": [["cheap", "indole-3-acetic acid", false]]}
 {"candidates": 10, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.3117, "t": "2026-12-01T00:01:18Z"}
+{"chars": 3689, "kind": "distil", "n": 2, "paper": "PPR1214800", "t": "2026-12-01T01:45:31Z"}
+{"code": "unresolved", "gene": "MR1", "kind": "refuse", "paper": "PPR1214800", "partner": "5-OP-RU", "t": "2026-12-01T01:45:33Z"}
+{"chars": 4103, "kind": "distil", "n": 3, "paper": "PPR1272093", "t": "2026-12-01T01:45:35Z"}
+{"code": "unresolved", "gene": "PBP2a", "kind": "refuse", "paper": "PPR1272093", "partner": "RNA", "t": "2026-12-01T01:45:37Z"}
+{"code": "unresolved", "gene": "PBP2a", "kind": "refuse", "paper": "PPR1272093", "partner": "RNA", "t": "2026-12-01T01:45:37Z"}
+{"code": "unresolved", "gene": "PBP2a", "kind": "refuse", "paper": "PPR1272093", "partner": "RNA", "t": "2026-12-01T01:45:37Z"}
+{"chars": 2799, "kind": "distil", "n": 4, "paper": "PPR1227307", "t": "2026-12-01T01:45:39Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR1227307", "t": "2026-12-01T01:45:39Z"}
+{"code": "unresolved", "gene": "PILRA", "kind": "refuse", "paper": "PPR1227307", "partner": "gB2", "t": "2026-12-01T01:45:41Z"}
+{"kind": "skip", "paper": "PPR1093642", "t": "2026-12-01T01:45:42Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1114869", "t": "2026-12-01T01:45:42Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1287368", "t": "2026-12-01T01:45:42Z", "why": "no cue window"}
+{"chars": 1102, "kind": "distil", "n": 1, "paper": "PPR1242417", "t": "2026-12-01T01:45:44Z"}
+{"code": "unresolved", "gene": "CXADR", "kind": "refuse", "paper": "PPR1242417", "partner": "Ad5 tip protein", "t": "2026-12-01T01:45:44Z"}
+{"kind": "skip", "paper": "PPR1272397", "t": "2026-12-01T01:45:44Z", "why": "no cue window"}
+{"chars": 511, "kind": "distil", "n": 0, "paper": "PPR1212140", "t": "2026-12-01T01:45:45Z"}
+{"kind": "skip", "paper": "PPR1109224", "t": "2026-12-01T01:45:45Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1063094", "t": "2026-12-01T01:45:45Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR903485", "t": "2026-12-01T01:45:45Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1239319", "t": "2026-12-01T01:45:45Z", "why": "no cue window"}
+{"chars": 1041, "kind": "distil", "n": 1, "paper": "PPR1218259", "t": "2026-12-01T01:45:47Z"}
+{"code": "unresolved", "gene": "PDX1", "kind": "refuse", "paper": "PPR1218259", "partner": "PDX2", "t": "2026-12-01T01:45:48Z"}
+{"kind": "skip", "paper": "PPR920554", "t": "2026-12-01T01:45:48Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1109846", "t": "2026-12-01T01:45:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1127191", "t": "2026-12-01T01:45:48Z", "why": "no full text"}
+{"chars": 1101, "kind": "distil", "n": 0, "paper": "PPR1028646", "t": "2026-12-01T01:45:49Z"}
+{"kind": "skip", "paper": "PPR920574", "t": "2026-12-01T01:45:49Z", "why": "no full text"}
+{"chars": 427, "kind": "distil", "n": 0, "paper": "PPR1246986", "t": "2026-12-01T01:45:49Z"}
+{"kind": "skip", "paper": "PPR873718", "t": "2026-12-01T01:45:49Z", "why": "no full text"}
+{"chars": 465, "kind": "distil", "n": 0, "paper": "PPR1222660", "t": "2026-12-01T01:45:50Z"}
+{"kind": "skip", "paper": "PPR1026849", "t": "2026-12-01T01:45:50Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1231415", "t": "2026-12-01T01:45:50Z", "why": "no cue window"}
+{"chars": 1786, "kind": "distil", "n": 0, "paper": "PPR1225630", "t": "2026-12-01T01:45:51Z"}
+{"kind": "skip", "paper": "PPR1083395", "t": "2026-12-01T01:45:51Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR951799", "t": "2026-12-01T01:45:51Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1210949", "t": "2026-12-01T01:45:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1054414", "t": "2026-12-01T01:45:51Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1108384", "t": "2026-12-01T01:45:51Z", "why": "no full text"}
+{"kind": "verdict", "object": "uniprot:A0A0B4J238", "ok": true, "paper": "PPR1214800", "sentence": "A-F7 binding to SMART-MR1/5-OP-RU was exothermic, driven by a high enthalpy change of -13.5 kcal/mol, and showed a dissociation constant (K D ) of 356 nM, as measured by ITC.", "subject": "uniprot:Q8N490", "t": "2026-12-01T01:45:58Z", "trail": [["cheap", "A-F7 TCR (TRAV1-2)", true], ["cheap", "GAPDH", false], ["cheap", "LEP", false], ["panel_a", "A-F7 TCR (TRAV1-2)", true], ["panel_b", "A-F7 TCR (TRAV1-2)", true], ["panel_a", "HBB", false], ["panel_b", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:P49177", "ok": true, "paper": "PPR1227307", "sentence": "We determined a substantially higher affinity for the association of gB1 and gB2 with the rod-domain of NMHCII-A (K D 0.627 \u00b1 0.047 \u00b5M, 0.440 \u00b1 0.030 \u00b5M) ( Fig. 4G-H , Table 1 and Suppl. Fig. S3A-B ).", "subject": "uniprot:Q6DUW7", "t": "2026-12-01T01:46:03Z", "trail": [["cheap", "gB1", true], ["cheap", "APOA1", false], ["cheap", "LEP", false], ["panel_a", "gB1", true], ["panel_b", "gB1", true], ["panel_a", "HBB", false], ["panel_b", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:Q38922", "ok": true, "paper": "PPR1227307", "sentence": "The slow kinetics of gB1 and gB2 interaction with NMHCII-A, compared to the fast kinetics of MAG and PILR\u03b1 and the much higher affinity suggest that the binding mode of gB1 and gB2 with NMHCII-A relies on protein-protein mediated interactions.", "subject": "uniprot:Q6DUW7", "t": "2026-12-01T01:46:09Z", "trail": [["cheap", "gB2", true], ["cheap", "ACTB", false], ["cheap", "GCG", false], ["panel_a", "gB2", true], ["panel_b", "gB2", true], ["panel_a", "CRP", false], ["panel_b", "CRP", false]]}
+{"kind": "post_error", "page": "ppr:PPR1214800", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:46:48Z"}
+{"kind": "post_error", "page": "ppr:PPR1214800", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:46:48Z"}
+{"kind": "post_error", "page": "ppr:PPR1227307", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:46:48Z"}
+{"kind": "post_error", "page": "ppr:PPR1227307", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:46:48Z"}
+{"candidates": 3, "kind": "turn", "papers": 30, "released": 3, "sealed": 2, "spent": 5.496, "t": "2026-12-01T01:46:48Z"}
