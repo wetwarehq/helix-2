@@ -656,3 +656,50 @@
 {"kind": "verdict", "object": "uniprot:Q9Y6D9", "ok": false, "paper": "PPR85457", "sentence": "We hypothesized that this might be caused by inefficient release from the nuclear basket; therefore, we analyzed the behavior of the TPR protein that binds MAD1 and is required for its localization to the NPC ( Lee et al., 2008 ).", "subject": "uniprot:P12270", "t": "2026-12-01T01:41:12Z", "trail": [["cheap", "MAD1", true], ["cheap", "CALM1", false], ["cheap", "LEP", false], ["panel_a", "MAD1", true], ["panel_b", "MAD1", false], ["strong", "MAD1", false]]}
 {"kind": "verdict", "object": "uniprot:P31645", "ok": false, "paper": "PPR193867", "sentence": "After disaggregation, Ubiquilin-2 interacts with Htt and shuttles the disaggregated species to the proteasome to promote its complete degradation 84 .", "subject": "uniprot:Q9UHD9", "t": "2026-12-01T01:41:16Z", "trail": [["cheap", "Htt", true], ["cheap", "TTR", false], ["cheap", "ACTB", false], ["panel_a", "Htt", false], ["panel_b", "Htt", false], ["strong", "Htt", false]]}
 {"candidates": 8, "kind": "turn", "papers": 30, "released": 5, "sealed": 5, "spent": 5.5724, "t": "2026-12-01T01:42:57Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5132, "t": "2026-12-01T02:03:14Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5169, "t": "2026-12-01T02:03:54Z"}
+{"kind": "skip", "paper": "PPR482385", "t": "2026-12-01T02:07:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR350327", "t": "2026-12-01T02:07:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR398506", "t": "2026-12-01T02:07:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR150334", "t": "2026-12-01T02:07:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR578922", "t": "2026-12-01T02:07:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR110092", "t": "2026-12-01T02:07:09Z", "why": "no cue window"}
+{"chars": 505, "kind": "distil", "n": 1, "paper": "PPR187634", "t": "2026-12-01T02:07:11Z"}
+{"kind": "skip", "paper": "PPR103809", "t": "2026-12-01T02:07:13Z", "why": "no cue window"}
+{"chars": 423, "kind": "distil", "n": 0, "paper": "PPR67822", "t": "2026-12-01T02:07:14Z"}
+{"kind": "skip", "paper": "PPR247362", "t": "2026-12-01T02:07:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR103446", "t": "2026-12-01T02:07:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR553811", "t": "2026-12-01T02:07:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR9718", "t": "2026-12-01T02:07:14Z", "why": "no cue window"}
+{"chars": 584, "kind": "distil", "n": 0, "paper": "PPR84621", "t": "2026-12-01T02:07:15Z"}
+{"kind": "skip", "paper": "PPR310035", "t": "2026-12-01T02:07:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR510802", "t": "2026-12-01T02:07:15Z", "why": "no cue window"}
+{"chars": 3646, "kind": "distil", "n": 4, "paper": "PPR25443", "t": "2026-12-01T02:07:19Z"}
+{"chars": 514, "kind": "distil", "n": 0, "paper": "PPR278295", "t": "2026-12-01T02:07:23Z"}
+{"kind": "skip", "paper": "PPR375410", "t": "2026-12-01T02:07:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR446095", "t": "2026-12-01T02:07:23Z", "why": "no cue window"}
+{"chars": 1058, "kind": "distil", "n": 2, "paper": "PPR99100", "t": "2026-12-01T02:07:24Z"}
+{"code": "unresolved", "gene": "CASC3", "kind": "refuse", "paper": "PPR99100", "partner": "EJC", "t": "2026-12-01T02:07:27Z"}
+{"chars": 1209, "kind": "distil", "n": 2, "paper": "PPR352547", "t": "2026-12-01T02:07:28Z"}
+{"kind": "skip", "paper": "PPR92540", "t": "2026-12-01T02:07:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR117043", "t": "2026-12-01T02:07:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR208381", "t": "2026-12-01T02:07:31Z", "why": "no cue window"}
+{"chars": 753, "kind": "distil", "n": 0, "paper": "PPR88979", "t": "2026-12-01T02:07:32Z"}
+{"kind": "skip", "paper": "PPR388183", "t": "2026-12-01T02:07:32Z", "why": "no cue window"}
+{"chars": 411, "kind": "distil", "n": 0, "paper": "PPR8159", "t": "2026-12-01T02:07:34Z"}
+{"chars": 923, "kind": "distil", "n": 1, "paper": "PPR22156", "t": "2026-12-01T02:07:35Z"}
+{"code": "unresolved", "gene": "Lis1", "kind": "refuse", "paper": "PPR22156", "partner": "Dynein", "t": "2026-12-01T02:07:36Z"}
+{"kind": "skip", "paper": "PPR162425", "t": "2026-12-01T02:07:36Z", "why": "no cue window"}
+{"kind": "verdict", "object": "chebi:5852", "ok": false, "paper": "PPR187634", "sentence": "We verified that ibogaine analogs bound to DAT in rat striatal membranes and human DAT heterologously expressed in HEK 293 cells with comparable affinity ( Figure S-2 ).", "subject": "uniprot:Q94521", "t": "2026-12-01T02:07:37Z", "trail": [["cheap", "ibogaine analogs (ibogaine)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9UBB6", "ok": true, "paper": "PPR25443", "sentence": "One of these was NCDN, a relatively poorly characterised neural protein, which was identified in the YFP\u2013SNRPN interactome, with five unique peptides identified ( Fig. 2 D).", "subject": "uniprot:P63162", "t": "2026-12-01T02:07:42Z", "trail": [["cheap", "NCDN", true], ["cheap", "GAPDH", false], ["cheap", "APOA1", false], ["panel_a", "NCDN", true], ["panel_b", "NCDN", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:P14678", "ok": true, "paper": "PPR25443", "sentence": "Affinity purification of NCDN\u2013GFP from whole-cell lysates of SH-SY5Y cells transiently co-expressing NCDN\u2013GFP and mCherry\u2013SNRPB demonstrated interaction between NCDN\u2013GFP and mCherry\u2013SNRPB ( Fig. 3 A).", "subject": "uniprot:Q9UBB6", "t": "2026-12-01T02:07:47Z", "trail": [["cheap", "mCherry\u2013SNRPB (SNRPB)", true], ["cheap", "CRP", false], ["cheap", "ALB", false], ["panel_a", "mCherry\u2013SNRPB (SNRPB)", true], ["panel_b", "mCherry\u2013SNRPB (SNRPB)", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:P63162", "ok": true, "paper": "PPR25443", "sentence": "Affinity purification of NCDN\u2013GFP from whole-cell lysates followed by immunoblot analysis using antibodies against endogenous SNRPN and SNRPB ( Fig. 3 B) revealed that NCDN\u2013GFP interacts with both SNRPN and SNRPB.", "subject": "uniprot:Q9UBB6", "t": "2026-12-01T02:07:52Z", "trail": [["cheap", "endogenous SNRPN (SNRPN)", true], ["cheap", "MB", false], ["cheap", "CRP", false], ["panel_a", "endogenous SNRPN (SNRPN)", true], ["panel_b", "endogenous SNRPN (SNRPN)", true], ["panel_a", "APOA1", false], ["panel_b", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:Q16637", "ok": true, "paper": "PPR25443", "sentence": "Taken together, these results confirm the interaction of SMN and NCDN at endogenous levels and in vivo .", "subject": "uniprot:Q9UBB6", "t": "2026-12-01T02:07:57Z", "trail": [["cheap", "endogenous SMN (SMN1)", true], ["cheap", "MB", false], ["cheap", "HBB", false], ["panel_a", "endogenous SMN (SMN1)", true], ["panel_b", "endogenous SMN (SMN1)", false], ["strong", "endogenous SMN (SMN1)", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:P11940", "ok": false, "paper": "PPR99100", "sentence": "Consistent with our hypothesis, EIF4A3 co-precipitated less PABPC1 in the CASC3 KO condition, while the binding to the EJC core component MAGOH was unchanged (Figure 4F , Supplementary Figure S4B ).", "subject": "uniprot:P38919", "t": "2026-12-01T02:07:58Z", "trail": [["cheap", "PABPC1", false]]}
+{"kind": "verdict", "object": "uniprot:Q02201", "ok": false, "paper": "PPR352547", "sentence": "In contrast, more recent studies have proposed that the Osh6 and Osh7 proteins bind Ist2 at ER\u2013PM contacts where they transport PS from the ER to the PM ( D\u2019Ambrosio et al, 2020 ; Wong et al, 2021 ).", "subject": "uniprot:P38250", "t": "2026-12-01T02:07:58Z", "trail": [["cheap", "Osh6", false]]}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5173, "t": "2026-12-01T02:08:02Z"}
+{"kind": "verdict", "object": "uniprot:Q03640", "ok": true, "paper": "PPR352547", "sentence": "In addition, Sfk1 and Tcb3 did not associate with the ER membrane protein Sec61 in split GFP BiFC assays ( Fig S4A ), indicating a specific association between Sfk1 and Tcb3.", "subject": "uniprot:P35735", "t": "2026-12-01T02:08:04Z", "trail": [["cheap", "Tcb3", true], ["cheap", "ACTB", false], ["cheap", "HBB", false], ["panel_a", "Tcb3", true], ["panel_b", "Tcb3", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5173, "t": "2026-12-01T02:08:06Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9UBB6\"}", "kind": "refused", "page": "uniprot:Q9UBB6", "status": 503, "t": "2026-12-01T02:09:13Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:29507115\"}", "kind": "refused", "page": "pmid:29507115", "status": 503, "t": "2026-12-01T02:10:21Z"}
+{"candidates": 8, "kind": "turn", "papers": 30, "released": 5, "sealed": 5, "spent": 5.7285, "t": "2026-12-01T02:10:34Z"}
