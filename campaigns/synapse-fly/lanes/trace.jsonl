@@ -195,3 +195,42 @@
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5042, "t": "2026-12-01T01:54:23Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5132, "t": "2026-12-01T02:02:51Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5207, "t": "2026-12-01T02:15:35Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5208, "t": "2026-12-01T02:26:45Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5246, "t": "2026-12-01T02:27:22Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5285, "t": "2026-12-01T02:29:46Z"}
+{"kind": "skip", "paper": "PPR1052179", "t": "2026-12-01T02:37:57Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR19380", "t": "2026-12-01T02:37:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR704534", "t": "2026-12-01T02:37:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR703573", "t": "2026-12-01T02:37:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR498133", "t": "2026-12-01T02:37:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR803486", "t": "2026-12-01T02:37:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR474057", "t": "2026-12-01T02:37:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR519654", "t": "2026-12-01T02:37:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR571856", "t": "2026-12-01T02:37:57Z", "why": "no cue window"}
+{"chars": 228, "kind": "distil", "n": 1, "paper": "PPR8293", "t": "2026-12-01T02:37:58Z"}
+{"kind": "skip", "paper": "PPR753231", "t": "2026-12-01T02:37:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR733598", "t": "2026-12-01T02:37:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR880276", "t": "2026-12-01T02:37:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR394282", "t": "2026-12-01T02:37:58Z", "why": "no cue window"}
+{"chars": 1997, "kind": "distil", "n": 1, "paper": "PPR74260", "t": "2026-12-01T02:38:00Z"}
+{"code": "unresolved", "gene": "Syp", "kind": "refuse", "paper": "PPR74260", "partner": "msp300", "t": "2026-12-01T02:38:02Z"}
+{"kind": "skip", "paper": "PPR510316", "t": "2026-12-01T02:38:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR628590", "t": "2026-12-01T02:38:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR540002", "t": "2026-12-01T02:38:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR576166", "t": "2026-12-01T02:38:02Z", "why": "no cue window"}
+{"chars": 529, "kind": "distil", "n": 0, "paper": "PPR210800", "t": "2026-12-01T02:38:03Z"}
+{"kind": "skip", "paper": "PPR493512", "t": "2026-12-01T02:38:03Z", "why": "no cue window"}
+{"chars": 643, "kind": "distil", "n": 1, "paper": "PPR467799", "t": "2026-12-01T02:38:04Z"}
+{"code": "unresolved", "gene": "mGluR5", "kind": "refuse", "paper": "PPR467799", "partner": "glutamate", "t": "2026-12-01T02:38:05Z"}
+{"kind": "skip", "paper": "PPR316336", "t": "2026-12-01T02:38:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR634747", "t": "2026-12-01T02:38:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR468413", "t": "2026-12-01T02:38:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR838960", "t": "2026-12-01T02:38:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR285145", "t": "2026-12-01T02:38:05Z", "why": "no full text"}
+{"chars": 1425, "kind": "distil", "n": 0, "paper": "PPR225590", "t": "2026-12-01T02:38:07Z"}
+{"kind": "skip", "paper": "PPR853760", "t": "2026-12-01T02:38:07Z", "why": "no cue window"}
+{"chars": 652, "kind": "distil", "n": 0, "paper": "PPR487115", "t": "2026-12-01T02:38:08Z"}
+{"kind": "verdict", "object": "uniprot:P04412", "ok": true, "paper": "PPR8293", "sentence": "Together, our results demonstrate that, in the HEK293 heterologous system, Fas2 physically interacts with Drosophila EGFR.", "subject": "uniprot:P34082", "t": "2026-12-01T02:38:12Z", "trail": [["cheap", "Drosophila EGFR (EGFR)", true], ["cheap", "ACTB", false], ["cheap", "APOA1", false], ["panel_a", "Drosophila EGFR (EGFR)", true], ["panel_b", "Drosophila EGFR (EGFR)", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P34082\"}", "kind": "refused", "page": "uniprot:P34082", "status": 503, "t": "2026-12-01T02:39:10Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P34082\"}", "kind": "refused", "page": "uniprot:P34082", "status": 503, "t": "2026-12-01T02:39:54Z"}
+{"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 5.8978, "t": "2026-12-01T02:40:05Z"}

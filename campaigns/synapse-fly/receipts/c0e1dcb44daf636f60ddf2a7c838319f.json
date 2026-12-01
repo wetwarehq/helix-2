@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35666718",
+  "root": "cd510952b147014cdfaa69feac2c339f5663215d97fe5a423b5fe85be7b4b514",
+  "receipt": {
+    "success": true,
+    "transaction": "cd510952b147014cdfaa69feac2c339f5663215d97fe5a423b5fe85be7b4b514",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9e4c19fc3b050b4bdcc0a2b055dc283eda74fab141663347e8804d6b0442d6dd",
+            "id": "pmid:35666718",
+            "root": "cd510952b147014cdfaa69feac2c339f5663215d97fe5a423b5fe85be7b4b514",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:40:04.999Z"
+          },
+          "sig": "XN4C3yevMVx6xv33Ex3p5a-tntg99Yht1tfU9ZBdf5dj-MUqCYwCLGR8z2wOM6TX4ea1TZmwuXqQhGlQ3k2GAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Fasciclin 2 engages EGFR in an auto-stimulatory loop to promote imaginal disc cell proliferation in Drosophila."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35666718%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d405cd6b4cb87350c24ba24b9dbc2009dd3d96be15420cf97337680e640add6f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35666718"
+    }
+  ]
+}
