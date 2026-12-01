@@ -523,3 +523,40 @@
 {"kind": "verdict", "object": "uniprot:Q8TAQ2", "ok": true, "paper": "PPR780657", "sentence": "SMARCA4 and SMARCC2 were found to interact with CDK9, where the level of such interactions seemingly increased in response to activity ( Figure 5A ).", "subject": "uniprot:P50750", "t": "2026-12-01T01:42:24Z", "trail": [["cheap", "Smarcc2", true], ["cheap", "INS", false], ["cheap", "CALM1", false], ["panel_a", "Smarcc2", true], ["panel_b", "Smarcc2", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
 {"kind": "verdict", "object": "uniprot:Q9NAN2", "ok": false, "paper": "PPR531681", "sentence": "We observed that addition of Cdc42 resulted in a reduction in the amount of Par complex bound to solid phase Par-3 PDZ3, indicating that Cdc42 is sufficient to displace PDZ3 from the Par complex ( Fig. 4 B ).", "subject": "uniprot:Q17353", "t": "2026-12-01T01:42:24Z", "trail": [["cheap", "Par complex (Par-6)", false]]}
 {"candidates": 4, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 5.5725, "t": "2026-12-01T01:43:27Z"}
+{"kind": "skip", "paper": "PPR657416", "t": "2026-12-01T01:47:51Z", "why": "no cue window"}
+{"chars": 3846, "kind": "distil", "n": 2, "paper": "PPR350097", "t": "2026-12-01T01:47:52Z"}
+{"code": "unresolved", "gene": "lem2", "kind": "refuse", "paper": "PPR350097", "partner": "ZFC3H1", "t": "2026-12-01T01:47:54Z"}
+{"kind": "skip", "paper": "PPR176202", "t": "2026-12-01T01:47:54Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR444959", "t": "2026-12-01T01:47:54Z", "why": "no cue window"}
+{"chars": 2044, "kind": "distil", "n": 0, "paper": "PPR149878", "t": "2026-12-01T01:47:55Z"}
+{"kind": "skip", "paper": "PPR163407", "t": "2026-12-01T01:47:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR113479", "t": "2026-12-01T01:47:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR99136", "t": "2026-12-01T01:47:55Z", "why": "no cue window"}
+{"chars": 388, "kind": "distil", "n": 0, "paper": "PPR207482", "t": "2026-12-01T01:47:55Z"}
+{"chars": 3645, "kind": "distil", "n": 1, "paper": "PPR433000", "t": "2026-12-01T01:47:57Z"}
+{"code": "unresolved", "gene": "pof8", "kind": "refuse", "paper": "PPR433000", "partner": "Lsm2-8", "t": "2026-12-01T01:47:58Z"}
+{"kind": "skip", "paper": "PPR376957", "t": "2026-12-01T01:47:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR66847", "t": "2026-12-01T01:47:58Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR81714", "t": "2026-12-01T01:47:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR431810", "t": "2026-12-01T01:47:58Z", "why": "no cue window"}
+{"chars": 4697, "kind": "distil", "n": 3, "paper": "PPR24843", "t": "2026-12-01T01:48:00Z"}
+{"code": "unresolved", "gene": "cyk-4", "kind": "refuse", "paper": "PPR24843", "partner": "zen-4", "t": "2026-12-01T01:48:02Z"}
+{"code": "unresolved", "gene": "cyk-4", "kind": "refuse", "paper": "PPR24843", "partner": "rho-1", "t": "2026-12-01T01:48:03Z"}
+{"code": "unresolved", "gene": "cyk-4", "kind": "refuse", "paper": "PPR24843", "partner": "rho-1", "t": "2026-12-01T01:48:03Z"}
+{"kind": "skip", "paper": "PPR117644", "t": "2026-12-01T01:48:03Z", "why": "no cue window"}
+{"chars": 578, "kind": "distil", "n": 0, "paper": "PPR103347", "t": "2026-12-01T01:48:03Z"}
+{"kind": "skip", "paper": "PPR16596", "t": "2026-12-01T01:48:03Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR7677", "t": "2026-12-01T01:48:03Z", "why": "no cue window"}
+{"chars": 893, "kind": "distil", "n": 0, "paper": "PPR405915", "t": "2026-12-01T01:48:05Z"}
+{"kind": "skip", "paper": "PPR91797", "t": "2026-12-01T01:48:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR16463", "t": "2026-12-01T01:48:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR495201", "t": "2026-12-01T01:48:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR434783", "t": "2026-12-01T01:48:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR27917", "t": "2026-12-01T01:48:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR259113", "t": "2026-12-01T01:48:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR316247", "t": "2026-12-01T01:48:05Z", "why": "no cue window"}
+{"chars": 513, "kind": "distil", "n": 0, "paper": "PPR26585", "t": "2026-12-01T01:48:06Z"}
+{"kind": "skip", "paper": "PPR83992", "t": "2026-12-01T01:48:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR8872", "t": "2026-12-01T01:48:06Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q91ZS8", "ok": true, "paper": "PPR350097", "sentence": "Co-immunoprecipitation (coIP) revealed that Red1 associates with Lem2 in vivo (Fig. 3a ).", "subject": "uniprot:Q6DVA0", "t": "2026-12-01T01:48:14Z", "trail": [["cheap", "red1", true], ["cheap", "ACTB", false], ["cheap", "LEP", false], ["panel_a", "red1", true], ["panel_b", "red1", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.5826, "t": "2026-12-01T01:48:43Z"}
