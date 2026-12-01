@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35501424",
+  "root": "bcd2b228f3088530f3b789a21a8e68cb798a7623e923158de4d67d4ea5ba148d",
+  "receipt": {
+    "success": true,
+    "transaction": "bcd2b228f3088530f3b789a21a8e68cb798a7623e923158de4d67d4ea5ba148d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e0234b4c5d8a55466527a34ddfd2e0f2c931df88193b928f53612269d5525cf2",
+            "id": "pmid:35501424",
+            "root": "bcd2b228f3088530f3b789a21a8e68cb798a7623e923158de4d67d4ea5ba148d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:20:07.851Z"
+          },
+          "sig": "Rk-mPTixLKM0T4q6wtoT2nxI9kcFRIOJlsHyzOsACjmWdOHYblPzNeONRUgfiQwt8BC0WEdJXko6hMGW3smbBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "GGDEF domain as spatial on-switch for a phosphodiesterase by interaction with landmark protein HubP."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35501424%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:478dfc7c498966a17501c0a8a75ef4e23de76835dabf96cc571b8cf7637fac3f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35501424"
+    }
+  ]
+}
