@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8R1T1",
+  "root": "0656ad6aaf4da7e85a497253d6fa941a4049294d213494cb6ae470590d4de08a",
+  "receipt": {
+    "success": true,
+    "transaction": "0656ad6aaf4da7e85a497253d6fa941a4049294d213494cb6ae470590d4de08a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "81ae83c2645b3cd0db88f98f188bb2ed2d0526e563bce1d61d498b558ea6de04",
+            "id": "uniprot:Q8R1T1",
+            "root": "0656ad6aaf4da7e85a497253d6fa941a4049294d213494cb6ae470590d4de08a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:10:13.483Z"
+          },
+          "sig": "FgTJdkIBlaMltYlaAcAcULAZg4sYniL78hCRmuoJ2dzD69d0CNQ0iGhkqajO_zwoI3zB_mHVU7wS_998s-1pCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Charged multivesicular body protein 7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8R1T1.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:14f1a053024850a9cadbe0e6bbd837d66006f38d93cd5919ea6391468292efef"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8R1T1"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "451"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8R1T1.json",
+        "field": "/sequence/length",
+        "digest": "sha256:caa1aedb2a6ce96b39b9fde1a49e1ebcb431b6da4586da0aef56df9b78221d60"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8R1T1"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q6DVA0"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34286694%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cf9a49acb40c8555eb81b4bef07cef92a8991ed27da9b02b1917a19e53d4999c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8R1T1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "g3PkA3vjUXiNQgf4RKUvORnD_Qwh41IU2qG_rQzqHnBnxoYq0UMIyUq7aJgvs2eoToOJNStzRKsyiLnYg2nEBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34286694"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34286694%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cf9a49acb40c8555eb81b4bef07cef92a8991ed27da9b02b1917a19e53d4999c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8R1T1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "KJvjsSKvv53p5zcYeygn_aUb4-CN2xfRXspDjfbAOOER-J4W5O5YRvlcoierGVquMeljJ3b6p6FrWFquWGpzDQ"
+        }
+      ]
+    }
+  ]
+}
