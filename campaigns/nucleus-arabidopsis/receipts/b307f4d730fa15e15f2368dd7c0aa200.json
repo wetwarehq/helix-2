@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35759655",
+  "root": "eccf63dddb70396ebc8cdb38be65e0d8e002bdfa83ddf874bf6d7afd9c9a8a6c",
+  "receipt": {
+    "success": true,
+    "transaction": "eccf63dddb70396ebc8cdb38be65e0d8e002bdfa83ddf874bf6d7afd9c9a8a6c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "73a7e675187ee7c24fa1b2aedd6983868abf5b71195b53258d35cb0edb161ba8",
+            "id": "pmid:35759655",
+            "root": "eccf63dddb70396ebc8cdb38be65e0d8e002bdfa83ddf874bf6d7afd9c9a8a6c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:37:46.507Z"
+          },
+          "sig": "iLEFdGID4zwm9A5aK1EUSQ885UT3KyNYGkdW_bBBljl4epbmeLzVilHGTnUOv-9_n0q4kkYQAuW3xqPAbM1dBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Topoisomerase VI participates in an insulator-like function that prevents H3K9me2 spreading."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35759655%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2902afa180462358fceb74b96668a6d0f09a41fc3b3ef2691fb0c1e914ddf090"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35759655"
+    }
+  ]
+}
