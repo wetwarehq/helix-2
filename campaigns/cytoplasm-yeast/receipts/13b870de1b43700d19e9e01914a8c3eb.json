@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q99570",
+  "root": "e79e018f4813d17322515d1949249f86ab0c9a48313920f69fa58841c9e700e7",
+  "receipt": {
+    "success": true,
+    "transaction": "e79e018f4813d17322515d1949249f86ab0c9a48313920f69fa58841c9e700e7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1b785de5ed0bee051f247e133f959aca98503dd8250a15693ab200b39df7755d",
+            "id": "uniprot:Q99570",
+            "root": "e79e018f4813d17322515d1949249f86ab0c9a48313920f69fa58841c9e700e7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:31:04.667Z"
+          },
+          "sig": "TpCijugNQGB-60IPbD1dxfJJdeUjk1iuLpWXeQWraJ0BV2v75kUlbs51BnThw__gZ9Nl2tO5Px59ZcHuCe9HAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Phosphoinositide 3-kinase regulatory subunit 4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99570.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:de491e6d91304b71dfa39ccc46f0382d0f21311de96ab3f62c25b223d637278e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99570"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1358"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99570.json",
+        "field": "/sequence/length",
+        "digest": "sha256:40207240ec43f8d817b96f2ee3e78aacd508dd2bea5634bb3284157eb824839a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99570"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8NEB9"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1219766%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:07a6d2b04a5dbc2734e917890e199716f1543d5a3c9df76fc70e128b1f9a423c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99570",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ISD3MM9ssbh4bFrZjWjN95c6ZhWok-zLfcVltR0B1lli6m3fN36H0ToH24caM1u7CzSG99R3Ac7ZFDujH9-fCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1219766"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1219766%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:07a6d2b04a5dbc2734e917890e199716f1543d5a3c9df76fc70e128b1f9a423c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99570",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Tvb574qUUaUI4rBAP80st6Tqcjqin1-Kfa25qN4ssIY-FeJ8kGCUh1vl_T-lH31yzqR-SdCHkHgaw-YEeuVQCA"
+        }
+      ]
+    }
+  ]
+}
