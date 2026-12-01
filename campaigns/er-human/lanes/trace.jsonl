@@ -181,3 +181,45 @@
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5362, "t": "2026-12-01T02:52:17Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5562, "t": "2026-12-01T03:28:23Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5562, "t": "2026-12-01T03:29:14Z"}
+{"chars": 608, "kind": "distil", "n": 1, "paper": "PPR1230184", "t": "2026-12-01T05:34:35Z"}
+{"kind": "skip", "paper": "PPR1005536", "t": "2026-12-01T05:34:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR989767", "t": "2026-12-01T05:34:36Z", "why": "no cue window"}
+{"chars": 2712, "kind": "distil", "n": 3, "paper": "PPR1106304", "t": "2026-12-01T05:34:39Z"}
+{"kind": "skip", "paper": "PPR1117121", "t": "2026-12-01T05:34:42Z", "why": "no cue window"}
+{"chars": 1034, "kind": "distil", "n": 0, "paper": "PPR1020375", "t": "2026-12-01T05:34:43Z"}
+{"kind": "skip", "paper": "PPR1212495", "t": "2026-12-01T05:34:43Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR950590", "t": "2026-12-01T05:34:43Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR980753", "t": "2026-12-01T05:34:43Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1047781", "t": "2026-12-01T05:34:43Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR927802", "t": "2026-12-01T05:34:43Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR850884", "t": "2026-12-01T05:34:43Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1087599", "t": "2026-12-01T05:34:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR998964", "t": "2026-12-01T05:34:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR989859", "t": "2026-12-01T05:34:43Z", "why": "no cue window"}
+{"chars": 953, "kind": "distil", "n": 1, "paper": "PPR723258", "t": "2026-12-01T05:34:44Z"}
+{"kind": "skip", "paper": "PPR1226074", "t": "2026-12-01T05:34:45Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR944943", "t": "2026-12-01T05:34:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1074161", "t": "2026-12-01T05:34:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR934408", "t": "2026-12-01T05:34:45Z", "why": "no cue window"}
+{"chars": 885, "kind": "distil", "n": 1, "paper": "PPR944683", "t": "2026-12-01T05:34:46Z"}
+{"kind": "skip", "paper": "PPR1059113", "t": "2026-12-01T05:34:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1026648", "t": "2026-12-01T05:34:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1124487", "t": "2026-12-01T05:34:46Z", "why": "no full text"}
+{"chars": 1146, "kind": "distil", "n": 0, "paper": "PPR1085019", "t": "2026-12-01T05:34:47Z"}
+{"kind": "skip", "paper": "PPR720182", "t": "2026-12-01T05:34:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR833798", "t": "2026-12-01T05:34:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR828705", "t": "2026-12-01T05:34:47Z", "why": "no cue window"}
+{"chars": 1113, "kind": "distil", "n": 0, "paper": "PPR532000", "t": "2026-12-01T05:34:48Z"}
+{"kind": "skip", "paper": "PPR1027348", "t": "2026-12-01T05:34:48Z", "why": "no full text"}
+{"kind": "verdict", "object": "uniprot:P16615", "ok": false, "paper": "PPR1230184", "sentence": "In its physiological form, PLN exists in equilibrium between pentameric and monomeric states, with the oligomer believed to act as a reservoir for the inhibitory monomeric state, which is the form that directly interacts with SERCA.", "subject": "uniprot:P26678", "t": "2026-12-01T05:34:49Z", "trail": [["cheap", "SERCA (ATP2A2)", false]]}
+{"kind": "verdict", "object": "chebi:63637", "ok": true, "paper": "PPR1106304", "sentence": "When overlaying structural models of BRAF V600E bound to vemurafenib and dabrafenib (PDB ID: 4XV2 ), we noted that F595 appears to adopt an outward, intermediate conformation in the dabrafenib-bound structure compared to its orientation in the vemurafenib-bound form ( Figure A).", "subject": "uniprot:P15056", "t": "2026-12-01T05:34:55Z", "trail": [["cheap", "vemurafenib", true], ["cheap", "heparin", false], ["cheap", "cholesterol", false], ["panel_a", "vemurafenib", true], ["panel_b", "vemurafenib", false], ["strong", "vemurafenib", true], ["panel_a", "glucose", false], ["panel_b", "glucose", false]]}
+{"kind": "verdict", "object": "chebi:90851", "ok": true, "paper": "PPR1106304", "sentence": "Although both inhibitors bind near Cys 207 in MEK1, cobimetinib uniquely engages a region proximal to Lys 97 and exhibits a stronger preference for the active conformation of MEK1 ( Figure S10A ).", "subject": "uniprot:Q02750", "t": "2026-12-01T05:35:00Z", "trail": [["cheap", "cobimetinib", true], ["cheap", "zinc", false], ["cheap", "ATP", false], ["panel_a", "cobimetinib", true], ["panel_b", "cobimetinib", true], ["panel_a", "serotonin", false], ["panel_b", "serotonin", false]]}
+{"kind": "verdict", "object": "chebi:75998", "ok": true, "paper": "PPR1106304", "sentence": "Although both inhibitors bind near Cys 207 in MEK1, cobimetinib uniquely engages a region proximal to Lys 97 and exhibits a stronger preference for the active conformation of MEK1 ( Figure S10A ).", "subject": "uniprot:Q02750", "t": "2026-12-01T05:35:04Z", "trail": [["cheap", "trametinib", true], ["cheap", "serotonin", false], ["cheap", "glucose", false], ["panel_a", "trametinib", true], ["panel_b", "trametinib", true], ["panel_a", "histamine", false], ["panel_b", "histamine", false]]}
+{"kind": "verdict", "object": "uniprot:P60709", "ok": false, "paper": "PPR723258", "sentence": "To further demonstrate the sensitivity of 3UTRBERT to functional signaling regions, we collected a zipcode sequence localized at 3'UTR, which contains the RBP binding region from ACTB gene to identify the targeting motifs associated with ZBP1 and HuD.", "subject": "uniprot:Q9H171", "t": "2026-12-01T05:35:05Z", "trail": [["cheap", "ACTB gene (ACTB)", false]]}
+{"kind": "verdict", "object": "uniprot:P98161", "ok": true, "paper": "PPR944683", "sentence": "This is consistent with the interpretation that PC1\u2010CTF is unable to form functional homomeric ion channels, but can associate with PC2 to produce heteromeric ion channels.", "subject": "uniprot:Q13563", "t": "2026-12-01T05:35:11Z", "trail": [["cheap", "PC1 (PKD1)", true], ["cheap", "GCG", false], ["cheap", "ALB", false], ["panel_a", "PC1 (PKD1)", false], ["panel_b", "PC1 (PKD1)", true], ["strong", "PC1 (PKD1)", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P15056\"}", "kind": "refused", "page": "uniprot:P15056", "status": 503, "t": "2026-12-01T05:35:52Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P15056\"}", "kind": "refused", "page": "uniprot:P15056", "status": 503, "t": "2026-12-01T05:36:03Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q02750\"}", "kind": "refused", "page": "uniprot:Q02750", "status": 503, "t": "2026-12-01T05:37:44Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:40353356\"}", "kind": "refused", "page": "pmid:40353356", "status": 503, "t": "2026-12-01T05:38:37Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:40353356\"}", "kind": "refused", "page": "pmid:40353356", "status": 503, "t": "2026-12-01T05:39:03Z"}
+{"candidates": 6, "kind": "turn", "papers": 30, "released": 4, "sealed": 2, "spent": 6.1188, "t": "2026-12-01T05:39:05Z"}
