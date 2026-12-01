@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q96EY9",
+  "root": "3ae5efc052784df0dd88dfdce7f75cce06ab9f26d1b91700580e058a75d47cbe",
+  "receipt": {
+    "success": true,
+    "transaction": "3ae5efc052784df0dd88dfdce7f75cce06ab9f26d1b91700580e058a75d47cbe",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ff0c041dfc2540dec21256b547711c063a4f5897af755e5773e2c00aea9b14dd",
+            "id": "uniprot:Q96EY9",
+            "root": "3ae5efc052784df0dd88dfdce7f75cce06ab9f26d1b91700580e058a75d47cbe",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:40:12.550Z"
+          },
+          "sig": "aylO8WmEhpvL5F-8FN0o6FwqUGI0jmjm9FHp0EITviPXkiBumPYGcWya8O3LHk-j8RecUZA3AqnDg1rbrkunAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "tRNA-specific adenosine-34 deaminase regulatory subunit ADAT3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96EY9.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e0889a4f79d00769c71c41b25a6e7377ea3c697d1618fdf03f17fe2dcb142eee"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96EY9"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "367"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96EY9.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0788979fc9366e21cd56311511b897a222cf91711481bcd7dc837eac2172d087"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96EY9"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q7Z6V5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40120092%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:01076cf0287cd9a5cef914ed1fb8f9d8162030522a171cb55c89e3065ee4341b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96EY9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "NMn8yRkn9WrtVYItT7pVB-VYaxX_dgI9IVXHzghqr87TRYC29Y4xiEAIfyt_wahBwMcEomXT64uto5qyZXXTCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40120092"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40120092%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:01076cf0287cd9a5cef914ed1fb8f9d8162030522a171cb55c89e3065ee4341b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96EY9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "aE0e-eO70tfQ9vm1FbLEkM0-Oh9Rr9wZASr69TSsFmnz_vrP0dC0aDPlKdOqys4CpjjjcSH3eFZCneJeEN_TBQ"
+        }
+      ]
+    }
+  ]
+}
