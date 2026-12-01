@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32236513",
+  "root": "fec72e58d90599326a1dd1fa07fcaddb0497024b5f9fd29cb1d26b8acd7e0861",
+  "receipt": {
+    "success": true,
+    "transaction": "fec72e58d90599326a1dd1fa07fcaddb0497024b5f9fd29cb1d26b8acd7e0861",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "081b1ec2df14f9c8975fab3630d5076a363621bbe2a5a6f29939f2b884e7a71e",
+            "id": "pmid:32236513",
+            "root": "fec72e58d90599326a1dd1fa07fcaddb0497024b5f9fd29cb1d26b8acd7e0861",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:42:57.659Z"
+          },
+          "sig": "O5LmgwMyjmCU7a1QS9hcuF1fLifABaz-RzB7Ok6xc5lTl0ehYvw5rug7-U-3dS2HuoCHRDYDA-p2gyQqdX7NDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cyclin B1-Cdk1 facilitates MAD1 release from the nuclear pore to ensure a robust spindle checkpoint."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32236513%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1981ad2f5eb534f6a64ce10ef6993f281b1278fc466cf5ea09da230f36580963"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32236513"
+    }
+  ]
+}
