@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34951404",
+  "root": "63f947bbb5265d8dbe63afad3e92a80c9ed75c944cf2d36adbd356a83e5f295f",
+  "receipt": {
+    "success": true,
+    "transaction": "63f947bbb5265d8dbe63afad3e92a80c9ed75c944cf2d36adbd356a83e5f295f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2a0e53a300587d26e4661b804b3aab6b2355f8baf62813d2dfc343cf52f3dd54",
+            "id": "pmid:34951404",
+            "root": "63f947bbb5265d8dbe63afad3e92a80c9ed75c944cf2d36adbd356a83e5f295f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:03:31.417Z"
+          },
+          "sig": "qN6aYDT2fyPTkhqnAiXB0pxJOeEzd45l-9TlpU2rwnrvPJRVTQTYn5otjsSNLAeaf7FFG8h7rk8XDQgNlFG0Cw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Novel mechanistic insights into the role of Mer2 as the keystone of meiotic DNA break formation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34951404%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0812b5b171b0934102c05c9ad8104cc17f6f5bbfbfa20b1c0b194e00f24f8820"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34951404"
+    }
+  ]
+}
