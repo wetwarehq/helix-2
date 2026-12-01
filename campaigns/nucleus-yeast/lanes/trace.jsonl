@@ -311,3 +311,62 @@
 {"kind": "verdict", "object": "uniprot:P04387", "ok": false, "paper": "PPR111491", "sentence": "Both Gal80p variants, KlGal80p as well as ScGal80p, inhibit gene activation by binding to DNA-bound Gal4p in the nucleus.", "subject": "uniprot:P04386", "t": "2026-11-30T23:53:07Z", "trail": [["cheap", "KlGal80p (GAL80)", true], ["cheap", "INS", false], ["cheap", "HBB", false], ["mid", "KlGal80p (GAL80)", true], ["mid", "INS", false], ["strong", "KlGal80p (GAL80)", false]]}
 {"candidates": 19, "kind": "turn", "papers": 30, "released": 4, "sealed": 7, "spent": 5.1006, "t": "2026-11-30T23:53:28Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.4879, "t": "2026-12-01T01:32:53Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.496, "t": "2026-12-01T01:46:58Z"}
+{"kind": "skip", "paper": "PPR1286502", "t": "2026-12-01T01:48:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR862943", "t": "2026-12-01T01:48:11Z", "why": "no full text"}
+{"candidates": 0, "kind": "turn", "papers": 2, "released": 0, "sealed": 0, "spent": 5.496, "t": "2026-12-01T01:48:11Z"}
+{"kind": "skip", "paper": "PPR909061", "t": "2026-12-01T02:06:02Z", "why": "no cue window"}
+{"chars": 3525, "kind": "distil", "n": 1, "paper": "PPR158079", "t": "2026-12-01T02:06:03Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR158079", "t": "2026-12-01T02:06:03Z"}
+{"chars": 3765, "kind": "distil", "n": 1, "paper": "PPR90286", "t": "2026-12-01T02:06:05Z"}
+{"code": "unresolved", "gene": "Cyp4", "kind": "refuse", "paper": "PPR90286", "partner": "RNA", "t": "2026-12-01T02:06:05Z"}
+{"chars": 2983, "kind": "distil", "n": 2, "paper": "PPR153017", "t": "2026-12-01T02:06:07Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR153017", "t": "2026-12-01T02:06:07Z"}
+{"kind": "skip", "paper": "PPR508269", "t": "2026-12-01T02:06:08Z", "why": "no cue window"}
+{"chars": 4639, "kind": "distil", "n": 3, "paper": "PPR181604", "t": "2026-12-01T02:06:10Z"}
+{"code": "unresolved", "gene": "RPC8", "kind": "refuse", "paper": "PPR181604", "partner": "RPC7", "t": "2026-12-01T02:06:13Z"}
+{"code": "unresolved", "gene": "RPC3", "kind": "refuse", "paper": "PPR181604", "partner": "RPC7", "t": "2026-12-01T02:06:14Z"}
+{"kind": "skip", "paper": "PPR113219", "t": "2026-12-01T02:06:14Z", "why": "no cue window"}
+{"chars": 1152, "kind": "distil", "n": 3, "paper": "PPR92350", "t": "2026-12-01T02:06:16Z"}
+{"chars": 1275, "kind": "distil", "n": 1, "paper": "PPR219377", "t": "2026-12-01T02:06:19Z"}
+{"code": "unresolved", "gene": "EP300", "kind": "refuse", "paper": "PPR219377", "partner": "E1A", "t": "2026-12-01T02:06:20Z"}
+{"chars": 3199, "kind": "distil", "n": 1, "paper": "PPR67693", "t": "2026-12-01T02:06:22Z"}
+{"code": "unresolved", "gene": "HEH2", "kind": "refuse", "paper": "PPR67693", "partner": "CHM7", "t": "2026-12-01T02:06:23Z"}
+{"kind": "skip", "paper": "PPR562385", "t": "2026-12-01T02:06:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR743015", "t": "2026-12-01T02:06:23Z", "why": "no cue window"}
+{"chars": 270, "kind": "distil", "n": 1, "paper": "PPR29037", "t": "2026-12-01T02:06:24Z"}
+{"chars": 3050, "kind": "distil", "n": 4, "paper": "PPR12994", "t": "2026-12-01T02:06:27Z"}
+{"code": "unresolved", "gene": "K2ORF6p", "kind": "refuse", "paper": "PPR12994", "partner": "K2ORF7p", "t": "2026-12-01T02:06:28Z"}
+{"code": "unresolved", "gene": "K2ORF4p", "kind": "refuse", "paper": "PPR12994", "partner": "K2ORF6p", "t": "2026-12-01T02:06:29Z"}
+{"code": "unresolved", "gene": "K2ORF3p", "kind": "refuse", "paper": "PPR12994", "partner": "K2ORF4p", "t": "2026-12-01T02:06:29Z"}
+{"code": "unresolved", "gene": "K2ORF3p", "kind": "refuse", "paper": "PPR12994", "partner": "K2ORF6p", "t": "2026-12-01T02:06:29Z"}
+{"kind": "skip", "paper": "PPR46006", "t": "2026-12-01T02:06:29Z", "why": "no cue window"}
+{"chars": 2184, "kind": "distil", "n": 2, "paper": "PPR9118", "t": "2026-12-01T02:06:31Z"}
+{"code": "unresolved", "gene": "NUP146", "kind": "refuse", "paper": "PPR9118", "partner": "MTO1", "t": "2026-12-01T02:06:32Z"}
+{"chars": 2912, "kind": "distil", "n": 4, "paper": "PPR465601", "t": "2026-12-01T02:06:35Z"}
+{"chars": 877, "kind": "distil", "n": 1, "paper": "PPR197797", "t": "2026-12-01T02:06:40Z"}
+{"code": "unresolved", "gene": "OSTIR1", "kind": "refuse", "paper": "PPR197797", "partner": "SCF complex", "t": "2026-12-01T02:06:41Z"}
+{"chars": 5408, "kind": "distil", "n": 4, "paper": "PPR67888", "t": "2026-12-01T02:06:44Z"}
+{"code": "unresolved", "gene": "POL32", "kind": "refuse", "paper": "PPR67888", "partner": "POL32", "t": "2026-12-01T02:06:45Z"}
+{"kind": "skip", "paper": "PPR545437", "t": "2026-12-01T02:06:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR391252", "t": "2026-12-01T02:06:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR285050", "t": "2026-12-01T02:06:46Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q6DVA0", "ok": true, "paper": "PPR153017", "sentence": "Here, we discovered that whilst CHMP7 could interact well with LEM2 CT , either CDK1-phosphorylated CHMP7 or CHMP7 S3D/S441D were less able to interact with LEM2 CT ( Figure 4E\u2013H ).", "subject": "uniprot:Q8R1T1", "t": "2026-12-01T02:06:50Z", "trail": [["cheap", "LEM2 CT (LEM2)", true], ["cheap", "GAPDH", false], ["cheap", "CALM1", false], ["panel_a", "LEM2 CT (LEM2)", true], ["panel_b", "LEM2 CT (LEM2)", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:P22276", "ok": true, "paper": "PPR181604", "sentence": "The cryo-EM density reveals that the WH1 and WH2 domains of RPC5 are closely intertwined and bind the Pol III core between subunits RPC2, RPAC1, and RPABC5 ( Fig. 3b , Extended Data Fig. 7c ).", "subject": "uniprot:P07703", "t": "2026-12-01T02:06:54Z", "trail": [["cheap", "RPC2", true], ["cheap", "CRP", false], ["cheap", "HBB", false], ["panel_a", "RPC2", true], ["panel_b", "RPC2", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:Q12106", "ok": true, "paper": "PPR92350", "sentence": "To determine if different VAB repeats are required for the interaction of Vps13 with the mitochondrial adaptor Mcp1, the Vps13^GFP mutants were immunoprecipitated from vps13\u2206 strains expressing high levels of HA-tagged Mcp1 ( Fig 2A ).", "subject": "uniprot:Q07878", "t": "2026-12-01T02:06:58Z", "trail": [["cheap", "MCP1", true], ["cheap", "MB", false], ["cheap", "CRP", false], ["panel_a", "MCP1", true], ["panel_b", "MCP1", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:P38815", "ok": false, "paper": "PPR92350", "sentence": "The Vps13 N6S mutant showed background level of binding to all three adaptors ( n = 3 per adaptor; Ypt35 = P < 0.01; Mcp1 = P < 0.0001; Spo71 = P < 0.001), similar to the Vps13 N6 mutant where the same residue was substituted with alanine ( Fig. 5B\u2013E ).", "subject": "uniprot:Q07878", "t": "2026-12-01T02:06:59Z", "trail": [["cheap", "YPT35", false]]}
+{"kind": "verdict", "object": "uniprot:Q03868", "ok": false, "paper": "PPR92350", "sentence": "The Vps13 N6S mutant showed background level of binding to all three adaptors ( n = 3 per adaptor; Ypt35 = P < 0.01; Mcp1 = P < 0.0001; Spo71 = P < 0.001), similar to the Vps13 N6 mutant where the same residue was substituted with alanine ( Fig. 5B\u2013E ).", "subject": "uniprot:Q07878", "t": "2026-12-01T02:07:04Z", "trail": [["cheap", "SPO71", true], ["cheap", "LEP", false], ["cheap", "APOA1", false], ["panel_a", "SPO71", false], ["panel_b", "SPO71", false], ["strong", "SPO71", false]]}
+{"kind": "verdict", "object": "uniprot:Q8R1T1", "ok": true, "paper": "PPR29037", "sentence": "Thus, our imaging, siRNA depletion, and biochemical data all support the idea that LEM2 binds CHMP7 directly and serves as an adaptor that recruits CHMP7 and other downstream ESCRT-III proteins, including IST1/CHMP8 and CHMP2A, to the reforming NE during anaphase.", "subject": "uniprot:Q6DVA0", "t": "2026-12-01T02:07:10Z", "trail": [["cheap", "CHMP7", true], ["cheap", "CRP", false], ["cheap", "ACTB", false], ["panel_a", "CHMP7", true], ["panel_b", "CHMP7", true], ["panel_a", "HBB", false], ["panel_b", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:P53070", "ok": false, "paper": "PPR9118", "sentence": "These results demonstrate that, like Mto1 localization to NPCs, Mto1 interaction with Crm1 requires Crm1 cargo-binding activity.", "subject": "uniprot:P30822", "t": "2026-12-01T02:07:10Z", "trail": [["cheap", "MTO1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NV88", "ok": true, "paper": "PPR465601", "sentence": "INTS4 and INTS9, which associate with INTS11 forming the so-called \u2018catalytic core\u2019 of the Integrator complex co-precipitate with INTS11 WT and INTS11 3KR to a similar extent (Figure 5A , B ).", "subject": "uniprot:Q5TA45", "t": "2026-12-01T02:07:16Z", "trail": [["cheap", "INTS9", true], ["cheap", "TTR", false], ["cheap", "CRP", false], ["panel_a", "INTS9", true], ["panel_b", "INTS9", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:Q96HW7", "ok": false, "paper": "PPR465601", "sentence": "INTS4 and INTS9, which associate with INTS11 forming the so-called \u2018catalytic core\u2019 of the Integrator complex co-precipitate with INTS11 WT and INTS11 3KR to a similar extent (Figure 5A , B ).", "subject": "uniprot:Q5TA45", "t": "2026-12-01T02:07:16Z", "trail": [["cheap", "INTS4", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NVM9", "ok": false, "paper": "PPR465601", "sentence": "In contrast to what we observed with the catalytic module subunits, the levels of co-precipitated INTS13 and INTS14 with the INTS11 SUMOylation-deficient mutant were reduced in comparison with their co-precipitation with the WT version of INTS11 (Figure 5C \u2013 E ).", "subject": "uniprot:Q5TA45", "t": "2026-12-01T02:07:17Z", "trail": [["cheap", "INTS13", false]]}
+{"kind": "verdict", "object": "uniprot:Q96SY0", "ok": false, "paper": "PPR465601", "sentence": "In contrast to what we observed with the catalytic module subunits, the levels of co-precipitated INTS13 and INTS14 with the INTS11 SUMOylation-deficient mutant were reduced in comparison with their co-precipitation with the WT version of INTS11 (Figure 5C \u2013 E ).", "subject": "uniprot:Q5TA45", "t": "2026-12-01T02:07:18Z", "trail": [["cheap", "INTS14", false]]}
+{"kind": "verdict", "object": "uniprot:P46957", "ok": true, "paper": "PPR67888", "sentence": "As reported earlier, p12 interaction was observed with p125 and p50 but not with p68 ( Fig 1A , sectors 1, 2, and 3) ( Li et al, 2006 ).", "subject": "uniprot:P47110", "t": "2026-12-01T02:07:27Z", "trail": [["cheap", "p125 (POL31)", true], ["cheap", "ACTB", false], ["cheap", "CALM1", false], ["panel_a", "p125 (POL31)", true], ["panel_b", "p125 (POL31)", false], ["strong", "p125 (POL31)", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:P15873", "ok": true, "paper": "PPR67888", "sentence": "Thus, our results suggest that dimerization at the R 3 K 4 R 5 motif promotes p12 interaction with PCNA via the 98 QCSLWHLY 105 motif.", "subject": "uniprot:P47110", "t": "2026-12-01T02:07:31Z", "trail": [["cheap", "PCNA (POL30)", true], ["cheap", "CRP", false], ["cheap", "GAPDH", false], ["panel_a", "PCNA (POL30)", true], ["panel_b", "PCNA (POL30)", true], ["panel_a", "APOA1", false], ["panel_b", "APOA1", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q5TA45\"}", "kind": "refused", "page": "uniprot:Q5TA45", "status": 503, "t": "2026-12-01T02:08:41Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q5TA45\"}", "kind": "refused", "page": "uniprot:Q5TA45", "status": 503, "t": "2026-12-01T02:09:07Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q6DVA0\"}", "kind": "refused", "page": "uniprot:Q6DVA0", "status": 503, "t": "2026-12-01T02:09:37Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5173, "t": "2026-12-01T02:10:06Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5207, "t": "2026-12-01T02:11:00Z"}
+{"candidates": 13, "kind": "turn", "papers": 22, "released": 7, "sealed": 11, "spent": 5.7285, "t": "2026-12-01T02:11:05Z"}

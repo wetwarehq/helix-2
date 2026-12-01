@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P07703",
+  "root": "49bf5dd8ef578badfa300a79aec6f7c8ecda43476c11306291ff4e17fb61c7e6",
+  "receipt": {
+    "success": true,
+    "transaction": "49bf5dd8ef578badfa300a79aec6f7c8ecda43476c11306291ff4e17fb61c7e6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "660de118c27694799b7c34d325ac54d20223a7ad2e68e8372ff4f66612f6f04e",
+            "id": "uniprot:P07703",
+            "root": "49bf5dd8ef578badfa300a79aec6f7c8ecda43476c11306291ff4e17fb61c7e6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:08:01.277Z"
+          },
+          "sig": "WJnQA5uljM5i_WGD5Hzz3Xdn-VdbWLYhSqq2zMSWODQAJzU75qPnsXvdU32t9b6Fw3EmzBw9HNqRNapeM9gPBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA-directed RNA polymerases I and III subunit RPAC1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P07703.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:fc68403ba89984a14a03b105fbb92a575ef31946a4208ae7885c6e60577e6c05"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07703"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "335"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P07703.json",
+        "field": "/sequence/length",
+        "digest": "sha256:7acc684a848a9b954959fdd22493f48cf44eed028275b6b9999c7cade8956fc7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07703"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P22276"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33558764%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:79008836be928391d77813f5787cc39983fe8a48ed7b19501963a0051fae1e0a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07703",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "vakMA6eYlFMeC1VoCZRi1SqGGIY9Z0-FhKNN0N09d4oxuJWC9IIghKt3OGRXx0tGGpQIfQ-vfR1v5RpwtHUoDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33558764"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33558764%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:79008836be928391d77813f5787cc39983fe8a48ed7b19501963a0051fae1e0a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07703",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "V0l782WviC--wsd_9feicu95JG4kPwEJ6ete0mbt896XfitrAD7HSbycnr7e6rAC500EjqHNhbux9jg5ltHfCQ"
+        }
+      ]
+    }
+  ]
+}
