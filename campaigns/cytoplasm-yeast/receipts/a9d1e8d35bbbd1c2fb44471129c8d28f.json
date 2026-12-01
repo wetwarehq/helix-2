@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P32598",
+  "root": "ff4015bcc0e1be1374e50cfc317cadba85ba1233bfb6c7e9dd09c65036d2b75a",
+  "receipt": {
+    "success": true,
+    "transaction": "ff4015bcc0e1be1374e50cfc317cadba85ba1233bfb6c7e9dd09c65036d2b75a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b03719097e3e198644b38c96ab76207535243c2eeb920c049e299bcb56582a88",
+            "id": "uniprot:P32598",
+            "root": "ff4015bcc0e1be1374e50cfc317cadba85ba1233bfb6c7e9dd09c65036d2b75a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:58:45.515Z"
+          },
+          "sig": "YA7xCDFukrd3Yud8nyESmVALjEeha_tpFciV0eiHusqSV6JrOY4te42TaKGUDveAQZ9i9q_XakiJhlacN5q8DQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Serine/threonine-protein phosphatase PP1-2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P32598.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:8a545190930dbb9bb5808b9feee1787f5321d64e985b3017604cdb489d3f51d0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32598"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "312"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P32598.json",
+        "field": "/sequence/length",
+        "digest": "sha256:865736a1c30a82dc67aba820360a01b1d9d0da5643234cd07c4d60b06eb530c5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32598"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P27637"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34633288%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a5c4240f66c29924b1ce7b54ddb0ceefded490ced2e9d542a084af2da089ed18"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32598",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "skRZRpPQEAleQ_eJgHhNhBXl2lR3rIl9fZZKg2BG7pKCwjeN7ZVuSpdDub0PyKw1AyC_QBHXBXH6it2awWx8Bw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34633288"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34633288%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a5c4240f66c29924b1ce7b54ddb0ceefded490ced2e9d542a084af2da089ed18"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32598",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "8bpOAxlfRucsI2AipTOCAti12Y5hd0r-KV601PLHlax75hvZP1SRhfdypNbT8L-PC80g_b-XFP3QyzbAyrEaDQ"
+        }
+      ]
+    }
+  ]
+}

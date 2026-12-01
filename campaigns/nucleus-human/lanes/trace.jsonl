@@ -700,3 +700,7 @@
 {"kind": "post_error", "page": "pmid:40368961", "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\n[DOMException [TimeoutError]: The operation was aborted due to timeout]\n\nNode.js v24.22.2\n", "t": "2026-12-01T03:29:35Z"}
 {"body": "{\"code\":\"unavailable\",\"id\":\"pmid:40368961\"}", "kind": "refused", "page": "pmid:40368961", "status": 503, "t": "2026-12-01T03:29:56Z"}
 {"candidates": 4, "kind": "turn", "papers": 30, "released": 2, "sealed": 2, "spent": 5.7809, "t": "2026-12-01T03:31:03Z"}
+{"kind": "skip", "paper": "PPR1067996", "t": "2026-12-01T03:35:07Z", "why": "no cue window"}
+{"chars": 1060, "kind": "distil", "n": 0, "paper": "PPR928118", "t": "2026-12-01T03:35:08Z"}
+{"kind": "skip", "paper": "PPR885358", "t": "2026-12-01T03:35:08Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 3, "released": 0, "sealed": 0, "spent": 6.0581, "t": "2026-12-01T03:35:08Z"}

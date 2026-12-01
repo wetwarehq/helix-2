@@ -292,3 +292,15 @@
 {"kind": "verdict", "object": "uniprot:P31994", "ok": true, "paper": "PPR951116", "sentence": "This IgG1 variant was unable to bind to mouse or human Fc\u03b3Rs in vitro, unlike 8-18C5, which bound to two mouse and two human Fc\u03b3Rs (mFc\u03b3RIIb, mFc\u03b3RIII, hFc\u03b3RIIa, hFc\u03b3RIIb/c), and unlike an irrelevant mouse IgG2a, which bound to all tested Fc\u03b3Rs ( SI Appendix , Fig. S3 and Table S1 ).", "subject": "uniprot:P01857", "t": "2026-12-01T02:48:16Z", "trail": [["cheap", "mFc\u03b3RIIb (FCGR2B)", true], ["cheap", "HBB", false], ["cheap", "MB", false], ["panel_a", "mFc\u03b3RIIb (FCGR2B)", true], ["panel_b", "mFc\u03b3RIIb (FCGR2B)", true], ["panel_a", "APOA1", false], ["panel_b", "APOA1", false]]}
 {"kind": "verdict", "object": "uniprot:P25024", "ok": false, "paper": "PPR775941", "sentence": "This shape is due to BS1 bivalently binding both IL-6R and IL-8R simultaneously, and the total BS1 binding at the highest levels ( Fig 3 , dashed lines) is higher than either tocilizumab or 10H2 because it can bind to either IL-6R or IL-8R.", "subject": "uniprot:P08887", "t": "2026-12-01T02:48:17Z", "trail": [["cheap", "IL-8R (IL8RA)", false]]}
 {"candidates": 5, "kind": "turn", "papers": 30, "released": 3, "sealed": 4, "spent": 5.9553, "t": "2026-12-01T02:48:54Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5362, "t": "2026-12-01T02:54:23Z"}
+{"held": true, "kind": "audit", "object": "uniprot:P61960", "paper": "PPR1038347", "subject": "uniprot:Q13426", "t": "2026-12-01T02:54:25Z"}
+{"kind": "skip", "paper": "PPR538749", "t": "2026-12-01T02:55:55Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR483136", "t": "2026-12-01T02:55:55Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR504324", "t": "2026-12-01T02:55:55Z", "why": "no full text"}
+{"candidates": 0, "kind": "turn", "papers": 3, "released": 0, "sealed": 0, "spent": 5.5399, "t": "2026-12-01T02:55:55Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5473, "t": "2026-12-01T03:26:40Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5524, "t": "2026-12-01T03:27:58Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5562, "t": "2026-12-01T03:28:40Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5562, "t": "2026-12-01T03:29:56Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5562, "t": "2026-12-01T03:30:44Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5562, "t": "2026-12-01T03:31:20Z"}

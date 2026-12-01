@@ -386,3 +386,10 @@
 {"kind": "verdict", "object": "uniprot:P04439", "ok": false, "paper": "PPR1008111", "sentence": "We then wanted to explore the impact of LILRB2 overexpression in macrophages.", "subject": "uniprot:Q8N423", "t": "2026-12-01T02:44:27Z", "trail": [["cheap", "HLA Class I Molecules (HLA-A)", true], ["cheap", "MB", false], ["cheap", "INS", false], ["panel_a", "HLA Class I Molecules (HLA-A)", false], ["panel_b", "HLA Class I Molecules (HLA-A)", false], ["strong", "HLA Class I Molecules (HLA-A)", false]]}
 {"kind": "verdict", "object": "uniprot:Q7Z5A7", "ok": true, "paper": "PPR113642", "sentence": "The Co-IP results demonstrated that FLAG-tagged LRRC4B is effectively bound to FAM19A5 ( Fig. 5 E).", "subject": "uniprot:Q9NT99", "t": "2026-12-01T02:44:31Z", "trail": [["cheap", "FAM19A5", true], ["cheap", "CALM1", false], ["cheap", "HBB", false], ["panel_a", "FAM19A5", true], ["panel_b", "FAM19A5", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
 {"candidates": 2, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.6532, "t": "2026-12-01T02:44:54Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5362, "t": "2026-12-01T02:52:29Z"}
+{"chars": 2319, "kind": "distil", "n": 1, "paper": "PPR358522", "t": "2026-12-01T04:11:52Z"}
+{"chars": 532, "kind": "distil", "n": 1, "paper": "PPR100049", "t": "2026-12-01T04:11:55Z"}
+{"code": "unresolved", "gene": "SYCP3", "kind": "refuse", "paper": "PPR100049", "partner": "DNA", "t": "2026-12-01T04:11:55Z"}
+{"kind": "skip", "paper": "PPR259649", "t": "2026-12-01T04:11:55Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P61289", "ok": false, "paper": "PPR358522", "sentence": "Finally, the anti-PA200 IP showed no significant difference between \u03b14 and \u03b14s pulldowns ( Fig. 4 C ).", "subject": "uniprot:Q8TAA3", "t": "2026-12-01T04:11:56Z", "trail": [["cheap", "PA200 (PSME3)", false]]}
+{"candidates": 1, "kind": "turn", "papers": 3, "released": 0, "sealed": 0, "spent": 5.7813, "t": "2026-12-01T04:11:56Z"}

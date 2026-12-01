@@ -74,12 +74,25 @@ const PIN = {
 const pointer = (doc, path) =>
   path.split("/").slice(1).reduce((cur, p) => (cur == null ? undefined : cur[p.replace(/~1/g, "/").replace(/~0/g, "~")]), doc);
 
+// Pin sources (Europe PMC above all) shed load with 5xx and stalls; retry those, fail on anything else.
+async function pinFetch(url) {
+  for (let i = 0; ; i++) {
+    try {
+      const res = await fetch(url, { headers: { Accept: "application/json" }, redirect: "manual", signal: AbortSignal.timeout(60000) });
+      if (res.status < 500 || i === 3) return res;
+    } catch (e) {
+      if (i === 3) throw e;
+    }
+    await new Promise((r) => setTimeout(r, 5000 * (i + 1)));
+  }
+}
+
 async function autoPin(claim) {
   const [ns, ref] = claim.subject.split(/:(.*)/s);
   const row = PIN[ns + ":" + claim.predicate];
   if (!row) throw new Error("no pin-table row for " + ns + ":" + claim.predicate);
   const url = row[0].replace("{ref}", ref);
-  const res = await fetch(url, { headers: { Accept: "application/json" }, redirect: "manual", signal: AbortSignal.timeout(30000) });
+  const res = await pinFetch(url);
   if (res.status !== 200) throw new Error(`${url}: ${res.status}`);
   const value = pointer(await res.json(), row[1]);
   if (value === undefined) throw new Error(`${url}: ${row[1]} missing`);
@@ -102,7 +115,7 @@ async function paperPin(pmid) {
   const ppr = pmid.startsWith("PPR");
   const url = EUROPEPMC(pmid);
   const field = ppr ? "/resultList/result/0/id" : "/resultList/result/0/pmid";
-  const res = await fetch(url, { headers: { Accept: "application/json" }, redirect: "manual", signal: AbortSignal.timeout(30000) });
+  const res = await pinFetch(url);
   if (res.status !== 200) throw new Error(`${url}: ${res.status}`);
   const value = pointer(await res.json(), field);
   if (String(value) !== pmid) throw new Error(`${url}: pmid ${value} != ${pmid}`);

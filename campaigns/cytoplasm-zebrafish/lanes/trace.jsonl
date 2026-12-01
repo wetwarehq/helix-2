@@ -300,3 +300,21 @@
 {"kind": "verdict", "object": "chebi:69478", "ok": true, "paper": "PPR164405", "sentence": "Out of the 120 available TRP channel structures that we analyzed, 30 were determined in complex with activating ligands contacting the TM region, including vanilloids (e.g. RTx; TRPV1 and TRPV2), DkTx (TRPV1), cooling agents (icilin and WS-12; TRPM8), Ca 2+ ions (TRPM2, TRPM4 and TRPM8), cannabidiol (CBD; TRPV2), ML-SA1 (TRPML1), 2-aminoethoxydiphenyl borate (2-APB; TRPV3 and TRPV6) and PIP", "subject": "uniprot:Q9Y5S1", "t": "2026-12-01T02:38:26Z", "trail": [["cheap", "cannabidiol (CBD (cannabidiol)", true], ["cheap", "zinc", false], ["cheap", "biotin", false], ["panel_a", "cannabidiol (CBD (cannabidiol)", true], ["panel_b", "cannabidiol (CBD (cannabidiol)", true], ["panel_a", "histamine", false], ["panel_b", "histamine", false]]}
 {"kind": "verdict", "object": "uniprot:P47224", "ok": true, "paper": "PPR164894", "sentence": "Western blot analysis verified the association of RABIF with RAB13 and revealed that it interacts preferentially with RAB13(T22N), as would be expected from a GEF (Fig 7 A and B).", "subject": "uniprot:P51153", "t": "2026-12-01T02:38:31Z", "trail": [["cheap", "RABIF/MSS4 (RABIF)", true], ["cheap", "ACTB", false], ["cheap", "CRP", false], ["panel_a", "RABIF/MSS4 (RABIF)", true], ["panel_b", "RABIF/MSS4 (RABIF)", true], ["panel_a", "HBB", false], ["panel_b", "HBB", false]]}
 {"candidates": 2, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 5.8978, "t": "2026-12-01T02:40:04Z"}
+{"kind": "skip", "paper": "PPR102679", "t": "2026-12-01T02:44:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR73500", "t": "2026-12-01T02:44:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR83829", "t": "2026-12-01T02:44:45Z", "why": "no cue window"}
+{"chars": 1176, "kind": "distil", "n": 1, "paper": "PPR12678", "t": "2026-12-01T02:44:47Z"}
+{"code": "unresolved", "gene": "NA", "kind": "refuse", "paper": "PPR12678", "partner": "GFP", "t": "2026-12-01T02:44:47Z"}
+{"kind": "skip", "paper": "PPR82307", "t": "2026-12-01T02:44:47Z", "why": "no cue window"}
+{"chars": 1504, "kind": "distil", "n": 0, "paper": "PPR69772", "t": "2026-12-01T02:44:48Z"}
+{"kind": "skip", "paper": "PPR274402", "t": "2026-12-01T02:44:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR91356", "t": "2026-12-01T02:44:48Z", "why": "no cue window"}
+{"chars": 5247, "kind": "distil", "n": 1, "paper": "PPR18135", "t": "2026-12-01T02:44:49Z"}
+{"kind": "skip", "paper": "PPR101578", "t": "2026-12-01T02:44:51Z", "why": "no cue window"}
+{"chars": 1778, "kind": "distil", "n": 1, "paper": "PPR66998", "t": "2026-12-01T02:44:52Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR66998", "t": "2026-12-01T02:44:52Z"}
+{"kind": "skip", "paper": "PPR109566", "t": "2026-12-01T02:44:52Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q07955", "ok": false, "paper": "PPR18135", "sentence": "No difference in SRSF1 or HUR binding was observed in polyadenylated and non-polyadenylated luciferase reporters bearing the Cxcl1 3\u2032 UTR ( Figure 6I ).", "subject": "uniprot:Q92904", "t": "2026-12-01T02:44:53Z", "trail": [["cheap", "Srsf1", false]]}
+{"candidates": 1, "kind": "turn", "papers": 12, "released": 0, "sealed": 0, "spent": 5.9132, "t": "2026-12-01T02:44:53Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5323, "t": "2026-12-01T02:47:47Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5562, "t": "2026-12-01T03:28:23Z"}

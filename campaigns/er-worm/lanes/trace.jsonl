@@ -115,3 +115,45 @@
 {"kind": "verdict", "object": "uniprot:Q5SWX8", "ok": true, "paper": "PPR462673", "sentence": "UFSP2 interacts with odorant response abnormal protein-4 (ODR4), a transmembrane protein that is localized to the ER membrane where it is thought to anchor UFSP2 in proximity to the ER-ribosome interface ( Chen et al., 2014 ).", "subject": "uniprot:Q9NUQ7", "t": "2026-12-01T01:56:36Z", "trail": [["cheap", "odorant response abnormal protein-4 (ODR4) (ODR4)", true], ["cheap", "HBB", false], ["cheap", "CALM1", false], ["panel_a", "odorant response abnormal protein-4 (ODR4) (ODR4)", true], ["panel_b", "odorant response abnormal protein-4 (ODR4) (ODR4)", false], ["strong", "odorant response abnormal protein-4 (ODR4) (ODR4)", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
 {"kind": "verdict", "object": "uniprot:B1AL88", "ok": true, "paper": "PPR191924", "sentence": "Only the C-lobe of FAM155A is involved in the interaction with NALCN.", "subject": "uniprot:Q8IZF0", "t": "2026-12-01T01:56:43Z", "trail": [["cheap", "FAM155A", true], ["cheap", "TTR", false], ["cheap", "LEP", false], ["panel_a", "FAM155A", true], ["panel_b", "FAM155A", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
 {"candidates": 2, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 5.7018, "t": "2026-12-01T01:58:12Z"}
+{"chars": 490, "kind": "distil", "n": 0, "paper": "PPR168806", "t": "2026-12-01T02:25:39Z"}
+{"candidates": 0, "kind": "turn", "papers": 1, "released": 0, "sealed": 0, "spent": 5.8166, "t": "2026-12-01T02:25:39Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5285, "t": "2026-12-01T02:27:50Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5285, "t": "2026-12-01T02:30:23Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5323, "t": "2026-12-01T02:47:52Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5362, "t": "2026-12-01T02:53:35Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5399, "t": "2026-12-01T02:54:33Z"}
+{"kind": "skip", "paper": "PPR399012", "t": "2026-12-01T02:58:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR24546", "t": "2026-12-01T02:58:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR111724", "t": "2026-12-01T02:58:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR113445", "t": "2026-12-01T02:58:04Z", "why": "no cue window"}
+{"chars": 443, "kind": "distil", "n": 1, "paper": "PPR403698", "t": "2026-12-01T02:58:06Z"}
+{"code": "unresolved", "gene": "PERK", "kind": "refuse", "paper": "PPR403698", "partner": "3Z1", "t": "2026-12-01T02:58:12Z"}
+{"chars": 667, "kind": "distil", "n": 0, "paper": "PPR288696", "t": "2026-12-01T02:58:13Z"}
+{"chars": 1169, "kind": "distil", "n": 0, "paper": "PPR100604", "t": "2026-12-01T02:58:13Z"}
+{"kind": "skip", "paper": "PPR581408", "t": "2026-12-01T02:58:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR95065", "t": "2026-12-01T02:58:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR55242", "t": "2026-12-01T02:58:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR544774", "t": "2026-12-01T02:58:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR584795", "t": "2026-12-01T02:58:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR157793", "t": "2026-12-01T02:58:13Z", "why": "no cue window"}
+{"chars": 490, "kind": "distil", "n": 0, "paper": "PPR168806", "t": "2026-12-01T02:58:14Z"}
+{"kind": "skip", "paper": "PPR435192", "t": "2026-12-01T02:58:14Z", "why": "no cue window"}
+{"chars": 721, "kind": "distil", "n": 1, "paper": "PPR316638", "t": "2026-12-01T02:58:15Z"}
+{"code": "unresolved", "gene": "AMDHD2", "kind": "refuse", "paper": "PPR316638", "partner": "GlcN6P", "t": "2026-12-01T02:58:17Z"}
+{"kind": "skip", "paper": "PPR359856", "t": "2026-12-01T02:58:17Z", "why": "no cue window"}
+{"chars": 2689, "kind": "distil", "n": 1, "paper": "PPR111478", "t": "2026-12-01T02:58:18Z"}
+{"code": "unresolved", "gene": "Bicc1", "kind": "refuse", "paper": "PPR111478", "partner": "Ccr4-not", "t": "2026-12-01T02:58:20Z"}
+{"kind": "skip", "paper": "PPR227159", "t": "2026-12-01T02:58:20Z", "why": "no cue window"}
+{"chars": 510, "kind": "distil", "n": 0, "paper": "PPR109625", "t": "2026-12-01T02:58:21Z"}
+{"kind": "skip", "paper": "PPR213414", "t": "2026-12-01T02:58:21Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR100503", "t": "2026-12-01T02:58:21Z", "why": "no cue window"}
+{"chars": 1135, "kind": "distil", "n": 0, "paper": "PPR165450", "t": "2026-12-01T02:58:22Z"}
+{"kind": "skip", "paper": "PPR88422", "t": "2026-12-01T02:58:22Z", "why": "no cue window"}
+{"chars": 590, "kind": "distil", "n": 0, "paper": "PPR10955", "t": "2026-12-01T02:58:22Z"}
+{"kind": "skip", "paper": "PPR16180", "t": "2026-12-01T02:58:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR164391", "t": "2026-12-01T02:58:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR23491", "t": "2026-12-01T02:58:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR248126", "t": "2026-12-01T02:58:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR86862", "t": "2026-12-01T02:58:22Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 5.7121, "t": "2026-12-01T02:58:22Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5473, "t": "2026-12-01T03:26:43Z"}

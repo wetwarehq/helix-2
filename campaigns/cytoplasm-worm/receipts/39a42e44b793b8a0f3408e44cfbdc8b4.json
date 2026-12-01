@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33349959",
+  "root": "c18954cc577baa806dcdc63e6f98b99c29ab20728f27589e4e62eb63b21d402d",
+  "receipt": {
+    "success": true,
+    "transaction": "c18954cc577baa806dcdc63e6f98b99c29ab20728f27589e4e62eb63b21d402d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "37e0c04cdd92d022136af77307bee246879de3668d3d86859ab9771d02d6e6e7",
+            "id": "pmid:33349959",
+            "root": "c18954cc577baa806dcdc63e6f98b99c29ab20728f27589e4e62eb63b21d402d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:58:16.038Z"
+          },
+          "sig": "R1YxWDvIfUpf_APVHv2gXp6AECq1KI9Uzjo5kgNeAuC5OZ1_-yTfHUQn6-g7chb96ePyfPkB2H_nj8xhb8eFAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tyrosine phosphorylation regulates hnRNPA2 granule protein partitioning and reduces neurodegeneration."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33349959%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:65ba74811b20669beae017dcc82b3de16d3ea0937520197ccd96fa1186c85f08"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33349959"
+    }
+  ]
+}

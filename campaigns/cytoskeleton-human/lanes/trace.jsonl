@@ -735,3 +735,58 @@
 {"kind": "verdict", "object": "uniprot:Q06330", "ok": false, "paper": "PPR1041141", "sentence": "following ligand-induced release of the Notch intracellular domain (NICD), MAML2 binds RBP-J and enables transcription of target genes such as HES 1 31 , 32 .", "subject": "uniprot:Q8IZL2", "t": "2026-12-01T01:42:00Z", "trail": [["cheap", "RBP-J (RBPJ)", true], ["cheap", "GAPDH", false], ["cheap", "LEP", false], ["panel_a", "RBP-J (RBPJ)", true], ["panel_b", "RBP-J (RBPJ)", false], ["strong", "RBP-J (RBPJ)", false]]}
 {"candidates": 1, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 5.5425, "t": "2026-12-01T01:42:00Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5173, "t": "2026-12-01T02:07:51Z"}
+{"kind": "skip", "paper": "PPR805238", "t": "2026-12-01T02:25:15Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1091969", "t": "2026-12-01T02:25:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR735305", "t": "2026-12-01T02:25:15Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR776505", "t": "2026-12-01T02:25:15Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR776008", "t": "2026-12-01T02:25:15Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR478966", "t": "2026-12-01T02:25:15Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR540818", "t": "2026-12-01T02:25:15Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR571956", "t": "2026-12-01T02:25:15Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR562362", "t": "2026-12-01T02:25:15Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR116947", "t": "2026-12-01T02:25:15Z", "why": "no full text"}
+{"candidates": 0, "kind": "turn", "papers": 10, "released": 0, "sealed": 0, "spent": 5.5208, "t": "2026-12-01T02:25:15Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5208, "t": "2026-12-01T02:27:01Z"}
+{"kind": "skip", "paper": "PPR614133", "t": "2026-12-01T02:28:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR943191", "t": "2026-12-01T02:28:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1079968", "t": "2026-12-01T02:28:30Z", "why": "no cue window"}
+{"chars": 649, "kind": "distil", "n": 0, "paper": "PPR962200", "t": "2026-12-01T02:28:31Z"}
+{"kind": "skip", "paper": "PPR574208", "t": "2026-12-01T02:28:31Z", "why": "no cue window"}
+{"chars": 675, "kind": "distil", "n": 0, "paper": "PPR964816", "t": "2026-12-01T02:28:32Z"}
+{"kind": "skip", "paper": "PPR813966", "t": "2026-12-01T02:28:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR979197", "t": "2026-12-01T02:28:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR739623", "t": "2026-12-01T02:28:32Z", "why": "no cue window"}
+{"chars": 3262, "kind": "distil", "n": 1, "paper": "PPR596527", "t": "2026-12-01T02:28:34Z"}
+{"kind": "skip", "paper": "PPR978065", "t": "2026-12-01T02:28:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR770591", "t": "2026-12-01T02:28:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1101905", "t": "2026-12-01T02:28:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1224621", "t": "2026-12-01T02:28:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1219059", "t": "2026-12-01T02:28:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR629227", "t": "2026-12-01T02:28:36Z", "why": "no cue window"}
+{"chars": 9509, "kind": "distil", "n": 1, "paper": "PPR530687", "t": "2026-12-01T02:28:38Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR530687", "t": "2026-12-01T02:28:38Z"}
+{"chars": 1349, "kind": "distil", "n": 1, "paper": "PPR440067", "t": "2026-12-01T02:28:39Z"}
+{"chars": 2460, "kind": "distil", "n": 0, "paper": "PPR883744", "t": "2026-12-01T02:28:41Z"}
+{"kind": "skip", "paper": "PPR1047393", "t": "2026-12-01T02:28:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1223914", "t": "2026-12-01T02:28:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1062080", "t": "2026-12-01T02:28:41Z", "why": "no cue window"}
+{"chars": 3500, "kind": "distil", "n": 4, "paper": "PPR1020783", "t": "2026-12-01T02:28:44Z"}
+{"code": "unresolved", "gene": "IFITM3", "kind": "refuse", "paper": "PPR1020783", "partner": "NEF", "t": "2026-12-01T02:28:45Z"}
+{"code": "unresolved", "gene": "IFITM3", "kind": "refuse", "paper": "PPR1020783", "partner": "NEF", "t": "2026-12-01T02:28:45Z"}
+{"code": "unresolved", "gene": "IFITM3", "kind": "refuse", "paper": "PPR1020783", "partner": "NEF", "t": "2026-12-01T02:28:45Z"}
+{"code": "unresolved", "gene": "IFITM3", "kind": "refuse", "paper": "PPR1020783", "partner": "NEF", "t": "2026-12-01T02:28:45Z"}
+{"kind": "skip", "paper": "PPR1052102", "t": "2026-12-01T02:28:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1052282", "t": "2026-12-01T02:28:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1008771", "t": "2026-12-01T02:28:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR920055", "t": "2026-12-01T02:28:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR598491", "t": "2026-12-01T02:28:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR991654", "t": "2026-12-01T02:28:45Z", "why": "no cue window"}
+{"chars": 1489, "kind": "distil", "n": 0, "paper": "PPR1085744", "t": "2026-12-01T02:28:46Z"}
+{"kind": "verdict", "object": "chebi:15422", "ok": false, "paper": "PPR596527", "sentence": "revealing that substrate binding leads to a closure of the nucleotide binding pocket.", "subject": "uniprot:P60709", "t": "2026-12-01T02:28:47Z", "trail": [["cheap", "ATP", false]]}
+{"kind": "verdict", "object": "uniprot:P01116", "ok": false, "paper": "PPR440067", "sentence": "To understand the effect of interaction between RAS and RAF on the residence time of RAF on the membrane, we used wild-type (wt) and mutated variants of RAS and RAF.", "subject": "uniprot:P04049", "t": "2026-12-01T02:28:48Z", "trail": [["cheap", "RAS (KRAS)", false]]}
+{"candidates": 2, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 5.5428, "t": "2026-12-01T02:28:48Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5285, "t": "2026-12-01T02:29:46Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5323, "t": "2026-12-01T02:43:53Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5362, "t": "2026-12-01T02:52:22Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5362, "t": "2026-12-01T02:52:29Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5399, "t": "2026-12-01T02:56:16Z"}

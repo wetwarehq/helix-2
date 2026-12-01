@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P22626",
+  "root": "397049c034c0c752a4fab521777a0eb7e6c14620b6da76969e70e5740d1ed61b",
+  "receipt": {
+    "success": true,
+    "transaction": "397049c034c0c752a4fab521777a0eb7e6c14620b6da76969e70e5740d1ed61b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e71f5f4b2e3b96e9c3b9f768e321f31f3a717d1cad69a1de51aec810e26a606a",
+            "id": "uniprot:P22626",
+            "root": "397049c034c0c752a4fab521777a0eb7e6c14620b6da76969e70e5740d1ed61b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:56:24.261Z"
+          },
+          "sig": "SDJVuifmtwUmGf3ulkczRzCVKljmTKg8zeb8pPL9EUShRW1iUiOUe8yWOyVGS5BoijBDuGnPVR3rcSD0rGWFDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Heterogeneous nuclear ribonucleoproteins A2/B1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P22626.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:519bbdcd84927942cc2a10cb8e528bfd524e234e11a8bd3dda048aa159227ddc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22626"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "353"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P22626.json",
+        "field": "/sequence/length",
+        "digest": "sha256:459535faa370a3b5f8b87203b089623c7aeb9325abf241ec8a685b9c325047a3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22626"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P52597"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33349959%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7cbdbbae52bf781040ada2aa3c3e64bf62b0cc9a29a90204b7581341eaff762f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22626",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "CpiFGyfaFTkioCe15LdPrMX1puTybhtKNbxkydkVq_m2HfDdBZR423ha0oLJ3dEUrYPNPOmlVSgUro0ZkIjfAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33349959"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33349959%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7cbdbbae52bf781040ada2aa3c3e64bf62b0cc9a29a90204b7581341eaff762f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22626",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Ic74ryG9uawpfKZxl9UlhN0BF6hdmUTldcWC9iwxu0zsUcM-PEyX0xhHL0TLGVcup4sStbjA5IIOr8yQZ05dCA"
+        }
+      ]
+    }
+  ]
+}

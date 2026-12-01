@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P36108",
+  "root": "5d18db82d9fe4062f1b94139c4dae66601809afd4a72d16352b67a4d20d6608a",
+  "receipt": {
+    "success": true,
+    "transaction": "5d18db82d9fe4062f1b94139c4dae66601809afd4a72d16352b67a4d20d6608a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8a6cde3d117bbf46a7367535f66c388800ff487bc89bb55076360bc2855fa09a",
+            "id": "uniprot:P36108",
+            "root": "5d18db82d9fe4062f1b94139c4dae66601809afd4a72d16352b67a4d20d6608a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T03:31:20.196Z"
+          },
+          "sig": "EddFl62A-2gnzMJmncJnftQs8ajyrJkTJssnkgUlOiedxNvoJHAmZX_gTOZllhnhMCJriSCmDdtDi846gYVqCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DOA4-independent degradation protein 4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P36108.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:948b8d943196175badff17f30f7e65ac282e8e04d6ac8475cad7741a5b700731"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P36108"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "232"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P36108.json",
+        "field": "/sequence/length",
+        "digest": "sha256:835d5e8314340ab852a2f979ab4cd53e994dbe38366afb6eed84fe4957b980c8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P36108"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P39929"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34028356%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:03b5a714669615ed323a740cdfba436fac96b601e30cdfdc4c13e6a79f43a116"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P36108",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ULVUU5MB_c-FSczcld7-3I3gDueSEfzIMl3CeDx8m38knQm0jl6NZ3StvqYRALJbJjqhdW8GHvgCDn1qdISGDA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P52917"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34028356%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:03b5a714669615ed323a740cdfba436fac96b601e30cdfdc4c13e6a79f43a116"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P36108",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "abzLYO6BApzduXZ6v15hc16viTXcyY7Y5uRKTE3fLNrVLQKc30nJJFw-Ahr3mZErdktDLy5eA8_5LvyEYPkcAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34028356"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34028356%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:03b5a714669615ed323a740cdfba436fac96b601e30cdfdc4c13e6a79f43a116"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P36108",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "7WmLF28B478cEbtp1OLL2M6s76CfaZad4ErLajfgXaqsjrc8AkelBaacBLYDCudcsKrdGqjt7xi_PL8lP_XtCw"
+        }
+      ]
+    }
+  ]
+}

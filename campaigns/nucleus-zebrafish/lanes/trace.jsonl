@@ -384,3 +384,8 @@
 {"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q00987\"}", "kind": "refused", "page": "uniprot:Q00987", "status": 503, "t": "2026-12-01T03:27:47Z"}
 {"kind": "post_error", "page": "uniprot:Q00987", "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\n[DOMException [TimeoutError]: The operation was aborted due to timeout]\n\nNode.js v24.22.2\n", "t": "2026-12-01T03:29:24Z"}
 {"candidates": 4, "kind": "turn", "papers": 30, "released": 2, "sealed": 1, "spent": 5.7809, "t": "2026-12-01T03:29:35Z"}
+{"kind": "skip", "paper": "PPR495197", "t": "2026-12-01T03:31:48Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR81165", "t": "2026-12-01T03:31:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR449987", "t": "2026-12-01T03:31:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR10102", "t": "2026-12-01T03:31:48Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 4, "released": 0, "sealed": 0, "spent": 6.0554, "t": "2026-12-01T03:31:48Z"}

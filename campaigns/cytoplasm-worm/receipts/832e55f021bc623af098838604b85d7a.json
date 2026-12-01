@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9UPR3",
+  "root": "27a6647f79193423d5ba008aca5fa704bd3e0fd75d8bce5d37f9063632726bf8",
+  "receipt": {
+    "success": true,
+    "transaction": "27a6647f79193423d5ba008aca5fa704bd3e0fd75d8bce5d37f9063632726bf8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "16d40de25aea52841e50a82d587cd8493302cb888ccf0fd49e49852567c7008a",
+            "id": "uniprot:Q9UPR3",
+            "root": "27a6647f79193423d5ba008aca5fa704bd3e0fd75d8bce5d37f9063632726bf8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:58:01.154Z"
+          },
+          "sig": "4SMhW42nvhEbgWp2a3oQduX-YcnsqwjOIAlibDFruLo-PjtywgjAnpu5NLT1FzyceINR_kfYkypBghysogToDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nonsense-mediated mRNA decay factor SMG5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UPR3.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:db4e70740fcd7098982ab979affb221347118a0e7f25801c7c7056cac54c3c94"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UPR3"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1016"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UPR3.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ef32cc5c2b7c62093d3ec4844b36a02b08bb83eee2efa6b6b5e85ad605790192"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UPR3"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q92900"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34172724%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f7af9afb6250d4d325a4de60b161fdc954a3143cd844e28b773799af8d9e946e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UPR3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "dvybpCOyCF9FFw8ZZggXupurIJt5MLCgB7xfjb6j_1wGOxPcW_QDtuEXVTFGdbHqU58Ceyf9_Kg2VZGmKygGAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34172724"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34172724%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f7af9afb6250d4d325a4de60b161fdc954a3143cd844e28b773799af8d9e946e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UPR3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "utQC6R62soueoUu-00mLEv6GfKaTD_lMoqMwbbPtaQOppTb3r0jiDFQLS4a42fJ5BDvKK0AjnmAAWAGQqoGLDg"
+        }
+      ]
+    }
+  ]
+}

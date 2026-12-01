@@ -146,3 +146,50 @@
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5173, "t": "2026-12-01T02:07:51Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5173, "t": "2026-12-01T02:08:14Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5208, "t": "2026-12-01T02:21:40Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5246, "t": "2026-12-01T02:27:10Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5323, "t": "2026-12-01T02:43:48Z"}
+{"kind": "skip", "paper": "PPR425149", "t": "2026-12-01T03:26:44Z", "why": "no cue window"}
+{"chars": 490, "kind": "distil", "n": 0, "paper": "PPR208726", "t": "2026-12-01T03:26:46Z"}
+{"kind": "skip", "paper": "PPR58776", "t": "2026-12-01T03:26:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR214585", "t": "2026-12-01T03:26:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR410808", "t": "2026-12-01T03:26:46Z", "why": "no cue window"}
+{"chars": 597, "kind": "distil", "n": 1, "paper": "PPR77763", "t": "2026-12-01T03:26:47Z"}
+{"kind": "skip", "paper": "PPR657473", "t": "2026-12-01T03:26:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR547620", "t": "2026-12-01T03:26:48Z", "why": "no cue window"}
+{"chars": 3951, "kind": "distil", "n": 4, "paper": "PPR44865", "t": "2026-12-01T03:26:51Z"}
+{"chars": 1600, "kind": "distil", "n": 0, "paper": "PPR269347", "t": "2026-12-01T03:26:55Z"}
+{"kind": "skip", "paper": "PPR78404", "t": "2026-12-01T03:26:55Z", "why": "no cue window"}
+{"chars": 618, "kind": "distil", "n": 0, "paper": "PPR118290", "t": "2026-12-01T03:26:56Z"}
+{"chars": 1950, "kind": "distil", "n": 2, "paper": "PPR450247", "t": "2026-12-01T03:26:58Z"}
+{"code": "unresolved", "gene": "znf596", "kind": "refuse", "paper": "PPR450247", "partner": "sp6-9", "t": "2026-12-01T03:27:00Z"}
+{"chars": 392, "kind": "distil", "n": 0, "paper": "PPR398016", "t": "2026-12-01T03:27:02Z"}
+{"kind": "skip", "paper": "PPR753637", "t": "2026-12-01T03:27:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR337243", "t": "2026-12-01T03:27:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR197178", "t": "2026-12-01T03:27:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR460799", "t": "2026-12-01T03:27:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR318877", "t": "2026-12-01T03:27:02Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR197053", "t": "2026-12-01T03:27:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR117834", "t": "2026-12-01T03:27:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR254284", "t": "2026-12-01T03:27:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR225454", "t": "2026-12-01T03:27:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR699000", "t": "2026-12-01T03:27:02Z", "why": "no cue window"}
+{"chars": 565, "kind": "distil", "n": 0, "paper": "PPR223196", "t": "2026-12-01T03:27:02Z"}
+{"chars": 485, "kind": "distil", "n": 1, "paper": "PPR361089", "t": "2026-12-01T03:27:04Z"}
+{"code": "unresolved", "gene": "RSP1", "kind": "refuse", "paper": "PPR361089", "partner": "CPC1", "t": "2026-12-01T03:27:05Z"}
+{"kind": "skip", "paper": "PPR113835", "t": "2026-12-01T03:27:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR352386", "t": "2026-12-01T03:27:05Z", "why": "no cue window"}
+{"chars": 477, "kind": "distil", "n": 0, "paper": "PPR375005", "t": "2026-12-01T03:27:06Z"}
+{"chars": 489, "kind": "distil", "n": 0, "paper": "PPR449969", "t": "2026-12-01T03:27:07Z"}
+{"kind": "verdict", "object": "uniprot:P05161", "ok": false, "paper": "PPR77763", "sentence": "In Atlantic salmon, we identified Tripartite motif-containing protein 45 ( trim45 ) on Ssa25 which belongs to a large family of proteins present in diverse organisms that can function as a ligase and can modify ubiquitin and proteins stimulated by interferon of 15 kDa ( isg15 ) 34 .", "subject": "uniprot:Q9H8W5", "t": "2026-12-01T03:27:07Z", "trail": [["cheap", "interferon-stimulated gene of 15 kDa ( isg15 ) (isg15)", false]]}
+{"kind": "verdict", "object": "uniprot:P20248", "ok": true, "paper": "PPR44865", "sentence": "Since Cdt1 binds Cyclin A, CDK1, and CDK2, but inhibiting CDK1 and not CDK2 affected Cdt1 phosphorylation in nocodazole-arrested, we conclude that Cyclin A/CDK1 is most likely responsible for the inactivating Cdt1 phosphorylations during G2 and M phases.", "subject": "uniprot:Q9H211", "t": "2026-12-01T03:27:11Z", "trail": [["cheap", "Cyclin A (CCNA2)", true], ["cheap", "ALB", false], ["cheap", "HBB", false], ["panel_a", "Cyclin A (CCNA2)", true], ["panel_b", "Cyclin A (CCNA2)", true], ["panel_a", "APOA1", false], ["panel_b", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:P33993", "ok": false, "paper": "PPR44865", "sentence": "We first compared the MCM binding ability of Cdt1-WT to the Cdt1-Cy variant that cannot bind Cyclin A/CDK1.", "subject": "uniprot:Q9H211", "t": "2026-12-01T03:27:12Z", "trail": [["cheap", "MCM2", false]]}
+{"kind": "verdict", "object": "uniprot:Q13416", "ok": true, "paper": "PPR44865", "sentence": "We probed the endogenous proteins bound to the beads and found that both forms of Cdt1 bound ORC similarly (Orc2 as a marker of the complex) compared to control GT-Sepharose alone ( Fig 5D ).", "subject": "uniprot:Q9H211", "t": "2026-12-01T03:27:16Z", "trail": [["cheap", "ORC2", true], ["cheap", "GAPDH", false], ["cheap", "GCG", false], ["panel_a", "ORC2", true], ["panel_b", "ORC2", true], ["panel_a", "APOA1", false], ["panel_b", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:Q15797", "ok": false, "paper": "PPR450247", "sentence": "Prep has enhancer-like regions that have bound motifs of smad factors (Bmp signaling components) and nkx2-2/3/4 ( Figure 7C ).", "subject": "uniprot:Q5JRX3", "t": "2026-12-01T03:27:17Z", "trail": [["cheap", "smad factors (Bmp signaling components) (smad1)", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9H211\"}", "kind": "refused", "page": "uniprot:Q9H211", "status": 503, "t": "2026-12-01T03:28:19Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9H211\"}", "kind": "refused", "page": "uniprot:Q9H211", "status": 503, "t": "2026-12-01T03:28:45Z"}
+{"kind": "post_error", "page": "uniprot:Q9H211", "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\n[DOMException [TimeoutError]: The operation was aborted due to timeout]\n\nNode.js v24.22.2\n", "t": "2026-12-01T03:29:56Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:32841231\"}", "kind": "refused", "page": "pmid:32841231", "status": 503, "t": "2026-12-01T03:30:29Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:32841231\"}", "kind": "refused", "page": "pmid:32841231", "status": 503, "t": "2026-12-01T03:31:03Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:32841231\"}", "kind": "refused", "page": "pmid:32841231", "status": 503, "t": "2026-12-01T03:32:02Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:32841231\"}", "kind": "refused", "page": "pmid:32841231", "status": 503, "t": "2026-12-01T03:33:39Z"}
+{"candidates": 5, "kind": "turn", "papers": 30, "released": 2, "sealed": 0, "spent": 5.7809, "t": "2026-12-01T03:33:39Z"}

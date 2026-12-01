@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P38805",
+  "root": "b75a42f07f3f1e4c0c8d628b8f3646908abb2f28b0dc18021d0c4bc62e9a44ed",
+  "receipt": {
+    "success": true,
+    "transaction": "b75a42f07f3f1e4c0c8d628b8f3646908abb2f28b0dc18021d0c4bc62e9a44ed",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "44925fe0c1edb933f4a486d13dda8e52ca0ab693675abe3fd1bef1107583da08",
+            "id": "uniprot:P38805",
+            "root": "b75a42f07f3f1e4c0c8d628b8f3646908abb2f28b0dc18021d0c4bc62e9a44ed",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T03:31:58.841Z"
+          },
+          "sig": "3GXNiX1csht7rcfIGZQrIBH2TninmeRZKxzU2o4GTi_qYKtNLHC6YbYQdrcXiCO2-4VEkvc_Dw1NOTrp1_ywAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ribosome production factor 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P38805.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:431db45ad25226b5dea5167a759a8f8d85839ff7bf05ca3576e09fa61ef27512"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38805"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "295"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P38805.json",
+        "field": "/sequence/length",
+        "digest": "sha256:9cfd3c755be26b4e1645918e2a64a26e3d851ede421e0b257f783b443bc443d1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38805"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P53136"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29557065%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:95427dc211ffa0972e614e834282f619e60125113da9b1fce9521f77abade3dc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38805",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "MUrW5USOaWThNOlyf0BiF5GEjp5K5m60iy-X-boWoHaCNUlMu9uaTEydOhiN3kol4qbMIjdfMVPzhw1TMvSzAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:29557065"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29557065%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:95427dc211ffa0972e614e834282f619e60125113da9b1fce9521f77abade3dc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38805",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "7_dCDLlQ9VLlfEhqeUThQ43O6mHtwFOIYgJiKtFU2dj37pA_X3Y-8VIjKKXAntXEad0xc1VPls-dTin5veTfAw"
+        }
+      ]
+    }
+  ]
+}

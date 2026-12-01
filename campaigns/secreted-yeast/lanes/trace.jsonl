@@ -472,3 +472,12 @@
 {"kind": "verdict", "object": "uniprot:P25583", "ok": true, "paper": "PPR11827", "sentence": "We also observed an interaction between Ste12 and Kar4 that is strongly enhanced by pheromone treatment (Fig 3 F).", "subject": "uniprot:P13574", "t": "2026-12-01T02:47:59Z", "trail": [["cheap", "KAR4", true], ["cheap", "HBB", false], ["cheap", "GCG", false], ["panel_a", "KAR4", true], ["panel_b", "KAR4", true], ["panel_a", "INS", false], ["panel_b", "INS", false]]}
 {"kind": "verdict", "object": "uniprot:P04387", "ok": false, "paper": "PPR212948", "sentence": "Moreover, in the Torulaspora/Zygotorulaspora species (except T. microellipsoides ), Gal4 has lost the C\u2010terminal region for interaction with the corepressor Gal80 (Choudhury & Whiteway, 2018 ), and the GAL80 gene is absent from their genomes (Figure 2 ).", "subject": "uniprot:P04386", "t": "2026-12-01T02:48:00Z", "trail": [["cheap", "the corepressor Gal80 (GAL80)", false]]}
 {"candidates": 4, "kind": "turn", "papers": 30, "released": 3, "sealed": 4, "spent": 5.6908, "t": "2026-12-01T02:48:43Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5362, "t": "2026-12-01T02:52:28Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5399, "t": "2026-12-01T02:54:43Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5399, "t": "2026-12-01T02:56:06Z"}
+{"held": true, "kind": "audit", "object": "uniprot:Q38922", "paper": "PPR1227307", "subject": "uniprot:Q6DUW7", "t": "2026-12-01T02:56:19Z"}
+{"kind": "skip", "paper": "PPR377328", "t": "2026-12-01T03:30:05Z", "why": "no cue window"}
+{"chars": 4013, "kind": "distil", "n": 0, "paper": "PPR134160", "t": "2026-12-01T03:30:06Z"}
+{"kind": "skip", "paper": "PPR171859", "t": "2026-12-01T03:30:06Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 3, "released": 0, "sealed": 0, "spent": 6.0552, "t": "2026-12-01T03:30:06Z"}
+{"held": false, "kind": "audit", "object": "chebi:16914", "paper": "PPR196494", "subject": "uniprot:P93002", "t": "2026-12-01T04:15:29Z"}

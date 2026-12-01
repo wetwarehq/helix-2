@@ -435,8 +435,12 @@ class Frontier:
         key = hashlib.sha256(json.dumps([pid, claims], sort_keys=True).encode()).hexdigest()[:32]
         cpath, out = self.dir / "rna" / f"{key}.claims.json", self.dir / "rna" / f"{key}.json"
         cpath.write_text(json.dumps(claims, indent=2))
-        r = subprocess.run(["node", str(HERE / "transcribe.mjs"), self.m["endpoint"], pid, str(cpath)],
-                           env={**os.environ, "HELIX_OUT": str(out), "HELIX_KEY": key}, capture_output=True, text=True, timeout=300)
+        try:
+            r = subprocess.run(["node", str(HERE / "transcribe.mjs"), self.m["endpoint"], pid, str(cpath)],
+                               env={**os.environ, "HELIX_OUT": str(out), "HELIX_KEY": key}, capture_output=True, text=True, timeout=600)
+        except subprocess.TimeoutExpired as e:
+            r = e
+            r.stderr = (e.stderr or b"").decode("utf-8", "replace") if isinstance(e.stderr, bytes) else (e.stderr or "transcribe timed out")
         cpath.unlink(missing_ok=True)
         if not out.exists():
             self.log("post_error", page=pid, stderr=r.stderr[-600:])
@@ -471,7 +475,7 @@ class Frontier:
                 else:
                     ok = False
                     break
-            if ok or (attempt and last != 503):
+            if ok or (attempt and last not in (None, 503)):  # None: transcribe failed (pin source timed out)
                 return sealed
         return sealed
 

@@ -270,3 +270,9 @@
 {"kind": "verdict", "object": "uniprot:P10636", "ok": true, "paper": "PPR80028", "sentence": "Immunoblotting of BIN1-SH3-GST pull-downs with an antibody against tau confirmed that the BIN1-SH3 domain binds human 2N4R tau ( Supplementary Fig. 3A and Fig. 4A and B ).", "subject": "uniprot:O00499", "t": "2026-12-01T02:53:26Z", "trail": [["cheap", "human 2N4R tau (MAPT)", true], ["cheap", "ACTB", false], ["cheap", "MB", false], ["panel_a", "human 2N4R tau (MAPT)", true], ["panel_b", "human 2N4R tau (MAPT)", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
 {"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O00499\"}", "kind": "refused", "page": "uniprot:O00499", "status": 503, "t": "2026-12-01T02:53:47Z"}
 {"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.9818, "t": "2026-12-01T02:54:06Z"}
+{"held": true, "kind": "audit", "object": "uniprot:Q9UPT5", "paper": "PPR535347", "subject": "uniprot:Q9BV36", "t": "2026-12-01T03:28:53Z"}
+{"kind": "skip", "paper": "PPR467744", "t": "2026-12-01T03:32:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR426905", "t": "2026-12-01T03:32:05Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR628005", "t": "2026-12-01T03:32:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR464084", "t": "2026-12-01T03:32:05Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 4, "released": 0, "sealed": 0, "spent": 6.0554, "t": "2026-12-01T03:32:05Z"}
