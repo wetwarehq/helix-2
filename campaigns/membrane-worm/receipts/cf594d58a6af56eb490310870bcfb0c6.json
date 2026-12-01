@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33273469",
+  "root": "114f94fb0882990375ed4aa29767d3df41c3a082c57a5e48295763f014fcd450",
+  "receipt": {
+    "success": true,
+    "transaction": "114f94fb0882990375ed4aa29767d3df41c3a082c57a5e48295763f014fcd450",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1bf821d4886c32a3eb3e48ed88322daa53eefa8a7605f6048363ab8a1eb489b4",
+            "id": "pmid:33273469",
+            "root": "114f94fb0882990375ed4aa29767d3df41c3a082c57a5e48295763f014fcd450",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:01:29.296Z"
+          },
+          "sig": "NnHFyypKPNHOEiMnWeSCn7qExUANkp0ZO0FRWW16svxe-frWbD-955D8zTJ_pXGadxwEt00xtOYSw-Qa9wB7Dg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structure of voltage-modulated sodium-selective NALCN-FAM155A channel complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33273469%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c5a67df931dd18480a974f2a961cc6ec5c102e788e9820ef5207a9e679fe0bda"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33273469"
+    }
+  ]
+}
