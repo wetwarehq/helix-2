@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9HC29",
+  "root": "3d4b2e19b5c09cd8f82b2ceaaffd4030a88def44999b0978ec9d467a3d53654f",
+  "receipt": {
+    "success": true,
+    "transaction": "3d4b2e19b5c09cd8f82b2ceaaffd4030a88def44999b0978ec9d467a3d53654f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4e4e98f773c146afa8bb02cc9711595fe51469b8525e57d4bee78f638714421b",
+            "id": "uniprot:Q9HC29",
+            "root": "3d4b2e19b5c09cd8f82b2ceaaffd4030a88def44999b0978ec9d467a3d53654f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:32:27.227Z"
+          },
+          "sig": "2n-1e5sIbuzcGna_9Hw4pmQyVFxjjUGSEfD1bsaINxhyTxxme3c6o2c5DfWhO39Y46psVevInNUlk8HUut7VDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nucleotide-binding oligomerization domain-containing protein 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9HC29.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:145846b4c5703333e3e5e79be4224c587275cbeb659201a4dc313193549e463e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HC29"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1040"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9HC29.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0d21ae129a64e1d19e4a94dfca3a67c777e17374e9d4ca2f74b65647a88119ea"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HC29"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q92556"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36694274%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:737384a224427bdfb7b27bcb7978ce416c1896ecb39325ac602f3e67b18ed15f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HC29",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Is1M6SSXo5twEapV9E3dpwrRLlcmk0ftcm7IMddviB8ixFWTn2BwZ7_i6xpkUdHKYQIsNezFMnvJm7Ngs3ktBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36694274"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36694274%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:737384a224427bdfb7b27bcb7978ce416c1896ecb39325ac602f3e67b18ed15f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HC29",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "DGlApcUxyUVp5OeWy2uMBrMUIy1bYsdueNp_-Wgzu04ru-z40e5pKTWpdvsldGPdrrrvM9ams7le5kR3ChvwCQ"
+        }
+      ]
+    }
+  ]
+}
