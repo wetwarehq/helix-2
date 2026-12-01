@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41248277",
+  "root": "5e72bc0137a6d2b06711f2c5de83113606b82c8a05f8ff272d5a66bd4d302073",
+  "receipt": {
+    "success": true,
+    "transaction": "5e72bc0137a6d2b06711f2c5de83113606b82c8a05f8ff272d5a66bd4d302073",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0b964a81166b423d71ce8fc56eecbcebb8e44350d6d5a201e0e38f86ce26cba3",
+            "id": "pmid:41248277",
+            "root": "5e72bc0137a6d2b06711f2c5de83113606b82c8a05f8ff272d5a66bd4d302073",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:55:42.266Z"
+          },
+          "sig": "YtHv74wk2NkQE104RKvcnMNtnhHfM6OxcaOaU3NO3dNk_5T23KYPan9D6dcQLBQbVwKLgiBT-pI6gTZ-JGBJCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Dynamic extracellular interactions with AMPA receptors."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41248277%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:36783d020223064eb6eadc1afa6d4e2f69261859bdd5936fbab2129e5f51b36b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41248277"
+    }
+  ]
+}
