@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30086300",
+  "root": "5c80f2e5604395435e8d97f3a4004161784f2cfdead822d8c395e42001e52ebc",
+  "receipt": {
+    "success": true,
+    "transaction": "5c80f2e5604395435e8d97f3a4004161784f2cfdead822d8c395e42001e52ebc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "46c37f270faf2a2f216275a8eeb58e14d2e5f5b9afac7d78c86231328afc1a40",
+            "id": "pmid:30086300",
+            "root": "5c80f2e5604395435e8d97f3a4004161784f2cfdead822d8c395e42001e52ebc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:56:55.483Z"
+          },
+          "sig": "owbYv5syUgNGonTnUIa9D2rDjxRFppnaPGdMB76QVkTPoqLRqi5P7OjsEI4OIXin_cemd_khTuT0dznyAVAXBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tdrd6a Regulates the Aggregation of Buc into Functional Subcellular Compartments that Drive Germ Cell Specification."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30086300%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7d4442bd41c64a4b2c3b2278ffbd86772e81dd2d582ea938006fdc3f2c53f284"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30086300"
+    }
+  ]
+}
