@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33844684",
+  "root": "1eb75d0be3ed6ec9815113317c8d499c0cf3664925460d92ce9d6472e32c9bd3",
+  "receipt": {
+    "success": true,
+    "transaction": "1eb75d0be3ed6ec9815113317c8d499c0cf3664925460d92ce9d6472e32c9bd3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d8f51f6bfcdabe883ba30e40da5e8e145e7b9cb51c12f0f923eec2963efd8628",
+            "id": "pmid:33844684",
+            "root": "1eb75d0be3ed6ec9815113317c8d499c0cf3664925460d92ce9d6472e32c9bd3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:48:03.612Z"
+          },
+          "sig": "p4T3NWNNg6FZBHYTdnULNfpcKd0L7jxXAXOAi7g_duSSiJHGCCa1xRqj8BBrlPSDBsMUZz-4gsh5eFzMGXQ5DQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular basis of F-actin regulation and sarcomere assembly via myotilin."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33844684%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:fc9ea53dcd93476bae070ebc388dd15eb7aa0de9279e029b0650e1b2b12cd682"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33844684"
+    }
+  ]
+}
