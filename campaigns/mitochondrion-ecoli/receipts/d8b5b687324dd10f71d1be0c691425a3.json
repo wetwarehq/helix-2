@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9BQ95",
+  "root": "5f743e087cd0cd59b70f8da2720d22544f61bbd1154ff6a54f1f88fa11bc604c",
+  "receipt": {
+    "success": true,
+    "transaction": "5f743e087cd0cd59b70f8da2720d22544f61bbd1154ff6a54f1f88fa11bc604c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "29dae8a0f7e0e7ee31d0125307b2aac4365b4f6cbf4c66fd6efa4145a6a60186",
+            "id": "uniprot:Q9BQ95",
+            "root": "5f743e087cd0cd59b70f8da2720d22544f61bbd1154ff6a54f1f88fa11bc604c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:31:16.118Z"
+          },
+          "sig": "-NVMOTVhWR68h5uLfxnpiXl0hNvgFLr2E3QjmEQrcskQ7gGmVL9HfF23MAtSrpkbQPdcnX5Cz-xi17gXT8PsDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Evolutionarily conserved signaling intermediate in Toll pathway, mitochondrial"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BQ95.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:b58d21072f29efb2056deb0987d97355e99ce94284a6658d691830c4cbcdebff"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BQ95"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "431"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BQ95.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0a1f1256f9bac68e806442aa76455bb761af5414855efa23c1b3fd54477c0ba1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BQ95"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9Y4K3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37395010%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:775826e028e31ff625665d74e3a3485d5896f8e2ef866456c58bc9e8f0fd0bb6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BQ95",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Vv46rUS3oshcTJ4HtJajL7jjg3RavxrUnCPo_9rTOv6OX0NsOwkPkmF_cGKEKR7WeXd48N-vLx1HjEYftN3uDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37395010"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37395010%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:775826e028e31ff625665d74e3a3485d5896f8e2ef866456c58bc9e8f0fd0bb6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BQ95",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Z7GE46YGF2T7BgjQkSQHmlBVvybwaE0rMz59FB16u_mlV2e-Zx1e_7-F6f0pvBZx9KQeocOTcB_AsK_nIZg_Cw"
+        }
+      ]
+    }
+  ]
+}
