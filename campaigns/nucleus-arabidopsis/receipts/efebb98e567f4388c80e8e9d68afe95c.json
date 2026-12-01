@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33009411",
+  "root": "9fe433c8cb6a19ea61f0a834f253a0e3e6889a4c741d4f3361f02bb797840fcb",
+  "receipt": {
+    "success": true,
+    "transaction": "9fe433c8cb6a19ea61f0a834f253a0e3e6889a4c741d4f3361f02bb797840fcb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e63e3259424f4bca45e33604dfe341f28bb4bd2c891ed5b8cb328a56b36381a4",
+            "id": "pmid:33009411",
+            "root": "9fe433c8cb6a19ea61f0a834f253a0e3e6889a4c741d4f3361f02bb797840fcb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:37:17.699Z"
+          },
+          "sig": "ev4V70hlRT4NJcc7A8QNUhjB1_HRhS7tQXmhsDXtcLQl2onOdqt4iUrayCy3x-y-dQi9zASQ-V1109WjGmX0AQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TASOR is a pseudo-PARP that directs HUSH complex assembly and epigenetic transposon control."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33009411%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:11221875d0266b3a1da5ef54b67738d708e9b545a4583b898d12e5ab3ed570fd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33009411"
+    }
+  ]
+}
