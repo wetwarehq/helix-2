@@ -248,3 +248,47 @@
 {"kind": "verdict", "object": "uniprot:P51681", "ok": false, "paper": "PPR1264862", "sentence": "The CCR5 receptor binds the chemokines MIP-1\u03b2 (encoded by CCL4 ) and RANTES (encoded by CCL5 ), and the secretion of both chemokines is affected by rs113010081 genotype in a stimulation-specific manner ( Table S12 ).", "subject": "uniprot:P13236", "t": "2026-12-01T02:35:11Z", "trail": [["cheap", "The CCR5 receptor (CCR5)", false]]}
 {"kind": "verdict", "object": "uniprot:P51681", "ok": true, "paper": "PPR1264862", "sentence": "The CCR5 receptor binds the chemokines MIP-1\u03b2 (encoded by CCL4 ) and RANTES (encoded by CCL5 ), and the secretion of both chemokines is affected by rs113010081 genotype in a stimulation-specific manner ( Table S12 ).", "subject": "uniprot:P13501", "t": "2026-12-01T02:35:17Z", "trail": [["cheap", "The CCR5 receptor (CCR5)", true], ["cheap", "CALM1", false], ["cheap", "INS", false], ["panel_a", "The CCR5 receptor (CCR5)", false], ["panel_b", "The CCR5 receptor (CCR5)", false], ["strong", "The CCR5 receptor (CCR5)", true], ["panel_a", "CRP", false], ["panel_b", "CRP", false]]}
 {"candidates": 2, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.5319, "t": "2026-12-01T02:36:04Z"}
+{"kind": "skip", "paper": "PPR1251729", "t": "2026-12-01T02:47:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR976041", "t": "2026-12-01T02:47:32Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1072140", "t": "2026-12-01T02:47:32Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR613342", "t": "2026-12-01T02:47:32Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR472802", "t": "2026-12-01T02:47:32Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR785313", "t": "2026-12-01T02:47:32Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR571865", "t": "2026-12-01T02:47:32Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR532284", "t": "2026-12-01T02:47:32Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR139541", "t": "2026-12-01T02:47:32Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR598418", "t": "2026-12-01T02:47:32Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR682136", "t": "2026-12-01T02:47:32Z", "why": "no cue window"}
+{"chars": 2753, "kind": "distil", "n": 0, "paper": "PPR1110663", "t": "2026-12-01T02:47:33Z"}
+{"kind": "skip", "paper": "PPR1018278", "t": "2026-12-01T02:47:33Z", "why": "no cue window"}
+{"chars": 6249, "kind": "distil", "n": 4, "paper": "PPR775657", "t": "2026-12-01T02:47:36Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR775657", "t": "2026-12-01T02:47:37Z"}
+{"chars": 2292, "kind": "distil", "n": 4, "paper": "PPR951116", "t": "2026-12-01T02:47:41Z"}
+{"code": "unresolved", "gene": "MOG", "kind": "refuse", "paper": "PPR951116", "partner": "MOG", "t": "2026-12-01T02:47:41Z"}
+{"code": "unresolved", "gene": "MOG", "kind": "refuse", "paper": "PPR951116", "partner": "MOG", "t": "2026-12-01T02:47:41Z"}
+{"code": "unresolved", "gene": "MOG", "kind": "refuse", "paper": "PPR951116", "partner": "MOG", "t": "2026-12-01T02:47:41Z"}
+{"chars": 2715, "kind": "distil", "n": 2, "paper": "PPR750681", "t": "2026-12-01T02:47:45Z"}
+{"code": "unresolved", "gene": "SPARK", "kind": "refuse", "paper": "PPR750681", "partner": "SPARKEL", "t": "2026-12-01T02:47:47Z"}
+{"code": "unresolved", "gene": "SPARK", "kind": "refuse", "paper": "PPR750681", "partner": "PKA C3", "t": "2026-12-01T02:47:47Z"}
+{"kind": "skip", "paper": "PPR951306", "t": "2026-12-01T02:47:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1052338", "t": "2026-12-01T02:47:47Z", "why": "no cue window"}
+{"chars": 1913, "kind": "distil", "n": 0, "paper": "PPR968731", "t": "2026-12-01T02:47:48Z"}
+{"kind": "skip", "paper": "PPR764615", "t": "2026-12-01T02:47:48Z", "why": "no cue window"}
+{"chars": 1925, "kind": "distil", "n": 1, "paper": "PPR1107741", "t": "2026-12-01T02:47:49Z"}
+{"code": "unresolved", "gene": "IL1B", "kind": "refuse", "paper": "PPR1107741", "partner": "IL1B", "t": "2026-12-01T02:47:50Z"}
+{"kind": "skip", "paper": "PPR1269678", "t": "2026-12-01T02:47:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1224913", "t": "2026-12-01T02:47:50Z", "why": "no cue window"}
+{"chars": 1644, "kind": "distil", "n": 1, "paper": "PPR1086737", "t": "2026-12-01T02:47:51Z"}
+{"code": "unresolved", "gene": "IRF1", "kind": "refuse", "paper": "PPR1086737", "partner": "DNA", "t": "2026-12-01T02:47:52Z"}
+{"kind": "skip", "paper": "PPR1101325", "t": "2026-12-01T02:47:52Z", "why": "no cue window"}
+{"chars": 675, "kind": "distil", "n": 0, "paper": "PPR964816", "t": "2026-12-01T02:47:53Z"}
+{"kind": "skip", "paper": "PPR943191", "t": "2026-12-01T02:47:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR932622", "t": "2026-12-01T02:47:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1038398", "t": "2026-12-01T02:47:53Z", "why": "no cue window"}
+{"chars": 3436, "kind": "distil", "n": 1, "paper": "PPR775941", "t": "2026-12-01T02:47:54Z"}
+{"kind": "verdict", "object": "uniprot:P01871", "ok": true, "paper": "PPR775657", "sentence": "Results CD5L binds to IgM in a Ca 2+ -dependent manner The SRCR proteins are characterized by one or multiple repeats of highly conserved SRCR domains 25 , 26 .", "subject": "uniprot:O43866", "t": "2026-12-01T02:48:01Z", "trail": [["cheap", "IgM (IGHM)", true], ["cheap", "CRP", false], ["cheap", "MB", false], ["panel_a", "IgM (IGHM)", true], ["panel_b", "IgM (IGHM)", true], ["panel_a", "GAPDH", false], ["panel_b", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:P01591", "ok": true, "paper": "PPR775657", "sentence": "The SRCR3 domain of CD5L binds to the center of Fc\u03bc\u2013J and interacts with several regions of the J chain.", "subject": "uniprot:O43866", "t": "2026-12-01T02:48:09Z", "trail": [["cheap", "J chain (JCHAIN)", true], ["cheap", "ALB", false], ["cheap", "GAPDH", false], ["panel_a", "J chain (JCHAIN)", true], ["panel_b", "J chain (JCHAIN)", true], ["panel_a", "CRP", false], ["panel_b", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:P01833", "ok": false, "paper": "PPR775657", "sentence": "Fc\u03bc\u2013J\u2013CD5L associates with the C-terminally anchored pIgR-SC (the extracellular region of pIgR) with substantially decreased affinity when compared to the interaction between Fc\u03bc\u2013J and pIgR-SC (Fig. 4d, e ; Table 1 ).", "subject": "uniprot:O43866", "t": "2026-12-01T02:48:10Z", "trail": [["cheap", "pIgR-SC (PIGR)", false]]}
+{"kind": "verdict", "object": "uniprot:P31994", "ok": true, "paper": "PPR951116", "sentence": "This IgG1 variant was unable to bind to mouse or human Fc\u03b3Rs in vitro, unlike 8-18C5, which bound to two mouse and two human Fc\u03b3Rs (mFc\u03b3RIIb, mFc\u03b3RIII, hFc\u03b3RIIa, hFc\u03b3RIIb/c), and unlike an irrelevant mouse IgG2a, which bound to all tested Fc\u03b3Rs ( SI Appendix , Fig. S3 and Table S1 ).", "subject": "uniprot:P01857", "t": "2026-12-01T02:48:16Z", "trail": [["cheap", "mFc\u03b3RIIb (FCGR2B)", true], ["cheap", "HBB", false], ["cheap", "MB", false], ["panel_a", "mFc\u03b3RIIb (FCGR2B)", true], ["panel_b", "mFc\u03b3RIIb (FCGR2B)", true], ["panel_a", "APOA1", false], ["panel_b", "APOA1", false]]}
+{"kind": "verdict", "object": "uniprot:P25024", "ok": false, "paper": "PPR775941", "sentence": "This shape is due to BS1 bivalently binding both IL-6R and IL-8R simultaneously, and the total BS1 binding at the highest levels ( Fig 3 , dashed lines) is higher than either tocilizumab or 10H2 because it can bind to either IL-6R or IL-8R.", "subject": "uniprot:P08887", "t": "2026-12-01T02:48:17Z", "trail": [["cheap", "IL-8R (IL8RA)", false]]}
+{"candidates": 5, "kind": "turn", "papers": 30, "released": 3, "sealed": 4, "spent": 5.9553, "t": "2026-12-01T02:48:54Z"}
