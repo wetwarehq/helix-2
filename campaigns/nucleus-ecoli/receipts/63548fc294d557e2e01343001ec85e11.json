@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37934575",
+  "root": "1a95496bc2c6f790a25b184c21caecb20e0de0bb81e6e84b9e4b446ace6ac037",
+  "receipt": {
+    "success": true,
+    "transaction": "1a95496bc2c6f790a25b184c21caecb20e0de0bb81e6e84b9e4b446ace6ac037",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "089da3bf710018d6dfd6ad9edd318f9704f3b548a0d0c9c603de5f67d130723e",
+            "id": "pmid:37934575",
+            "root": "1a95496bc2c6f790a25b184c21caecb20e0de0bb81e6e84b9e4b446ace6ac037",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:41:04.675Z"
+          },
+          "sig": "xavafwyWXBiXgC8MaZKrzdm4JfJHohKceOXjrZGNlI2mnZZA81hw1wLNXtqPBtqnVL0xBYJ21wXfJ0ONgcLWDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "An in vitro model for vitamin A transport across the human blood-brain barrier."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37934575%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5de393c796cb76dfa1a359d3d1e177249482cf83bec39fafde08d2743c6fe089"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37934575"
+    }
+  ]
+}
