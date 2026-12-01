@@ -327,3 +327,44 @@
 {"kind": "verdict", "object": "uniprot:Q15465", "ok": true, "paper": "PPR66125", "sentence": "The N terminus of ShhN C24II , similar to that of ShhN, projects outside of the PTCH1 tunnel ( Fig. 1E ); the divalent metal-binding site of the hedgehog ligand is close to the PTCH1 binding interface.", "subject": "uniprot:Q13635", "t": "2026-12-01T02:07:24Z", "trail": [["cheap", "ShhN C24II (Shh)", true], ["cheap", "ACTB", false], ["cheap", "CRP", false], ["panel_a", "ShhN C24II (Shh)", true], ["panel_b", "ShhN C24II (Shh)", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
 {"body": "{\"code\":\"unavailable\",\"id\":\"pmid:31555730\"}", "kind": "refused", "page": "pmid:31555730", "status": 503, "t": "2026-12-01T02:07:48Z"}
 {"candidates": 1, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 5.7285, "t": "2026-12-01T02:08:04Z"}
+{"kind": "skip", "paper": "PPR536500", "t": "2026-12-01T02:43:46Z", "why": "no cue window"}
+{"chars": 3698, "kind": "distil", "n": 2, "paper": "PPR211767", "t": "2026-12-01T02:43:48Z"}
+{"code": "unresolved", "gene": "KAT14", "kind": "refuse", "paper": "PPR211767", "partner": "TAZ-CAMTA1", "t": "2026-12-01T02:43:51Z"}
+{"chars": 1107, "kind": "distil", "n": 0, "paper": "PPR67073", "t": "2026-12-01T02:43:51Z"}
+{"kind": "skip", "paper": "PPR359040", "t": "2026-12-01T02:43:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR459950", "t": "2026-12-01T02:43:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR251075", "t": "2026-12-01T02:43:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR434795", "t": "2026-12-01T02:43:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR499783", "t": "2026-12-01T02:43:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR210809", "t": "2026-12-01T02:43:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR388127", "t": "2026-12-01T02:43:52Z", "why": "no cue window"}
+{"chars": 228, "kind": "distil", "n": 0, "paper": "PPR57656", "t": "2026-12-01T02:43:52Z"}
+{"kind": "skip", "paper": "PPR61302", "t": "2026-12-01T02:43:52Z", "why": "no cue window"}
+{"chars": 7356, "kind": "distil", "n": 4, "paper": "PPR435756", "t": "2026-12-01T02:43:55Z"}
+{"chars": 1102, "kind": "distil", "n": 0, "paper": "PPR595345", "t": "2026-12-01T02:43:57Z"}
+{"kind": "skip", "paper": "PPR722233", "t": "2026-12-01T02:43:57Z", "why": "no cue window"}
+{"chars": 4245, "kind": "distil", "n": 2, "paper": "PPR147163", "t": "2026-12-01T02:43:59Z"}
+{"kind": "skip", "paper": "PPR109748", "t": "2026-12-01T02:44:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR854083", "t": "2026-12-01T02:44:01Z", "why": "no cue window"}
+{"chars": 490, "kind": "distil", "n": 1, "paper": "PPR588055", "t": "2026-12-01T02:44:02Z"}
+{"code": "unresolved", "gene": "ROCK", "kind": "refuse", "paper": "PPR588055", "partner": "Y27632", "t": "2026-12-01T02:44:04Z"}
+{"chars": 601, "kind": "distil", "n": 1, "paper": "PPR368854", "t": "2026-12-01T02:44:05Z"}
+{"kind": "skip", "paper": "PPR505072", "t": "2026-12-01T02:44:06Z", "why": "no cue window"}
+{"chars": 548, "kind": "distil", "n": 0, "paper": "PPR217174", "t": "2026-12-01T02:44:07Z"}
+{"kind": "skip", "paper": "PPR391328", "t": "2026-12-01T02:44:07Z", "why": "no cue window"}
+{"chars": 855, "kind": "distil", "n": 0, "paper": "PPR413855", "t": "2026-12-01T02:44:07Z"}
+{"chars": 1038, "kind": "distil", "n": 1, "paper": "PPR242875", "t": "2026-12-01T02:44:09Z"}
+{"code": "unresolved", "gene": "dpp", "kind": "refuse", "paper": "PPR242875", "partner": "HA trap", "t": "2026-12-01T02:44:09Z"}
+{"kind": "skip", "paper": "PPR423074", "t": "2026-12-01T02:44:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR242882", "t": "2026-12-01T02:44:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR599906", "t": "2026-12-01T02:44:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR469226", "t": "2026-12-01T02:44:09Z", "why": "no cue window"}
+{"chars": 512, "kind": "distil", "n": 1, "paper": "PPR380053", "t": "2026-12-01T02:44:10Z"}
+{"code": "unresolved", "gene": "vinc", "kind": "refuse", "paper": "PPR380053", "partner": "\u03b1-catenin", "t": "2026-12-01T02:44:11Z"}
+{"kind": "verdict", "object": "uniprot:O75030", "ok": false, "paper": "PPR211767", "sentence": "Microphthalmia-associated transcription factor (MiTF) is a member of the TFE/MiTF transcription factor family known to complex with TFE3 ( Steingrimsson et al., 2002 ).", "subject": "uniprot:P19532", "t": "2026-12-01T02:44:12Z", "trail": [["cheap", "Microphthalmia-associated transcription factor (MiTF) (MITF)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9UMX1", "ok": true, "paper": "PPR435756", "sentence": "In this set of experiments, SUFU bound to unphosphorylated wild-type GST-GLI1 with Kd of 3 nM, and this was weakened by over 30-fold when GLI1 was phosphorylated by ERK2.", "subject": "uniprot:P08151", "t": "2026-12-01T02:44:16Z", "trail": [["cheap", "SUFU", true], ["cheap", "CALM1", false], ["cheap", "HBB", false], ["panel_a", "SUFU", true], ["panel_b", "SUFU", true], ["panel_a", "CRP", false], ["panel_b", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:Q13547", "ok": false, "paper": "PPR147163", "sentence": "DNTTIP1 interacts with ELMSAN1 and the histone deacetylase HDAC1 to form MiDAC in mESCs We began by investigating the function of DNTTIP1 and ELMSAN1, two scaffolding components of MiDAC, in mESCs ( Figure 1A ).", "subject": "uniprot:Q9H147", "t": "2026-12-01T02:44:17Z", "trail": [["cheap", "histone deacetylase HDAC1 (Hdac1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q13547", "ok": false, "paper": "PPR147163", "sentence": "However, we did not observe an interaction between ELMSAN1 and HDAC2 and DNTTIP1 and HDAC2 in mESCs, suggesting that only DNTTIP1, ELMSAN1 and HDAC1 interact to form MiDAC in mESCs ( Figure 1C ; Figure 1\u2014figure supplement 1G ).", "subject": "uniprot:Q6PJG2", "t": "2026-12-01T02:44:17Z", "trail": [["cheap", "Hdac1", false]]}
+{"kind": "verdict", "object": "uniprot:Q24307", "ok": false, "paper": "PPR368854", "sentence": "ImpL2 binds to ILPs and inhibits their ability to signal through the insulin receptor.", "subject": "uniprot:Q09024", "t": "2026-12-01T02:44:24Z", "trail": [["cheap", "ILPs (Ilp)", true], ["cheap", "TTR", false], ["cheap", "CALM1", false], ["panel_a", "ILPs (Ilp)", true], ["panel_b", "ILPs (Ilp)", false], ["strong", "ILPs (Ilp)", false]]}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5323, "t": "2026-12-01T02:44:29Z"}
+{"candidates": 5, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.6523, "t": "2026-12-01T02:44:41Z"}
