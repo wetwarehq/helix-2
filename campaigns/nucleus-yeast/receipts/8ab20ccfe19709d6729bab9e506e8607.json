@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30885984",
+  "root": "350b077335e9b0cff1088726bb279c9d21783c00db2c17c234dc35e96a478294",
+  "receipt": {
+    "success": true,
+    "transaction": "350b077335e9b0cff1088726bb279c9d21783c00db2c17c234dc35e96a478294",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2055a3f12a1a8d414e916b78dd3a4d6a4b2f3393dd5c260322f1c4a7bfcd218c",
+            "id": "pmid:30885984",
+            "root": "350b077335e9b0cff1088726bb279c9d21783c00db2c17c234dc35e96a478294",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:10:35.240Z"
+          },
+          "sig": "aI3iyYbSMdr4-qkwaEsa0rzjQM1wjZ0iLgztbV0cySIXpnptOkSX_p8WB_ayhZgKzOweEHHJOHjydua39oIHDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Human DNA polymerase delta is a pentameric holoenzyme with a dimeric p12 subunit."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30885984%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8b4995ad04c91494ef6c6c535ec8d5e944e7f30302de4695baa224972de4777d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30885984"
+    }
+  ]
+}
