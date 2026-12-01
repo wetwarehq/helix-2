@@ -12,12 +12,13 @@
   },
   "gate": {
     "read": "fulltext-claim-checked",
-    "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
+    "rule": "cheap: 1 cand + 2 decoys; panel (2 strict readers): 1 cand + 1 decoy, any disagreement re-read by strong; all must agree"
   },
   "cursor": {
     "(\"cytoplasm\" AND \"mouse\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:PPR AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:\"cc by\" AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\" AND HAS_PUBLISHED_VERSION:Y": "AoIIP5cWMig0MTQ2MTA1Nw==",
     "(\"cytoplasm\" AND \"mouse\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIQEO17Sg1NTc5MzY1NQ==",
     "(\"cytoplasm\" AND \"mouse\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"AXL2\" OR \"NAP1\" OR \"TBP\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIQEv9vCg1MjYyNzUxOA==",
-    "(\"cytoplasm\" AND \"mouse\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"AXL2\" OR \"CFTR\" OR \"CNR2\" OR \"CSNK1A1\" OR \"Dnajb11\" OR \"Dnajb12\" OR \"Dnajb14\" OR \"Doa10\" OR \"Hsp47\" OR \"IQGAP1\" OR \"KAE1\" OR \"KAP114\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIQAbEJyg0OTYwNDQwMw=="
+    "(\"cytoplasm\" AND \"mouse\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"AXL2\" OR \"CFTR\" OR \"CNR2\" OR \"CSNK1A1\" OR \"Dnajb11\" OR \"Dnajb12\" OR \"Dnajb14\" OR \"Doa10\" OR \"Hsp47\" OR \"IQGAP1\" OR \"KAE1\" OR \"KAP114\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIQAbEJyg0OTYwNDQwMw==",
+    "(\"cytoplasm\" AND \"mouse\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:\"cc by\" AND SRC:PPR AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\"": "AoIIQJapbyg1MzE2ODQ2NQ=="
   }
 }

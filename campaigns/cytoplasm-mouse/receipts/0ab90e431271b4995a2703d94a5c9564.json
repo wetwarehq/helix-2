@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q60520",
+  "root": "09bab13da3511a1f9e12ab86ef648f2cd84b8dad049af2f3229eac51e6c0d665",
+  "receipt": {
+    "success": true,
+    "transaction": "09bab13da3511a1f9e12ab86ef648f2cd84b8dad049af2f3229eac51e6c0d665",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "becaaf64e76f8b0595e761fc34f6089e14b1157eb1f1bb2c182447521c6073de",
+            "id": "uniprot:Q60520",
+            "root": "09bab13da3511a1f9e12ab86ef648f2cd84b8dad049af2f3229eac51e6c0d665",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:14:01.347Z"
+          },
+          "sig": "xE7kERRkhmHHqH3YnUlWsjZ49FcnUCcXH_dTRsUNLRRqEaNaGznd7UIwatTCpqshpqajWlm832A3OFAd6MknCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Paired amphipathic helix protein Sin3a"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q60520.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:6d3b6f8e4415c9427f903a8d91376ea35e52e46ef327e05babb28d9a8b5cf1b3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q60520"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1274"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q60520.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f8726da5732fa9095e0129c6c25619a35d435aa39e17a15998fa87ee96d34aeb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q60520"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:A2BH40"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1219460%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:c20c4fa07110c22a634d82ae0d7a28b5102a41c768302f4f2ea0351188f12752"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q60520",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HzO18Fe1TpOM7jssGpPzoYZWOiOorzWfXdvFh96AYMVg3umOIJs8-RLnV1tz0VrEDV4YVYlhfEj1jTRbZ6n_CQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1219460"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1219460%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:c20c4fa07110c22a634d82ae0d7a28b5102a41c768302f4f2ea0351188f12752"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q60520",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "IJJBq5QhD8_4AhilL1LZsfqPzHTvk3-zsYXF6nxAIMnIxk5o1lQG-5himA6t6dMhNnDkSsiYcyjqIp_osvX9DQ"
+        }
+      ]
+    }
+  ]
+}

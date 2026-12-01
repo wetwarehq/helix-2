@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q99MK8",
+  "root": "2f8563107a086a74af3e7b72334ea9579915deed1cb9c424c70ed6e06eaf1601",
+  "receipt": {
+    "success": true,
+    "transaction": "2f8563107a086a74af3e7b72334ea9579915deed1cb9c424c70ed6e06eaf1601",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6d8ee9d6a04c21bb257c222eb0e9eb50c814c675f46637d7ec99416bdb904165",
+            "id": "uniprot:Q99MK8",
+            "root": "2f8563107a086a74af3e7b72334ea9579915deed1cb9c424c70ed6e06eaf1601",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:15:48.439Z"
+          },
+          "sig": "v2cQavvgc_DnZ0aEvA-RyrJRhiMT_TSfj3Ox4YuoiGXImI_wReDUH5Gq7MfRHCRGsMrXT40aOLHrajSPLBgSCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "G protein-coupled receptor kinase 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99MK8.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ba974485a4a69470b7d35863b45b7ce987f802b41240fc3566274db155dc52be"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99MK8"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "689"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99MK8.json",
+        "field": "/sequence/length",
+        "digest": "sha256:fc4fb94d36f45aa9d13358022455e55db4b6f0eb536a1b2897c90dfd3df9eb9b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99MK8"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q3LAC4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1008616%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:940381506cc9c95003bd31d5434d528e907ceebfa828b0feb9d66048c0889603"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99MK8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9YhQI1SreFfwdyFUZs_GhLUdb6hxJEPdH8g43WHWDaOOnNZ3J2IGInD3dWoJyQsHILexAH8SpUzxxkmnvjG8CQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1008616"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1008616%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:940381506cc9c95003bd31d5434d528e907ceebfa828b0feb9d66048c0889603"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99MK8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2tt3ROrRULoccsvnFgo9dcxKabOuVIRyRvv94Oz-qM8UJ4tQ-AATFKM6mMgAXA6NK_RHqawn1IG1Ujswy-9UAw"
+        }
+      ]
+    }
+  ]
+}

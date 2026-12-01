@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q80WQ6",
+  "root": "6b3bed732b1205c2b92fa749b715dc7e23c66c9e7323c65d09568119389fa9eb",
+  "receipt": {
+    "success": true,
+    "transaction": "6b3bed732b1205c2b92fa749b715dc7e23c66c9e7323c65d09568119389fa9eb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6819ac2e839cc45c49618f735d8a13d2b6cc7a4ca908d1e4d19a3e959b0f2aeb",
+            "id": "uniprot:Q80WQ6",
+            "root": "6b3bed732b1205c2b92fa749b715dc7e23c66c9e7323c65d09568119389fa9eb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:15:41.263Z"
+          },
+          "sig": "JEDEXHMINKgzvLNhrucZJyJ5U17cRRHSPLGrGy5vAO2G8IqzC5jLRtbTb6gBCAMTx5llKvbQjgZvwhVR6_yVBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Inactive rhomboid protein 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q80WQ6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:18d076371cf3cde48c1ec0adb0ab329153d0d14c354477c1aca2a0fe3a7bbf07"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q80WQ6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "827"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q80WQ6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ab16ce326c754df41ed00df6f64f7073dcac3e2986bbf8b2a1ce4549b189a0fb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q80WQ6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9Z0F8"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1212509%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:e96a65bf34edd0cabeda855f8dfc4cb7f25e9dd41f3c4999ff1b146fb989f14c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q80WQ6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "m-wEf5tjG_HKBYAqZaOf2ddcKEwJS7NqzRJ08SyutjfX3uPyRIMpFsjpfyPpOO-gg_REFgVt1jSadOEW7xUSBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1212509"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1212509%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:e96a65bf34edd0cabeda855f8dfc4cb7f25e9dd41f3c4999ff1b146fb989f14c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q80WQ6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "qd8GXZCbQ6YB5HEP29WJjUKixh-2wRy12EWV9W7hFP4hUWWfnzeQyogyT7QNB6iTR59dORlBEiO191bPY4HOAA"
+        }
+      ]
+    }
+  ]
+}

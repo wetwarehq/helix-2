@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8BFQ4",
+  "root": "3590efc2c2045f92ab777c035eeb98dfbb75a0aa4669a0aa26272e8372ab118b",
+  "receipt": {
+    "success": true,
+    "transaction": "3590efc2c2045f92ab777c035eeb98dfbb75a0aa4669a0aa26272e8372ab118b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4aef43df012798a8829b88848f456ea064b7b5b11c7800a4ae196334bd61256d",
+            "id": "uniprot:Q8BFQ4",
+            "root": "3590efc2c2045f92ab777c035eeb98dfbb75a0aa4669a0aa26272e8372ab118b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:15:45.281Z"
+          },
+          "sig": "JBUDhTC4ymwyWPDHYo5K5hSNn8K4MFdZIN7KIZObtWyoigmh__sKElJa16WK8LbEoZnSOo1sSodPJ_m37EBACA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "WD repeat-containing protein 82"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8BFQ4.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:b9712b8da156356c36b5f8eb935f92358734ff5b16818754fed4b445fd25af10"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8BFQ4"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "313"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8BFQ4.json",
+        "field": "/sequence/length",
+        "digest": "sha256:8efbbe9bc19ad2e043c6cdb187c0a0fedde70b6458443ce0b5648ec04ccf4cdf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8BFQ4"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q80W00"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1231191%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:1077e940ed9b6a5174744bf31e8040e5af022fae5fef965a709f6168ad5bfb97"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8BFQ4",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5jtGnc4vu1TtNjJVc4omeB_ypCEPvFKtgI_ogkfDJ9fJzbNtNFVjZF4LP0UDAaq0U5h2s5KIP3MsEce7d1eLCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1231191"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1231191%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:1077e940ed9b6a5174744bf31e8040e5af022fae5fef965a709f6168ad5bfb97"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8BFQ4",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "XAwzX0IYrUsZpAZtax1K_3kZTX4atwdtgIr0TinBiprLFvCblDEACig4IIDZy9UvBqD0qp3R8LYvADFdlRjeDw"
+        }
+      ]
+    }
+  ]
+}

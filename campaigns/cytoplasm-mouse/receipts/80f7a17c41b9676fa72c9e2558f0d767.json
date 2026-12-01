@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P08775",
+  "root": "cc98142d23109af15cbaf7aea86ae3a811d6240cfe9fedf5ce96a70ce5ece182",
+  "receipt": {
+    "success": true,
+    "transaction": "cc98142d23109af15cbaf7aea86ae3a811d6240cfe9fedf5ce96a70ce5ece182",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "17fb8441492074669505d20f1c235b2702a32678e541360167265ca9cae6b534",
+            "id": "uniprot:P08775",
+            "root": "cc98142d23109af15cbaf7aea86ae3a811d6240cfe9fedf5ce96a70ce5ece182",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:13:00.713Z"
+          },
+          "sig": "jrxrs_Gi293hOgUhiGIajHkQhw1Y2TIKsTl-2dK3eRiYkt-Dios_0E6vUtvfnhWYJprQrI8fgIjtbDoiVOFGBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA-directed RNA polymerase II subunit RPB1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P08775.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:76ee8c84093c10b1e736df8ab34a975e361916298e1b8baa9cd9ee8cfc30515f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P08775"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1970"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P08775.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ad1f3889d0032e7c2791053060e4c044837353325fbd42cdeeef65638ed31c2a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P08775"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q99KD6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1232147%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:3481bcf129d98f3309ca31df6041354f230d7d418054703ff24c2ca81c356fc3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P08775",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1vVY6KI2pG6xZFew__QZZ7UP8GxV05RG_RW_Tsxegngv1rTjlAaJd-RIzFD6Dx8mZD1fDLH_7g5r3KfkqXq6Dg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1232147"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1232147%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:3481bcf129d98f3309ca31df6041354f230d7d418054703ff24c2ca81c356fc3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P08775",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "55Z4UInW6-uEcLFs_0CSQA7F48mTwtcu5rimuWzAWNwofbbxdSpHm0ofUKul8mk_CTXRe9cxOYiVyAzIovOUCA"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9Y4B5",
+  "root": "cf77fde11b8c8507a4e707e75085b741932fd05f8bd8f671f025f3d62faa7126",
+  "receipt": {
+    "success": true,
+    "transaction": "cf77fde11b8c8507a4e707e75085b741932fd05f8bd8f671f025f3d62faa7126",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7f64fb3e68ec799d9a5e1148ec6f0517d4dfd37865bb757a03612159def84ca9",
+            "id": "uniprot:Q9Y4B5",
+            "root": "cf77fde11b8c8507a4e707e75085b741932fd05f8bd8f671f025f3d62faa7126",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:16:06.364Z"
+          },
+          "sig": "Hh0DuDeg6zgWCOwig76ZwZj4NlYKBPmsxpgnckXQw897kbeqYR_qquarvotF0xlOUqFD8U6xGJNhR4XogOg1Bw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Microtubule cross-linking factor 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y4B5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0d36d67bb5c2ad20ccb6e2bd2774a1704f2b1d1287825ae1db380292a35d5918"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y4B5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1905"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y4B5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:56a3a46a3ba4fb713fd3e4cfa51a5748abf2c2662fefb0b5a863fdef34572255"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y4B5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P07437"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1276280%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:999b4575ff02a282f95a2c11fa812585a3ad60afc1440050b708fc58cc16f1d0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y4B5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5PfeO9lGxYblsBQMD3V0S4IBlrbEvUfzpMOCxCAqODeazoL1J3yzExMysnHC35Ij1WXPveM5JnXS5faYky87Cg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1276280"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1276280%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:999b4575ff02a282f95a2c11fa812585a3ad60afc1440050b708fc58cc16f1d0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y4B5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "w0KcqZQtZwPoV7FxHp-h3UoNEa8aP87rFpF7ZaEMALJ4rYw73DnGqh-_ahIiOvWSd3N1gYD7UNXweRq85qOEAA"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9Z103",
+  "root": "d3a45b5a6a5b17603f9e4720224412621fbe89b5d8563a7c0bd48164e63e192f",
+  "receipt": {
+    "success": true,
+    "transaction": "d3a45b5a6a5b17603f9e4720224412621fbe89b5d8563a7c0bd48164e63e192f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "de1ee45477d3d84faaa68d6410c4bf60cfcfbdab8697be6c6cdf90babff33441",
+            "id": "uniprot:Q9Z103",
+            "root": "d3a45b5a6a5b17603f9e4720224412621fbe89b5d8563a7c0bd48164e63e192f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:16:18.350Z"
+          },
+          "sig": "H5dz8gKoLhbtzg-E0j4mff0Qa6-HRbmsV4kBGdVCsCejwePX7LBDUK1RsrivaNa8Cj8GmS-yjObixO2raE3WBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Activity-dependent neuroprotector homeobox protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Z103.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:5a818ce48cc18f33a79467910cac4924c076eaadcc2e9b9d5f942e36c6e501db"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Z103"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1108"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Z103.json",
+        "field": "/sequence/length",
+        "digest": "sha256:737c6b9773fa031bee4787ad780d2c9c9ecb3375a7c1f4dbd8047a6cd5c67b4c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Z103"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8K284"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1046271%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:2dafb89372bbafb6339de7b81e5a9460662c258674a6e3c37f00819ff9db5409"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Z103",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Ytq8wG7VKp0Whn7tFh7Y48WHPg0J_xPZtVbWNtTznzh4Mg05jIkj7Nt3_xVKMhetSnOX2Y4bNMyUNJ0_q3aDAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1046271"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1046271%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:2dafb89372bbafb6339de7b81e5a9460662c258674a6e3c37f00819ff9db5409"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Z103",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "BFTHg_3IjWR2-7aWqGz8BN87sM644k1J8K2ezHPgVO9WhgPWtLWC-sn7UA9EFXiXEnquF00-9R8tOv1r6PZ_Ag"
+        }
+      ]
+    }
+  ]
+}
