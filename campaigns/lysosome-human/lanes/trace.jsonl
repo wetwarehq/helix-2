@@ -221,3 +221,32 @@
 {"kind": "post_error", "page": "pmid:36251989", "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\n[DOMException [TimeoutError]: The operation was aborted due to timeout]\n\nNode.js v24.22.2\n", "t": "2026-12-01T04:14:57Z"}
 {"kind": "post_error", "page": "pmid:36251989", "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\n[DOMException [TimeoutError]: The operation was aborted due to timeout]\n\nNode.js v24.22.2\n", "t": "2026-12-01T04:15:27Z"}
 {"candidates": 3, "kind": "turn", "papers": 29, "released": 2, "sealed": 1, "spent": 6.0681, "t": "2026-12-01T04:15:27Z"}
+{"kind": "skip", "paper": "PPR915977", "t": "2026-12-01T08:39:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1071640", "t": "2026-12-01T08:39:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR917772", "t": "2026-12-01T08:39:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1033061", "t": "2026-12-01T08:39:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR924763", "t": "2026-12-01T08:39:47Z", "why": "no cue window"}
+{"chars": 1580, "kind": "distil", "n": 3, "paper": "PPR680124", "t": "2026-12-01T08:39:49Z"}
+{"kind": "skip", "paper": "PPR1106170", "t": "2026-12-01T08:39:52Z", "why": "no cue window"}
+{"chars": 1131, "kind": "distil", "n": 1, "paper": "PPR453301", "t": "2026-12-01T08:39:53Z"}
+{"code": "unresolved", "gene": "TPC2", "kind": "refuse", "paper": "PPR453301", "partner": "YM201636", "t": "2026-12-01T08:39:56Z"}
+{"kind": "skip", "paper": "PPR779503", "t": "2026-12-01T08:39:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR851752", "t": "2026-12-01T08:39:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1011752", "t": "2026-12-01T08:39:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR871336", "t": "2026-12-01T08:39:56Z", "why": "no cue window"}
+{"chars": 1231, "kind": "distil", "n": 1, "paper": "PPR660648", "t": "2026-12-01T08:39:57Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR660648", "partner": "", "t": "2026-12-01T08:39:58Z"}
+{"chars": 1952, "kind": "distil", "n": 1, "paper": "PPR533621", "t": "2026-12-01T08:40:00Z"}
+{"code": "unresolved", "gene": "SDCBP", "kind": "refuse", "paper": "PPR533621", "partner": "NSP11", "t": "2026-12-01T08:40:00Z"}
+{"kind": "skip", "paper": "PPR734813", "t": "2026-12-01T08:40:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR702037", "t": "2026-12-01T08:40:00Z", "why": "no cue window"}
+{"chars": 1319, "kind": "distil", "n": 0, "paper": "PPR531161", "t": "2026-12-01T08:40:01Z"}
+{"kind": "skip", "paper": "PPR812472", "t": "2026-12-01T08:40:01Z", "why": "no cue window"}
+{"chars": 6128, "kind": "distil", "n": 1, "paper": "PPR555815", "t": "2026-12-01T08:40:03Z"}
+{"code": "unresolved", "gene": "TROVE2", "kind": "refuse", "paper": "PPR555815", "partner": "Y RNA", "t": "2026-12-01T08:40:04Z"}
+{"kind": "verdict", "object": "uniprot:Q5XUX1", "ok": true, "paper": "PPR680124", "sentence": "The co-IP results showed that the strongest binding partners of IL-17RA were FBXW9 and FBXW11 ( Figure 2 B).", "subject": "uniprot:Q96F46", "t": "2026-12-01T08:40:09Z", "trail": [["cheap", "FBXW9", true], ["cheap", "CALM1", false], ["cheap", "CRP", false], ["panel_a", "FBXW9", true], ["panel_b", "FBXW9", true], ["panel_a", "GAPDH", false], ["panel_b", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:Q9UKB1", "ok": true, "paper": "PPR680124", "sentence": "The co-IP results showed that the strongest binding partners of IL-17RA were FBXW9 and FBXW11 ( Figure 2 B).", "subject": "uniprot:Q96F46", "t": "2026-12-01T08:40:13Z", "trail": [["cheap", "FBXW11", true], ["cheap", "GAPDH", false], ["cheap", "ACTB", false], ["panel_a", "FBXW11", true], ["panel_b", "FBXW11", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:Q969H0", "ok": true, "paper": "PPR680124", "sentence": "Because we used FBXW7 with truncation of the F-box, we then used HA-tagged full-length FBXW7 to examine the physical association, and the results showed that FBXW7 weakly bound to IL-17RA ( Figure S3D ).", "subject": "uniprot:Q96F46", "t": "2026-12-01T08:40:17Z", "trail": [["cheap", "FBXW7", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["panel_a", "FBXW7", true], ["panel_b", "FBXW7", true], ["panel_a", "CRP", false], ["panel_b", "CRP", false]]}
+{"kind": "post_error", "page": "pmid:38672111", "stderr": "transcribe timed out", "t": "2026-12-01T09:34:39Z"}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:38672111\"}", "kind": "refused", "page": "pmid:38672111", "status": 400, "t": "2026-12-01T09:35:14Z"}
+{"candidates": 3, "kind": "turn", "papers": 19, "released": 3, "sealed": 1, "spent": 6.3021, "t": "2026-12-01T09:35:14Z"}
