@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35926457",
+  "root": "3f77c96e426c1ebc8962d0201fc260dc25d71bb1b101939ab2d89fd580215fc7",
+  "receipt": {
+    "success": true,
+    "transaction": "3f77c96e426c1ebc8962d0201fc260dc25d71bb1b101939ab2d89fd580215fc7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "81fb59fc74524ae75df6587deec38a328627af53aa8e37eb80eab7ed92ee1f0c",
+            "id": "pmid:35926457",
+            "root": "3f77c96e426c1ebc8962d0201fc260dc25d71bb1b101939ab2d89fd580215fc7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:58:12.322Z"
+          },
+          "sig": "hBJh0v_tErDFpXpTVdwWtzl1Dz63YzqyaMaGd1jgE4o5gSI-uezssdt0GsJswsP50UYGkLSLyKbwcP98XGkzDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Human UFSP1 is an active protease that regulates UFM1 maturation and UFMylation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35926457%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b24550341ab7b8342f419f700ec04b48e0b7bb11eb8ca2e277cfe7ef1f9b3c27"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35926457"
+    }
+  ]
+}
