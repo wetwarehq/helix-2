@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P0ABS5",
+  "root": "8289a56cf376e3cea144282683b93c3713cf23ba82f9e3822a066acdd01807bb",
+  "receipt": {
+    "success": true,
+    "transaction": "8289a56cf376e3cea144282683b93c3713cf23ba82f9e3822a066acdd01807bb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7e13ce0eb1b84623f5f6aae0692c3c5b0ec63c74e8e397a6e89ad9abe3716a43",
+            "id": "uniprot:P0ABS5",
+            "root": "8289a56cf376e3cea144282683b93c3713cf23ba82f9e3822a066acdd01807bb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:42:41.875Z"
+          },
+          "sig": "JzLPHUWVTqBCBWee8AEHECsXuX0aItud1265UiS99wVjOoo0-D0NBQdbhj1yeRRtAtf16iJxu3urWCJ4Or7sDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA primase"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P0ABS5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1ecacad393c0654bb3ed44ad60d2f290235644ed36cf77d3ad2dd6730fd33abe"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0ABS5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "581"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P0ABS5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:4299da7466df09516d290f7a99c8b7a2fa94766eb94a61c24e1ce8f6ca80af44"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0ABS5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:17677"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37733798%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5982fb38076e23952ca064e33e893a19e10ec69a9120fef8552e7cc65c4be493"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0ABS5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "nY6xhAR2fLsF5U-oYngUXeMqHqFWTuunbTBWGYkkvnljUcZbLnrQeXKJSqa58B9X5ZxQp21xXlve8PBC5Hb3DA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37733798"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37733798%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5982fb38076e23952ca064e33e893a19e10ec69a9120fef8552e7cc65c4be493"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0ABS5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "exCxj6l9SQCTe42tOC2mCwFaWTEeKXwKIepyMXz46uiAyJMEs2JJ2mDvjRjKSFpwhwPwOd4d5zt5Ar3_AKXzAA"
+        }
+      ]
+    }
+  ]
+}
