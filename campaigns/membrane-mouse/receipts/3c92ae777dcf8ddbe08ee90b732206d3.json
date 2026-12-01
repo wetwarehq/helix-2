@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P00397",
+  "root": "6c80d3febf6777174f7ce7957f59285f5c5c083d37461732c5e6336282ac3f84",
+  "receipt": {
+    "success": true,
+    "transaction": "6c80d3febf6777174f7ce7957f59285f5c5c083d37461732c5e6336282ac3f84",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cc61fec8a0c061c05d7c737430edd50a70e60c0ecf52e4014f5dadee120e7efe",
+            "id": "uniprot:P00397",
+            "root": "6c80d3febf6777174f7ce7957f59285f5c5c083d37461732c5e6336282ac3f84",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:52:54.010Z"
+          },
+          "sig": "ub-Fi6TzFStIsnpYXYx9HZVVekZzygW9hJ-eZqW9DTd8kklEb9EzRw8kHwRotVpXiek-rSkoc5xA-dsME2JGBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cytochrome c oxidase subunit 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P00397.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c0a6ad5e618a06316be2d0837f4f660d140e68dd4d095ced23a0971dd917af27"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P00397"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "514"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P00397.json",
+        "field": "/sequence/length",
+        "digest": "sha256:b027feeb60b70f0d34ece10aead660113cf06408da4c6477c7b2606839475de4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P00397"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:16480"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1260655%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:fd60929a5c302961b09f963b3b0c18f9c3fff1af5cb37c50431903e4c8fee2e8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P00397",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "pZFOEQ_2DdNmQB2wwHdnO8gueYOM4Q1c6c-Fu50sEWrfzyDuablsjWmw22bJX2vTcDttiW8FLC3VXCgJerWdBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1260655"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1260655%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:fd60929a5c302961b09f963b3b0c18f9c3fff1af5cb37c50431903e4c8fee2e8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P00397",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "FgHv5rH1bbdrlMHiG5qr81rX1RO-5CYhJvqLOPyqAimowVjVu4ZUc3bPjtSYya_mZemO-qr_m3I1o1vwtnPrCQ"
+        }
+      ]
+    }
+  ]
+}
