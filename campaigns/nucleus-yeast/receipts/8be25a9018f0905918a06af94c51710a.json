@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34286694",
+  "root": "a65ac749829cc54dac8b85028250e3d021fe570a107e558b9760f375219e51d6",
+  "receipt": {
+    "success": true,
+    "transaction": "a65ac749829cc54dac8b85028250e3d021fe570a107e558b9760f375219e51d6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "00960f121819db6f18076b22c80607462bc3c6bb449569cdf9d2abd9874b5b19",
+            "id": "pmid:34286694",
+            "root": "a65ac749829cc54dac8b85028250e3d021fe570a107e558b9760f375219e51d6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:11:00.487Z"
+          },
+          "sig": "rtNvcEIjQRFNwKsro4DI_xq6xlv4FfaEjfObxPcoiSKf9CvrfzoyVDetSWJOZfj724QsSHIdiSQyfwbOpnOyAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CDK1 controls CHMP7-dependent nuclear envelope reformation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34286694%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:dc0d6e5371f2efc0fc9784c1aa6261355711583ad21b58255daa887d89542b78"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34286694"
+    }
+  ]
+}
