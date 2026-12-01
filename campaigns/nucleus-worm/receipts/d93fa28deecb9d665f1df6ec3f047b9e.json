@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q23255",
+  "root": "cc945c990b5e796314c37aedc8c6e2e3fb14cf949cf8d16329e2cc9b2bf9cb68",
+  "receipt": {
+    "success": true,
+    "transaction": "cc945c990b5e796314c37aedc8c6e2e3fb14cf949cf8d16329e2cc9b2bf9cb68",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3f55381215803bf238f4e1749b7e44f687160e357d6dcf16443dce2b647bedf2",
+            "id": "uniprot:Q23255",
+            "root": "cc945c990b5e796314c37aedc8c6e2e3fb14cf949cf8d16329e2cc9b2bf9cb68",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:18:43.171Z"
+          },
+          "sig": "UMp0VI9SVA5mk3LMdy_W8QEhXUrfyCleEMXBmchIqMRf6WqNAjwg1rknvCYJRx0kBAuLEfqTMDTShc3amZz7Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Double-strand break repair protein mre-11"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q23255.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:b5ccd3aa1dc7c99deec3217942af04005c8caf25f41e45fe049521de7b043558"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q23255"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "728"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q23255.json",
+        "field": "/sequence/length",
+        "digest": "sha256:7c3d90003d7d645be0b5f3782533c198a5d5dee06870420b4d594976ed857fc3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q23255"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q867X0"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32978394%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e0f11f33448fc571a2e69d382e55597da552ba408df33765cad36fb2abb34626"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q23255",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "C_H8Mibi9rougIHma-KoTrUAYjwFdpgSuMo7Ub277HI9i5INgyyFxQbZocRAEVl39xwvEkdTf9PY9U65t1YnDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32978394"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32978394%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e0f11f33448fc571a2e69d382e55597da552ba408df33765cad36fb2abb34626"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q23255",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rmlUplpfEROaphe3RJdmsnsLHyI5cDaXI4SAxjlhoW9JSHRFgjMqDsqJbkwRibzxIyJTcI8VbTV-1LSlzdncAw"
+        }
+      ]
+    }
+  ]
+}
