@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35666955",
+  "root": "77442055bb3f7fa261887733034756706ed6b0816f7b2593918582a45146f70e",
+  "receipt": {
+    "success": true,
+    "transaction": "77442055bb3f7fa261887733034756706ed6b0816f7b2593918582a45146f70e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dc85198ad88de99b180a8bd8005ba93a49b54732ea40d2afc4cb2680381a3a0f",
+            "id": "pmid:35666955",
+            "root": "77442055bb3f7fa261887733034756706ed6b0816f7b2593918582a45146f70e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:19:19.397Z"
+          },
+          "sig": "b-9pZdUzAxZcygcXywr7z5vUIfnnUk8Ug3kq_NqkRBsAH-3QuTjat4QgSuulpUorVBypGKjj7e1ceLw87uv6AQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Species-specific sensitivity to TGF\u03b2 signaling and changes to the Mmp13 promoter underlie avian jaw development and evolution."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35666955%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5a5f0670e80f4ae3b40c96e55097ab58c9d1d02b0257f90db669acfafc97b83c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35666955"
+    }
+  ]
+}
