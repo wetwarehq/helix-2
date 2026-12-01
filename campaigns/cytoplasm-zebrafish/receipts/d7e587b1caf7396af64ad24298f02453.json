@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32804077",
+  "root": "71cb26e6d54424793877f87a35ebff3ac24753181b1a10ab9522341da6906eac",
+  "receipt": {
+    "success": true,
+    "transaction": "71cb26e6d54424793877f87a35ebff3ac24753181b1a10ab9522341da6906eac",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3859d2a9203613285438ba518c6cfc7ee3bdf4bd63fe30e4dd85a3fee21fd5f7",
+            "id": "pmid:32804077",
+            "root": "71cb26e6d54424793877f87a35ebff3ac24753181b1a10ab9522341da6906eac",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:39:53.883Z"
+          },
+          "sig": "Hdd1xakTppQfwHyI_U9kwQT7MIdLwVvY8jYegUjgguG7nerc9plsgR64Gk2XYEg9wM8gNuWoXWio6ciAKuCLBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Global alignment and assessment of TRP channel transmembrane domain structures to explore functional mechanisms."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32804077%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:28cc44488f0c990cfb4f6faddc7003e1027a24d1775304abd9f78e6ed42f484a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32804077"
+    }
+  ]
+}
