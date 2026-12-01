@@ -193,3 +193,37 @@
 {"body": "{\"code\":\"unavailable\",\"id\":\"pmid:32841231\"}", "kind": "refused", "page": "pmid:32841231", "status": 503, "t": "2026-12-01T03:32:02Z"}
 {"body": "{\"code\":\"unavailable\",\"id\":\"pmid:32841231\"}", "kind": "refused", "page": "pmid:32841231", "status": 503, "t": "2026-12-01T03:33:39Z"}
 {"candidates": 5, "kind": "turn", "papers": 30, "released": 2, "sealed": 0, "spent": 5.7809, "t": "2026-12-01T03:33:39Z"}
+{"kind": "skip", "paper": "PPR109326", "t": "2026-12-01T07:40:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR83862", "t": "2026-12-01T07:40:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR220762", "t": "2026-12-01T07:40:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR154629", "t": "2026-12-01T07:40:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR297517", "t": "2026-12-01T07:40:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR12821", "t": "2026-12-01T07:40:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR306811", "t": "2026-12-01T07:40:22Z", "why": "no cue window"}
+{"chars": 589, "kind": "distil", "n": 0, "paper": "PPR229229", "t": "2026-12-01T07:40:22Z"}
+{"kind": "skip", "paper": "PPR541320", "t": "2026-12-01T07:40:22Z", "why": "no cue window"}
+{"chars": 539, "kind": "distil", "n": 0, "paper": "PPR693843", "t": "2026-12-01T07:40:23Z"}
+{"chars": 472, "kind": "distil", "n": 0, "paper": "PPR408178", "t": "2026-12-01T07:40:24Z"}
+{"kind": "skip", "paper": "PPR108829", "t": "2026-12-01T07:40:24Z", "why": "no cue window"}
+{"chars": 642, "kind": "distil", "n": 0, "paper": "PPR79338", "t": "2026-12-01T07:40:25Z"}
+{"kind": "skip", "paper": "PPR389678", "t": "2026-12-01T07:40:25Z", "why": "no cue window"}
+{"chars": 989, "kind": "distil", "n": 2, "paper": "PPR254196", "t": "2026-12-01T07:40:27Z"}
+{"kind": "skip", "paper": "PPR196047", "t": "2026-12-01T07:40:28Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR130381", "t": "2026-12-01T07:40:28Z", "why": "no cue window"}
+{"chars": 342, "kind": "distil", "n": 1, "paper": "PPR18667", "t": "2026-12-01T07:40:29Z"}
+{"kind": "skip", "paper": "PPR185065", "t": "2026-12-01T07:40:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR154487", "t": "2026-12-01T07:40:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR8560", "t": "2026-12-01T07:40:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR173413", "t": "2026-12-01T07:40:31Z", "why": "no cue window"}
+{"chars": 749, "kind": "distil", "n": 1, "paper": "PPR117827", "t": "2026-12-01T07:40:32Z"}
+{"code": "unresolved", "gene": "CLAMP", "kind": "refuse", "paper": "PPR117827", "partner": "CLAMP", "t": "2026-12-01T07:40:33Z"}
+{"kind": "skip", "paper": "PPR105341", "t": "2026-12-01T07:40:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR306764", "t": "2026-12-01T07:40:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR302871", "t": "2026-12-01T07:40:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR27947", "t": "2026-12-01T07:40:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR111458", "t": "2026-12-01T07:40:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR232278", "t": "2026-12-01T07:40:33Z", "why": "no cue window"}
+{"chars": 807, "kind": "distil", "n": 0, "paper": "PPR9485", "t": "2026-12-01T07:40:34Z"}
+{"kind": "verdict", "object": "uniprot:Q5S007", "ok": true, "paper": "PPR254196", "sentence": "GFP\u2010tagged CORO1C or eGFP empty vector control were transfected into HEK293FT and lysates were incubated with anti\u2010GFP agarose beads to recover the GFP tag; relative to empty vector control, eGFP\u2010CORO1C co\u2010precipitated endogenous LRRK2 from HEK293FT cells (Fig 4A ).", "subject": "uniprot:Q9ULV4", "t": "2026-12-01T07:40:39Z", "trail": [["cheap", "endogenous LRRK2 (LRRK2)", true], ["cheap", "MB", false], ["cheap", "LEP", false], ["panel_a", "endogenous LRRK2 (LRRK2)", true], ["panel_b", "endogenous LRRK2 (LRRK2)", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:Q8UVJ6", "ok": false, "paper": "PPR18667", "sentence": "Myo1D interacts with Vangl2 to control LR asymmetry How does myo1D control KV flow?", "subject": "uniprot:E7F9L8", "t": "2026-12-01T07:40:40Z", "trail": [["cheap", "vangl2", false]]}
+{"candidates": 2, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 6.2565, "t": "2026-12-01T07:41:36Z"}
