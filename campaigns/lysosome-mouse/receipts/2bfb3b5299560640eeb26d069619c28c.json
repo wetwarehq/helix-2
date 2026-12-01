@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39237682",
+  "root": "847841f5afde3b588bb0a84c3b20d91375db683bf5be74d5acf3a2b99cbfed74",
+  "receipt": {
+    "success": true,
+    "transaction": "847841f5afde3b588bb0a84c3b20d91375db683bf5be74d5acf3a2b99cbfed74",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "43e222c84a3da89a77461aa27e324479d817251d4fc68c09d98897195859d618",
+            "id": "pmid:39237682",
+            "root": "847841f5afde3b588bb0a84c3b20d91375db683bf5be74d5acf3a2b99cbfed74",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:22:30.448Z"
+          },
+          "sig": "Uzli5PxCMuDd8_q6ZgEi8_wlqiyqGulQgoX6180YHFFItH2W8UNlHEwk7sAHPyxTOtM4KIo_9Etwad8Y6RNFBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Lysosomal TMEM106B interacts with galactosylceramidase to regulate myelin lipid metabolism."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39237682%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ca54f9d069c28783e784e8dab7729789ee7595e4274d80cf76f0fb047333a685"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39237682"
+    }
+  ]
+}
