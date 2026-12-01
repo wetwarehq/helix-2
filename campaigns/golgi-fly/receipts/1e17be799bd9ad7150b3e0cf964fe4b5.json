@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q9Y6D9",
+  "root": "1f95f89da089335dc80347062ecbd0fc3d30f3e88fa88cf6dee33a31a8ea9706",
+  "receipt": {
+    "success": true,
+    "transaction": "1f95f89da089335dc80347062ecbd0fc3d30f3e88fa88cf6dee33a31a8ea9706",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7ef161cf66d5f15f0b5a36b6a380884552e832369477d7899665168ace0bee94",
+            "id": "uniprot:Q9Y6D9",
+            "root": "1f95f89da089335dc80347062ecbd0fc3d30f3e88fa88cf6dee33a31a8ea9706",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:42:36.134Z"
+          },
+          "sig": "URvWh2CICui6sbkeORf_4E5WLgcp-ucqp8TPqN4ZIZh0f-ogntMYmkGep39_3GKuU-kFEaKFp4ix9zX0e6UGCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mitotic spindle assembly checkpoint protein MAD1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y6D9.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:156d2f7cf08ea5a8cd868f077cadbe199e6066790d4cdff94616369ceb8974ba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y6D9"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "718"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y6D9.json",
+        "field": "/sequence/length",
+        "digest": "sha256:6c0f3412848008d49d186d5fad7fd1482656cfb62ad3c060a14e41c3fb3f1b43"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y6D9"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P14635"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32236513%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:58b73ddda73cd8b993370a9b0aea285b77abf488043fea66c69e4e6eb69ad768"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y6D9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "OyCer_Ybm76Cdb7YTMXzGSAaaGFR5kMnPPIbDKPpfd-A9IQMoT5BKiNFIvMX3gNwhgBwRM5GR6_CLhb1a5mwDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q13257"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32236513%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:58b73ddda73cd8b993370a9b0aea285b77abf488043fea66c69e4e6eb69ad768"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y6D9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "tdJlagG5boGo3yTy8mMNaDml3y3hFYpTyicb2TUV0g9LMStjGMG2xjr_xbPb8XoTCh1XOZKCTkwgOyNjCyMTAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32236513"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32236513%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:58b73ddda73cd8b993370a9b0aea285b77abf488043fea66c69e4e6eb69ad768"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y6D9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "8E-l5sx9Wh_6GskpiC3poRiCqObQTAfgUJxThUhc9xiWyEkxocgYoXDwyCghnf7CZ47_ETIvjvNCKUV3pi3aCg"
+        }
+      ]
+    }
+  ]
+}
