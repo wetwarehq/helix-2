@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37931105",
+  "root": "7db52c755ec96fb6864cdd29b8beb190e08c8ea925e22cd1929bdefe9cc97d11",
+  "receipt": {
+    "success": true,
+    "transaction": "7db52c755ec96fb6864cdd29b8beb190e08c8ea925e22cd1929bdefe9cc97d11",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2992fbdda701a51edbb8bfe768af8c5eb45c1e581aeef476c6cbdb09047cb3dd",
+            "id": "pmid:37931105",
+            "root": "7db52c755ec96fb6864cdd29b8beb190e08c8ea925e22cd1929bdefe9cc97d11",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:55:48.279Z"
+          },
+          "sig": "AVeul8SLt-ZnpbT2IjeqQl22hWF_VWr0GmmMConOPeWuaMYzUShpJWWvg7iKNgfWTuNeWz6q3Vp9ZjbHuXh1Cg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Controlling donor and newborn neuron migration and maturation in the eye through microenvironment engineering."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37931105%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:76033ed35f567254bace4a6c04967023b987b8b490806b01fc86841f8bc73eac"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37931105"
+    }
+  ]
+}

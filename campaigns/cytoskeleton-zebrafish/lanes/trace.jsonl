@@ -104,3 +104,41 @@
 {"kind": "skip", "paper": "PPR881542", "t": "2026-12-01T01:26:34Z", "why": "no full text"}
 {"kind": "skip", "paper": "PPR864535", "t": "2026-12-01T01:26:34Z", "why": "no full text"}
 {"candidates": 0, "kind": "turn", "papers": 2, "released": 0, "sealed": 0, "spent": 5.47, "t": "2026-12-01T01:26:34Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5042, "t": "2026-12-01T01:54:23Z"}
+{"kind": "skip", "paper": "PPR868389", "t": "2026-12-01T01:54:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR410570", "t": "2026-12-01T01:54:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR685382", "t": "2026-12-01T01:54:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR553841", "t": "2026-12-01T01:54:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR830660", "t": "2026-12-01T01:54:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1007995", "t": "2026-12-01T01:54:58Z", "why": "no cue window"}
+{"chars": 3104, "kind": "distil", "n": 1, "paper": "PPR233539", "t": "2026-12-01T01:55:00Z"}
+{"kind": "skip", "paper": "PPR316293", "t": "2026-12-01T01:55:02Z", "why": "no cue window"}
+{"chars": 1843, "kind": "distil", "n": 2, "paper": "PPR304003", "t": "2026-12-01T01:55:04Z"}
+{"code": "unresolved", "gene": "TUBB", "kind": "refuse", "paper": "PPR304003", "partner": "Z-SBTubA4", "t": "2026-12-01T01:55:06Z"}
+{"code": "unresolved", "gene": "TUBB", "kind": "refuse", "paper": "PPR304003", "partner": "Z-SBTub2M", "t": "2026-12-01T01:55:09Z"}
+{"kind": "skip", "paper": "PPR768034", "t": "2026-12-01T01:55:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR657325", "t": "2026-12-01T01:55:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR450421", "t": "2026-12-01T01:55:09Z", "why": "no cue window"}
+{"chars": 2924, "kind": "distil", "n": 1, "paper": "PPR405603", "t": "2026-12-01T01:55:10Z"}
+{"code": "unresolved", "gene": "", "kind": "refuse", "paper": "PPR405603", "partner": "PIP 2", "t": "2026-12-01T01:55:11Z"}
+{"kind": "skip", "paper": "PPR643426", "t": "2026-12-01T01:55:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR729020", "t": "2026-12-01T01:55:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR453662", "t": "2026-12-01T01:55:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR315622", "t": "2026-12-01T01:55:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR191329", "t": "2026-12-01T01:55:11Z", "why": "no cue window"}
+{"chars": 1004, "kind": "distil", "n": 2, "paper": "PPR553259", "t": "2026-12-01T01:55:13Z"}
+{"code": "unresolved", "gene": "CXCR4", "kind": "refuse", "paper": "PPR553259", "partner": "AMD3100", "t": "2026-12-01T01:55:14Z"}
+{"kind": "skip", "paper": "PPR309957", "t": "2026-12-01T01:55:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR461388", "t": "2026-12-01T01:55:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR355012", "t": "2026-12-01T01:55:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR412936", "t": "2026-12-01T01:55:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR169143", "t": "2026-12-01T01:55:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR868435", "t": "2026-12-01T01:55:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR464183", "t": "2026-12-01T01:55:15Z", "why": "no cue window"}
+{"chars": 175, "kind": "distil", "n": 0, "paper": "PPR519498", "t": "2026-12-01T01:55:17Z"}
+{"kind": "skip", "paper": "PPR742890", "t": "2026-12-01T01:55:17Z", "why": "no cue window"}
+{"chars": 1547, "kind": "distil", "n": 0, "paper": "PPR340614", "t": "2026-12-01T01:55:18Z"}
+{"kind": "skip", "paper": "PPR240957", "t": "2026-12-01T01:55:18Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P56693", "ok": false, "paper": "PPR233539", "sentence": "Indeed, ~38.8% (127/327) of known NC-associated genes ( Tan et al., 2016 ), including sox10 , snai2, pax7, chd7, and semaforin ( sema3fa ) are bound by SATB2 ( Supplementary file 2 ).", "subject": "uniprot:Q9UPW6", "t": "2026-12-01T01:55:18Z", "trail": [["cheap", "sox10", false]]}
+{"kind": "verdict", "object": "uniprot:P48061", "ok": true, "paper": "PPR553259", "sentence": "Blocking SDF1 binding to the CXCR4 receptor with AMD3100 inhibited SDF1-mediated donor RGC translocation into the GCL/RNFL ( Fig. 4 D ).", "subject": "uniprot:P61073", "t": "2026-12-01T01:55:23Z", "trail": [["cheap", "SDF1", true], ["cheap", "GAPDH", false], ["cheap", "LEP", false], ["panel_a", "SDF1", true], ["panel_b", "SDF1", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"candidates": 2, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 5.6534, "t": "2026-12-01T01:55:48Z"}
