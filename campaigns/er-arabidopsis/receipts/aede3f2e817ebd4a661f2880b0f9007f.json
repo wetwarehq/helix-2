@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q96242",
+  "root": "5ab13cb8066bb670644809194261c8870d65ad2415886c12d78eb68424906f95",
+  "receipt": {
+    "success": true,
+    "transaction": "5ab13cb8066bb670644809194261c8870d65ad2415886c12d78eb68424906f95",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "53abc1bcdf1b40735a5cfa32a6cd7c49ddf0574393e7166be7dd33517256d517",
+            "id": "uniprot:Q96242",
+            "root": "5ab13cb8066bb670644809194261c8870d65ad2415886c12d78eb68424906f95",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:14:55.865Z"
+          },
+          "sig": "XEzIMFrlUzGhOnFNRhC_emvBzLCHTyJmAzNhXpF0k5By36Ip8e0RK0N4gpl4P_RGh9ZSzJ6_3-ZTHBbAps3oDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Allene oxide synthase, chloroplastic"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96242.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c2ef3476bfb29b8ca024aeb4a80bfaee697364f921f07107524a297f10349183"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96242"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "518"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96242.json",
+        "field": "/sequence/length",
+        "digest": "sha256:8952115444bab6de66aab97501f75fee64be3448203a91b47818e5e8943e0dfb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96242"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P38418"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30690555%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ae45727c5e04efb0e78331e64df795306ae8bcc0a005bd6a9a5778f7acb4ae54"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96242",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "EEycuJkEk-TU3YC36DRAZJCxekY0xuKKS0NRBSGbAsjd6anBtdyAfdi1SC2AmmDGmiyCX_P5lSClcWC6NMCTDg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9LS02"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30690555%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ae45727c5e04efb0e78331e64df795306ae8bcc0a005bd6a9a5778f7acb4ae54"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96242",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Yn29W7vTtqSDiCvt0Uwsik_AnxaB1JZWzaJNmJKbphFTRzBCO-JOxH0QwLC4FPKaiKhkEWye8eN58_Uo9Q02Dw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:30690555"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30690555%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ae45727c5e04efb0e78331e64df795306ae8bcc0a005bd6a9a5778f7acb4ae54"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96242",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ak0lnC4g0jOb2iGXeCF-R9EPr4YvdoIT-D0wzq1rywQYeMDSPB3sm9W4_yINS3-SRvG0VMrGWPnzaEgoLzDaCQ"
+        }
+      ]
+    }
+  ]
+}
