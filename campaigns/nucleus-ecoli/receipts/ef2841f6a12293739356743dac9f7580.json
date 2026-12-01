@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32463833",
+  "root": "ab636a99cfdc6711780281bc05e28dff7e53456325d00af008ff62ea838e4f0d",
+  "receipt": {
+    "success": true,
+    "transaction": "ab636a99cfdc6711780281bc05e28dff7e53456325d00af008ff62ea838e4f0d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "58163407ad17e4ba14528bf662cf59c08f6f06b9cc8f86f8ce1253ed8721c52e",
+            "id": "pmid:32463833",
+            "root": "ab636a99cfdc6711780281bc05e28dff7e53456325d00af008ff62ea838e4f0d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:33:58.104Z"
+          },
+          "sig": "3ywgEbvCKVcLKUxJZK5lSAnIijsC3eFMYxMzdpwrGrKNtKmN1JKbS5H22Ndm554VULMVlxxD349bxR3ocmWMDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The Mediator CDK8-Cyclin C complex modulates Dpp signaling in Drosophila by stimulating Mad-dependent transcription."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32463833%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:16f0e3e33381b52d8b1d15b37163f8d035d5979f7c4df516f7dc412078024e4c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32463833"
+    }
+  ]
+}
