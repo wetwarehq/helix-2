@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37666980",
+  "root": "5a6315998a4782f4c8e021a6c24860067705ed4eae8be425312b743ba0b23790",
+  "receipt": {
+    "success": true,
+    "transaction": "5a6315998a4782f4c8e021a6c24860067705ed4eae8be425312b743ba0b23790",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6d377585bec36c3ca308a15af034a5770e50ce1ef14aed729e2417d1e9a49610",
+            "id": "pmid:37666980",
+            "root": "5a6315998a4782f4c8e021a6c24860067705ed4eae8be425312b743ba0b23790",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:46:17.177Z"
+          },
+          "sig": "KaLE758KHEkTaF6IanmyDvbYGQAoFrxrsKph_lDSd6AzHZ0XmuOAtj4PwfDmvnBO6dC16RrYSSzYU5p2yWCzDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The canonical E2Fs together with RETINOBLASTOMA-RELATED are required to establish quiescence during plant development."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37666980%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:29df73f255ad85c620c25c59846c5d96f9d85b1ca945b3a1bcd33773ce340a9a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37666980"
+    }
+  ]
+}
