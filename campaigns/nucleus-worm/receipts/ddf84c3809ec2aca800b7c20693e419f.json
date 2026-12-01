@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33978753",
+  "root": "20ab2ba9c8d8e4755c2823919dd01d038f615cb8ab03dbceb99781de6e726960",
+  "receipt": {
+    "success": true,
+    "transaction": "20ab2ba9c8d8e4755c2823919dd01d038f615cb8ab03dbceb99781de6e726960",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bc6964e2a2e2db831aba3d8f1af8a143253cf1e0ea9caf92cf49126505545f4a",
+            "id": "pmid:33978753",
+            "root": "20ab2ba9c8d8e4755c2823919dd01d038f615cb8ab03dbceb99781de6e726960",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:22:47.903Z"
+          },
+          "sig": "UbQjVS6Q6s-txic77KO_NqwaXVn6kTHK4WIfGfhwlnPwkYbne9Ufb0KQ-Ihe-NLuwS45hIG-pkcEbq-6mnWnBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A termination-independent role of Rat1 in cotranscriptional splicing."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33978753%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:239d75d6c627d815f3a430c44c51e9c68a5195a975f0e42f6d3ce5f07b6b596f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33978753"
+    }
+  ]
+}
