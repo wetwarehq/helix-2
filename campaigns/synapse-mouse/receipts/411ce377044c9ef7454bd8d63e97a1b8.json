@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38418578",
+  "root": "e040d0a25ff71bf60fbda0f023b1a6e5929c72083280a5c6f77e1cf434aa77e9",
+  "receipt": {
+    "success": true,
+    "transaction": "e040d0a25ff71bf60fbda0f023b1a6e5929c72083280a5c6f77e1cf434aa77e9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6817eba73ff780f9768434b0d15e1dfeae2e5e9ea3512e8f3ea98876505a0b74",
+            "id": "pmid:38418578",
+            "root": "e040d0a25ff71bf60fbda0f023b1a6e5929c72083280a5c6f77e1cf434aa77e9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:31:45.028Z"
+          },
+          "sig": "AZup3kGJ3kPAP9ur27m1JLLDQ44n6jmtacc8CdT-0n1CkMNSgezHXK6YotSysfySQp8uiRg9KcsOwwQIopdBBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "GRID1/GluD1 homozygous variants linked to intellectual disability and spastic paraplegia impair mGlu1/5 receptor signaling and excitatory synapses."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38418578%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e746361c20f6c01041a41063a42ff68805df7d0052e3b2906949e0ecc6bd4399"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38418578"
+    }
+  ]
+}
