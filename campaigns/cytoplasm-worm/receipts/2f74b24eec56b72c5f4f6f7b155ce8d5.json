@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36930688",
+  "root": "842fd3923276151eb6e3c932b10c1e62a20409628233ab27759c6cf6986ca9d5",
+  "receipt": {
+    "success": true,
+    "transaction": "842fd3923276151eb6e3c932b10c1e62a20409628233ab27759c6cf6986ca9d5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "86a45e52938f2a260981c500980e5fd60d817104f50559341255456f75d037e8",
+            "id": "pmid:36930688",
+            "root": "842fd3923276151eb6e3c932b10c1e62a20409628233ab27759c6cf6986ca9d5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:58:57.488Z"
+          },
+          "sig": "kzp6ltMXUs6OHOELwqXj3qTN_rTcqlTDQBMw6i6UZby1EWJr8urleRNntUIkXPU071yJP0DpF8pQovWUet7iCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The histone chaperone NASP maintains H3-H4 reservoirs in the early Drosophila embryo."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36930688%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d93e7c7d71cce521f64d05eeeca11154286ab5cb4e1ce874939fff32c08788b7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36930688"
+    }
+  ]
+}
