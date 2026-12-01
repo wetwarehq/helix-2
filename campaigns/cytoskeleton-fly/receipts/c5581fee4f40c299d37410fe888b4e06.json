@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P61224",
+  "root": "fbd1918203c4fedf3a3cebe1e768e2b4323e540ca825ab5c67450078f84716b5",
+  "receipt": {
+    "success": true,
+    "transaction": "fbd1918203c4fedf3a3cebe1e768e2b4323e540ca825ab5c67450078f84716b5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6687ed523bb5186c482c40b925be8eb4bac71e2cb9be00b1c0b533f347e1b225",
+            "id": "uniprot:P61224",
+            "root": "fbd1918203c4fedf3a3cebe1e768e2b4323e540ca825ab5c67450078f84716b5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:49:16.443Z"
+          },
+          "sig": "FizjyZCDXpQaPhR6CAWu4f4kMl9nm-ilw5hQd4Wu4qvMC7SjQ0dTAaVZHCy8eM_zrdzjRIdkL72Ei5albVnqAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ras-related protein Rap-1b"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P61224.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:641a5850979add36f7efcb3efcf36ca6126a512d5b9c340eb203b12844440386"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P61224"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "184"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P61224.json",
+        "field": "/sequence/length",
+        "digest": "sha256:52f11620e397f867b7d9f19e48caeb64658356a6b5d17138c00dd9feaf5d7ad6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P61224"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9Y490"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30988001%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6db8d6565990e687e7c1fb4058f2d78abb76fd0092d6a8c74de67758bc4c5b4f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P61224",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "NkfYkysxhqUEiX749JNbu44T_jKbcGXxunAkNdHpWPnZWotffJanxCAJ8ncbPzamL49Ae8jzaNLPQaHtD6FMDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:30988001"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30988001%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6db8d6565990e687e7c1fb4058f2d78abb76fd0092d6a8c74de67758bc4c5b4f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P61224",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "VAllPj4hE8NbXvV6rgoO3mXOUryjKHuTiWxOuto_RKi89Y4MxDgCP2g4DGkBzK5vhCL57nMlnxyU9io2VAJ0CQ"
+        }
+      ]
+    }
+  ]
+}
