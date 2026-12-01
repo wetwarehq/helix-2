@@ -1,0 +1,44 @@
+{
+  "page": "pmid:30659200",
+  "root": "3f7744afb642972e0bc04a4326952c062241b95e5b4bcc7eebab92d3b555fdf0",
+  "receipt": {
+    "success": true,
+    "transaction": "3f7744afb642972e0bc04a4326952c062241b95e5b4bcc7eebab92d3b555fdf0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d5c02f207b89fef2ed1afeb09f53e655ece34a9b492b0c21ca4861546a284f3d",
+            "id": "pmid:30659200",
+            "root": "3f7744afb642972e0bc04a4326952c062241b95e5b4bcc7eebab92d3b555fdf0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:18:08.555Z"
+          },
+          "sig": "jxYRrhlNm4k8USdJN9dB6T3sAoryw08SB_8H6jd0FS0i1p13cv_SS34BCzR2zXPgsysAS6a5fADyYE_hm1qaDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "An evolutionarily-conserved Wnt3/\u03b2-catenin/Sp5 feedback loop restricts head organizer activity in Hydra."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30659200%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7995d662f6790a17d9212b38b73786795f95e882740ca02f85618d307cad0173"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:30659200"
+    }
+  ]
+}
