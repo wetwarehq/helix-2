@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37556531",
+  "root": "d66576071db8b133b218ae547e5cb88aaee66961c8b37feb44838687e79e007a",
+  "receipt": {
+    "success": true,
+    "transaction": "d66576071db8b133b218ae547e5cb88aaee66961c8b37feb44838687e79e007a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8aa20ade49af400dcf87c24e2f7702881cf6c24d45b374df25d3dc3dd0dcee26",
+            "id": "pmid:37556531",
+            "root": "d66576071db8b133b218ae547e5cb88aaee66961c8b37feb44838687e79e007a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:33:51.269Z"
+          },
+          "sig": "8aslvK0BNn6QLzlAyZqFi9oaQVA5aExaGOjWdYzgxU7C50n90Xw7dSMdQ7EIu0XirprlCyg24coXXu7vrzubBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis of histone H2A lysine 119 deubiquitination by Polycomb repressive deubiquitinase BAP1/ASXL1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37556531%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:60920084004aeb0e32b9d87077715093b27be39b23ef111b8ad71e605b2ae9b5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37556531"
+    }
+  ]
+}
