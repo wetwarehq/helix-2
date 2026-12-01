@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P15927",
+  "root": "5a6ce06fa61538a134bed8208a669b29555cf7e2d6cf156394a0f1f371e1bcbe",
+  "receipt": {
+    "success": true,
+    "transaction": "5a6ce06fa61538a134bed8208a669b29555cf7e2d6cf156394a0f1f371e1bcbe",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e9f93acac7a535b25f848b92c8b05e040e8496b95eac3c4117ffca995e69e934",
+            "id": "uniprot:P15927",
+            "root": "5a6ce06fa61538a134bed8208a669b29555cf7e2d6cf156394a0f1f371e1bcbe",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:44:56.609Z"
+          },
+          "sig": "cFVZVXyiVcIfKx5vSclULzck0BbQ3pzoRBPtDHn6FCavzFid9jNZMmPqXECkn7U1uuiItCijHfAsiHEGgva0DQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Replication protein A 32 kDa subunit"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P15927.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:d88194a04c0caf91ab197542b877ae2fb83f561610780e32ed6610695426f2d6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P15927"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "270"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P15927.json",
+        "field": "/sequence/length",
+        "digest": "sha256:d8d1790737d57ac4fe91a2c0a28087c0a97c81f5dc6b19d5e4aec20c08bb95ae"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P15927"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8IV36"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30462332%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a370da3805c1fd003f6a03a509747ea30ef5ce59ad12e37b76498f9a219fe601"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P15927",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5Uox9toc80TI0JbdxFk0ENE9UTgTFpOTK5185hh7dEj0mIsTr1yucRTRI6oPttTsq4VkUKCwDLXLuBcOHmU7AA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:30462332"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30462332%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a370da3805c1fd003f6a03a509747ea30ef5ce59ad12e37b76498f9a219fe601"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P15927",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "3Uxae6CNNnMP4yt5sThLErQkpufSUgNJkULjpOC8WbVr1Nbh8DLh5CL1nVBBfqJEg2X6TveavAoNBbrdew0QBQ"
+        }
+      ]
+    }
+  ]
+}
