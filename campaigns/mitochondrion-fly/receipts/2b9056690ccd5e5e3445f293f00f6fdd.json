@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8TDM6",
+  "root": "e56c057255067d17681489920b9ec5d9fa0b9fadb070bb240d246b540a530281",
+  "receipt": {
+    "success": true,
+    "transaction": "e56c057255067d17681489920b9ec5d9fa0b9fadb070bb240d246b540a530281",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "98e6d9966396b6940e509d5a5e5ec7aa922f7461816c5343d183b64d72e30658",
+            "id": "uniprot:Q8TDM6",
+            "root": "e56c057255067d17681489920b9ec5d9fa0b9fadb070bb240d246b540a530281",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:46:20.469Z"
+          },
+          "sig": "ub3y_Eber4-_7A6ftGYGjHGCQHOokk2MJqydkE1iHDSAMsoG1aKEXWTzPFKC5ic1uvtbsS-qpm0ozCNhc9TRCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "MAGUK scaffold protein DLG5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8TDM6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c383eb390dbda1bdb8ad1816a88693d3b8d4e2b691745a2abf3829a1994a38cf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TDM6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1919"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8TDM6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:274dfec6e079fb08d6b5771537c54d3f0bd36c64c3d8ed0a4e6d2f201b489274"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TDM6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q14BN4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33404503%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:99490640b3607258f4e93d6984c631ff8015c84f9dbc2b679df560530e282123"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TDM6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ntKI8oUvAPdpJtm-EkfG_IyvDR-x8JguY91-TLEHgsBv0aMpDSMCv4IUW2Uw2iHu8Lqo9mIxA-x56bxd8cdOBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33404503"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33404503%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:99490640b3607258f4e93d6984c631ff8015c84f9dbc2b679df560530e282123"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TDM6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "e7Ds3CAcHz4IaQwGurlLhmeQUaVxsuLy1xNhwMQXdJzkX6dJn_rkm7KtKgs_qQJ1JcujgJlN_3v2AFcmDFv2Aw"
+        }
+      ]
+    }
+  ]
+}
