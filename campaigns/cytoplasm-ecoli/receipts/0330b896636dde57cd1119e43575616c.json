@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38030602",
+  "root": "a2b2d76a4d5ecc9cf23e71e5f480d62a1c993fb8049be4922974150ef4889716",
+  "receipt": {
+    "success": true,
+    "transaction": "a2b2d76a4d5ecc9cf23e71e5f480d62a1c993fb8049be4922974150ef4889716",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e39be880f94791d25c80d593f17e87f97d8d441c04ee5782c88ff0f003dba338",
+            "id": "pmid:38030602",
+            "root": "a2b2d76a4d5ecc9cf23e71e5f480d62a1c993fb8049be4922974150ef4889716",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:35:51.765Z"
+          },
+          "sig": "xn96icpVV71a5PoIRnr9oW4oh4A6mvv9K7b077Jt308YFuZ0iTa9PxAehJCVP-QvgWw97JhLtd2GguOdGVeIBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Distinct activation mechanisms of \u03b2-arrestin-1 revealed by &lt;sup&gt;19&lt;/sup&gt;F NMR spectroscopy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38030602%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e11a4b8914667d8efaccaaa97273b9c4f6ba80e5776a17beef913f4830076a51"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38030602"
+    }
+  ]
+}
