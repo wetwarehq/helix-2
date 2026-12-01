@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P10038",
+  "root": "7ae57c51cbdebc98e60db7c0d32b92024273830ea397612f9854d5c805e9808e",
+  "receipt": {
+    "success": true,
+    "transaction": "7ae57c51cbdebc98e60db7c0d32b92024273830ea397612f9854d5c805e9808e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e0a09516c1ac90ec41ff60516cc45d2b22a345fd842085b89b4603f3c8b84389",
+            "id": "uniprot:P10038",
+            "root": "7ae57c51cbdebc98e60db7c0d32b92024273830ea397612f9854d5c805e9808e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:55:56.482Z"
+          },
+          "sig": "WFcXv7OtuYoYaw2otg8phuXLDHkociY4YeOlMr7y9FidXtrKrF_IwK5M0Zd9rAfQhpnhClnjsMC1ukzD6hc0BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Homeobox protein mab-5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P10038.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:bf32bd44bb7ada116f3fa95b58968e74bc6064b99a56ef4856da528da7c25c9b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10038"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "200"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P10038.json",
+        "field": "/sequence/length",
+        "digest": "sha256:27badc983df1780b60c2b3fa9d3a19a00e46aac798451f0febdca52920faaddf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10038"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q93705"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36243871%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a1badf2597a212478cc1af4b0aa19e36a454a078167cd444c72376f50aaf34ca"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10038",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "16HoBDvbZHjQv_HtES-SNBm2weIqHjJa1Gx2xyuLYja3z0MjhWj0_-ptUYcHEULkd0tfGjP_jl7sEGo40Sv2BA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36243871"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36243871%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a1badf2597a212478cc1af4b0aa19e36a454a078167cd444c72376f50aaf34ca"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10038",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Ne01-WUnit8Z70lN-FWx-k1LXdhG_XuUhMK7S6a5dvUhjLzzINQYDAkT8CMR5Zch8QggpMFFE8qaH03eT3ImDg"
+        }
+      ]
+    }
+  ]
+}
