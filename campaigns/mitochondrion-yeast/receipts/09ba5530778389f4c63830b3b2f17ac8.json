@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q12106",
+  "root": "e64bd5fbe99b65d110e86981a6161ab156d42dd438e0aaed5699f746610d01e7",
+  "receipt": {
+    "success": true,
+    "transaction": "e64bd5fbe99b65d110e86981a6161ab156d42dd438e0aaed5699f746610d01e7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c12f8a4b52404f2efb616b9303e77db5879a3f4c5b95466fc9b7bb6a331bf0bf",
+            "id": "uniprot:Q12106",
+            "root": "e64bd5fbe99b65d110e86981a6161ab156d42dd438e0aaed5699f746610d01e7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:56:20.851Z"
+          },
+          "sig": "ZrZtNnO_qbYMRUqvNTgu35y4EtP_yAKjUNFHE2p7ZBISUpllRmkfwrTCMDrcXFDTTB3F3ydaeATLVQBtq5Q5DQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mitochondrial adapter protein MCP1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q12106.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:9af5708681c69a65ebcb720c4dab01c846dbaa34416e11cf12b0999b89776086"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q12106"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "302"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q12106.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f32828acecb4282c87eaa554d2e1db74e418cd6845843012463a3324028bdd9d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q12106"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q07878"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35357422%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:55607d0ba7f91cb9d2e49833b9ed70b014b831d3179f09dc8c2295f896908746"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q12106",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zzzSszCMFR55toWGr8xm1prYIeg_mz2l1QNdIqrYvMeO-NQtUbHphf0W9d43_zdsKDNG6jKb1ti0741bnnlEDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35357422"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35357422%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:55607d0ba7f91cb9d2e49833b9ed70b014b831d3179f09dc8c2295f896908746"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q12106",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "4CkNbgituYk7KQGhtuAYkoIlT8OuUSRwJKcG7CGWmL6zAp9ifv76z0qhifZ7JS-qMDKqv8YdXTqW-X3SI9l4BA"
+        }
+      ]
+    }
+  ]
+}
