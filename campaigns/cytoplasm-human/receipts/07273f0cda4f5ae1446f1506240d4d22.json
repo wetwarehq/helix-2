@@ -1,0 +1,44 @@
+{
+  "page": "ppr:PPR1227307",
+  "root": "5f02c00012a200eb35a6f3541eead1e65aad8d45f8255b5c3b6765ff8a5ef961",
+  "receipt": {
+    "success": true,
+    "transaction": "5f02c00012a200eb35a6f3541eead1e65aad8d45f8255b5c3b6765ff8a5ef961",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "104f308ff66af8d3676a7ad2fb2eb1d6716aa803f988f036752200baafba0f97",
+            "id": "ppr:PPR1227307",
+            "root": "5f02c00012a200eb35a6f3541eead1e65aad8d45f8255b5c3b6765ff8a5ef961",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:40:36.157Z"
+          },
+          "sig": "750VCqx7YPdc4T6oLxKFeUAvHg8GbVEqrXgU55AYXYoNQRZlGVXyos0VlR8iMvtQLonEeKQZVljAg1ID-IN5Ag"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The glycan shield of alphaherpesvirus glycoprotein B modulates host co-receptor binding"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1227307%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:474853dca7c85496b86ac0bbfd1c4e9e4a46d5f22b37258a7ea07cea601522d7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "ppr:PPR1227307"
+    }
+  ]
+}
