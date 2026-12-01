@@ -751,3 +751,88 @@
 {"kind": "post_error", "page": "ppr:PPR1272002", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:21:53Z"}
 {"kind": "post_error", "page": "ppr:PPR1272002", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:21:53Z"}
 {"candidates": 9, "kind": "turn", "papers": 30, "released": 6, "sealed": 5, "spent": 5.4409, "t": "2026-12-01T01:21:53Z"}
+{"held": true, "kind": "audit", "object": "uniprot:Q8N1B4", "paper": "PPR1019214", "subject": "uniprot:Q5JRX3", "t": "2026-12-01T01:21:56Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.4449, "t": "2026-12-01T01:21:59Z"}
+{"held": true, "kind": "audit", "object": "uniprot:Q8N1B4", "paper": "PPR1019214", "subject": "uniprot:Q5JRX3", "t": "2026-12-01T01:22:08Z"}
+{"kind": "skip", "paper": "PPR1085572", "t": "2026-12-01T01:24:26Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1237162", "t": "2026-12-01T01:24:26Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR987572", "t": "2026-12-01T01:24:26Z", "why": "no full text"}
+{"chars": 430, "kind": "distil", "n": 0, "paper": "PPR1219811", "t": "2026-12-01T01:24:27Z"}
+{"kind": "skip", "paper": "PPR1068115", "t": "2026-12-01T01:24:27Z", "why": "no full text"}
+{"chars": 1254, "kind": "distil", "n": 1, "paper": "PPR1242105", "t": "2026-12-01T01:24:29Z"}
+{"kind": "skip", "paper": "PPR1119122", "t": "2026-12-01T01:24:30Z", "why": "no full text"}
+{"chars": 591, "kind": "distil", "n": 1, "paper": "PPR1220316", "t": "2026-12-01T01:24:32Z"}
+{"chars": 1170, "kind": "distil", "n": 0, "paper": "PPR1219202", "t": "2026-12-01T01:24:34Z"}
+{"chars": 1100, "kind": "distil", "n": 4, "paper": "PPR1020278", "t": "2026-12-01T01:24:37Z"}
+{"code": "unresolved", "gene": "Rga7", "kind": "refuse", "paper": "PPR1020278", "partner": "Ync13", "t": "2026-12-01T01:24:38Z"}
+{"code": "unresolved", "gene": "Rga7", "kind": "refuse", "paper": "PPR1020278", "partner": "Bgs4", "t": "2026-12-01T01:24:39Z"}
+{"code": "unresolved", "gene": "Rga7", "kind": "refuse", "paper": "PPR1020278", "partner": "Smi1", "t": "2026-12-01T01:24:39Z"}
+{"code": "unresolved", "gene": "Rng10", "kind": "refuse", "paper": "PPR1020278", "partner": "Rga7", "t": "2026-12-01T01:24:40Z"}
+{"kind": "skip", "paper": "PPR1079839", "t": "2026-12-01T01:24:40Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1236016", "t": "2026-12-01T01:24:40Z", "why": "no cue window"}
+{"chars": 3707, "kind": "distil", "n": 4, "paper": "PPR948104", "t": "2026-12-01T01:24:42Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR948104", "t": "2026-12-01T01:24:42Z"}
+{"kind": "skip", "paper": "PPR1245904", "t": "2026-12-01T01:24:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1086941", "t": "2026-12-01T01:24:44Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1109184", "t": "2026-12-01T01:24:44Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1223536", "t": "2026-12-01T01:24:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1214492", "t": "2026-12-01T01:24:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1277284", "t": "2026-12-01T01:24:44Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1083467", "t": "2026-12-01T01:24:44Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR984434", "t": "2026-12-01T01:24:44Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1283534", "t": "2026-12-01T01:24:44Z", "why": "no cue window"}
+{"chars": 593, "kind": "distil", "n": 1, "paper": "PPR1220655", "t": "2026-12-01T01:24:46Z"}
+{"code": "unresolved", "gene": "DCAF1", "kind": "refuse", "paper": "PPR1220655", "partner": "VPR", "t": "2026-12-01T01:24:47Z"}
+{"kind": "skip", "paper": "PPR990814", "t": "2026-12-01T01:24:47Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1122723", "t": "2026-12-01T01:24:47Z", "why": "no full text"}
+{"chars": 721, "kind": "distil", "n": 0, "paper": "PPR1212427", "t": "2026-12-01T01:24:48Z"}
+{"kind": "skip", "paper": "PPR859149", "t": "2026-12-01T01:24:48Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR859902", "t": "2026-12-01T01:24:48Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1210259", "t": "2026-12-01T01:24:48Z", "why": "no cue window"}
+{"chars": 743, "kind": "distil", "n": 1, "paper": "PPR1010016", "t": "2026-12-01T01:24:49Z"}
+{"kind": "verdict", "object": "uniprot:O55201", "ok": true, "paper": "PPR1242105", "sentence": "Overall, cryo-EM structures of RNA polymerase II-DSIF-NELF-ELOF1 show that ELOF1 does not alter the conformation of the paused complex and that ELOF1 stabilizes the SPT5 NGN as previously observed in other transcription elongation complexes.", "subject": "uniprot:P60003", "t": "2026-12-01T01:24:55Z", "trail": [["cheap", "SPT5 NGN (Supt5)", true], ["cheap", "CALM1", false], ["cheap", "HBB", false], ["panel_a", "SPT5 NGN (Supt5)", true], ["panel_b", "SPT5 NGN (Supt5)", true], ["panel_a", "INS", false], ["panel_b", "INS", false]]}
+{"kind": "verdict", "object": "uniprot:P50543", "ok": false, "paper": "PPR1220316", "sentence": "we have shown that PTP1B interacts with endosomal substrates like EGFR at membrane contact sites tethered by AnnexinA1:S100A11 complexes 30 .", "subject": "uniprot:P10107", "t": "2026-12-01T01:24:55Z", "trail": [["cheap", "S100A11", false]]}
+{"kind": "skip", "paper": "PPR1237162", "t": "2026-12-01T01:25:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR987572", "t": "2026-12-01T01:25:00Z", "why": "no full text"}
+{"chars": 1254, "kind": "distil", "n": 1, "paper": "PPR1242105", "t": "2026-12-01T01:25:01Z"}
+{"kind": "verdict", "object": "uniprot:O54956", "ok": true, "paper": "PPR948104", "sentence": "AlphaFold modeling showed that TTF2 is predicted with high confidence to interact with POLE2 and phosphorylated TRAIP from zebrafish to humans ( fig. S6-7 ).", "subject": "uniprot:Q5NC05", "t": "2026-12-01T01:25:02Z", "trail": [["cheap", "POLE2", true], ["cheap", "CALM1", false], ["cheap", "CRP", false], ["panel_a", "POLE2", true], ["panel_b", "POLE2", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "skip", "paper": "PPR1119122", "t": "2026-12-01T01:25:03Z", "why": "no full text"}
+{"chars": 591, "kind": "distil", "n": 1, "paper": "PPR1220316", "t": "2026-12-01T01:25:04Z"}
+{"kind": "verdict", "object": "uniprot:Q8VIG6", "ok": true, "paper": "PPR948104", "sentence": "In this analysis, TTF2 1-200 was predicted to interact with the C-terminal disordered region of TRAIP ( fig. S6A ; Table S2 , rows 6 and 9), consistent with the idea that the Zn fingers contact T325.", "subject": "uniprot:Q5NC05", "t": "2026-12-01T01:25:06Z", "trail": [["cheap", "TRAIP", true], ["cheap", "GAPDH", false], ["cheap", "CRP", false], ["panel_a", "TRAIP", true], ["panel_b", "TRAIP", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:P45481", "ok": false, "paper": "PPR1010016", "sentence": "Chip acts as a Zelda cofactor to recruit CBP and establish H3K27ac deposition at enhancers and promoters during early embryogenesis", "subject": "uniprot:Q9WUD1", "t": "2026-12-01T01:25:06Z", "trail": [["cheap", "CBP (CREBBP)", false]]}
+{"chars": 1170, "kind": "distil", "n": 0, "paper": "PPR1219202", "t": "2026-12-01T01:25:07Z"}
+{"kind": "skip", "paper": "PPR1245904", "t": "2026-12-01T01:25:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1109184", "t": "2026-12-01T01:25:07Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR984434", "t": "2026-12-01T01:25:07Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1122723", "t": "2026-12-01T01:25:07Z", "why": "no full text"}
+{"chars": 721, "kind": "distil", "n": 0, "paper": "PPR1212427", "t": "2026-12-01T01:25:08Z"}
+{"kind": "skip", "paper": "PPR859902", "t": "2026-12-01T01:25:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1210259", "t": "2026-12-01T01:25:08Z", "why": "no cue window"}
+{"chars": 799, "kind": "distil", "n": 0, "paper": "PPR1213802", "t": "2026-12-01T01:25:09Z"}
+{"chars": 1697, "kind": "distil", "n": 2, "paper": "PPR1219400", "t": "2026-12-01T01:25:11Z"}
+{"code": "unresolved", "gene": "Cbl", "kind": "refuse", "paper": "PPR1219400", "partner": "HSC-0147608", "t": "2026-12-01T01:25:15Z"}
+{"kind": "skip", "paper": "PPR1093729", "t": "2026-12-01T01:25:15Z", "why": "no full text"}
+{"chars": 450, "kind": "distil", "n": 0, "paper": "PPR1021544", "t": "2026-12-01T01:25:16Z"}
+{"chars": 302, "kind": "distil", "n": 0, "paper": "PPR1033128", "t": "2026-12-01T01:25:17Z"}
+{"kind": "skip", "paper": "PPR1111640", "t": "2026-12-01T01:25:17Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1121310", "t": "2026-12-01T01:25:17Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1223602", "t": "2026-12-01T01:25:17Z", "why": "no cue window"}
+{"chars": 3438, "kind": "distil", "n": 1, "paper": "PPR1036364", "t": "2026-12-01T01:25:19Z"}
+{"chars": 2089, "kind": "distil", "n": 1, "paper": "PPR1230557", "t": "2026-12-01T01:25:22Z"}
+{"code": "unresolved", "gene": "Map1", "kind": "refuse", "paper": "PPR1230557", "partner": "Rhosh", "t": "2026-12-01T01:25:23Z"}
+{"kind": "skip", "paper": "PPR1107752", "t": "2026-12-01T01:25:23Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1097660", "t": "2026-12-01T01:25:23Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1086697", "t": "2026-12-01T01:25:23Z", "why": "no full text"}
+{"chars": 1122, "kind": "distil", "n": 1, "paper": "PPR1008315", "t": "2026-12-01T01:25:25Z"}
+{"code": "unresolved", "gene": "Syt1", "kind": "refuse", "paper": "PPR1008315", "partner": "Nb", "t": "2026-12-01T01:25:26Z"}
+{"kind": "skip", "paper": "PPR948656", "t": "2026-12-01T01:25:26Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1029095", "t": "2026-12-01T01:25:26Z", "why": "no cue window"}
+{"chars": 681, "kind": "distil", "n": 0, "paper": "PPR1256118", "t": "2026-12-01T01:25:27Z"}
+{"kind": "verdict", "object": "uniprot:O55201", "ok": true, "paper": "PPR1242105", "sentence": "Overall, cryo-EM structures of RNA polymerase II-DSIF-NELF-ELOF1 show that ELOF1 does not alter the conformation of the paused complex and that ELOF1 stabilizes the SPT5 NGN as previously observed in other transcription elongation complexes.", "subject": "uniprot:P60003", "t": "2026-12-01T01:25:31Z", "trail": [["cheap", "SPT5 NGN (Supt5)", true], ["cheap", "INS", false], ["cheap", "HBB", false], ["panel_a", "SPT5 NGN (Supt5)", true], ["panel_b", "SPT5 NGN (Supt5)", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:P50543", "ok": false, "paper": "PPR1220316", "sentence": "we have shown that PTP1B interacts with endosomal substrates like EGFR at membrane contact sites tethered by AnnexinA1:S100A11 complexes 30 .", "subject": "uniprot:P10107", "t": "2026-12-01T01:25:31Z", "trail": [["cheap", "S100A11", false]]}
+{"kind": "post_error", "page": "ppr:PPR1242105", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:25:38Z"}
+{"kind": "post_error", "page": "ppr:PPR1242105", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:25:38Z"}
+{"kind": "post_error", "page": "ppr:PPR948104", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:25:38Z"}
+{"kind": "verdict", "object": "uniprot:Q8R4L0", "ok": true, "paper": "PPR1219400", "sentence": "The interaction between SLAP2 and CBL involves an \u03b1-helix in the carboxy-terminus of SLAP2 (residues 237-255) that binds in a cleft of the CBL TKBD opposite to the pTyr-peptide binding region ( Figure 1a ).", "subject": "uniprot:P22682", "t": "2026-12-01T01:25:38Z", "trail": [["cheap", "SLAP2 (Sla2)", true], ["cheap", "CALM1", false], ["cheap", "APOA1", false], ["panel_a", "SLAP2 (Sla2)", true], ["panel_b", "SLAP2 (Sla2)", false], ["strong", "SLAP2 (Sla2)", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "post_error", "page": "ppr:PPR948104", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:25:39Z"}
+{"candidates": 5, "kind": "turn", "papers": 30, "released": 3, "sealed": 2, "spent": 5.4522, "t": "2026-12-01T01:25:39Z"}

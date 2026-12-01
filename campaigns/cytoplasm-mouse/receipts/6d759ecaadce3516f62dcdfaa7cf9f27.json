@@ -1,0 +1,51 @@
+{
+  "page": "uniprot:Q5NC05",
+  "root": "1270d7a7eaa10b9a22c71897e928034801e2c4a508c628b48a2583b2b6243f68",
+  "receipt": {
+    "success": true,
+    "transaction": "1270d7a7eaa10b9a22c71897e928034801e2c4a508c628b48a2583b2b6243f68",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "52cb7c2274073dbb5a63e318b2c96841f94f388de8152d084a9ad937c3e1aeee",
+            "id": "uniprot:Q5NC05",
+            "root": "1270d7a7eaa10b9a22c71897e928034801e2c4a508c628b48a2583b2b6243f68",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:25:38.482Z"
+          },
+          "sig": "t9ixlerc7zchPzSCzbGzw4Wo3AAbQCTMRaqXw8zYP-2eD7502y21ZxQsLKyOR1a_tcr2qeW83I7ZVMHeRb0SCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8VIG6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR948104%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:5c8e9af61ede959f51b81d74aa9e62f1b8349a7632e4e2009595abc4f09d8fe5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5NC05",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "jLQVpYezY_5xCzk_X6IrsyV9u32BVOHcODn-qJauYwHNXB_mFun8nveK3V79OyIJ1Mnw5cXh2_FjByJTQjRHBw"
+        }
+      ]
+    }
+  ]
+}
