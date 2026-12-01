@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9FLU1",
+  "root": "aa0daceef337ea6909c41e8699b1845f83a417f352592c0f7a16d6a30f7e5322",
+  "receipt": {
+    "success": true,
+    "transaction": "aa0daceef337ea6909c41e8699b1845f83a417f352592c0f7a16d6a30f7e5322",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "00e7176ef211c5bd83d40682d5c90f1d75f003fc1b4485a3736ebdf3d5b90008",
+            "id": "uniprot:Q9FLU1",
+            "root": "aa0daceef337ea6909c41e8699b1845f83a417f352592c0f7a16d6a30f7e5322",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:35:27.721Z"
+          },
+          "sig": "IlGUVOSs3g8clj2DYCcefLKxLYced1Dh4nflXKlI8-EwtzpqF_b5dnb3urcUdK8PmFzu9zEmTG2pzIpjD3HtDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA-binding protein BIN4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9FLU1.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:18f9e679e91845f0f88f51200902b74df3babdf46a4c6b00e7d6aa16e720e6be"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9FLU1"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "454"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9FLU1.json",
+        "field": "/sequence/length",
+        "digest": "sha256:48f89b630677c2cbb70e2ba05bf7a3633294e368a45bdc2c7df9d832f9e0c941"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9FLU1"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O81242"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35759655%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:aa83e44e4256bc88ff9b7ba16e28b0d6cc84854ad700aa2b08ca7bc122d3ec2f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9FLU1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "PnW2_UPk1BV48qTVDi2qF8R4F4XzT9xCIfIcrk0PCrE2HeLQqPvrkKlZ-n5inlRv_vdRJfygKQyA_elsN_q0BA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35759655"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35759655%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:aa83e44e4256bc88ff9b7ba16e28b0d6cc84854ad700aa2b08ca7bc122d3ec2f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9FLU1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "QXRMuTfrvy1D38fK3yvwoI_3D0UXCF3RVvdXk4_TXzhwBDHIxOdifisW4_2WegvxvU7dMJ7LpR-0ZpcKJ1HGAA"
+        }
+      ]
+    }
+  ]
+}
