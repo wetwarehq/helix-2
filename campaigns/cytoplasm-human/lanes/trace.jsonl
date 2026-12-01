@@ -318,3 +318,146 @@
 {"kind": "verdict", "object": "uniprot:Q12769", "ok": false, "paper": "PPR413550", "sentence": "A Nup133 \u03b2-propeller is sandwiched between two Nup120 \u03b2-propellers to create a three-point landing at a single site on the membrane surface ( Figures 4C and 4E , asterisks).", "subject": "uniprot:Q8WUM0", "t": "2026-11-30T23:22:17Z", "trail": [["cheap", "Nup120 \u03b2-propellers (NUP120)", true], ["cheap", "CALM1", false], ["cheap", "LEP", false], ["mid", "Nup120 \u03b2-propellers (NUP120)", true], ["mid", "CALM1", false], ["strong", "Nup120 \u03b2-propellers (NUP120)", false]]}
 {"kind": "verdict", "object": "uniprot:P52891", "ok": false, "paper": "PPR413550", "sentence": "Conversely, a Nup84 domain and the Nup133 spur form a torus-shaped bulge in the tail of the distal Y-complex ( Figure 4D , left) that pulls the adjacent \u03b2-propeller upward to interact with the Nup133 spur from a Y-complex in the proximal ring ( Figures 4D [right] and 4E ).", "subject": "uniprot:P36161", "t": "2026-11-30T23:22:20Z", "trail": [["cheap", "a Nup84 domain (NUP84)", true], ["cheap", "ACTB", false], ["cheap", "CALM1", false], ["mid", "a Nup84 domain (NUP84)", false]]}
 {"candidates": 17, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 4.1911, "t": "2026-11-30T23:23:09Z"}
+{"chars": 1128, "kind": "distil", "n": 2, "paper": "PPR958509", "t": "2026-11-30T23:25:56Z"}
+{"code": "unresolved", "gene": "GLP1R", "kind": "refuse", "paper": "PPR958509", "partner": "GM3", "t": "2026-11-30T23:25:57Z"}
+{"code": "unresolved", "gene": "GIPR", "kind": "refuse", "paper": "PPR958509", "partner": "GM3", "t": "2026-11-30T23:25:58Z"}
+{"chars": 3385, "kind": "distil", "n": 2, "paper": "PPR950450", "t": "2026-11-30T23:25:59Z"}
+{"code": "unresolved", "gene": "GAPDH", "kind": "refuse", "paper": "PPR950450", "partner": "CGP3466B", "t": "2026-11-30T23:26:02Z"}
+{"chars": 5489, "kind": "distil", "n": 1, "paper": "PPR979845", "t": "2026-11-30T23:26:04Z"}
+{"code": "unresolved", "gene": "TOMM70", "kind": "refuse", "paper": "PPR979845", "partner": "ORF9B", "t": "2026-11-30T23:26:04Z"}
+{"chars": 3854, "kind": "distil", "n": 4, "paper": "PPR992384", "t": "2026-11-30T23:26:07Z"}
+{"code": "unresolved", "gene": "LEU452", "kind": "refuse", "paper": "PPR992384", "partner": "LEU452", "t": "2026-11-30T23:26:08Z"}
+{"code": "unresolved", "gene": "LYS223", "kind": "refuse", "paper": "PPR992384", "partner": "SU", "t": "2026-11-30T23:26:09Z"}
+{"code": "unresolved", "gene": "TRP443", "kind": "refuse", "paper": "PPR992384", "partner": "PRO562", "t": "2026-11-30T23:26:11Z"}
+{"code": "unresolved", "gene": "ASP552", "kind": "refuse", "paper": "PPR992384", "partner": "ARG441", "t": "2026-11-30T23:26:11Z"}
+{"chars": 427, "kind": "distil", "n": 0, "paper": "PPR1043805", "t": "2026-11-30T23:26:12Z"}
+{"kind": "skip", "paper": "PPR956148", "t": "2026-11-30T23:26:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1229763", "t": "2026-11-30T23:26:12Z", "why": "no cue window"}
+{"chars": 1295, "kind": "distil", "n": 2, "paper": "PPR872387", "t": "2026-11-30T23:26:14Z"}
+{"code": "unresolved", "gene": "ABCC1", "kind": "refuse", "paper": "PPR872387", "partner": "LTC4", "t": "2026-11-30T23:26:15Z"}
+{"code": "unresolved", "gene": "ABCC2", "kind": "refuse", "paper": "PPR872387", "partner": "LTC4", "t": "2026-11-30T23:26:16Z"}
+{"chars": 1376, "kind": "distil", "n": 1, "paper": "PPR1044676", "t": "2026-11-30T23:26:18Z"}
+{"code": "unresolved", "gene": "APP", "kind": "refuse", "paper": "PPR1044676", "partner": "solanezumab", "t": "2026-11-30T23:26:18Z"}
+{"kind": "skip", "paper": "PPR1053079", "t": "2026-11-30T23:26:18Z", "why": "no cue window"}
+{"chars": 951, "kind": "distil", "n": 0, "paper": "PPR1114165", "t": "2026-11-30T23:26:19Z"}
+{"chars": 2319, "kind": "distil", "n": 2, "paper": "PPR800776", "t": "2026-11-30T23:26:21Z"}
+{"code": "unresolved", "gene": "TRPM8", "kind": "refuse", "paper": "PPR800776", "partner": "rapamycin", "t": "2026-11-30T23:26:22Z"}
+{"code": "unresolved", "gene": "TRPM8", "kind": "refuse", "paper": "PPR800776", "partner": "rapamycin", "t": "2026-11-30T23:26:22Z"}
+{"kind": "skip", "paper": "PPR1265264", "t": "2026-11-30T23:26:22Z", "why": "no cue window"}
+{"chars": 409, "kind": "distil", "n": 0, "paper": "PPR1212119", "t": "2026-11-30T23:26:23Z"}
+{"chars": 480, "kind": "distil", "n": 1, "paper": "PPR1082522", "t": "2026-11-30T23:26:24Z"}
+{"code": "unresolved", "gene": "HS", "kind": "refuse", "paper": "PPR1082522", "partner": "S", "t": "2026-11-30T23:26:25Z"}
+{"chars": 3416, "kind": "distil", "n": 4, "paper": "PPR970584", "t": "2026-11-30T23:26:28Z"}
+{"chars": 1018, "kind": "distil", "n": 0, "paper": "PPR1091950", "t": "2026-11-30T23:26:29Z"}
+{"chars": 3288, "kind": "distil", "n": 2, "paper": "PPR1105458", "t": "2026-11-30T23:26:31Z"}
+{"code": "unresolved", "gene": "NCL", "kind": "refuse", "paper": "PPR1105458", "partner": "E2", "t": "2026-11-30T23:26:31Z"}
+{"chars": 3366, "kind": "distil", "n": 4, "paper": "PPR843692", "t": "2026-11-30T23:26:33Z"}
+{"code": "unresolved", "gene": "UBR5", "kind": "refuse", "paper": "PPR843692", "partner": "A3B", "t": "2026-11-30T23:26:35Z"}
+{"code": "unresolved", "gene": "HUWE1", "kind": "refuse", "paper": "PPR843692", "partner": "A3H", "t": "2026-11-30T23:26:35Z"}
+{"code": "unresolved", "gene": "UBR5", "kind": "refuse", "paper": "PPR843692", "partner": "A3H", "t": "2026-11-30T23:26:35Z"}
+{"code": "unresolved", "gene": "HUWE1", "kind": "refuse", "paper": "PPR843692", "partner": "A3H", "t": "2026-11-30T23:26:35Z"}
+{"chars": 2362, "kind": "distil", "n": 1, "paper": "PPR1115568", "t": "2026-11-30T23:26:37Z"}
+{"code": "unresolved", "gene": "RIPK3", "kind": "refuse", "paper": "PPR1115568", "partner": "sulfo-Cy5", "t": "2026-11-30T23:26:40Z"}
+{"chars": 559, "kind": "distil", "n": 0, "paper": "PPR1021655", "t": "2026-11-30T23:26:41Z"}
+{"chars": 1737, "kind": "distil", "n": 3, "paper": "PPR1022857", "t": "2026-11-30T23:26:44Z"}
+{"code": "unresolved", "gene": "PORCN", "kind": "refuse", "paper": "PPR1022857", "partner": "C59", "t": "2026-11-30T23:26:45Z"}
+{"code": "unresolved", "gene": "PORCN", "kind": "refuse", "paper": "PPR1022857", "partner": "ETC159", "t": "2026-11-30T23:26:46Z"}
+{"code": "unresolved", "gene": "PORCN", "kind": "refuse", "paper": "PPR1022857", "partner": "S331", "t": "2026-11-30T23:26:46Z"}
+{"kind": "skip", "paper": "PPR1230452", "t": "2026-11-30T23:26:46Z", "why": "no cue window"}
+{"chars": 953, "kind": "distil", "n": 2, "paper": "PPR877210", "t": "2026-11-30T23:26:48Z"}
+{"code": "unresolved", "gene": "SSB", "kind": "refuse", "paper": "PPR877210", "partner": "snaR-A", "t": "2026-11-30T23:26:51Z"}
+{"code": "unresolved", "gene": "ILF3", "kind": "refuse", "paper": "PPR877210", "partner": "snaR-A", "t": "2026-11-30T23:26:51Z"}
+{"kind": "skip", "paper": "PPR1241203", "t": "2026-11-30T23:26:51Z", "why": "no cue window"}
+{"chars": 1400, "kind": "distil", "n": 1, "paper": "PPR971386", "t": "2026-11-30T23:26:53Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR971386", "t": "2026-11-30T23:26:53Z"}
+{"chars": 612, "kind": "distil", "n": 0, "paper": "PPR1047116", "t": "2026-11-30T23:26:54Z"}
+{"chars": 1668, "kind": "distil", "n": 0, "paper": "PPR960407", "t": "2026-11-30T23:26:56Z"}
+{"chars": 4120, "kind": "distil", "n": 1, "paper": "PPR927781", "t": "2026-11-30T23:26:57Z"}
+{"chars": 559, "kind": "distil", "n": 1, "paper": "PPR1021669", "t": "2026-11-30T23:27:00Z"}
+{"code": "unresolved", "gene": "ZNF638", "kind": "refuse", "paper": "PPR1021669", "partner": "HBV cccDNA", "t": "2026-11-30T23:27:01Z"}
+{"kind": "verdict", "object": "uniprot:P01375", "ok": false, "paper": "PPR950450", "sentence": "Based on the CLIP data, we intended to further validate the interaction of the identified GAPDH-RNA targets TNF\u03b1, GAPDH, and RPL13a with GAPDH protein.", "subject": "uniprot:P04406", "t": "2026-11-30T23:27:03Z", "trail": [["cheap", "TNF\u03b1 (TNFA)", true], ["cheap", "ALB", false], ["cheap", "LEP", false], ["mid", "TNF\u03b1 (TNFA)", false]]}
+{"kind": "verdict", "object": "uniprot:Q71SY5", "ok": false, "paper": "PPR970584", "sentence": "NS1 \u03b13 induced NMR signal perturbations similar to those of H2-binding TADs [ 29 , 32 ].", "subject": "uniprot:Q9Y6Y0", "t": "2026-11-30T23:27:09Z", "trail": [["cheap", "MED25 ACID (MED25)", true], ["cheap", "GAPDH", false], ["cheap", "GCG", false], ["mid", "MED25 ACID (MED25)", true], ["mid", "GAPDH", false], ["strong", "MED25 ACID (MED25)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y6Y0", "ok": false, "paper": "PPR970584", "sentence": "Our results show that TRIM25 interacts with NS1 in cells ( Fig 4B ).", "subject": "uniprot:Q14258", "t": "2026-11-30T23:27:15Z", "trail": [["cheap", "NS1", true], ["cheap", "CRP", false], ["cheap", "APOA1", false], ["mid", "NS1", true], ["mid", "CRP", false], ["strong", "NS1", false]]}
+{"kind": "verdict", "object": "uniprot:Q92547", "ok": false, "paper": "PPR1105458", "sentence": "Consistent with these findings, E2 immunoprecipitations showed that wild-type E2 efficiently co-immunoprecipitated both TOPBP1 and NCL, whereas E2 S23A failed to do so, indicating that NCL association with E2 requires TOPBP1 binding ( Fig. 5J , lanes 3 and 4 compared to 5 and 6).", "subject": "uniprot:P19338", "t": "2026-11-30T23:27:20Z", "trail": [["cheap", "TOPBP1", true], ["cheap", "APOA1", false], ["cheap", "TTR", false], ["mid", "TOPBP1", true], ["mid", "APOA1", false], ["strong", "TOPBP1", false]]}
+{"kind": "verdict", "object": "uniprot:O43347", "ok": false, "paper": "PPR927781", "sentence": "Starting with SBP-UNK, we titrated in 0, 0.1, 1, or 10\u00d7 MSI1 and measured the effects of RNA binding to UNK ( Fig. 6 , B \u2013 D ).", "subject": "uniprot:Q9C0B0", "t": "2026-11-30T23:27:21Z", "trail": [["cheap", "MSI1", false]]}
+{"candidates": 5, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 4.3761, "t": "2026-11-30T23:27:21Z"}
+{"chars": 454, "kind": "distil", "n": 0, "paper": "PPR1086761", "t": "2026-11-30T23:59:16Z"}
+{"chars": 2930, "kind": "distil", "n": 3, "paper": "PPR1021671", "t": "2026-11-30T23:59:18Z"}
+{"code": "unresolved", "gene": "LEXA", "kind": "refuse", "paper": "PPR1021671", "partner": "3-(2-sulfanylanilino)propanoic acid", "t": "2026-11-30T23:59:19Z"}
+{"code": "unresolved", "gene": "RECA", "kind": "refuse", "paper": "PPR1021671", "partner": "3-(2-sulfanylanilino)propanoic acid", "t": "2026-11-30T23:59:19Z"}
+{"code": "unresolved", "gene": "LEXA", "kind": "refuse", "paper": "PPR1021671", "partner": "3-(2-sulfanylanilino)propanoic acid", "t": "2026-11-30T23:59:19Z"}
+{"chars": 3636, "kind": "distil", "n": 3, "paper": "PPR923094", "t": "2026-11-30T23:59:21Z"}
+{"chars": 1798, "kind": "distil", "n": 1, "paper": "PPR850919", "t": "2026-11-30T23:59:23Z"}
+{"code": "unresolved", "gene": "NA", "kind": "refuse", "paper": "PPR850919", "partner": "N", "t": "2026-11-30T23:59:23Z"}
+{"chars": 526, "kind": "distil", "n": 1, "paper": "PPR1230084", "t": "2026-11-30T23:59:24Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR1230084", "partner": "PIP2", "t": "2026-11-30T23:59:24Z"}
+{"kind": "skip", "paper": "PPR1210691", "t": "2026-11-30T23:59:24Z", "why": "no cue window"}
+{"chars": 4764, "kind": "distil", "n": 4, "paper": "PPR804269", "t": "2026-11-30T23:59:27Z"}
+{"code": "unresolved", "gene": "CXCR4", "kind": "refuse", "paper": "PPR804269", "partner": "AMD3100", "t": "2026-11-30T23:59:27Z"}
+{"code": "unresolved", "gene": "CXCR4", "kind": "refuse", "paper": "PPR804269", "partner": "REGN7663", "t": "2026-11-30T23:59:27Z"}
+{"kind": "skip", "paper": "PPR1215665", "t": "2026-11-30T23:59:27Z", "why": "no cue window"}
+{"chars": 2032, "kind": "distil", "n": 2, "paper": "PPR821456", "t": "2026-11-30T23:59:29Z"}
+{"code": "unresolved", "gene": "NRP2", "kind": "refuse", "paper": "PPR821456", "partner": "LUJV GP1", "t": "2026-11-30T23:59:30Z"}
+{"code": "unresolved", "gene": "NRP2", "kind": "refuse", "paper": "PPR821456", "partner": "LUJV GP1", "t": "2026-11-30T23:59:30Z"}
+{"kind": "skip", "paper": "PPR1226048", "t": "2026-11-30T23:59:30Z", "why": "no cue window"}
+{"chars": 1861, "kind": "distil", "n": 0, "paper": "PPR801397", "t": "2026-11-30T23:59:31Z"}
+{"chars": 5178, "kind": "distil", "n": 4, "paper": "PPR810842", "t": "2026-11-30T23:59:34Z"}
+{"code": "unresolved", "gene": "RYR1", "kind": "refuse", "paper": "PPR810842", "partner": "Mg2+", "t": "2026-11-30T23:59:35Z"}
+{"code": "unresolved", "gene": "RYR1", "kind": "refuse", "paper": "PPR810842", "partner": "Mg2+", "t": "2026-11-30T23:59:35Z"}
+{"code": "unresolved", "gene": "RYR1", "kind": "refuse", "paper": "PPR810842", "partner": "Ca2+", "t": "2026-11-30T23:59:35Z"}
+{"chars": 605, "kind": "distil", "n": 1, "paper": "PPR811177", "t": "2026-11-30T23:59:36Z"}
+{"kind": "skip", "paper": "PPR1121078", "t": "2026-11-30T23:59:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1285223", "t": "2026-11-30T23:59:37Z", "why": "no cue window"}
+{"chars": 3254, "kind": "distil", "n": 4, "paper": "PPR908500", "t": "2026-11-30T23:59:39Z"}
+{"code": "unresolved", "gene": "SLC22A12", "kind": "refuse", "paper": "PPR908500", "partner": "urate", "t": "2026-11-30T23:59:40Z"}
+{"code": "unresolved", "gene": "SLC22A12", "kind": "refuse", "paper": "PPR908500", "partner": "verinurad", "t": "2026-11-30T23:59:41Z"}
+{"code": "unresolved", "gene": "SLC22A12", "kind": "refuse", "paper": "PPR908500", "partner": "urate", "t": "2026-11-30T23:59:41Z"}
+{"code": "unresolved", "gene": "SLC22A12", "kind": "refuse", "paper": "PPR908500", "partner": "verinurad", "t": "2026-11-30T23:59:41Z"}
+{"chars": 625, "kind": "distil", "n": 0, "paper": "PPR1055988", "t": "2026-11-30T23:59:42Z"}
+{"chars": 789, "kind": "distil", "n": 2, "paper": "PPR1114911", "t": "2026-11-30T23:59:44Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR1114911", "partner": "NF-\u03baB DNA site", "t": "2026-11-30T23:59:44Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR1114911", "partner": null, "t": "2026-11-30T23:59:44Z"}
+{"kind": "skip", "paper": "PPR1224134", "t": "2026-11-30T23:59:44Z", "why": "no cue window"}
+{"chars": 591, "kind": "distil", "n": 1, "paper": "PPR833099", "t": "2026-11-30T23:59:46Z"}
+{"code": "unresolved", "gene": "PARP15", "kind": "refuse", "paper": "PPR833099", "partner": "EB-47", "t": "2026-11-30T23:59:48Z"}
+{"chars": 6320, "kind": "distil", "n": 4, "paper": "PPR598463", "t": "2026-11-30T23:59:50Z"}
+{"code": "unresolved", "gene": "YTHDC1", "kind": "refuse", "paper": "PPR598463", "partner": "LOC339803", "t": "2026-11-30T23:59:52Z"}
+{"code": "unresolved", "gene": "TRIM28", "kind": "refuse", "paper": "PPR598463", "partner": "LOC339803", "t": "2026-11-30T23:59:52Z"}
+{"code": "unresolved", "gene": "HDAC1", "kind": "refuse", "paper": "PPR598463", "partner": "LOC339803", "t": "2026-11-30T23:59:52Z"}
+{"code": "unresolved", "gene": "YTHDC1", "kind": "refuse", "paper": "PPR598463", "partner": "LOC339803", "t": "2026-11-30T23:59:52Z"}
+{"chars": 4875, "kind": "distil", "n": 4, "paper": "PPR173888", "t": "2026-11-30T23:59:55Z"}
+{"code": "unresolved", "gene": "LRP1", "kind": "refuse", "paper": "PPR173888", "partner": "DENV2", "t": "2026-11-30T23:59:55Z"}
+{"code": "unresolved", "gene": "LRP1", "kind": "refuse", "paper": "PPR173888", "partner": "DIIIE1", "t": "2026-11-30T23:59:56Z"}
+{"code": "unresolved", "gene": "LRP1", "kind": "refuse", "paper": "PPR173888", "partner": "DIIIE2", "t": "2026-11-30T23:59:57Z"}
+{"chars": 3641, "kind": "distil", "n": 4, "paper": "PPR987425", "t": "2026-11-30T23:59:59Z"}
+{"code": "unresolved", "gene": "TRIM25", "kind": "refuse", "paper": "PPR987425", "partner": "M3.1", "t": "2026-11-30T23:59:59Z"}
+{"code": "unresolved", "gene": "N4BP1", "kind": "refuse", "paper": "PPR987425", "partner": "M3.1", "t": "2026-12-01T00:00:00Z"}
+{"code": "unresolved", "gene": "TRIM25", "kind": "refuse", "paper": "PPR987425", "partner": "M3.1", "t": "2026-12-01T00:00:00Z"}
+{"code": "unresolved", "gene": "KHNYN", "kind": "refuse", "paper": "PPR987425", "partner": "M3.1", "t": "2026-12-01T00:00:00Z"}
+{"chars": 2242, "kind": "distil", "n": 2, "paper": "PPR934550", "t": "2026-12-01T00:00:02Z"}
+{"kind": "skip", "paper": "PPR986724", "t": "2026-12-01T00:00:02Z", "why": "no cue window"}
+{"chars": 506, "kind": "distil", "n": 0, "paper": "PPR1074054", "t": "2026-12-01T00:00:03Z"}
+{"chars": 4276, "kind": "distil", "n": 4, "paper": "PPR1018141", "t": "2026-12-01T00:00:06Z"}
+{"code": "unresolved", "gene": "comEC", "kind": "refuse", "paper": "PPR1018141", "partner": "ssDNA", "t": "2026-12-01T00:00:06Z"}
+{"code": "unresolved", "gene": "comEC", "kind": "refuse", "paper": "PPR1018141", "partner": "ssDNA", "t": "2026-12-01T00:00:06Z"}
+{"code": "unresolved", "gene": "comFC", "kind": "refuse", "paper": "PPR1018141", "partner": "ssDNA", "t": "2026-12-01T00:00:07Z"}
+{"code": "unresolved", "gene": "comEC", "kind": "refuse", "paper": "PPR1018141", "partner": "comFC", "t": "2026-12-01T00:00:07Z"}
+{"chars": 1393, "kind": "distil", "n": 2, "paper": "PPR1059104", "t": "2026-12-01T00:00:09Z"}
+{"code": "unresolved", "gene": "WDR5", "kind": "refuse", "paper": "PPR1059104", "partner": "C16-TZ", "t": "2026-12-01T00:00:11Z"}
+{"code": "unresolved", "gene": "WDR5", "kind": "refuse", "paper": "PPR1059104", "partner": "C3TD078", "t": "2026-12-01T00:00:13Z"}
+{"chars": 437, "kind": "distil", "n": 0, "paper": "PPR861232", "t": "2026-12-01T00:00:14Z"}
+{"chars": 666, "kind": "distil", "n": 4, "paper": "PPR996557", "t": "2026-12-01T00:00:18Z"}
+{"code": "unresolved", "gene": "KYAT1", "kind": "refuse", "paper": "PPR996557", "partner": "PLP", "t": "2026-12-01T00:00:18Z"}
+{"code": "unresolved", "gene": "KYAT1", "kind": "refuse", "paper": "PPR996557", "partner": "L-phenylalanine", "t": "2026-12-01T00:00:20Z"}
+{"code": "unresolved", "gene": "KYAT1", "kind": "refuse", "paper": "PPR996557", "partner": "KYAT1", "t": "2026-12-01T00:00:21Z"}
+{"kind": "verdict", "object": "uniprot:Q9Y2I6", "ok": false, "paper": "PPR923094", "sentence": "First, we measured the association kinetics of dynein-NINL in the absence of dynactin and dynein-dynactin in the absence of NINL ( Fig. 2 , A \u2013 D , Movies S1 , S2 , Images S1 , and S2 ).", "subject": "uniprot:Q14204", "t": "2026-12-01T00:00:26Z", "trail": [["cheap", "NINL", true], ["cheap", "MB", false], ["cheap", "APOA1", false], ["mid", "NINL", true], ["mid", "MB", false], ["strong", "NINL", false]]}
+{"kind": "verdict", "object": "uniprot:Q8TD16", "ok": false, "paper": "PPR923094", "sentence": "We observed no binding between dynein and BicD2 A/V , while the dynein-dynactin association profiles in this context were the same as were observed with wild-type BicD2 ( Fig. 4 F ).", "subject": "uniprot:Q14204", "t": "2026-12-01T00:00:32Z", "trail": [["cheap", "BICD2", true], ["cheap", "CRP", false], ["cheap", "ACTB", false], ["mid", "BICD2", true], ["mid", "CRP", false], ["strong", "BICD2", false]]}
+{"kind": "verdict", "object": "uniprot:Q14203", "ok": false, "paper": "PPR923094", "sentence": "To do this, we varied the concentration of NINL or dynactin between 0.005 and 0.010 \u03bcM and then calculated the fraction of dynein bound to NINL or dynactin over time.", "subject": "uniprot:Q14204", "t": "2026-12-01T00:00:32Z", "trail": [["cheap", "dynactin (DCTN1)", false]]}
+{"kind": "verdict", "object": "uniprot:P48061", "ok": true, "paper": "PPR804269", "sentence": "The binding mode of CXCL12 onto CXCR4 is overall similar to that found in published structures of CC and CXC chemokine\u2013chemokine receptor complexes 31 \u2013 36 (Fig. 2 and Extended Data Fig. 4b ).", "subject": "uniprot:P61073", "t": "2026-12-01T00:00:41Z", "trail": [["cheap", "CXCL12", true], ["cheap", "GCG", false], ["cheap", "LEP", false], ["mid", "CXCL12", true], ["mid", "GCG", false], ["strong", "CXCL12", true], ["strong", "APOA1", false]]}
+{"kind": "verdict", "object": "chebi:64482", "ok": false, "paper": "PPR810842", "sentence": "The domain-swapped inter-subunit space of RyR1-ACP/HMg 2+ , formed by S3/S4 and S5/S6 of the neighboring subunit, was occupied by non-protein densities identified as two molecules of phosphatidylcholine (PC16:0/18:1), based on the addition of this lipid during reconstitution into nanodiscs and the cryo-EM densities for their head group (Supplementary Fig. 5 ).", "subject": "uniprot:P21817", "t": "2026-12-01T00:00:47Z", "trail": [["cheap", "phosphatidylcholine (PC16:0/18:1) (phosphatidylcholine)", true], ["cheap", "serotonin", false], ["cheap", "calcium", false], ["mid", "phosphatidylcholine (PC16:0/18:1) (phosphatidylcholine)", true], ["mid", "serotonin", false], ["strong", "phosphatidylcholine (PC16:0/18:1) (phosphatidylcholine)", false]]}
+{"kind": "verdict", "object": "uniprot:P62491", "ok": false, "paper": "PPR811177", "sentence": "HsMX1 Transiently Associates With Rab11a/vRNP Trafficking Complexes.", "subject": "uniprot:P20591", "t": "2026-12-01T00:00:48Z", "trail": [["cheap", "RAB11A", false]]}
+{"kind": "verdict", "object": "uniprot:Q8VZE7", "ok": false, "paper": "PPR173888", "sentence": "Results showed that, similar to many other LRP1 ligands, the pre-incubation of sLRP1-CIV with RAP abolished the interaction with DVE1, while no effect was observed when another protein non-relevant for this system i.e., the human Epidermal Growth Factor (EGF), was used as a competitor ( Figure 3 E).", "subject": "uniprot:Q94CK9", "t": "2026-12-01T00:00:54Z", "trail": [["cheap", "RAP", true], ["cheap", "APOA1", false], ["cheap", "GCG", false], ["mid", "RAP", true], ["mid", "APOA1", false], ["strong", "RAP", false]]}
+{"kind": "verdict", "object": "uniprot:P48061", "ok": false, "paper": "PPR934550", "sentence": "All three ACKR3 nanobodies bind the receptor extracellularly, compete with CXCL12, and do not show cross reactivity with CXCR4 (Supplementary Fig. 1 , Supplementary Table 1 ).", "subject": "uniprot:P25106", "t": "2026-12-01T00:00:55Z", "trail": [["cheap", "CXCL12", false]]}
+{"kind": "verdict", "object": "uniprot:P25106", "ok": false, "paper": "PPR934550", "sentence": "ACKR3 requires phosphorylation by GRKs to engage \u03b2-arrestins in response to CXCL12 5 , 6 , 55 , while a constitutively-active arrestin can interact with unmodified apo-ACKR3 in vitro 34 .", "subject": "uniprot:P49407", "t": "2026-12-01T00:00:56Z", "trail": [["cheap", "apo-ACKR3 (ACKR3)", false]]}
+{"kind": "verdict", "object": "chebi:16411", "ok": false, "paper": "PPR996557", "sentence": "Several crystal structures of hKYAT1 have been resolved in complex with the co-factors PLP (PDB codes 1W7L [ 24 ], 3FVS [ 22 ], and 4WLH [ 23 ]), or pyridoxamine 5\u2032-phosphate (PMP, 1W7N [ 24 ]), as well as substrates like l -Phe (1W7M [ 24 ]), and inhibitors including indole-3-acetic acid (3FVU [ 22 ]).", "subject": "uniprot:Q16773", "t": "2026-12-01T00:00:57Z", "trail": [["cheap", "indole-3-acetic acid", false]]}
+{"candidates": 10, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.3117, "t": "2026-12-01T00:01:18Z"}

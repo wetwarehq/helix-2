@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P61073",
+  "root": "2229f078849ce04ad037d8cf8b0625115334913f3cf2f1f9671a319d8d0ec618",
+  "receipt": {
+    "success": true,
+    "transaction": "2229f078849ce04ad037d8cf8b0625115334913f3cf2f1f9671a319d8d0ec618",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b97fcefa2350a4d773ff68d78f03d58d8e819ab243e1fd59117271bdea86e3d4",
+            "id": "uniprot:P61073",
+            "root": "2229f078849ce04ad037d8cf8b0625115334913f3cf2f1f9671a319d8d0ec618",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T00:01:11.688Z"
+          },
+          "sig": "WBB4fldqVxd9g3cYBlmzCE7V3r1uBGLSxEcxvRkIWXOFJBzFIAWdsBJemMB6TBqZ4rLLq1m8zpsbB-8-J7niDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "C-X-C chemokine receptor type 4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P61073.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:94f760e002a3c14bf7868c2c0ad74016ab4ef56717f719fea0dec8a59d56e431"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P61073"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "352"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P61073.json",
+        "field": "/sequence/length",
+        "digest": "sha256:9a72c24f2fd76561729110d804c69f38a7088f2ec41fdf8fbfea20d07e8bcff8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P61073"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P48061"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39313635%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b179f7b69b39b6fc57c8036c82b87b8b066f3c808a51d63d290879c58a1ed237"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P61073",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "knXsKJiMEtU3iXz4055NGIMCfPff0hsPPeerXIKgUMSNlmQXPoc0m8myz3uA5uq49_TzqXBCQkRL_IOcAbioCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39313635"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39313635%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b179f7b69b39b6fc57c8036c82b87b8b066f3c808a51d63d290879c58a1ed237"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P61073",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ATGRenNUsv-HTF_aypkYutjC3d0s1aCgGxoSGOOp6p_NgG6njx6KnpHmqYj31yzABFcqgBoBuTK_-1l7sDeSBA"
+        }
+      ]
+    }
+  ]
+}

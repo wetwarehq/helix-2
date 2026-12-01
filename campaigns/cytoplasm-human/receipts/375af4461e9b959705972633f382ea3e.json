@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39313635",
+  "root": "e5e8f43456094e2e0b554051da82df1e6e84c4d1f1a6504b1c1bc96a3f291c78",
+  "receipt": {
+    "success": true,
+    "transaction": "e5e8f43456094e2e0b554051da82df1e6e84c4d1f1a6504b1c1bc96a3f291c78",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "31b007fd0bc941b36a70e03afaf932cb2d2139720e65fea26b065da7f0743bf4",
+            "id": "pmid:39313635",
+            "root": "e5e8f43456094e2e0b554051da82df1e6e84c4d1f1a6504b1c1bc96a3f291c78",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T00:01:18.616Z"
+          },
+          "sig": "wpdEHDKLqkmc3KLuILBFz4A5cGfcHER5sTTXK2Zxd-aahRozRWOF0XIuSe4EmmvxSoQILsHDrrtFBhPwLfoqAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural insights into CXCR4 modulation and oligomerization."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39313635%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2431ba4f06e56132a1d7c9f7e0f2fb2845b8445455aad365508d1204777ef70c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39313635"
+    }
+  ]
+}
