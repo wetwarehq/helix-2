@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:C0LGQ5",
+  "root": "62ac3ad8e0c1952a31d9fd780a5e6bb4e91137617591004ed156b47590652c11",
+  "receipt": {
+    "success": true,
+    "transaction": "62ac3ad8e0c1952a31d9fd780a5e6bb4e91137617591004ed156b47590652c11",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "18227cea0a2e4ecf553ed621c2a35a4dc7bc76c8c1c0d1d83d12ba867b631d56",
+            "id": "uniprot:C0LGQ5",
+            "root": "62ac3ad8e0c1952a31d9fd780a5e6bb4e91137617591004ed156b47590652c11",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T07:48:00.634Z"
+          },
+          "sig": "920nKdrn8dpQ4-Tp3_rt-W3YWiUfsQb8uG2wVSCafe8NGMXYMl67XT09PpJEXSYHNldtMf0BhACFJPI0b-zIAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "LRR receptor-like serine/threonine-protein kinase GSO1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/C0LGQ5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:eb3de56359db9a559eb8714f215e36b752eba4506955f149c821ef62316cb0d5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:C0LGQ5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1249"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/C0LGQ5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:4579e127cc265d745b89f77b7e266e9e8c46326d35a380e24761b0542d5cca7d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:C0LGQ5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O65684"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31964818%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e63d21cccc8c3e9815dcc12985c42bd21fd186e567ac2065450dc39f0baae434"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:C0LGQ5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "8bm_1aSx0Y27IZUZg349P3ZQS6dTSN91tjbZRGfxsdZ1LNcq8z5wJBN346YW5fPMytFYlSXNhnlrlSAhriM1CA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31964818"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31964818%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e63d21cccc8c3e9815dcc12985c42bd21fd186e567ac2065450dc39f0baae434"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:C0LGQ5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "f_2VO57XFnrRB_r89DpJF5weUi6xNvneC0hJbrPQgR_DCpCZdysP9tDFoqnoaZOP8JIXXOcMcGgofnnVSPQ7Aw"
+        }
+      ]
+    }
+  ]
+}
