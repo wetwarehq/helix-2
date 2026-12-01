@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q39147",
+  "root": "c1faec3c2e98d7f388aca90fcdc863507be849e1053dceec48ec1e06505e7636",
+  "receipt": {
+    "success": true,
+    "transaction": "c1faec3c2e98d7f388aca90fcdc863507be849e1053dceec48ec1e06505e7636",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aa5bf251c5962b91c5810667dc5dd6bea5e9e36022e373e4fe239425bad65fb5",
+            "id": "uniprot:Q39147",
+            "root": "c1faec3c2e98d7f388aca90fcdc863507be849e1053dceec48ec1e06505e7636",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:40:11.177Z"
+          },
+          "sig": "X4hIj9S8sAfHug0MNg_OCVQ0J_DVFr-qtaIxn42yuefB4ASvXduQYGgkqSK8hOl1Pw08KiWjh48p7uj6zWQXBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA-3-methyladenine glycosylase"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q39147.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:22abb8b1b3594cf8e95c990cc6b9b9ff4b05ed1512df827df1317195de691426"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q39147"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "254"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q39147.json",
+        "field": "/sequence/length",
+        "digest": "sha256:9512d95d00d61bdec03d2b99d6ecc455ee5644ae52d10e7c4a61c93062dc97a3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q39147"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q38922"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1227307%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:8b7077b60d8ee60abc6f388bc4c9f7ce3bf9780bb213535aa77fb4746164ab25"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q39147",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "kUL0bde16zLaI1iRU4t7pyTqd3oWZscA-d6PzIxR1ZTX1KlmZbLXWkKmLYHJcWD0X-xGJfnoE_PvJAGG1voeDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1227307"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1227307%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:8b7077b60d8ee60abc6f388bc4c9f7ce3bf9780bb213535aa77fb4746164ab25"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q39147",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "jzdTZzTbN5WWkpsshpu4YCOZ9wmjrzDCcdb0kplsNCerVBuh3UGw_HCbWNCl6CFZp7N_BqCufMNVLvn_UK51DA"
+        }
+      ]
+    }
+  ]
+}
