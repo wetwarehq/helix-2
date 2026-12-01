@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39161959",
+  "root": "72329fe62f46492b493d55137273fe6c380f2cd885de81165e12155c97411458",
+  "receipt": {
+    "success": true,
+    "transaction": "72329fe62f46492b493d55137273fe6c380f2cd885de81165e12155c97411458",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5a8982d1314d64c4aa264c10129c0d4a877ffdc235caa9d9abd82c4cff5fc7ee",
+            "id": "pmid:39161959",
+            "root": "72329fe62f46492b493d55137273fe6c380f2cd885de81165e12155c97411458",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:59:08.363Z"
+          },
+          "sig": "nbcGNPfubz8OG5uXSN-Wqpgi0OWjSMGF7gQDR-olbwTziP_8OaiuPR4v4VbnsCGboVbDiL_pp6WxxH-FMwtcDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The deubiquitinase USP9X regulates RIT1 protein abundance and oncogenic phenotypes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39161959%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e13b652ef56020f98b5b6017740ac32cb503744f34ffa87591cc117822dcef0f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39161959"
+    }
+  ]
+}
