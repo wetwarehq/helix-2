@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33416497",
+  "root": "07d3eca25163780cf58ac6381c8edd6861d9613aae11af25dbe5ffbd247e6b29",
+  "receipt": {
+    "success": true,
+    "transaction": "07d3eca25163780cf58ac6381c8edd6861d9613aae11af25dbe5ffbd247e6b29",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fb7337cd5e101a3c2c2748897024c17847621646d78e7ee8a0eebdea6ac02e67",
+            "id": "pmid:33416497",
+            "root": "07d3eca25163780cf58ac6381c8edd6861d9613aae11af25dbe5ffbd247e6b29",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:34:13.244Z"
+          },
+          "sig": "CS5xTU_1lgwbKXuIKdow6Dwkh6_ZnO6b8OCYJpRcRQBA2Irhl0_fqIjs2ADpkZ0ij_K5u8_cM0NY1Ix4_0lEBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mutations in SKI in Shprintzen-Goldberg syndrome lead to attenuated TGF-\u03b2 responses through SKI stabilization."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33416497%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4fb9d8bfc35267f197cc502872b7a357e44e2dc450f47fcbae610f9c3e589b87"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33416497"
+    }
+  ]
+}
