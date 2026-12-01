@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40593758",
+  "root": "764b99fc40e12276a747507bda9f199fc953ea769ac1db59f31cdfa94a6d29e7",
+  "receipt": {
+    "success": true,
+    "transaction": "764b99fc40e12276a747507bda9f199fc953ea769ac1db59f31cdfa94a6d29e7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "198d2a7447cd6feef426482077fb36560f310fe43038c3cbc7dbfbf3158f280e",
+            "id": "pmid:40593758",
+            "root": "764b99fc40e12276a747507bda9f199fc953ea769ac1db59f31cdfa94a6d29e7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:33:53.281Z"
+          },
+          "sig": "mgG3kvc_TENKqQ1d_v3peGeHC60Ai46us8yB2Dj3DxmR21egx4mM3y3XyHHBaA21yyEgAgVnxMeBhM7tAE5EDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The human ciliopathy protein RSG1 links the CPLANE complex to transition zone architecture."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40593758%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bf1bce9a32d0108ca483eac90ee20ebe5372c34f5eccaa2c1e18a0bab2ae6e06"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40593758"
+    }
+  ]
+}
