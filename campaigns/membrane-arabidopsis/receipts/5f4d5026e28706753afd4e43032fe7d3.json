@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39227587",
+  "root": "4704663f38ffa548d2ef58c8ad0e03f3d9deb1b3f6145bb3ba19549d09b61277",
+  "receipt": {
+    "success": true,
+    "transaction": "4704663f38ffa548d2ef58c8ad0e03f3d9deb1b3f6145bb3ba19549d09b61277",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1d20fe3c9af5c926bd096ca6fda1f7881a5ba7bc776a3fb446a7dc8dbdaf49a3",
+            "id": "pmid:39227587",
+            "root": "4704663f38ffa548d2ef58c8ad0e03f3d9deb1b3f6145bb3ba19549d09b61277",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:43:05.583Z"
+          },
+          "sig": "4Dq5Itkmj76uZokBv4aO3_2Ggw0w_AAhJHSFG9Lt324hE8Prr74_Lu_mRT0925X3geycbgHvUWtxEVY1_tdTDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Phosphorylation activates master growth regulator DELLA by promoting histone H2A binding at chromatin in Arabidopsis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39227587%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:34ea6656dc9396a08d66345559f136e526aaad115c9102fa443da128e5c214d9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39227587"
+    }
+  ]
+}
