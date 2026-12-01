@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34714648",
+  "root": "706622f3640824b05df55cb99cf867d0f7287fc180a84704dfe9b2cb0e46b2e9",
+  "receipt": {
+    "success": true,
+    "transaction": "706622f3640824b05df55cb99cf867d0f7287fc180a84704dfe9b2cb0e46b2e9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6a9bdeeff9eccc41f8ce2043a6b9c5051c92590eda249819723d0abeb1e9f952",
+            "id": "pmid:34714648",
+            "root": "706622f3640824b05df55cb99cf867d0f7287fc180a84704dfe9b2cb0e46b2e9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:51:24.497Z"
+          },
+          "sig": "9StqWR7bC1XkkHlkTKsTwzorr19KMV3-hW3-DVasPcv8rUuZxSPwJPhR2sL5T_4y94KvehYzpYzkJnzCNX0NDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Targeting Oncogenic Src Homology 2 Domain-Containing Phosphatase 2 (SHP2) by Inhibiting Its Protein-Protein Interactions."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34714648%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cbeca4b81ddf091a6f343f8cf2d54686f1089fbf6449089b11c202a6551a148d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34714648"
+    }
+  ]
+}
