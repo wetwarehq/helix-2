@@ -1,0 +1,44 @@
+{
+  "page": "pmid:27122606",
+  "root": "c3ee38f4ebf00262484cb6f476d842276f7723ba9dd5384ed013e61e20192aac",
+  "receipt": {
+    "success": true,
+    "transaction": "c3ee38f4ebf00262484cb6f476d842276f7723ba9dd5384ed013e61e20192aac",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "53e4737e634f44d45cf4a3dec931252ce73b3154ac3d819d7900b7ef870f1332",
+            "id": "pmid:27122606",
+            "root": "c3ee38f4ebf00262484cb6f476d842276f7723ba9dd5384ed013e61e20192aac",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:28:57.363Z"
+          },
+          "sig": "yY6qbMCq0i01BK8kK6EJk81HR6u-3HH5iGOHeWlwxcv72cfqaBktr3KzQ7iw2tHB12LPschBt7EUwSpEtnWuAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Distinct stages in the recognition, sorting, and packaging of proTGF\u03b1 into COPII-coated transport vesicles."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:27122606%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9b12e66052ac1a53ef893d27013efcb9bac4a89484c6286e009d1cf90dc71c45"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:27122606"
+    }
+  ]
+}
