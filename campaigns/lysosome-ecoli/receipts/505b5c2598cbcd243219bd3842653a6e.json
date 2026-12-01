@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P04075",
+  "root": "acbe5ea9b0001bfbe54a084268972ad2f6bb785636f7f68af01b4c7df0c45caa",
+  "receipt": {
+    "success": true,
+    "transaction": "acbe5ea9b0001bfbe54a084268972ad2f6bb785636f7f68af01b4c7df0c45caa",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8481a12cde45f9ad9dafc8395638eea105cc382c28dbe081a3203d8cd38778a6",
+            "id": "uniprot:P04075",
+            "root": "acbe5ea9b0001bfbe54a084268972ad2f6bb785636f7f68af01b4c7df0c45caa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:37:40.833Z"
+          },
+          "sig": "BlN3_qHVCb37mEr_jt9dK0jPod0Z8ODbU5_2JLItkSYP_BwlCIItX_kG7LLkBnP03DXKFTFIpMCjmBLbCWb9BQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Fructose-bisphosphate aldolase A"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P04075.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a95fb915de47d51150f9799c69be7ad3bd2e3b0e5d4d16bd34004a5475d9e5ae"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04075"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "364"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P04075.json",
+        "field": "/sequence/length",
+        "digest": "sha256:b3dfdc6efe322a6feccb0d081e88ffac20b0f28e8495efa76188c8dc3ada6181"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04075"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P21281"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34555129%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d2ecd47722613df0fe564e011be2978b066f698891272a307ac6b479225d7f0c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04075",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "-Ntg2knlMJDX61GNZq2fRVKRrNozQ59tdMbMRbNKWtytTy34nAS5KMzp_8C8Gdb5UjML2-Kq-4pHHxu7-lEaAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34555129"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34555129%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d2ecd47722613df0fe564e011be2978b066f698891272a307ac6b479225d7f0c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04075",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9npJwrBq5WJgZJXnoUBB0CVgbY76X7HhGteu2zY1eoguMpnau2oHqTSs2zuj8opkfolWE8EAzRfZlzi96bRSBQ"
+        }
+      ]
+    }
+  ]
+}

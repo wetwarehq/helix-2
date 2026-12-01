@@ -272,3 +272,44 @@
 {"kind": "skip", "paper": "PPR557528", "t": "2026-12-01T02:04:55Z", "why": "no cue window"}
 {"candidates": 0, "kind": "turn", "papers": 1, "released": 0, "sealed": 0, "spent": 5.7021, "t": "2026-12-01T02:04:55Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5207, "t": "2026-12-01T02:11:08Z"}
+{"chars": 1857, "kind": "distil", "n": 1, "paper": "PPR265469", "t": "2026-12-01T02:36:57Z"}
+{"kind": "skip", "paper": "PPR429590", "t": "2026-12-01T02:36:58Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR89881", "t": "2026-12-01T02:36:58Z", "why": "no cue window"}
+{"chars": 580, "kind": "distil", "n": 0, "paper": "PPR355563", "t": "2026-12-01T02:36:59Z"}
+{"kind": "skip", "paper": "PPR66622", "t": "2026-12-01T02:36:59Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR210212", "t": "2026-12-01T02:36:59Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR486690", "t": "2026-12-01T02:36:59Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR436112", "t": "2026-12-01T02:36:59Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR562172", "t": "2026-12-01T02:36:59Z", "why": "no cue window"}
+{"chars": 1756, "kind": "distil", "n": 1, "paper": "PPR89807", "t": "2026-12-01T02:37:00Z"}
+{"kind": "skip", "paper": "PPR203933", "t": "2026-12-01T02:37:02Z", "why": "no cue window"}
+{"chars": 303, "kind": "distil", "n": 0, "paper": "PPR497147", "t": "2026-12-01T02:37:02Z"}
+{"kind": "skip", "paper": "PPR113937", "t": "2026-12-01T02:37:02Z", "why": "no cue window"}
+{"chars": 3314, "kind": "distil", "n": 2, "paper": "PPR22449", "t": "2026-12-01T02:37:04Z"}
+{"chars": 1693, "kind": "distil", "n": 1, "paper": "PPR249048", "t": "2026-12-01T02:37:07Z"}
+{"code": "unresolved", "gene": "RAC1", "kind": "refuse", "paper": "PPR249048", "partner": "CYRI-A", "t": "2026-12-01T02:37:08Z"}
+{"chars": 410, "kind": "distil", "n": 1, "paper": "PPR340520", "t": "2026-12-01T02:37:09Z"}
+{"code": "unresolved", "gene": "ILK", "kind": "refuse", "paper": "PPR340520", "partner": "OSPE", "t": "2026-12-01T02:37:11Z"}
+{"chars": 1504, "kind": "distil", "n": 1, "paper": "PPR9492", "t": "2026-12-01T02:37:12Z"}
+{"code": "unresolved", "gene": "NONE", "kind": "refuse", "paper": "PPR9492", "partner": "Zn2+", "t": "2026-12-01T02:37:12Z"}
+{"kind": "skip", "paper": "PPR437620", "t": "2026-12-01T02:37:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR344088", "t": "2026-12-01T02:37:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR198430", "t": "2026-12-01T02:37:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR70042", "t": "2026-12-01T02:37:12Z", "why": "no cue window"}
+{"chars": 1858, "kind": "distil", "n": 0, "paper": "PPR57858", "t": "2026-12-01T02:37:13Z"}
+{"kind": "skip", "paper": "PPR127098", "t": "2026-12-01T02:37:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR188558", "t": "2026-12-01T02:37:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR29898", "t": "2026-12-01T02:37:13Z", "why": "no cue window"}
+{"chars": 439, "kind": "distil", "n": 0, "paper": "PPR247936", "t": "2026-12-01T02:37:14Z"}
+{"kind": "skip", "paper": "PPR63125", "t": "2026-12-01T02:37:14Z", "why": "no cue window"}
+{"chars": 829, "kind": "distil", "n": 0, "paper": "PPR392127", "t": "2026-12-01T02:37:15Z"}
+{"chars": 1052, "kind": "distil", "n": 0, "paper": "PPR580815", "t": "2026-12-01T02:37:16Z"}
+{"chars": 646, "kind": "distil", "n": 2, "paper": "PPR91770", "t": "2026-12-01T02:37:18Z"}
+{"code": "unresolved", "gene": "RGBARG", "kind": "refuse", "paper": "PPR91770", "partner": "negatively charged phospholipids", "t": "2026-12-01T02:37:19Z"}
+{"code": "unresolved", "gene": "RGBARG", "kind": "refuse", "paper": "PPR91770", "partner": "RAC1", "t": "2026-12-01T02:37:19Z"}
+{"kind": "verdict", "object": "uniprot:P21281", "ok": true, "paper": "PPR265469", "sentence": "We observed that Aldolase A and V1B2 interaction was independent of the catalytic activity of aldolase A ( Fig 5K ).", "subject": "uniprot:P04075", "t": "2026-12-01T02:37:23Z", "trail": [["cheap", "V-ATPase subunit V1B2 (ATP6V1B2)", true], ["cheap", "CRP", false], ["cheap", "ALB", false], ["panel_a", "V-ATPase subunit V1B2 (ATP6V1B2)", true], ["panel_b", "V-ATPase subunit V1B2 (ATP6V1B2)", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:P16615", "ok": true, "paper": "PPR89807", "sentence": "Together these data identified and validated a consistent interaction between PERP and the ER Ca 2+ pump SERCA2b (Fig. 1d ).", "subject": "uniprot:Q96FX8", "t": "2026-12-01T02:37:28Z", "trail": [["cheap", "SERCA2b (ATP2A2)", true], ["cheap", "CRP", false], ["cheap", "ALB", false], ["panel_a", "SERCA2b (ATP2A2)", true], ["panel_b", "SERCA2b (ATP2A2)", true], ["panel_a", "HBB", false], ["panel_b", "HBB", false]]}
+{"kind": "verdict", "object": "uniprot:Q9P253", "ok": true, "paper": "PPR22449", "sentence": "Reciprocal GST pulldown experiments using all purified recombinant components showed that VPS18 and VPS41 RING domains form a direct interaction ( Figure 3A ).", "subject": "uniprot:P49754", "t": "2026-12-01T02:37:33Z", "trail": [["cheap", "VPS18 RING domain (VPS18)", true], ["cheap", "TTR", false], ["cheap", "HBB", false], ["panel_a", "VPS18 RING domain (VPS18)", true], ["panel_b", "VPS18 RING domain (VPS18)", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:P49754", "ok": true, "paper": "PPR22449", "sentence": "This experiment showed that the RING domain of VPS18 is necessary and sufficient for binding to the VPS41 RING domain in vitro ( Figure 2C ).", "subject": "uniprot:Q9P253", "t": "2026-12-01T02:37:37Z", "trail": [["cheap", "VPS41 RING domain (VPS41)", true], ["cheap", "TTR", false], ["cheap", "CRP", false], ["panel_a", "VPS41 RING domain (VPS41)", true], ["panel_b", "VPS41 RING domain (VPS41)", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P49754\"}", "kind": "refused", "page": "uniprot:P49754", "status": 503, "t": "2026-12-01T02:38:03Z"}
+{"candidates": 4, "kind": "turn", "papers": 30, "released": 4, "sealed": 7, "spent": 5.891, "t": "2026-12-01T02:39:02Z"}
