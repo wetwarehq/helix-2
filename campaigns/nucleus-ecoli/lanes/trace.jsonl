@@ -990,3 +990,11 @@
 {"kind": "post_error", "page": "uniprot:P04049", "stderr": "transcribe timed out", "t": "2026-12-01T08:34:36Z"}
 {"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P41002\"}", "kind": "refused", "page": "uniprot:P41002", "status": 503, "t": "2026-12-01T08:39:12Z"}
 {"kind": "post_error", "page": "uniprot:P41002", "stderr": "transcribe timed out", "t": "2026-12-01T09:34:39Z"}
+{"chars": 1645, "kind": "distil", "n": 1, "paper": "PPR590093", "t": "2026-12-01T09:35:39Z"}
+{"kind": "skip", "paper": "PPR1020226", "t": "2026-12-01T09:35:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1080869", "t": "2026-12-01T09:35:39Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q06609", "ok": true, "paper": "PPR590093", "sentence": "The faster rate of DNA binding for BRCA2 in the presence of RAD51 indicates that the proteins bind as a complex, consistent with the role of BRCA2 functioning as a molecular chaperone to promote RAD51 nucleation.", "subject": "uniprot:P51587", "t": "2026-12-01T09:35:44Z", "trail": [["cheap", "RAD51", true], ["cheap", "TTR", false], ["cheap", "GCG", false], ["panel_a", "RAD51", false], ["panel_b", "RAD51", true], ["strong", "RAD51", true], ["panel_a", "CRP", false], ["panel_b", "CRP", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P51587\"}", "kind": "refused", "page": "uniprot:P51587", "status": 503, "t": "2026-12-01T09:37:03Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P51587\"}", "kind": "refused", "page": "uniprot:P51587", "status": 503, "t": "2026-12-01T09:38:13Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:36976771\"}", "kind": "refused", "page": "pmid:36976771", "status": 503, "t": "2026-12-01T09:39:02Z"}
+{"candidates": 1, "kind": "turn", "papers": 3, "released": 1, "sealed": 1, "spent": 6.1961, "t": "2026-12-01T09:39:22Z"}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36976771",
+  "root": "c49468d7a4669ea3877da023bfcd5106cf0cf9cf2576c276656d0a2e78af17de",
+  "receipt": {
+    "success": true,
+    "transaction": "c49468d7a4669ea3877da023bfcd5106cf0cf9cf2576c276656d0a2e78af17de",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4e1c9bc4ea702dee089e5babe949e70877079188b1f12ac0e8b1a33a34ef4bfa",
+            "id": "pmid:36976771",
+            "root": "c49468d7a4669ea3877da023bfcd5106cf0cf9cf2576c276656d0a2e78af17de",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T09:39:22.896Z"
+          },
+          "sig": "cIp3tjGN46HF0FUkrx_dzvSFZcww1uh5FPdk-efiDbVVuCKmmGTXHa8kpfnvF609xAPd1odTGpJEmX3zykZ-DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "BRCA2 chaperones RAD51 to single molecules of RPA-coated ssDNA."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36976771%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:55147dd3b08eb57f75e9da05a331715272855bf03a141e41af9bbca4c435c8b9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36976771"
+    }
+  ]
+}
