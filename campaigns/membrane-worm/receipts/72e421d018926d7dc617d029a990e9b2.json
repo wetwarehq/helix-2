@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P31645",
+  "root": "5adca28744eacf7ee76ddd94b2190ddea192d490d88329b7b7f8f0d9fbd6a6cc",
+  "receipt": {
+    "success": true,
+    "transaction": "5adca28744eacf7ee76ddd94b2190ddea192d490d88329b7b7f8f0d9fbd6a6cc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a46064fae3f5468b70fe4956fd8597dbb827a69975eff2086f900156b9462c21",
+            "id": "uniprot:P31645",
+            "root": "5adca28744eacf7ee76ddd94b2190ddea192d490d88329b7b7f8f0d9fbd6a6cc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:27:32.606Z"
+          },
+          "sig": "C4rWcaq_ZkwMW1KZ8OeYymEiO9rwIXlRM21SLaGAH65Od_p5JdRYAb55dqtyEG9leULZ1uTZCanLjohGMDSTDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Sodium-dependent serotonin transporter"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P31645.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:6e099a3bf83d02da67f1ddac3278a5c3b248d561e94071d4d1ddfab16b6ca0a8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31645"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "630"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P31645.json",
+        "field": "/sequence/length",
+        "digest": "sha256:21900f41ecb7b8e6cfd9250f096aad2fe7f6d8fbec9436b2d28e48c304ff8255"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31645"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q12756"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37431882%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ac19e390231b9f533510228de7e082f740181bd9dc70cf57f1aaa931b1611eb5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31645",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ZXyE3coNm6DOfoKxOQT5zRBe-pMX5ys0sRIXi2uIWTIhfj4YQpIWAvu0xzlKECH2eirW-XH9QXiFyfFJKjLNBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37431882"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37431882%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ac19e390231b9f533510228de7e082f740181bd9dc70cf57f1aaa931b1611eb5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31645",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "l-9c2yDkW0rLbhIGEUUmKesYjpDICtdDvhndpY-ZdxgHPjzc9nLTXi1UMKkHJdQFh4MlASLwI-d0S80rTdSUAw"
+        }
+      ]
+    }
+  ]
+}
