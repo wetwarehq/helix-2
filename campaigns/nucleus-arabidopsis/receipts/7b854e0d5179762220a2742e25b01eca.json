@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:F4I0K2",
+  "root": "28ffbfeee76b6fce7c9770a7dbf78c55614a2a9bbc992e95c4115f9bc2d43261",
+  "receipt": {
+    "success": true,
+    "transaction": "28ffbfeee76b6fce7c9770a7dbf78c55614a2a9bbc992e95c4115f9bc2d43261",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7a5c06be4517f08b4ff367242a6e37f7613020fd2fdefd3a44a2f0fd8c5c4900",
+            "id": "uniprot:F4I0K2",
+            "root": "28ffbfeee76b6fce7c9770a7dbf78c55614a2a9bbc992e95c4115f9bc2d43261",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:56:56.819Z"
+          },
+          "sig": "aj3F0skiWOon6dnJrlHotO-zwAl38qHAskKIhOF3z2mABFnVOrYeDkR-FDQ_e0QBPzLoTpiYc6mo8TiFN3zxBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Fructokinase-like 2, chloroplastic"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/F4I0K2.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c577512a837f84df1a9d882ea806021981b8301da0cd868dccc49fc14113cc58"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:F4I0K2"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "614"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/F4I0K2.json",
+        "field": "/sequence/length",
+        "digest": "sha256:fa7aec4efb728534ef32c172197c9560097c6d0e4893fe6b20242a566ef033d1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:F4I0K2"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P56762"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36077319%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:bb4cc5dfde45fb18879f86b6c46384d1bced4fb478a11de18077b77434ba78ba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:F4I0K2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Yx7LohaCg3amSnKGOR7aVBtzVqND62ApAmbH3QW8hRpTMhIIwIcLUiILKK7-puoSSDrfENctBGCAe5Oojlb3Cg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36077319"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36077319%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:bb4cc5dfde45fb18879f86b6c46384d1bced4fb478a11de18077b77434ba78ba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:F4I0K2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "A4wbl82bs4_ptCXX89-EhucgLru3PIUm6h1yUY6dRNGGKxrt531S5fZfcqZf-xN801vcSLD26cjFO6d82h6nBg"
+        }
+      ]
+    }
+  ]
+}
