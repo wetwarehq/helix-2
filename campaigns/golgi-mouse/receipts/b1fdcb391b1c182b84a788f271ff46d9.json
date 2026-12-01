@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36421765",
+  "root": "95e8f636a1f3ed8d9ff7708e79c3d633da7c7c097caebc24476ba08bf40e5b1d",
+  "receipt": {
+    "success": true,
+    "transaction": "95e8f636a1f3ed8d9ff7708e79c3d633da7c7c097caebc24476ba08bf40e5b1d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "92c3738e09088de1d5dda6d8f2891f078c178e931f31dbfd13db2e7e5e7f669c",
+            "id": "pmid:36421765",
+            "root": "95e8f636a1f3ed8d9ff7708e79c3d633da7c7c097caebc24476ba08bf40e5b1d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:45:07.130Z"
+          },
+          "sig": "k6jcqn7ZN1w4r3pfFs2MGR5AQdwzL1vLxC3mUO5fsiGMdrhNDdpl-KxYdytaiCqzLqCJsLdVOOAUHsWTVvygAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "EROS is a selective chaperone regulating the phagocyte NADPH oxidase and purinergic signalling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36421765%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:073d42c64b5fa8379c81516400c932953572d70aa8b497b4d12f5b21afb7bc0a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36421765"
+    }
+  ]
+}
