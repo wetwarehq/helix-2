@@ -313,3 +313,37 @@
 {"candidates": 0, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 6.047, "t": "2026-12-01T03:26:02Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5524, "t": "2026-12-01T03:27:54Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5562, "t": "2026-12-01T03:28:40Z"}
+{"kind": "skip", "paper": "PPR897308", "t": "2026-12-01T07:37:11Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR717841", "t": "2026-12-01T07:37:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR947727", "t": "2026-12-01T07:37:11Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR563218", "t": "2026-12-01T07:37:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR297612", "t": "2026-12-01T07:37:11Z", "why": "no full text"}
+{"chars": 3417, "kind": "distil", "n": 2, "paper": "PPR395400", "t": "2026-12-01T07:37:13Z"}
+{"kind": "skip", "paper": "PPR270453", "t": "2026-12-01T07:37:14Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR106356", "t": "2026-12-01T07:37:14Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR538204", "t": "2026-12-01T07:37:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR404323", "t": "2026-12-01T07:37:14Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR777506", "t": "2026-12-01T07:37:14Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR723297", "t": "2026-12-01T07:37:14Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR494816", "t": "2026-12-01T07:37:14Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR116134", "t": "2026-12-01T07:37:14Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR249908", "t": "2026-12-01T07:37:14Z", "why": "no cue window"}
+{"chars": 631, "kind": "distil", "n": 0, "paper": "PPR108922", "t": "2026-12-01T07:37:15Z"}
+{"kind": "skip", "paper": "PPR297679", "t": "2026-12-01T07:37:15Z", "why": "no cue window"}
+{"chars": 2104, "kind": "distil", "n": 1, "paper": "PPR352325", "t": "2026-12-01T07:37:17Z"}
+{"code": "unresolved", "gene": "Pxdn", "kind": "refuse", "paper": "PPR352325", "partner": "Pxdn", "t": "2026-12-01T07:37:18Z"}
+{"chars": 1681, "kind": "distil", "n": 1, "paper": "PPR60488", "t": "2026-12-01T07:37:19Z"}
+{"code": "unresolved", "gene": "PUM", "kind": "refuse", "paper": "PPR60488", "partner": "NORAD", "t": "2026-12-01T07:37:24Z"}
+{"chars": 474, "kind": "distil", "n": 1, "paper": "PPR109685", "t": "2026-12-01T07:37:25Z"}
+{"code": "unresolved", "gene": "Sp1", "kind": "refuse", "paper": "PPR109685", "partner": "Sp1", "t": "2026-12-01T07:37:26Z"}
+{"chars": 629, "kind": "distil", "n": 0, "paper": "PPR171947", "t": "2026-12-01T07:37:27Z"}
+{"kind": "skip", "paper": "PPR245552", "t": "2026-12-01T07:37:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR22884", "t": "2026-12-01T07:37:27Z", "why": "no cue window"}
+{"chars": 801, "kind": "distil", "n": 1, "paper": "PPR45580", "t": "2026-12-01T07:37:29Z"}
+{"code": "unresolved", "gene": "Lifeact", "kind": "refuse", "paper": "PPR45580", "partner": "Actb", "t": "2026-12-01T07:37:29Z"}
+{"kind": "skip", "paper": "PPR111789", "t": "2026-12-01T07:37:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR46075", "t": "2026-12-01T07:37:29Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q61093", "ok": true, "paper": "PPR395400", "sentence": "Thus, we asked whether EROS interacts directly with gp91 phox .", "subject": "uniprot:Q8R2E9", "t": "2026-12-01T07:37:34Z", "trail": [["cheap", "gp91 phox (Cybb)", true], ["cheap", "APOA1", false], ["cheap", "ACTB", false], ["panel_a", "gp91 phox (Cybb)", true], ["panel_b", "gp91 phox (Cybb)", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Z1M0", "ok": true, "paper": "PPR395400", "sentence": "Furthermore, NanoBiT analysis using a LgBiT-EROS and P2X7-SmBiT pair constructs in HEK293 resulted in luminescence production, showing that the interaction between P2X7 and EROS was direct ( Figure 5H ).", "subject": "uniprot:Q8R2E9", "t": "2026-12-01T07:37:39Z", "trail": [["cheap", "P2X7 (P2rx7)", true], ["cheap", "APOA1", false], ["cheap", "CRP", false], ["panel_a", "P2X7 (P2rx7)", true], ["panel_b", "P2X7 (P2rx7)", true], ["panel_a", "GAPDH", false], ["panel_b", "GAPDH", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q8R2E9\"}", "kind": "refused", "page": "uniprot:Q8R2E9", "status": 503, "t": "2026-12-01T07:38:26Z"}
+{"candidates": 2, "kind": "turn", "papers": 26, "released": 2, "sealed": 1, "spent": 6.1643, "t": "2026-12-01T07:39:35Z"}
