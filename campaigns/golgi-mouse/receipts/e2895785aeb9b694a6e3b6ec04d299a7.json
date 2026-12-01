@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38866325",
+  "root": "4f3ea3cee7e9d0bade36b285a2fcbb8812648d6467c48c48ad4e3f06f7c5a722",
+  "receipt": {
+    "success": true,
+    "transaction": "4f3ea3cee7e9d0bade36b285a2fcbb8812648d6467c48c48ad4e3f06f7c5a722",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "efe3541edfaed8b19dd4e8362dba21bf817eb913f6b67292857375e7a4d06c2f",
+            "id": "pmid:38866325",
+            "root": "4f3ea3cee7e9d0bade36b285a2fcbb8812648d6467c48c48ad4e3f06f7c5a722",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:36:57.545Z"
+          },
+          "sig": "8Ay1_x1s85MXxMHcx4YKDjJ35lzMW6YA536Y5RwLmRHDLV0214DBlf0isVv4hf0Rn9rcrTIPZOVnfSqT6tG2CA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The SARS-CoV-2 nucleoprotein associates with anionic lipid membranes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38866325%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6a37b959e0b71fb22865d9ab778f6a10c9a23cc9832ed35654e8279ceb63a5a2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38866325"
+    }
+  ]
+}
