@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35373361",
+  "root": "067ca81199713db10ee74b216ffa4b1a76f0881ac9d361fb8809fb3f7d3fb462",
+  "receipt": {
+    "success": true,
+    "transaction": "067ca81199713db10ee74b216ffa4b1a76f0881ac9d361fb8809fb3f7d3fb462",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c08d8691b1ddd4cc3ce3cffd734479379a6c898bf3bd6d1424a849619cd91ca6",
+            "id": "pmid:35373361",
+            "root": "067ca81199713db10ee74b216ffa4b1a76f0881ac9d361fb8809fb3f7d3fb462",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:39:06.372Z"
+          },
+          "sig": "Bp4u0RXnFh27lOJQD_AvTFfl75HNI-mqR-hqi1wLg5vO6AcRrbsUMK2rICwpVeCWzdpml_URspQRCcy99EucDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structure of the RZZ complex and molecular basis of Spindly-driven corona assembly at human kinetochores."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35373361%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2adf2740bf27c97deaa2fc4b0b167b9cfae8d1c956bdb5c7b1b62343195ced73"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35373361"
+    }
+  ]
+}
