@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P25440",
+  "root": "200ac09b885872c7520b682e3d61bc6f76731c52ba7bf5378f9d551aa113b6f6",
+  "receipt": {
+    "success": true,
+    "transaction": "200ac09b885872c7520b682e3d61bc6f76731c52ba7bf5378f9d551aa113b6f6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "27655579f342880c83d7b1f4e7166d4e8b6e1c7b19f5177aed75c58c69addf32",
+            "id": "uniprot:P25440",
+            "root": "200ac09b885872c7520b682e3d61bc6f76731c52ba7bf5378f9d551aa113b6f6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T07:44:07.401Z"
+          },
+          "sig": "EGIk-OkqcMOq77_CXUDA4mg0smRr-AQW7Tn8aJWb6Ew6WCceLKKEl7EeIySK4sS6SeMMwTRxP1FakRLpNaA_DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Bromodomain-containing protein 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P25440.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f9fc0528b75b37c10cf17c16131d63ffcfa47876d9a6150e444a06c6192aaee4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25440"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "801"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P25440.json",
+        "field": "/sequence/length",
+        "digest": "sha256:096012b7ebcaf56d1d63b2784d2b2bbdeae080d72ad6bd1b9f7018e62a3c37d0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25440"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q13761"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31015486%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3c77ada294db75fb9641c5ab2e49b88c91cda0e61b9cc7a857baf300c2a02a49"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25440",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "PJJxplunlwpt3N-Ooz3Iy0UU-3csbIj0WobqaZucdnZSnkzlypLtaUQNr87D755XXcfqbBkkNMWjP7Fd2hnkCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31015486"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31015486%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3c77ada294db75fb9641c5ab2e49b88c91cda0e61b9cc7a857baf300c2a02a49"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25440",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rf61RL4tCwk5iO3hEZOLv9Fvd_X3Jxpc59Gm5d3v6aIpW4GLFYIpn1yMTHgCCZB_ub_69w7Mkq42_JbBgpysAA"
+        }
+      ]
+    }
+  ]
+}

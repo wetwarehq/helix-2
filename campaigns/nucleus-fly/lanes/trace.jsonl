@@ -173,3 +173,35 @@
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5323, "t": "2026-12-01T02:47:52Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5362, "t": "2026-12-01T02:53:42Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5362, "t": "2026-12-01T02:54:01Z"}
+{"kind": "skip", "paper": "PPR828717", "t": "2026-12-01T07:38:35Z", "why": "no cue window"}
+{"chars": 371, "kind": "distil", "n": 1, "paper": "PPR498140", "t": "2026-12-01T07:38:36Z"}
+{"code": "unresolved", "gene": "PP2A", "kind": "refuse", "paper": "PPR498140", "partner": "DT-766", "t": "2026-12-01T07:38:38Z"}
+{"kind": "skip", "paper": "PPR543600", "t": "2026-12-01T07:38:38Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR962511", "t": "2026-12-01T07:38:38Z", "why": "no cue window"}
+{"chars": 7812, "kind": "distil", "n": 4, "paper": "PPR55083", "t": "2026-12-01T07:38:41Z"}
+{"code": "unresolved", "gene": "His4", "kind": "refuse", "paper": "PPR55083", "partner": "Brd2", "t": "2026-12-01T07:38:43Z"}
+{"chars": 2484, "kind": "distil", "n": 0, "paper": "PPR88386", "t": "2026-12-01T07:38:45Z"}
+{"kind": "skip", "paper": "PPR430324", "t": "2026-12-01T07:38:45Z", "why": "no cue window"}
+{"chars": 1178, "kind": "distil", "n": 0, "paper": "PPR118689", "t": "2026-12-01T07:38:46Z"}
+{"chars": 1084, "kind": "distil", "n": 0, "paper": "PPR705837", "t": "2026-12-01T07:38:46Z"}
+{"kind": "skip", "paper": "PPR10158", "t": "2026-12-01T07:38:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR60189", "t": "2026-12-01T07:38:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR384752", "t": "2026-12-01T07:38:46Z", "why": "no cue window"}
+{"chars": 2661, "kind": "distil", "n": 0, "paper": "PPR86308", "t": "2026-12-01T07:38:47Z"}
+{"kind": "skip", "paper": "PPR106068", "t": "2026-12-01T07:38:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR83790", "t": "2026-12-01T07:38:47Z", "why": "no cue window"}
+{"chars": 1915, "kind": "distil", "n": 2, "paper": "PPR72487", "t": "2026-12-01T07:38:49Z"}
+{"kind": "skip", "paper": "PPR88372", "t": "2026-12-01T07:38:51Z", "why": "no cue window"}
+{"chars": 456, "kind": "distil", "n": 0, "paper": "PPR46490", "t": "2026-12-01T07:38:52Z"}
+{"kind": "verdict", "object": "uniprot:Q13761", "ok": true, "paper": "PPR55083", "sentence": "BRD2 contains two bromodomains (BD1 and BD2), each of which interacts with a distinct protein: BD1 binds RUNX3 acetylated at Lys-94 and Lys-171 14 , whereas BD2 binds the acetylated histones H4K5-ac, H4K12-ac, and H3K14-ac 16 , 17 (Fig. 1a ).", "subject": "uniprot:P25440", "t": "2026-12-01T07:39:03Z", "trail": [["cheap", "RUNX3 acetylated at Lys-94 and Lys-171 (Runx3)", true], ["cheap", "LEP", false], ["cheap", "CALM1", false], ["panel_a", "RUNX3 acetylated at Lys-94 and Lys-171 (Runx3)", true], ["panel_b", "RUNX3 acetylated at Lys-94 and Lys-171 (Runx3)", false], ["strong", "RUNX3 acetylated at Lys-94 and Lys-171 (Runx3)", true], ["panel_a", "CRP", false], ["panel_b", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:P25440", "ok": true, "paper": "PPR55083", "sentence": "These results confirmed that BRD2 simultaneously binds acetylated RUNX3 and acetylated H4 through BD1 and BD2, respectively.", "subject": "uniprot:Q13761", "t": "2026-12-01T07:39:16Z", "trail": [["cheap", "Brd2", true], ["cheap", "APOA1", false], ["cheap", "CRP", false], ["panel_a", "Brd2", true], ["panel_b", "Brd2", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:P25440", "ok": false, "paper": "PPR55083", "sentence": "We found that TAF1 (activating TAF), TAF7 (inhibitory TAF), and TBP formed a complex with BRD2 and RUNX3 1 h after mitogenic stimulation (Fig. 1c ).", "subject": "uniprot:P21675", "t": "2026-12-01T07:39:20Z", "trail": [["cheap", "Brd2", true], ["cheap", "ACTB", false], ["cheap", "ALB", false], ["panel_a", "Brd2", false], ["panel_b", "Brd2", true], ["strong", "Brd2", false]]}
+{"kind": "verdict", "object": "uniprot:P53350", "ok": true, "paper": "PPR72487", "sentence": "Similarly, the mitotic kinase Polo-like kinase 1 (Plk1) was only identified with the bait PRC1 (Fig. 3d ), which directly binds to and recruits Plk1 to the central spindle and midbody in both human and Drosophila cells 17 , 18 .", "subject": "uniprot:O43663", "t": "2026-12-01T07:39:28Z", "trail": [["cheap", "Polo-like kinase 1 (Plk1) (Plk1)", true], ["cheap", "ALB", false], ["cheap", "APOA1", false], ["panel_a", "Polo-like kinase 1 (Plk1) (Plk1)", true], ["panel_b", "Polo-like kinase 1 (Plk1) (Plk1)", false], ["strong", "Polo-like kinase 1 (Plk1) (Plk1)", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:P62140", "ok": true, "paper": "PPR72487", "sentence": "indicating that PP1\u03b2 directly binds to the MKLP1 C-terminus.", "subject": "uniprot:Q02241", "t": "2026-12-01T07:39:35Z", "trail": [["cheap", "PP1\u03b2 (PPP1CB)", true], ["cheap", "GAPDH", false], ["cheap", "ACTB", false], ["panel_a", "PP1\u03b2 (PPP1CB)", true], ["panel_b", "PP1\u03b2 (PPP1CB)", true], ["panel_a", "MB", false], ["panel_b", "MB", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O43663\"}", "kind": "refused", "page": "uniprot:O43663", "status": 503, "t": "2026-12-01T07:40:51Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O43663\"}", "kind": "refused", "page": "uniprot:O43663", "status": 503, "t": "2026-12-01T07:42:07Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P25440\"}", "kind": "refused", "page": "uniprot:P25440", "status": 503, "t": "2026-12-01T07:42:59Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q13761\"}", "kind": "refused", "page": "uniprot:Q13761", "status": 503, "t": "2026-12-01T07:45:41Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:31586073\"}", "kind": "refused", "page": "pmid:31586073", "status": 503, "t": "2026-12-01T07:47:33Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:31586073\"}", "kind": "refused", "page": "pmid:31586073", "status": 503, "t": "2026-12-01T07:48:04Z"}
+{"candidates": 5, "kind": "turn", "papers": 18, "released": 4, "sealed": 4, "spent": 6.1708, "t": "2026-12-01T07:48:04Z"}
