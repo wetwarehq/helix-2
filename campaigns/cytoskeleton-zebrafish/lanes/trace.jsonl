@@ -227,3 +227,40 @@
 {"kind": "verdict", "object": "uniprot:Q5S007", "ok": true, "paper": "PPR254196", "sentence": "GFP\u2010tagged CORO1C or eGFP empty vector control were transfected into HEK293FT and lysates were incubated with anti\u2010GFP agarose beads to recover the GFP tag; relative to empty vector control, eGFP\u2010CORO1C co\u2010precipitated endogenous LRRK2 from HEK293FT cells (Fig 4A ).", "subject": "uniprot:Q9ULV4", "t": "2026-12-01T07:40:39Z", "trail": [["cheap", "endogenous LRRK2 (LRRK2)", true], ["cheap", "MB", false], ["cheap", "LEP", false], ["panel_a", "endogenous LRRK2 (LRRK2)", true], ["panel_b", "endogenous LRRK2 (LRRK2)", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
 {"kind": "verdict", "object": "uniprot:Q8UVJ6", "ok": false, "paper": "PPR18667", "sentence": "Myo1D interacts with Vangl2 to control LR asymmetry How does myo1D control KV flow?", "subject": "uniprot:E7F9L8", "t": "2026-12-01T07:40:40Z", "trail": [["cheap", "vangl2", false]]}
 {"candidates": 2, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 6.2565, "t": "2026-12-01T07:41:36Z"}
+{"kind": "skip", "paper": "PPR425149", "t": "2026-12-01T09:35:58Z", "why": "no cue window"}
+{"chars": 490, "kind": "distil", "n": 0, "paper": "PPR208726", "t": "2026-12-01T09:35:59Z"}
+{"kind": "skip", "paper": "PPR58776", "t": "2026-12-01T09:35:59Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR214585", "t": "2026-12-01T09:35:59Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR410808", "t": "2026-12-01T09:35:59Z", "why": "no cue window"}
+{"chars": 597, "kind": "distil", "n": 1, "paper": "PPR77763", "t": "2026-12-01T09:36:00Z"}
+{"kind": "skip", "paper": "PPR657473", "t": "2026-12-01T09:36:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR547620", "t": "2026-12-01T09:36:02Z", "why": "no cue window"}
+{"chars": 3951, "kind": "distil", "n": 2, "paper": "PPR44865", "t": "2026-12-01T09:36:04Z"}
+{"chars": 1600, "kind": "distil", "n": 0, "paper": "PPR269347", "t": "2026-12-01T09:36:05Z"}
+{"kind": "skip", "paper": "PPR78404", "t": "2026-12-01T09:36:05Z", "why": "no cue window"}
+{"chars": 618, "kind": "distil", "n": 1, "paper": "PPR118290", "t": "2026-12-01T09:36:07Z"}
+{"code": "unresolved", "gene": "AURKB", "kind": "refuse", "paper": "PPR118290", "partner": "YB-1", "t": "2026-12-01T09:36:08Z"}
+{"kind": "skip", "paper": "PPR398016", "t": "2026-12-01T09:36:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR753637", "t": "2026-12-01T09:36:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR337243", "t": "2026-12-01T09:36:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR197178", "t": "2026-12-01T09:36:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR460799", "t": "2026-12-01T09:36:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR318877", "t": "2026-12-01T09:36:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR197053", "t": "2026-12-01T09:36:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR117834", "t": "2026-12-01T09:36:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR254284", "t": "2026-12-01T09:36:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR225454", "t": "2026-12-01T09:36:08Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR699000", "t": "2026-12-01T09:36:08Z", "why": "no cue window"}
+{"chars": 565, "kind": "distil", "n": 0, "paper": "PPR223196", "t": "2026-12-01T09:36:09Z"}
+{"kind": "skip", "paper": "PPR352386", "t": "2026-12-01T09:36:09Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR113835", "t": "2026-12-01T09:36:09Z", "why": "no cue window"}
+{"chars": 477, "kind": "distil", "n": 0, "paper": "PPR375005", "t": "2026-12-01T09:36:10Z"}
+{"kind": "skip", "paper": "PPR109326", "t": "2026-12-01T09:36:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR83862", "t": "2026-12-01T09:36:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR220762", "t": "2026-12-01T09:36:10Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P05161", "ok": false, "paper": "PPR77763", "sentence": "In Atlantic salmon, we identified Tripartite motif-containing protein 45 ( trim45 ) on Ssa25 which belongs to a large family of proteins present in diverse organisms that can function as a ligase and can modify ubiquitin and proteins stimulated by interferon of 15 kDa ( isg15 ) 34 .", "subject": "uniprot:Q9H8W5", "t": "2026-12-01T09:36:11Z", "trail": [["cheap", "interferon of 15 kDa ( isg15 ) (isg15)", false]]}
+{"kind": "verdict", "object": "uniprot:P24941", "ok": true, "paper": "PPR44865", "sentence": "Cdt1 binds Cyclin A, CDK1, and CDK2, but inhibiting CDK1 and not CDK2 affected Cdt1 phosphorylation in nocodazole-arrested, we conclude that Cyclin A/CDK1 is most likely responsible for the inactivating Cdt1 phosphorylations during G2 and M phases.", "subject": "uniprot:Q9H211", "t": "2026-12-01T09:36:22Z", "trail": [["cheap", "CDK2", true], ["cheap", "ACTB", false], ["cheap", "CALM1", false], ["panel_a", "CDK2", true], ["panel_b", "CDK2", true], ["panel_a", "GCG", false], ["panel_b", "GCG", false]]}
+{"kind": "verdict", "object": "uniprot:P33993", "ok": true, "paper": "PPR44865", "sentence": "Importantly, we found that Cdt1 bound by the MCM complex in the mixed lysates was both enriched for the faster migrating hypophosphorylated Cdt1 relative to hyperphosphorylated Cdt1 and in particular, the total amount of Cdt1 bound to MCM was much higher when hypophosphorylated Cdt1 was available than when the only form of Cdt1 was hyperphosphorylated ( Fig 5C , compare lanes 5 and 6).", "subject": "uniprot:Q9H211", "t": "2026-12-01T09:36:34Z", "trail": [["cheap", "MCM (MCM2)", true], ["cheap", "ACTB", false], ["cheap", "GCG", false], ["panel_a", "MCM (MCM2)", true], ["panel_b", "MCM (MCM2)", true], ["panel_a", "GAPDH", false], ["panel_b", "GAPDH", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:32841231\"}", "kind": "refused", "page": "pmid:32841231", "status": 503, "t": "2026-12-01T09:39:48Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:32841231\"}", "kind": "refused", "page": "pmid:32841231", "status": 503, "t": "2026-12-01T09:40:05Z"}
+{"candidates": 3, "kind": "turn", "papers": 30, "released": 2, "sealed": 1, "spent": 6.2002, "t": "2026-12-01T09:40:05Z"}

@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q9H211",
+  "root": "f65eacfb4f001b7d17e6e827060b1cf7a033d364fd3cf0c3ca221ad101ef1856",
+  "receipt": {
+    "success": true,
+    "transaction": "f65eacfb4f001b7d17e6e827060b1cf7a033d364fd3cf0c3ca221ad101ef1856",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "38e3c987fdb07888b6c21272d1456473d266b81e5b2f22a7a0fa5321def8c594",
+            "id": "uniprot:Q9H211",
+            "root": "f65eacfb4f001b7d17e6e827060b1cf7a033d364fd3cf0c3ca221ad101ef1856",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T09:39:18.124Z"
+          },
+          "sig": "6c3gSL_hfI-xdcnYpSIcS_dOuSJEz2we9FRyMpdlBwj4OMRYYu389ZVp8ifcPxjPvJ_H6SawXfXSmGUFKCuAAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA replication factor Cdt1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9H211.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ec184f63bc69cd64549f62f0a6f93b218a72710b809b591683f5aac909af77a5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H211"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "546"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9H211.json",
+        "field": "/sequence/length",
+        "digest": "sha256:6fc8f95bc6465849249d974d53eecc56c00ffda0fc3c7024bfa5b8e4d794b072"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H211"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P24941"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32841231%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3ebe21671677ab938babe544eb33af63ac2d6e6fe23296b51787ac9af743cc3c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H211",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "IxEi35gEdAHXCghZX2WzdEJREIA17KLgWBIGZr2xXfEHfigXGMgYYjJTj65AXs3t3ET3SvAa9JHw8wD2ZFeIBg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P33993"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32841231%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3ebe21671677ab938babe544eb33af63ac2d6e6fe23296b51787ac9af743cc3c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H211",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "6GuKWjSjbpgvUke058xV6qpvCb3SlSkSqSgTIdCJh4czchEtdcmfUB2ZAh8UEm9NGiyxcfu9EhA9vP_h4vt9Aw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32841231"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32841231%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3ebe21671677ab938babe544eb33af63ac2d6e6fe23296b51787ac9af743cc3c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H211",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "S5NNcxSKWdqcp1twcYblektyKp8cHxuodlhgS-xKfUJZ--HEwrqmBoVplhxXvSN1IinRQTOC5wzGZTfmJku3Dg"
+        }
+      ]
+    }
+  ]
+}
