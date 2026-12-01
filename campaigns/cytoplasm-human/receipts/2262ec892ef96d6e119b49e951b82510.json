@@ -1,0 +1,44 @@
+{
+  "page": "ppr:PPR1214800",
+  "root": "f71b1abbb974040fb482b99c7b56b5706a7e389c78a28bcfb9a37de1ac1b447d",
+  "receipt": {
+    "success": true,
+    "transaction": "f71b1abbb974040fb482b99c7b56b5706a7e389c78a28bcfb9a37de1ac1b447d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b71546f4b675eeffc47ba8e0af1030ebe3755be7f67cc6cbf20b0371f849b503",
+            "id": "ppr:PPR1214800",
+            "root": "f71b1abbb974040fb482b99c7b56b5706a7e389c78a28bcfb9a37de1ac1b447d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:40:26.821Z"
+          },
+          "sig": "ZOX6osCO0MKapgt3sPSjpH9Hc1o1A5DsIYGCyaSH7D2oH2iAoM7YM25btgge8Wn1WYXfTOWTTuortY9MJ3YoDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A miniaturized MR1 metabolite display system with native-like protein features"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1214800%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:367f928582b96b7192e80e4784462a841d4818293a6d67121a663b6916d50051"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "ppr:PPR1214800"
+    }
+  ]
+}
