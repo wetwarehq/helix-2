@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P15531",
+  "root": "ac88d7873d68b3082ff0231f236a5d5b26a1b7269f749b0995693f1a80b7125f",
+  "receipt": {
+    "success": true,
+    "transaction": "ac88d7873d68b3082ff0231f236a5d5b26a1b7269f749b0995693f1a80b7125f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0b9d48d3d70c5c676e8f6dd51f7863ec170ad29a31efd8376134e3c3a89d56ae",
+            "id": "uniprot:P15531",
+            "root": "ac88d7873d68b3082ff0231f236a5d5b26a1b7269f749b0995693f1a80b7125f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:42:56.962Z"
+          },
+          "sig": "Y4RI7yK5ByjeHaU59i5O6BikIRDvPyEW2SjR63Gf-QiHD9BLZ1-SSOKTdG9qyHE4lko2pBa0vaj9bkW3-cgRCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nucleoside diphosphate kinase A"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P15531.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:8db37dcd3d79de1cd5d36291ae296e0d8940bee70b31104a66147619ee4c5c1d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P15531"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "152"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P15531.json",
+        "field": "/sequence/length",
+        "digest": "sha256:043066daf2109523a7490d4bfad4766da5719950a2b5f96d192fc0537e84f32a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P15531"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:16761"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37672589%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ddcf04c8ff98d69a79b1bead3bac88178c1481a716a88ebcb649f82082756b77"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P15531",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "3CV_z7nCBXJ9wLwFAz6uyveiPWgWDucgDyLEsM631QHAZW5vSmLtwLshanRys88Slmmj4hbetYOcW0qq1zc0Ag"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37672589"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37672589%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ddcf04c8ff98d69a79b1bead3bac88178c1481a716a88ebcb649f82082756b77"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P15531",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "-py4ncPzmeoyK2C-NV_6cHhgPCqLSCWf1ARKE1v4ksrv22OCNOEAhCIPhUbM9ivaa-FLR1Chflv8mP_Z9I7uDA"
+        }
+      ]
+    }
+  ]
+}
