@@ -52,3 +52,33 @@
 {"kind": "verdict", "object": "uniprot:P09669", "ok": false, "paper": "PPR305634", "sentence": "Secondly, residues of the pyridine nucleotide-disulfide oxidoreductase domain of AIFM1 comprising the NADH- and FAD-binding domains intimately interact with MT-CO 2 , COX6B1, and COX6C.", "subject": "uniprot:O95831", "t": "2026-11-30T23:58:54Z", "trail": [["cheap", "COX6C", true], ["cheap", "GAPDH", false], ["cheap", "ACTB", false], ["mid", "COX6C", true], ["mid", "GAPDH", false], ["strong", "COX6C", false]]}
 {"candidates": 4, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.2553, "t": "2026-11-30T23:58:57Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.4879, "t": "2026-12-01T01:32:59Z"}
+{"kind": "skip", "paper": "PPR408033", "t": "2026-12-01T02:07:19Z", "why": "no cue window"}
+{"chars": 1415, "kind": "distil", "n": 2, "paper": "PPR153933", "t": "2026-12-01T02:07:21Z"}
+{"kind": "skip", "paper": "PPR304128", "t": "2026-12-01T02:07:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR392982", "t": "2026-12-01T02:07:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR257842", "t": "2026-12-01T02:07:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR178191", "t": "2026-12-01T02:07:23Z", "why": "no cue window"}
+{"chars": 909, "kind": "distil", "n": 1, "paper": "PPR24849", "t": "2026-12-01T02:07:24Z"}
+{"code": "unresolved", "gene": "NONE", "kind": "refuse", "paper": "PPR24849", "partner": "ATP", "t": "2026-12-01T02:07:25Z"}
+{"kind": "skip", "paper": "PPR89420", "t": "2026-12-01T02:07:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR45805", "t": "2026-12-01T02:07:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR306900", "t": "2026-12-01T02:07:25Z", "why": "no cue window"}
+{"chars": 1057, "kind": "distil", "n": 0, "paper": "PPR46417", "t": "2026-12-01T02:07:25Z"}
+{"chars": 558, "kind": "distil", "n": 2, "paper": "PPR25353", "t": "2026-12-01T02:07:27Z"}
+{"kind": "skip", "paper": "PPR104630", "t": "2026-12-01T02:07:29Z", "why": "no cue window"}
+{"chars": 457, "kind": "distil", "n": 0, "paper": "PPR26476", "t": "2026-12-01T02:07:29Z"}
+{"kind": "skip", "paper": "PPR101251", "t": "2026-12-01T02:07:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR207558", "t": "2026-12-01T02:07:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR17324", "t": "2026-12-01T02:07:29Z", "why": "no cue window"}
+{"chars": 548, "kind": "distil", "n": 0, "paper": "PPR21407", "t": "2026-12-01T02:07:30Z"}
+{"kind": "skip", "paper": "PPR60518", "t": "2026-12-01T02:07:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR95335", "t": "2026-12-01T02:07:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR181200", "t": "2026-12-01T02:07:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR28904", "t": "2026-12-01T02:07:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR30880", "t": "2026-12-01T02:07:30Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q9GN62", "ok": false, "paper": "PPR153933", "sentence": "Collectively, the results described in this section lead us to conclude that PRY-1 interacts with PAR-4 and AAK-2 in the muscle, thereby affecting DAF-16 localization in the intestine and, ultimately, the life span of animals.", "subject": "uniprot:O62090", "t": "2026-12-01T02:07:32Z", "trail": [["cheap", "par-4", false]]}
+{"kind": "verdict", "object": "uniprot:Q95ZQ4", "ok": false, "paper": "PPR153933", "sentence": "Collectively, the results described in this section lead us to conclude that PRY-1 interacts with PAR-4 and AAK-2 in the muscle, thereby affecting DAF-16 localization in the intestine and, ultimately, the life span of animals.", "subject": "uniprot:O62090", "t": "2026-12-01T02:07:33Z", "trail": [["cheap", "aak-2", false]]}
+{"kind": "verdict", "object": "uniprot:Q9N5R9", "ok": true, "paper": "PPR25353", "sentence": "The most significant interacting protein for both is SPT-16 ( Figures S2 I and S2J), indicating that they predominantly associate with SPT-16.", "subject": "uniprot:O01683", "t": "2026-12-01T02:07:39Z", "trail": [["cheap", "spt-16", true], ["cheap", "GAPDH", false], ["cheap", "ACTB", false], ["panel_a", "spt-16", true], ["panel_b", "spt-16", true], ["panel_a", "CRP", false], ["panel_b", "CRP", false]]}
+{"kind": "verdict", "object": "uniprot:Q9N5R9", "ok": true, "paper": "PPR25353", "sentence": "The most significant interacting protein for both is SPT-16 ( Figures S2 I and S2J), indicating that they predominantly associate with SPT-16.", "subject": "uniprot:P41848", "t": "2026-12-01T02:07:43Z", "trail": [["cheap", "spt-16", true], ["cheap", "LEP", false], ["cheap", "HBB", false], ["panel_a", "spt-16", true], ["panel_b", "spt-16", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O01683\"}", "kind": "refused", "page": "uniprot:O01683", "status": 503, "t": "2026-12-01T02:07:59Z"}
+{"candidates": 4, "kind": "turn", "papers": 23, "released": 2, "sealed": 3, "spent": 5.7285, "t": "2026-12-01T02:08:46Z"}
