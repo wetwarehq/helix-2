@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36373674",
+  "root": "236ce2d19c7a7257e8dd41f88e6af7b2df5b6a5940ddef98fe017a6b920282f0",
+  "receipt": {
+    "success": true,
+    "transaction": "236ce2d19c7a7257e8dd41f88e6af7b2df5b6a5940ddef98fe017a6b920282f0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "beb13353b865521bc5fb8dc8c404419395244af53d18ced6bc580954ec87a56d",
+            "id": "pmid:36373674",
+            "root": "236ce2d19c7a7257e8dd41f88e6af7b2df5b6a5940ddef98fe017a6b920282f0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:45:06.720Z"
+          },
+          "sig": "tBBZeNT5O2uDa1F9Tvg2V7Z8JqVhm6vNdqAfvSiW2_6gBvH4ZPdcr52ryFDl1sqdM23tNEKaPLlqbqi5-jtDCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The Nse5/6-like SIMC1-SLF2 complex localizes SMC5/6 to viral replication centers."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36373674%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:72e315f6e039303f99460ee0b9f53b2ef7d05b4a9c164f3ab7011e9d6073f51c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36373674"
+    }
+  ]
+}
