@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38784009",
+  "root": "6c9f87b66aa3fe96665da6790a9af5418ede3f10969e41b452cec001aa437ecc",
+  "receipt": {
+    "success": true,
+    "transaction": "6c9f87b66aa3fe96665da6790a9af5418ede3f10969e41b452cec001aa437ecc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "25b4c3b335be16675ff1e129d1dcf5edf0e440796a093ef48e92d8216e07e90f",
+            "id": "pmid:38784009",
+            "root": "6c9f87b66aa3fe96665da6790a9af5418ede3f10969e41b452cec001aa437ecc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:43:11.282Z"
+          },
+          "sig": "jvWm0hhZc3MFnRMtIPxpKCQ7etK7CfhKkLR3bSW-rq5nzhE4O9MioGwrKtuNWqlLILmtygZ4bhoYvGcn0x-pDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "YAP condensates are highly organized hubs."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38784009%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f86ca2fcd2debfa0394bda612ab88610bd9fc020cbf3a2163c216e1f79f5693f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38784009"
+    }
+  ]
+}
