@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q96FX8",
+  "root": "b6ec3fa5f3ca9be30552b08cc2d27f81e0fd301c73ea902b00c00e653033342c",
+  "receipt": {
+    "success": true,
+    "transaction": "b6ec3fa5f3ca9be30552b08cc2d27f81e0fd301c73ea902b00c00e653033342c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2443fbb5803c502c4f06682849ae3a773ddab063918efa316330c6f2d9d832ba",
+            "id": "uniprot:Q96FX8",
+            "root": "b6ec3fa5f3ca9be30552b08cc2d27f81e0fd301c73ea902b00c00e653033342c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:38:25.710Z"
+          },
+          "sig": "YnTZUEABXxZEUFUTOCKYH0g82GsB4exHjbStqBNfgsEIpJbrr1YEyn5m7oxiXu3wkmNEALDS9gdz6-xHqhQLCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "p53 apoptosis effector related to PMP-22"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96FX8.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:56a072b32d723a4ae52aff198ebfca0b2b7ee50b40e120e7026fb7a103791a5f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96FX8"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "193"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96FX8.json",
+        "field": "/sequence/length",
+        "digest": "sha256:684fe39f03758de6a882ae61fa62312b67e5b1e665928cbf3dc3d8f4f53e3562"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96FX8"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P16615"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31508245%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e4aac2affe294d610a52154cbe007b9b38b0f58ef8116a1e66ba5901d109f7ce"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96FX8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "g4q8ckdvoX7eUGRWceF1IGFuDX3EtGVbAQyYS-pk04zJWYVKOGS67cFv94f490gShoReCYZhOpSL-HCPLlY_BA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31508245"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31508245%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e4aac2affe294d610a52154cbe007b9b38b0f58ef8116a1e66ba5901d109f7ce"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96FX8",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "q_7QmZhgcwvTmZaKS5ZFeD03Apo-gDHWXLdAW2PoX2CItVqqa6ENaTg-dESH6UBLAPDrXJYYnvqfsZYEsQt6DA"
+        }
+      ]
+    }
+  ]
+}
