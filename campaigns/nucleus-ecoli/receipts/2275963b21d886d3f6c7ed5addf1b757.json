@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39251788",
+  "root": "9044f55b64ddddf71ca2a4a80cb4dc4f1b3a98a3ea75be0d1da4e67f53ba7a86",
+  "receipt": {
+    "success": true,
+    "transaction": "9044f55b64ddddf71ca2a4a80cb4dc4f1b3a98a3ea75be0d1da4e67f53ba7a86",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c46e136ad3e708ce159b771629db2b412019543ce939cec51c0ff1d447b30730",
+            "id": "pmid:39251788",
+            "root": "9044f55b64ddddf71ca2a4a80cb4dc4f1b3a98a3ea75be0d1da4e67f53ba7a86",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:41:23.536Z"
+          },
+          "sig": "8tF7_oS61aGKD9xKw10QDUoCF1an_3F093H6eCE3JOw1WgCN05-wBRrMfsVjjaqN63rcsiKUOPIs6MUzXYjfDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "NSD2 is a requisite subunit of the AR/FOXA1 neo-enhanceosome in promoting prostate tumorigenesis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39251788%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:650ef86991418786bde929c4baa9dbebc4d6ad2c80c2a580ff719723b46f9259"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39251788"
+    }
+  ]
+}
