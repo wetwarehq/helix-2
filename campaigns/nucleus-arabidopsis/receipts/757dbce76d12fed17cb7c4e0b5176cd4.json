@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35043407",
+  "root": "0ec490ba682abab44a9a5264f59d9a7af9fef98895444baef910b5c7f066aeeb",
+  "receipt": {
+    "success": true,
+    "transaction": "0ec490ba682abab44a9a5264f59d9a7af9fef98895444baef910b5c7f066aeeb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6bfbafece4f3c5644782364090503c07f62e585ff89f2ae87cafe7554525c166",
+            "id": "pmid:35043407",
+            "root": "0ec490ba682abab44a9a5264f59d9a7af9fef98895444baef910b5c7f066aeeb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:44:44.985Z"
+          },
+          "sig": "STPdd2x3JTk1-0OEqSYjh7FP3TzVJFU4v1624bzX7uQMVaQOXZQ1DlNZtkJZ_3HEBsTcaSSMhPFf06X8byVGBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "BBX16 mediates the repression of seedling photomorphogenesis downstream of the GUN1/GLK1 module during retrograde signalling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35043407%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:616956d52450a83e5263bd7c84ec9864340629e433e6784803dcbf51d6dd5e32"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35043407"
+    }
+  ]
+}
