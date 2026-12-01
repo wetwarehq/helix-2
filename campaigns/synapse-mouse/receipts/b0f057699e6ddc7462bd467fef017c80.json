@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q99PJ0",
+  "root": "dc780b3aa9c0da41e0b7e2a2892a4396237d7b4231f7486e17994d6db243c6dd",
+  "receipt": {
+    "success": true,
+    "transaction": "dc780b3aa9c0da41e0b7e2a2892a4396237d7b4231f7486e17994d6db243c6dd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fed45a063395eb2db46105c8f19afaaeedcfa06a40c6dc643a1e5b08e5730447",
+            "id": "uniprot:Q99PJ0",
+            "root": "dc780b3aa9c0da41e0b7e2a2892a4396237d7b4231f7486e17994d6db243c6dd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:55:34.661Z"
+          },
+          "sig": "1-uAU_DXGswN4qCBGleC1YMDZMYrOu7B8bGry9wZRjnzi83jNoJ_sHHYBOQStfNyOSOpxSXaTjrIx-np-MBnBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Neurotrimin"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99PJ0.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0ea9cd0e40c82836dc406f712ba5ae52fb3f7e03dc914e161ed382eb0893a741"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99PJ0"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "344"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99PJ0.json",
+        "field": "/sequence/length",
+        "digest": "sha256:02e6295d8f522840f09b5194b3f023799ad6ed3306d9296005787e792224df20"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99PJ0"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P23819"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41248277%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:afd4f11e1fb670ae27f6047f703de1b1dffb8d022cef51f662ed4e8d922ee3fc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99PJ0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "L778zJryCTbAjCoAriLBBZy7HuOzXyuYK_7Bi6xlXDQuzVjRSVpTZWC8w234J6Ofq7c5yyeWMidYZgMyPcQWCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41248277"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41248277%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:afd4f11e1fb670ae27f6047f703de1b1dffb8d022cef51f662ed4e8d922ee3fc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99PJ0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "AngOrGEA-j4p2-NkORmv0WMTFOsZmRzfuRb_HUwR_ShRMH-Euj-uL9x1dx1eE2zDvTVwaLkDRQETzlSP8epQAA"
+        }
+      ]
+    }
+  ]
+}
