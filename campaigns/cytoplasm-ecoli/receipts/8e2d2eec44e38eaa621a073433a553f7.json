@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36417532",
+  "root": "1d5f8c972e29d98f117ea5c3f91344da6c8389edf9a4a194048ed9383c3e5e94",
+  "receipt": {
+    "success": true,
+    "transaction": "1d5f8c972e29d98f117ea5c3f91344da6c8389edf9a4a194048ed9383c3e5e94",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7e9029a629c6a2b7f56f6a20aeb60b09c8c2cec6b0cb56aff167a23078be14a7",
+            "id": "pmid:36417532",
+            "root": "1d5f8c972e29d98f117ea5c3f91344da6c8389edf9a4a194048ed9383c3e5e94",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T07:44:00.391Z"
+          },
+          "sig": "NZK4TcLHxSIbSaq728w0kYccS1jBwxFLBJoPmQQGKX2wFZt26KhSpuqwd8y9Lni189VSGOFmbdunWd4WtnIkCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The free fatty acid-binding pocket is a conserved hallmark in pathogenic \u03b2-coronavirus spike proteins from SARS-CoV to Omicron."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36417532%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6e823df72cf88b461411ffa29099ebe072a78f73ecadcf9029c33013577f910f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36417532"
+    }
+  ]
+}
