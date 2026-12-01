@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P0DH86",
+  "root": "a498584f6b52cbb6f375fbe9b194d39636194b665e592058bbefbf32265adc61",
+  "receipt": {
+    "success": true,
+    "transaction": "a498584f6b52cbb6f375fbe9b194d39636194b665e592058bbefbf32265adc61",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b4fa762eb4129c8239319b4cbdcb6febc81b3aa8c47c87398a67ce73af57f7e3",
+            "id": "uniprot:P0DH86",
+            "root": "a498584f6b52cbb6f375fbe9b194d39636194b665e592058bbefbf32265adc61",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:29:30.623Z"
+          },
+          "sig": "dC_PNFhC8X1jUL_kFE_efQkD38Q5HSfssoLGkgvl_NxpdYGKUKc1d6WDEoNCRu5T1V2_YcyMXOiG52mML_IoCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "G-type lectin S-receptor-like serine/threonine-protein kinase SRK"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P0DH86.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:454cb45d9b1094bfb844e8b6bbab3c6bfb9905d21dbe0348cb67493c8dca1383"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0DH86"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "853"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P0DH86.json",
+        "field": "/sequence/length",
+        "digest": "sha256:7fc81a57656ec055615121454cb5343aaf3db93c762fe310d976e5fe8d05e66d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0DH86"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P0CG07"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37928947%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c2b237569b47bc9fc5caa65cb09de1888e34bc09e10114da3a497286cb1f2877"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0DH86",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "uPeZgjSkDuiY2vPwlEf5quPOltQkk-koSHu4TIHKQ5Wq4xLVjktRRuPEbYdbrbXkiml_1xQZMhlo99htGz-WBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37928947"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37928947%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c2b237569b47bc9fc5caa65cb09de1888e34bc09e10114da3a497286cb1f2877"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P0DH86",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "lApjFhUp4DStHuCkdCW7b0kc2y06WNm1-KR56GEFtlzjnagG-qdRIzdXZeDJ47Q9EHhcoTu23_Pa_38n4bB_CQ"
+        }
+      ]
+    }
+  ]
+}
