@@ -1,0 +1,152 @@
+{
+  "page": "uniprot:P23025",
+  "root": "3364acc897ef93f58dce117fb9bf29d4695554ad05b7610b3ded288b394347f4",
+  "receipt": {
+    "success": true,
+    "transaction": "3364acc897ef93f58dce117fb9bf29d4695554ad05b7610b3ded288b394347f4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "00792308d9e17a7e2b14ca22eec9420225efc58c25ee902ab9fe000546c85d1f",
+            "id": "uniprot:P23025",
+            "root": "3364acc897ef93f58dce117fb9bf29d4695554ad05b7610b3ded288b394347f4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T09:40:12.562Z"
+          },
+          "sig": "NVvWTKvjH3eRSXC6F5uPvlJ6cczLzaGpC3BH9dRNIisUC2cOgyV-Hqz0wmGhsygeaPq1XK3_Lk1B6FKU5k0tDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA repair protein complementing XP-A cells"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P23025.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a07e8fb185444884acc0f175513742dc22d848cbf662debff33235dba242f2ae"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P23025"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "273"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P23025.json",
+        "field": "/sequence/length",
+        "digest": "sha256:303c8bd55875dda240897db158acf70afe4226f300757f3518b86e6817c00022"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P23025"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P19447"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31253769%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c05368854ae1405a36e29739621851132125d728bfb5209cab91bc56e71d8da4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P23025",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_wc1UettnWv1BIMrcdCkRMwU-8nJhSlXTFY0Dw125_3vo_K8x4FrlUIdvPyoPGdYbqysUbJ6f5aIZ-Li-jGcAA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P18074"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31253769%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c05368854ae1405a36e29739621851132125d728bfb5209cab91bc56e71d8da4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P23025",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "NX8hwHx8sgxKRWJM6am0jiIE9QFGwR8cIrZ8O9nATFbCOMzRsBwv8ejFsIEstnJRPjtR2DrWwjlsENT5x0W_BQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q6ZYL4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31253769%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c05368854ae1405a36e29739621851132125d728bfb5209cab91bc56e71d8da4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P23025",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "IIO9fYNbEWDIaeUfcErUtzvwo4giBF_Z7if9PjL-aqZGIbBHOH5A-Fpr6h_uQgj_rRtFgYWzd7GbLL9Ft-ZrAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:31253769"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31253769%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c05368854ae1405a36e29739621851132125d728bfb5209cab91bc56e71d8da4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P23025",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "4T41OzCWeKmxqcsgxQDvT52Xzv-DOtd3ZVvQ64qaR_QM141X0SYGKIdI8mvJOVJiuh-0n_XcPIdIgwVLEATlCA"
+        }
+      ]
+    }
+  ]
+}

@@ -182,3 +182,30 @@
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5437, "t": "2026-12-01T02:56:30Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5473, "t": "2026-12-01T03:27:23Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.5524, "t": "2026-12-01T03:27:54Z"}
+{"kind": "skip", "paper": "PPR393094", "t": "2026-12-01T09:37:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR431748", "t": "2026-12-01T09:37:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR682272", "t": "2026-12-01T09:37:06Z", "why": "no cue window"}
+{"chars": 2042, "kind": "distil", "n": 3, "paper": "PPR78325", "t": "2026-12-01T09:37:07Z"}
+{"chars": 4640, "kind": "distil", "n": 4, "paper": "PPR212958", "t": "2026-12-01T09:37:12Z"}
+{"chars": 2158, "kind": "distil", "n": 4, "paper": "PPR698998", "t": "2026-12-01T09:37:16Z"}
+{"code": "unresolved", "gene": "SYK", "kind": "refuse", "paper": "PPR698998", "partner": "compound 13", "t": "2026-12-01T09:37:18Z"}
+{"code": "unresolved", "gene": "SYK", "kind": "refuse", "paper": "PPR698998", "partner": "compound 37", "t": "2026-12-01T09:37:19Z"}
+{"code": "unresolved", "gene": "SYK", "kind": "refuse", "paper": "PPR698998", "partner": "compound 44", "t": "2026-12-01T09:37:20Z"}
+{"code": "unresolved", "gene": "SYK", "kind": "refuse", "paper": "PPR698998", "partner": "compound 44", "t": "2026-12-01T09:37:20Z"}
+{"chars": 766, "kind": "distil", "n": 0, "paper": "PPR854049", "t": "2026-12-01T09:37:21Z"}
+{"kind": "skip", "paper": "PPR200274", "t": "2026-12-01T09:37:21Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR796651", "t": "2026-12-01T09:37:21Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR351706", "t": "2026-12-01T09:37:21Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR384796", "t": "2026-12-01T09:37:21Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR286353", "t": "2026-12-01T09:37:21Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR565243", "t": "2026-12-01T09:37:21Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR382493", "t": "2026-12-01T09:37:21Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR397894", "t": "2026-12-01T09:37:21Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR194913", "t": "2026-12-01T09:37:21Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR629218", "t": "2026-12-01T09:37:21Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P19447", "ok": true, "paper": "PPR78325", "sentence": "XPA binds XPB and XPD with its extended helix and its intercalating hairpin, respectively.", "subject": "uniprot:P23025", "t": "2026-12-01T09:37:34Z", "trail": [["cheap", "XPB", true], ["cheap", "HBB", false], ["cheap", "LEP", false], ["panel_a", "XPB", true], ["panel_b", "XPB", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:P18074", "ok": true, "paper": "PPR78325", "sentence": "XPA binds XPB and XPD with its extended helix and its intercalating hairpin, respectively.", "subject": "uniprot:P23025", "t": "2026-12-01T09:37:38Z", "trail": [["cheap", "XPD", true], ["cheap", "APOA1", false], ["cheap", "MB", false], ["panel_a", "XPD", true], ["panel_b", "XPD", true], ["panel_a", "LEP", false], ["panel_b", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:Q6ZYL4", "ok": true, "paper": "PPR78325", "sentence": "The C-terminal region of XPA extends to p52 and TTDA/p8 (Supplementary Figs. 3d and 7c ), explaining why TTDA/p8 facilitates XPA recruitment in vivo 17 .", "subject": "uniprot:P23025", "t": "2026-12-01T09:37:45Z", "trail": [["cheap", "TTDA/p8 (TTDA)", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["panel_a", "TTDA/p8 (TTDA)", false], ["panel_b", "TTDA/p8 (TTDA)", true], ["strong", "TTDA/p8 (TTDA)", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:P63096", "ok": true, "paper": "PPR212958", "sentence": "Wild-type RGS14-Luc binds G\u03b1i1-YFP and saturates the net BRET signal in a concentration-dependent manner ( Fig. 2 B , black line).", "subject": "uniprot:O43566", "t": "2026-12-01T09:37:49Z", "trail": [["cheap", "G\u03b1i1-GDP (GNAI1)", true], ["cheap", "HBB", false], ["cheap", "CALM1", false], ["panel_a", "G\u03b1i1-GDP (GNAI1)", true], ["panel_b", "G\u03b1i1-GDP (GNAI1)", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:O14980", "ok": true, "paper": "PPR212958", "sentence": "RGS14 is a nucleocytoplasmic shuttling protein in neurons that utilizes XPO1 as its export receptor ( Fig. 3 ), and variants LR and RQ disrupt this interaction ( Fig. 4 ).", "subject": "uniprot:O43566", "t": "2026-12-01T09:37:54Z", "trail": [["cheap", "XPO1", true], ["cheap", "GCG", false], ["cheap", "HBB", false], ["panel_a", "XPO1", true], ["panel_b", "XPO1", true], ["panel_a", "CRP", false], ["panel_b", "CRP", false]]}
+{"candidates": 5, "kind": "turn", "papers": 17, "released": 5, "sealed": 3, "spent": 6.2048, "t": "2026-12-01T09:40:25Z"}
