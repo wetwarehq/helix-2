@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q9UII2",
+  "root": "1147e4698ffc056039a9707781076b2f5a06309cd3c88673c5b1613357e56bb0",
+  "receipt": {
+    "success": true,
+    "transaction": "1147e4698ffc056039a9707781076b2f5a06309cd3c88673c5b1613357e56bb0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "44cd2850ce0fca52b08f7e78282166d35d2ed81dee163f849153b07c3e65f9ce",
+            "id": "uniprot:Q9UII2",
+            "root": "1147e4698ffc056039a9707781076b2f5a06309cd3c88673c5b1613357e56bb0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:56:47.347Z"
+          },
+          "sig": "jFe_Kh0CMJKTDcBLxLTbgpf8Yhe8i_47yyeHj4F3rWo2y6zhLBYLJF7IvFV-ISglr5fQrHNxvShbk2MBGYLlAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ATPase inhibitor, mitochondrial"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UII2.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:073ab82bf65a6db35673ad7855482989f8ad4c46408dde851de4dca3e5df7519"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UII2"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "106"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UII2.json",
+        "field": "/sequence/length",
+        "digest": "sha256:482d9673cfee5de391f97fde4d1c84f9f8d6f2cf0784fcffb958b4032de7236c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UII2"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9Y2R5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33056988%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cfbbf5f7cb6354f6ca1caff7b92bf3b655655a0f4d3fa5d76651d1b40a792ead"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UII2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "8VTfHunpGPoHO1JzTTvhHhDRU9jtdyXWeM8INVo7yneGztFprkv4K104THpwiGg0plDnkJMdxeYm0SHmBG9VAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q92552"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33056988%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cfbbf5f7cb6354f6ca1caff7b92bf3b655655a0f4d3fa5d76651d1b40a792ead"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UII2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "lIzKHdZlWHKt-zkO_TgSuuy1W8Z1-sBxRzmYyC5Im_3ksp9iqGDo8L1GOhtkskl40wvDVsVsIlJaLFetA8R3Bw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33056988"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33056988%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cfbbf5f7cb6354f6ca1caff7b92bf3b655655a0f4d3fa5d76651d1b40a792ead"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UII2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ShHXDrrln1yF6Oo7OchEVK6qM6F_TmZRQWGtsOElXwGytp-eu2E0n4UtHR5Y4glXgXsOLLTU3Zr3L1bQPBB9Dg"
+        }
+      ]
+    }
+  ]
+}
