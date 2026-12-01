@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P33240",
+  "root": "0e40c171727e66abe6c9e9fef26b21e42ec77fc4360e2e60aea5a4dbb547063c",
+  "receipt": {
+    "success": true,
+    "transaction": "0e40c171727e66abe6c9e9fef26b21e42ec77fc4360e2e60aea5a4dbb547063c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "de0e67da5f2a7b3fd2d9f07fa67893066de47be83501c5a82b44a1af31ede7bc",
+            "id": "uniprot:P33240",
+            "root": "0e40c171727e66abe6c9e9fef26b21e42ec77fc4360e2e60aea5a4dbb547063c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T04:43:52.450Z"
+          },
+          "sig": "xRy7ipWXQtOrm8TJZZsiFuNCt2l86KxZq-P74_K5GyDdqLF8rNb2X4zMq7lijbVskRTzSn-zjSz7E7nCJVePAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cleavage stimulation factor subunit 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P33240.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a4b7c721343fb0ecd7d8e9bd1cdb40f3138e05ba0c68af156ae9344087b401e5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P33240"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "577"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P33240.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1086d35563c495c1cecbce12135cab3b945e01dd185ea2c1dc8ace5ad988977e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P33240"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q6UN15"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36073787%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c32b7b794600919c6db125669408afa3a47c87304e4deb00befdbed439090030"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P33240",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "fo694xNXO1wUeojHJo-DoMVNmwLhY4_Dj9OWMhYFv23Sq0i9opGeeXnNEiauYGGH_S-pFHUveauiYFiA0xk6Cw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36073787"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36073787%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c32b7b794600919c6db125669408afa3a47c87304e4deb00befdbed439090030"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P33240",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_6JL6_E_-We1-wAR4ZU_VwkD5BX57vSnSVdTzSddJCTvbtR-ZQFgClOFmV8Byq3O2cGHd9sE75PrtDzqrgSyBw"
+        }
+      ]
+    }
+  ]
+}
