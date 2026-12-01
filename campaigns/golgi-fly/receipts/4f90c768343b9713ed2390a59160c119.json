@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P14635",
+  "root": "8321d51fc28b4d99eb6481669379cc8f5ae3e361f4ee02af308b8291619640e8",
+  "receipt": {
+    "success": true,
+    "transaction": "8321d51fc28b4d99eb6481669379cc8f5ae3e361f4ee02af308b8291619640e8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e586711e2aedec6020ee60810b2c3970b1a6b2318df727da942fdbb1722f1b8f",
+            "id": "uniprot:P14635",
+            "root": "8321d51fc28b4d99eb6481669379cc8f5ae3e361f4ee02af308b8291619640e8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:41:40.808Z"
+          },
+          "sig": "hW0-68nU691Hq8voEhWskoE0a82skHyHHy2Qrqkdt26kl92zBmE23_Ef-zn1IMXb199753x_CzQJIudt3VSHCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "G2/mitotic-specific cyclin-B1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P14635.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:77b9f7abfaf76d4a44d98d5170bb1156f1ff66e2f93e5b41909ee6df8f256d72"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P14635"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "433"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P14635.json",
+        "field": "/sequence/length",
+        "digest": "sha256:aaf01d71b55e51b1a3051cbb3cdc0646578dcda722b2922072a81f257b1a9821"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P14635"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9Y6D9"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32236513%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:58b73ddda73cd8b993370a9b0aea285b77abf488043fea66c69e4e6eb69ad768"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P14635",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "o3NUOZPDz4QZiRlK9zLSGcerozytJMFqT0bRtnwYtys11uCtQ1ALQUDco0-f_58z6V6eyPGM2IZQsbPiB7rcAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32236513"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32236513%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:58b73ddda73cd8b993370a9b0aea285b77abf488043fea66c69e4e6eb69ad768"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P14635",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "A6HX_OV_M1d4WkCZvryB5FjQF3iwqKMZxmTPVY3x4YKRvK-Y1FoCHKIM2clW2xTDa4TH4102AmhbiUoS5np8CQ"
+        }
+      ]
+    }
+  ]
+}

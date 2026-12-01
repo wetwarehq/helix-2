@@ -616,3 +616,43 @@
 {"chars": 1124, "kind": "distil", "n": 0, "paper": "PPR467701", "t": "2026-12-01T01:19:36Z"}
 {"candidates": 0, "kind": "turn", "papers": 18, "released": 0, "sealed": 0, "spent": 5.4315, "t": "2026-12-01T01:19:36Z"}
 {"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.4879, "t": "2026-12-01T01:32:53Z"}
+{"chars": 1667, "kind": "distil", "n": 2, "paper": "PPR22611", "t": "2026-12-01T01:40:15Z"}
+{"chars": 760, "kind": "distil", "n": 1, "paper": "PPR269324", "t": "2026-12-01T01:40:19Z"}
+{"kind": "skip", "paper": "PPR351759", "t": "2026-12-01T01:40:20Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR222191", "t": "2026-12-01T01:40:20Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR305561", "t": "2026-12-01T01:40:20Z", "why": "no cue window"}
+{"chars": 528, "kind": "distil", "n": 0, "paper": "PPR19479", "t": "2026-12-01T01:40:21Z"}
+{"kind": "skip", "paper": "PPR106955", "t": "2026-12-01T01:40:21Z", "why": "no full text"}
+{"chars": 772, "kind": "distil", "n": 0, "paper": "PPR66951", "t": "2026-12-01T01:40:22Z"}
+{"kind": "skip", "paper": "PPR84720", "t": "2026-12-01T01:40:22Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR103770", "t": "2026-12-01T01:40:22Z", "why": "no cue window"}
+{"chars": 2292, "kind": "distil", "n": 0, "paper": "PPR18675", "t": "2026-12-01T01:40:23Z"}
+{"kind": "skip", "paper": "PPR11624", "t": "2026-12-01T01:40:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR316749", "t": "2026-12-01T01:40:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR469127", "t": "2026-12-01T01:40:23Z", "why": "no cue window"}
+{"chars": 492, "kind": "distil", "n": 0, "paper": "PPR247318", "t": "2026-12-01T01:40:23Z"}
+{"kind": "skip", "paper": "PPR28791", "t": "2026-12-01T01:40:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR47569", "t": "2026-12-01T01:40:23Z", "why": "no cue window"}
+{"chars": 1240, "kind": "distil", "n": 0, "paper": "PPR178285", "t": "2026-12-01T01:40:24Z"}
+{"chars": 5172, "kind": "distil", "n": 4, "paper": "PPR85457", "t": "2026-12-01T01:40:27Z"}
+{"chars": 563, "kind": "distil", "n": 0, "paper": "PPR78153", "t": "2026-12-01T01:40:31Z"}
+{"kind": "skip", "paper": "PPR58470", "t": "2026-12-01T01:40:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR490384", "t": "2026-12-01T01:40:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR73250", "t": "2026-12-01T01:40:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR304563", "t": "2026-12-01T01:40:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR94953", "t": "2026-12-01T01:40:31Z", "why": "no cue window"}
+{"chars": 2458, "kind": "distil", "n": 0, "paper": "PPR12165", "t": "2026-12-01T01:40:32Z"}
+{"kind": "skip", "paper": "PPR188038", "t": "2026-12-01T01:40:32Z", "why": "no cue window"}
+{"chars": 574, "kind": "distil", "n": 1, "paper": "PPR193867", "t": "2026-12-01T01:40:33Z"}
+{"chars": 2644, "kind": "distil", "n": 1, "paper": "PPR17765", "t": "2026-12-01T01:40:36Z"}
+{"code": "unresolved", "gene": "Egl", "kind": "refuse", "paper": "PPR17765", "partner": "BicD", "t": "2026-12-01T01:40:37Z"}
+{"kind": "skip", "paper": "PPR115703", "t": "2026-12-01T01:40:37Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q8TD16", "ok": true, "paper": "PPR22611", "sentence": "Together, these results indicate that Rab6a GTP is able to activate full-length BICD2 and enhance its ability to bind to dynein and dynactin.", "subject": "uniprot:P20340", "t": "2026-12-01T01:40:45Z", "trail": [["cheap", "BICD2", true], ["cheap", "INS", false], ["cheap", "CRP", false], ["panel_a", "BICD2", true], ["panel_b", "BICD2", true], ["panel_a", "GAPDH", false], ["panel_b", "GAPDH", false]]}
+{"kind": "verdict", "object": "uniprot:Q14204", "ok": true, "paper": "PPR22611", "sentence": "The latter mutation has been shown to have higher affinity toward dynein compared with WT and was proposed to be more readily activated upon binding to cargo ( Liu et al., 2013 ).", "subject": "uniprot:Q8TD16", "t": "2026-12-01T01:40:51Z", "trail": [["cheap", "dynein (DYNC1H1)", true], ["cheap", "GAPDH", false], ["cheap", "LEP", false], ["panel_a", "dynein (DYNC1H1)", false], ["panel_b", "dynein (DYNC1H1)", true], ["strong", "dynein (DYNC1H1)", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:Q6PGL7", "ok": false, "paper": "PPR269324", "sentence": "Since the mutation alters VPS35 interaction with FAM21, we studied the localization of VPS35, its known interactors, and endosomal markers in cortical neuron dendrites by immunostaining at 21 days - in-vitro (DIV21) to detect VPS35 colocalization with VPS26 (retromer complex), FAM21 (WASH complex), NEEP21 (early and late endosomes), or Rab11 (recycling endosomes; Fig. 2 A\u2013D).", "subject": "uniprot:Q9EQH3", "t": "2026-12-01T01:40:52Z", "trail": [["cheap", "FAM21", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y6D9", "ok": true, "paper": "PPR85457", "sentence": "Cyclin B1 binds to MAD1 through the acidic face of a helix encoded by exon 4 We sought to understand what controls the highly dynamic behavior of cyclin B1-Cdk1 complexes as the cell enters mitosis; in particular, how cyclin B1 is recruited to specific places in the cell at specific times.", "subject": "uniprot:P14635", "t": "2026-12-01T01:40:56Z", "trail": [["cheap", "MAD1", true], ["cheap", "GCG", false], ["cheap", "CRP", false], ["panel_a", "MAD1", true], ["panel_b", "MAD1", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:P14635", "ok": true, "paper": "PPR85457", "sentence": "When we made the double charge substitution of E53/56K, we found this severely perturbed binding of MAD1 to cyclin B1 in vitro ( Fig. 1, C and D ) but not localization of full length MAD1 to the nuclear envelope in interphase ( Fig. S1 E ), nor binding to MAD2 (see below).", "subject": "uniprot:Q9Y6D9", "t": "2026-12-01T01:41:00Z", "trail": [["cheap", "cyclin B1 (CCNB1)", true], ["cheap", "HBB", false], ["cheap", "LEP", false], ["panel_a", "cyclin B1 (CCNB1)", true], ["panel_b", "cyclin B1 (CCNB1)", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:Q13257", "ok": true, "paper": "PPR85457", "sentence": "S2 B ). In agreement with our in vitro analysis, the MAD1 E53/56K mutants were unable to bind cyclin B1 ( Fig. 2 A and Table 1 ), but were still able to bind to MAD2 ( Fig. 2 B ), as expected, because MAD2 binds to a region of MAD1 450 amino acids away.", "subject": "uniprot:Q9Y6D9", "t": "2026-12-01T01:41:04Z", "trail": [["cheap", "MAD2", true], ["cheap", "APOA1", false], ["cheap", "GAPDH", false], ["panel_a", "MAD2", true], ["panel_b", "MAD2", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y6D9", "ok": false, "paper": "PPR85457", "sentence": "We hypothesized that this might be caused by inefficient release from the nuclear basket; therefore, we analyzed the behavior of the TPR protein that binds MAD1 and is required for its localization to the NPC ( Lee et al., 2008 ).", "subject": "uniprot:P12270", "t": "2026-12-01T01:41:12Z", "trail": [["cheap", "MAD1", true], ["cheap", "CALM1", false], ["cheap", "LEP", false], ["panel_a", "MAD1", true], ["panel_b", "MAD1", false], ["strong", "MAD1", false]]}
+{"kind": "verdict", "object": "uniprot:P31645", "ok": false, "paper": "PPR193867", "sentence": "After disaggregation, Ubiquilin-2 interacts with Htt and shuttles the disaggregated species to the proteasome to promote its complete degradation 84 .", "subject": "uniprot:Q9UHD9", "t": "2026-12-01T01:41:16Z", "trail": [["cheap", "Htt", true], ["cheap", "TTR", false], ["cheap", "ACTB", false], ["panel_a", "Htt", false], ["panel_b", "Htt", false], ["strong", "Htt", false]]}
+{"candidates": 8, "kind": "turn", "papers": 30, "released": 5, "sealed": 5, "spent": 5.5724, "t": "2026-12-01T01:42:57Z"}
