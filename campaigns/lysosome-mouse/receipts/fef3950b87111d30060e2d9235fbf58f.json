@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P70196",
+  "root": "49ab78537aa4fbdcafbd53c56ee1a3884cb256a7f960eed8f4a0a1b81370ff19",
+  "receipt": {
+    "success": true,
+    "transaction": "49ab78537aa4fbdcafbd53c56ee1a3884cb256a7f960eed8f4a0a1b81370ff19",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "77ed6bd1d1255ab51eb4c12b90ccdf7b89e878f4d7519dea011333f2e0167336",
+            "id": "uniprot:P70196",
+            "root": "49ab78537aa4fbdcafbd53c56ee1a3884cb256a7f960eed8f4a0a1b81370ff19",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:39:15.730Z"
+          },
+          "sig": "xHLRS2zZTvpyWtzwxYCBSZvpKmUEcZ9m7oBZ14uf264IdFiKoDYBmVN5O4eppDaJ8wBl78BM3PENuMxIpkYBBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TNF receptor-associated factor 6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P70196.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:981c915165a1252560857f5e61a6cc439a8efe799c593d7d60d9e83f46c8ed59"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P70196"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "530"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P70196.json",
+        "field": "/sequence/length",
+        "digest": "sha256:87e29676d583c04a1682dbd5bc0d989f8311c888655ca66bc486b6f7f76d4702"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P70196"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P61079"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1249008%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:e2a264fc19e80dcd38b5ed49c745d6c42116ca3501e1f16bf2f3a8f759ad58dd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P70196",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "gAVhkJ3yfQtC4Jk6BtNVkDzC3TqXwvfxELgz7CaB9dr0Dc0QU9J5U8qN-qzquHc5IXz7xyzCb0TsftQjaT8UDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1249008"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1249008%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:e2a264fc19e80dcd38b5ed49c745d6c42116ca3501e1f16bf2f3a8f759ad58dd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P70196",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "mpj_2IJvnkIDrRB-DpFCvHRU-YX_A8uUxXSvn-K9QnX6ZauH750ewt7xRrfvxmRPC3O-tenuFmd1KSomwjo5AA"
+        }
+      ]
+    }
+  ]
+}
