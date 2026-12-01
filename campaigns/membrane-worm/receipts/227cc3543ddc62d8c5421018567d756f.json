@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38034351",
+  "root": "ef0ed1d2a9fd2d67199075efc8b308447acb35b78f5f1fe2b437edc0b625c69e",
+  "receipt": {
+    "success": true,
+    "transaction": "ef0ed1d2a9fd2d67199075efc8b308447acb35b78f5f1fe2b437edc0b625c69e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "212b5261df1479a2870b32da62dd34c74b712646b64500ea4c690032dd351397",
+            "id": "pmid:38034351",
+            "root": "ef0ed1d2a9fd2d67199075efc8b308447acb35b78f5f1fe2b437edc0b625c69e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:44:02.618Z"
+          },
+          "sig": "4hOCFDXAFH8PVr2ryqSLTNXpVaTLl4NYmvo806zM4mInJV71JG5SQ6_MQ9z7oB4ffMgzDs6WFI5F2CU9ZPQ_CA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Site-specific phosphorylation of ZYG-1 regulates ZYG-1 stability and centrosome number."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38034351%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6873698d046d9719e5b6ab6d2146300a6db2e97ddd3d63faf30e056090b720b4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38034351"
+    }
+  ]
+}
