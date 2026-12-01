@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35438632",
+  "root": "dd615d5c62f2a2475b21278ec48b4c07c34c8789d53d667036c2e141a9b8a536",
+  "receipt": {
+    "success": true,
+    "transaction": "dd615d5c62f2a2475b21278ec48b4c07c34c8789d53d667036c2e141a9b8a536",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "295f653a3989a122636cce96063d5761de7d5c4a97b3b719250fba7bf1b28c3f",
+            "id": "pmid:35438632",
+            "root": "dd615d5c62f2a2475b21278ec48b4c07c34c8789d53d667036c2e141a9b8a536",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:44:52.585Z"
+          },
+          "sig": "fHFoKKV23rG4qLQ0_VumcF2WH5trmfb9IvYvcXAb9-BBTx85FK54yyHDCz-aC-i-zoNn8jIWLHWiwGSAiuzRAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "MCMBP promotes the assembly of the MCM2-7 hetero-hexamer to ensure robust DNA replication in human cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35438632%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:69d653df275e84fc72c068199cb1e58d378b6815d9f4bfb53ca27dbf8be82f52"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35438632"
+    }
+  ]
+}
