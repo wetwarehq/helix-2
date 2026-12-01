@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P22059",
+  "root": "4ea944aa9ae56c81d8422d2be0f8eb635b2d5de4ab958b32d73043580f449eaf",
+  "receipt": {
+    "success": true,
+    "transaction": "4ea944aa9ae56c81d8422d2be0f8eb635b2d5de4ab958b32d73043580f449eaf",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "03517fa01620267054a90b6fdb88bf33f981fc5b8a28a911829df142732b0fa5",
+            "id": "uniprot:P22059",
+            "root": "4ea944aa9ae56c81d8422d2be0f8eb635b2d5de4ab958b32d73043580f449eaf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:47:03.727Z"
+          },
+          "sig": "GJb0WFDaLUCadO46VSSK8MBNDswRbWNfkT5ePwg38F7GcYpt2tY8364hxSbVITWOxbIzgoRky4IyNXgSbBj_DQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Oxysterol-binding protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P22059.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e6129dc219189fbd3864b6cd60408a788aa1c13fa42f25cf97f1114a18c34bb4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22059"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "807"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P22059.json",
+        "field": "/sequence/length",
+        "digest": "sha256:fce86e339dc3131c489202ec3b6c8d4319c61f152b3541ba0e4141e5d5c3fac3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22059"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9P0L0"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33174843%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:03d58ab1558b53311ef2ec7d7ef813b23a384993ca39ba97916e831f3ab7b086"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22059",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "MNUvbCIa4I_I16HqFYjlzwOhYlN6OUHIJ3IOoRH8ctaoGXKdEfzsJaWs4ANqV-UBCRk4tlxy6EtN_W7MjpHNAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33174843"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33174843%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:03d58ab1558b53311ef2ec7d7ef813b23a384993ca39ba97916e831f3ab7b086"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22059",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_mXVswm67ZH3jIzrVWFStj2aDjjgB8_u55wbFjBHYEVSVXczEw6u5KP4RVFJNS4cafg5B6o5sZz_tZzxE2OwCg"
+        }
+      ]
+    }
+  ]
+}

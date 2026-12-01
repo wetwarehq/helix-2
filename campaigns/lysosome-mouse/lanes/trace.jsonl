@@ -431,3 +431,38 @@
 {"kind": "verdict", "object": "uniprot:Q60589", "ok": false, "paper": "PPR846586", "sentence": "This population was also recognized by the gp41-specific F240 nnAb, suggesting the presence of trimeric Env bound to CD4.", "subject": "uniprot:P06332", "t": "2026-12-01T02:39:12Z", "trail": [["cheap", "trimeric Env (Env)", false]]}
 {"kind": "verdict", "object": "uniprot:Q8WUF5", "ok": true, "paper": "PPR681007", "sentence": "We found that HIF-1\u03b1 binds to HRE1 and HRE2 under hypoxic condition (Fig. 2 d), demonstrating that HIF-1\u03b1 is recruited to the rai promoter and activates Rai transcription under hypoxia.", "subject": "uniprot:Q16665", "t": "2026-12-01T02:39:17Z", "trail": [["cheap", "the rai promoter (RAI)", true], ["cheap", "GCG", false], ["cheap", "INS", false], ["panel_a", "the rai promoter (RAI)", true], ["panel_b", "the rai promoter (RAI)", true], ["panel_a", "ALB", false], ["panel_b", "ALB", false]]}
 {"candidates": 11, "kind": "turn", "papers": 30, "released": 7, "sealed": 12, "spent": 5.9036, "t": "2026-12-01T02:41:33Z"}
+{"kind": "skip", "paper": "PPR649489", "t": "2026-12-01T02:46:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR402146", "t": "2026-12-01T02:46:18Z", "why": "no cue window"}
+{"chars": 741, "kind": "distil", "n": 0, "paper": "PPR472991", "t": "2026-12-01T02:46:18Z"}
+{"chars": 421, "kind": "distil", "n": 0, "paper": "PPR659215", "t": "2026-12-01T02:46:19Z"}
+{"kind": "skip", "paper": "PPR844368", "t": "2026-12-01T02:46:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR734919", "t": "2026-12-01T02:46:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR456696", "t": "2026-12-01T02:46:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR912597", "t": "2026-12-01T02:46:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR292883", "t": "2026-12-01T02:46:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR690139", "t": "2026-12-01T02:46:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR115815", "t": "2026-12-01T02:46:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR410394", "t": "2026-12-01T02:46:19Z", "why": "no cue window"}
+{"chars": 521, "kind": "distil", "n": 0, "paper": "PPR388016", "t": "2026-12-01T02:46:20Z"}
+{"chars": 1262, "kind": "distil", "n": 0, "paper": "PPR854766", "t": "2026-12-01T02:46:21Z"}
+{"chars": 2219, "kind": "distil", "n": 0, "paper": "PPR434689", "t": "2026-12-01T02:46:22Z"}
+{"chars": 522, "kind": "distil", "n": 1, "paper": "PPR207733", "t": "2026-12-01T02:46:25Z"}
+{"chars": 709, "kind": "distil", "n": 3, "paper": "PPR85777", "t": "2026-12-01T02:46:28Z"}
+{"code": "unresolved", "gene": "Rhes", "kind": "refuse", "paper": "PPR85777", "partner": "Nix", "t": "2026-12-01T02:46:29Z"}
+{"code": "unresolved", "gene": "Rhes", "kind": "refuse", "paper": "PPR85777", "partner": "Nix", "t": "2026-12-01T02:46:29Z"}
+{"code": "unresolved", "gene": "Rhes", "kind": "refuse", "paper": "PPR85777", "partner": "Nix", "t": "2026-12-01T02:46:29Z"}
+{"kind": "skip", "paper": "PPR204351", "t": "2026-12-01T02:46:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR584899", "t": "2026-12-01T02:46:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR117419", "t": "2026-12-01T02:46:29Z", "why": "no cue window"}
+{"chars": 767, "kind": "distil", "n": 1, "paper": "PPR423939", "t": "2026-12-01T02:46:30Z"}
+{"kind": "skip", "paper": "PPR388151", "t": "2026-12-01T02:46:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR374952", "t": "2026-12-01T02:46:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR192432", "t": "2026-12-01T02:46:32Z", "why": "no cue window"}
+{"chars": 660, "kind": "distil", "n": 1, "paper": "PPR104805", "t": "2026-12-01T02:46:33Z"}
+{"code": "unresolved", "gene": "Htt", "kind": "refuse", "paper": "PPR104805", "partner": "Htt", "t": "2026-12-01T02:46:33Z"}
+{"kind": "skip", "paper": "PPR162914", "t": "2026-12-01T02:46:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR24662", "t": "2026-12-01T02:46:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR200203", "t": "2026-12-01T02:46:33Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q9P0L0", "ok": true, "paper": "PPR207733", "sentence": "OSBP1, which binds VAP ( via an FFAT motif) and membranes of the TGN ( via a PI4P-binding PH domain), also contains an ORD domain (OSBP-related domain) that promotes exchange of TGN PI4P for ER cholesterol ( Murphy and Levine, 2016 ).", "subject": "uniprot:P22059", "t": "2026-12-01T02:46:45Z", "trail": [["cheap", "VAP (VAPA)", true], ["cheap", "ALB", false], ["cheap", "LEP", false], ["panel_a", "VAP (VAPA)", true], ["panel_b", "VAP (VAPA)", false], ["strong", "VAP (VAPA)", true], ["panel_a", "ACTB", false], ["panel_b", "ACTB", false]]}
+{"kind": "verdict", "object": "uniprot:P59268", "ok": false, "paper": "PPR423939", "sentence": "These include GOLGA7 (GCP16), which can bind to ZDHHC9 and enhance both protein stability and enzymatic activity by stabilizing the ZDHHC9 auto-palmitoylated intermediate that is formed prior to palmitate transfer from the enzyme to the substrate protein ( Mitchell et al., 2014 ; Swarthout et al., 2005 ).", "subject": "uniprot:Q91W53", "t": "2026-12-01T02:46:49Z", "trail": [["cheap", "Zdhhc9", true], ["cheap", "TTR", false], ["cheap", "GAPDH", false], ["panel_a", "Zdhhc9", true], ["panel_b", "Zdhhc9", false], ["strong", "Zdhhc9", false]]}
+{"candidates": 2, "kind": "turn", "papers": 28, "released": 1, "sealed": 2, "spent": 5.9292, "t": "2026-12-01T02:47:13Z"}
