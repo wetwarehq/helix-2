@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P10644",
+  "root": "b5568a0e017e475c821bed9e4802e54a04d44c8e9fdacf4c1e0b6302b9cbc9b0",
+  "receipt": {
+    "success": true,
+    "transaction": "b5568a0e017e475c821bed9e4802e54a04d44c8e9fdacf4c1e0b6302b9cbc9b0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6ad3160571c96aa9e1691c31dabf11dc8e487ebdee4183ee009e7e124cd1920c",
+            "id": "uniprot:P10644",
+            "root": "b5568a0e017e475c821bed9e4802e54a04d44c8e9fdacf4c1e0b6302b9cbc9b0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:57:29.222Z"
+          },
+          "sig": "uU0B8QYjz8GBzzto0920T9wmOmDDp6QHKKWsx8RUR5OBqgFm5jiXdMFpzi5Gg1_0pv744qoT8-cu5v5ZOm8bBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "cAMP-dependent protein kinase type I-alpha regulatory subunit"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P10644.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f2da483c7f509c230d68225332c91c01d366d7082e80f9f7a923536ab07c50a1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10644"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "381"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P10644.json",
+        "field": "/sequence/length",
+        "digest": "sha256:392a52e4f77c40bf3321dc2feac356fac2a906a80c961748170af4ce2bce1e6a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10644"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P17252"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38027957%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:659f19b3b2fc2d1795e5e20a70f877561ffb8d79c9bd03baaee856ba7bee6bbd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10644",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "PxY4KjflkGDC2hjUS062HbazwHnJ8_8geEJVum2ArSQuO6JB9UZxwnP8kUmp9ZMmWk5cOy5cpVNXll8zBajyAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38027957"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38027957%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:659f19b3b2fc2d1795e5e20a70f877561ffb8d79c9bd03baaee856ba7bee6bbd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10644",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "B4G8Uox6rvEC2hbcbU-Je_zWkhNaVCrnp7RtuUTxjtN9LDu0hizf_HtLcn8Qrsz3TPbTWT8ZSHpOewc6fwxaBQ"
+        }
+      ]
+    }
+  ]
+}
