@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39585326",
+  "root": "85889d1a639d3d4dc2c1b1963782b4fecd6db393825e0d79a5b17dc6755a0297",
+  "receipt": {
+    "success": true,
+    "transaction": "85889d1a639d3d4dc2c1b1963782b4fecd6db393825e0d79a5b17dc6755a0297",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cdc4d11e80ab233422e05e6635ac92a8999970ace1f5909f15ec04560adeb1f6",
+            "id": "pmid:39585326",
+            "root": "85889d1a639d3d4dc2c1b1963782b4fecd6db393825e0d79a5b17dc6755a0297",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:02:17.481Z"
+          },
+          "sig": "6m6OppRjZz1rIKjkQABEuHbUvE6VD17qMZwMhNJ0noFVs5O_NF1n-xXeRVfBd4pl6Lf60aRvk5QGBRhn06eIDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Key determinants of the dual clamp/activator function of Complexin."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39585326%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:dd4b915247680e34943a30f729d14259643da1dbfe867914a09a285bf01dc630"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39585326"
+    }
+  ]
+}
