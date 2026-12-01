@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36454007",
+  "root": "cd42807ab5de298c81892bc98d2d57e6158d206cfc9a9dd7017040f0a676ede6",
+  "receipt": {
+    "success": true,
+    "transaction": "cd42807ab5de298c81892bc98d2d57e6158d206cfc9a9dd7017040f0a676ede6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c2acf2f9d09c7595d914f1932fee04d23935398259bb5a4f332bf4fea2a03fc0",
+            "id": "pmid:36454007",
+            "root": "cd42807ab5de298c81892bc98d2d57e6158d206cfc9a9dd7017040f0a676ede6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:11:05.099Z"
+          },
+          "sig": "vaawdopdxn7E-yrwN3FLrFaE-W4uT1KmbAwIENeEWkfnix4eIN6ipCMEkJLnKrThQ2rKDG4EqCFbZa8xD878Bw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "SUMO conjugation regulates the activity of the Integrator complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36454007%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:eb9050c8d9f8e2bb39bad8b558b2bcf25231401dc1268406e1b056dca99f77dd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36454007"
+    }
+  ]
+}
