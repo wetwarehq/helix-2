@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36002457",
+  "root": "27917e1354375c2e23c5aae763f93b73cba7390f9d2cf50b30c4ebf25b0c6a87",
+  "receipt": {
+    "success": true,
+    "transaction": "27917e1354375c2e23c5aae763f93b73cba7390f9d2cf50b30c4ebf25b0c6a87",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b333ab7c752a1207cfebaf16d97b69d8d4156238995133c238476935690cd8e5",
+            "id": "pmid:36002457",
+            "root": "27917e1354375c2e23c5aae763f93b73cba7390f9d2cf50b30c4ebf25b0c6a87",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:49:31.527Z"
+          },
+          "sig": "DQq5EnKHCTnLRcl3sZavh8br0jgaA_ULx_on8Mc1cH7c1XlvvN2NHRY2VQ2rkJmFsntfI00btIdMQUy61nXrAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural analysis of Red1 as a conserved scaffold of the RNA-targeting MTREC/PAXT complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36002457%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:15abedd1f3db8eb93245db9c94e1da1dea55ce99ff6d7b4325d1c06918136b89"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36002457"
+    }
+  ]
+}
