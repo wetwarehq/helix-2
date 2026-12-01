@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37672589",
+  "root": "6069f8f8ee54c61ba94d0b85e3250347cc6ea82bd58eb7e88557d6f258758a74",
+  "receipt": {
+    "success": true,
+    "transaction": "6069f8f8ee54c61ba94d0b85e3250347cc6ea82bd58eb7e88557d6f258758a74",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "39af20f84fb8cf9def31893c59ca5b6d10bd6a04c0b51b0a6aceeb3737bbf12a",
+            "id": "pmid:37672589",
+            "root": "6069f8f8ee54c61ba94d0b85e3250347cc6ea82bd58eb7e88557d6f258758a74",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:44:03.320Z"
+          },
+          "sig": "mAxp7Pp-POYTE3m2HSySJdRBIyLzdx1q7c6nJ_n5kYxoWdtUA_37NHi6dLcnDwau_61m3SALH5rutaIRonZLDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nucleoside diphosphate kinases 1 and 2 regulate a protective liver response to a high-fat diet."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37672589%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6bb80764a541bd3a3ee59802c93dd5e73cdf7a123f933b8fccc03c0d57cc46cf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37672589"
+    }
+  ]
+}
