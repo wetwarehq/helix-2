@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41284866",
+  "root": "b2f3b1a8be2adf87bf0126c2adf28ec0d5525e028c56ae4ff773ba45b11cffcc",
+  "receipt": {
+    "success": true,
+    "transaction": "b2f3b1a8be2adf87bf0126c2adf28ec0d5525e028c56ae4ff773ba45b11cffcc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "638adfd65bc67270d54475aedb914b416d2c56a151ecfd6b0af4531367fd7f6a",
+            "id": "pmid:41284866",
+            "root": "b2f3b1a8be2adf87bf0126c2adf28ec0d5525e028c56ae4ff773ba45b11cffcc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T06:47:17.806Z"
+          },
+          "sig": "JzfSTpWwRjy1GcigOP688wp2n7yNXco_mCghAz3s257HSwpwsNLezOLKiUM6qPBQvZCdEy44CPmOT2WjzL0KAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "VGLL1 contributes to both the transcriptome and epigenome of the developing trophoblast compartment."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41284866%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:839445e446e3166999321128b1566f148e058ec87e1cbe1cdff8715612a9f367"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41284866"
+    }
+  ]
+}
