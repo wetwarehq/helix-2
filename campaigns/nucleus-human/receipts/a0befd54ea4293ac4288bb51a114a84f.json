@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37479789",
+  "root": "30fffbef8fbdcaa74cb864af715b7d7e298fc59ff9c5d8f5643d9bfce52611b6",
+  "receipt": {
+    "success": true,
+    "transaction": "30fffbef8fbdcaa74cb864af715b7d7e298fc59ff9c5d8f5643d9bfce52611b6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "97b9c48c7850da45ac8039454b486585b998cd2f7e848ca2bcf39a5ef321b665",
+            "id": "pmid:37479789",
+            "root": "30fffbef8fbdcaa74cb864af715b7d7e298fc59ff9c5d8f5643d9bfce52611b6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:34:13.050Z"
+          },
+          "sig": "Ym5ZEE8T2CG6hdUeslV43Cp6toPpD19PQCzKUsmqUorV1Q0Z3MRF-KVhLKeiHdL44iVM2eMA-0XHt4fsVq3qBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Comprehensive analysis of intercellular communication in the thermogenic adipose niche."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37479789%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ba266ff26d266be31362370123fbeb224edd41174eb5875cfada0e81f2a76468"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37479789"
+    }
+  ]
+}
