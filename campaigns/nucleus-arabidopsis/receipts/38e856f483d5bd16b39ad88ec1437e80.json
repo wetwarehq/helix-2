@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q9UK61",
+  "root": "4d5138f439bf71e4ad95c9f52878305b09a312e28391742a75a5879499cf185e",
+  "receipt": {
+    "success": true,
+    "transaction": "4d5138f439bf71e4ad95c9f52878305b09a312e28391742a75a5879499cf185e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "27524ba95a15729702efec7eaf9798fdbc4f5db058ccd53093cc9382cf078deb",
+            "id": "uniprot:Q9UK61",
+            "root": "4d5138f439bf71e4ad95c9f52878305b09a312e28391742a75a5879499cf185e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:44:15.621Z"
+          },
+          "sig": "qsdoRhJGt16vsjUif-KoEKm6CG1ZYUbx0i7lnVgm3yutJjksikKLDAuotRMof_kwDa4-Xo7zE1iIF6hIfxjBBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein TASOR"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UK61.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:b78d22d30edc2b1f5ec245abca57cf98cb26d947095dc75221a8c6ba55b3f5dd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UK61"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1670"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UK61.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f8646a257c0c4273b72c83c5d563ba1acda190626677d3cb89dc748e00182315"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UK61"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O60293"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35013187%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:453be49728a450963f4f9e10baae1b52a34d516c027db6db57deb88dcfd86b4f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UK61",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zOpoJFWbHtFEW2JwiC4-rnuK2sdVMbdbJfmqXRwwvg3nx-8Vb_GXuRrNP1uR7wlAgqt8jeGrBiTvOgifzJpRAA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P24928"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35013187%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:453be49728a450963f4f9e10baae1b52a34d516c027db6db57deb88dcfd86b4f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UK61",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "XlpzThKr5Yu_xtga_0skXVN-NO-RSDNeAq_fgzAsWG6n2hOPahMRNHCvLznHSVkZ76DTRcavF8PX4fY1E12rDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35013187"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35013187%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:453be49728a450963f4f9e10baae1b52a34d516c027db6db57deb88dcfd86b4f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UK61",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "qIlO6gmNTOjaPdkMWm8okhaU91JtkgjHatXu9Brk8Ypv8csl0iKWakks7YPFKX8hRo5fZcy07FRV_90pKuk4Cw"
+        }
+      ]
+    }
+  ]
+}
