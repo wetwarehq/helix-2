@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36911992",
+  "root": "8dc1f7b433be673b07d15bd29bf867553d48e94db4da9e530eed264cc09fe711",
+  "receipt": {
+    "success": true,
+    "transaction": "8dc1f7b433be673b07d15bd29bf867553d48e94db4da9e530eed264cc09fe711",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2a64522e4f40fb1696c488d6ea9079b473436c999760dd9b2799f01053f2a8ae",
+            "id": "pmid:36911992",
+            "root": "8dc1f7b433be673b07d15bd29bf867553d48e94db4da9e530eed264cc09fe711",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:51:45.888Z"
+          },
+          "sig": "9jxvNJGOyy-1RvHZ3Hvjoj4bHrdZk667-Tw9dsDKLvV1uQv_jIgdi6olKmefXzUCc69q1H88byakuAwCj6wyDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Interpreting the Evolutionary Echoes of a Protein Complex Essential for Inner-Ear Mechanosensation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36911992%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:51a7ef8d0ba4c1fb2159c41cd7dcad45b4456de03cf9f34b519036f9105ccf6f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36911992"
+    }
+  ]
+}
