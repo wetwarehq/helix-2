@@ -16,6 +16,7 @@
   },
   "cursor": {
     "(\"Golgi\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:PPR AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:\"cc by\" AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\" AND HAS_PUBLISHED_VERSION:Y": "*",
-    "(\"Golgi\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIP9n4WSg0NjUwNjg4Ng=="
+    "(\"Golgi\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIP9n4WSg0NjUwNjg4Ng==",
+    "(\"Golgi\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"App\" OR \"Fam57b\" OR \"HMGB1\" OR \"Ift20\" OR \"KIR2DS4\" OR \"MC3R\" OR \"NIC96\" OR \"NUP205\" OR \"Ncan\" OR \"PHYB\" OR \"PLG\" OR \"PROC\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIPzZfEyg0NDI3MzEwNw=="
   }
 }

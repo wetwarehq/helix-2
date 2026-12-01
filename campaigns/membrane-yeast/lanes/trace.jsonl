@@ -371,3 +371,16 @@
 {"kind": "verdict", "object": "uniprot:O75909", "ok": false, "paper": "PPR174287", "sentence": "Using western blotting, we found CDK12 stably associated with CCNK, doing so in an HQ461-independent manner.", "subject": "uniprot:Q9NYV4", "t": "2026-11-30T23:54:48Z", "trail": [["cheap", "CCNK", false]]}
 {"kind": "verdict", "object": "uniprot:Q16531", "ok": true, "paper": "PPR174287", "sentence": "Using FLAG antibody-conjugated resin to pulldown FLAG-DDB1, we found that DDB1 formed a near-stoichiometric complex with CDK12KD/CCNK\u0394C in an HQ461-dependent manner ( Figure 5\u2014figure supplement 1A ).", "subject": "uniprot:Q9NYV4", "t": "2026-11-30T23:54:53Z", "trail": [["cheap", "DDB1", true], ["cheap", "HBB", false], ["cheap", "LEP", false], ["mid", "DDB1", true], ["mid", "HBB", false], ["strong", "DDB1", true], ["strong", "ACTB", false]]}
 {"candidates": 2, "kind": "turn", "papers": 17, "released": 1, "sealed": 2, "spent": 5.1115, "t": "2026-11-30T23:55:04Z"}
+{"chars": 3462, "kind": "distil", "n": 2, "paper": "PPR235050", "t": "2026-12-01T00:02:26Z"}
+{"code": "unresolved", "gene": "nef", "kind": "refuse", "paper": "PPR235050", "partner": "FYN", "t": "2026-12-01T00:02:26Z"}
+{"code": "unresolved", "gene": "nef", "kind": "refuse", "paper": "PPR235050", "partner": "FYN", "t": "2026-12-01T00:02:26Z"}
+{"kind": "skip", "paper": "PPR166626", "t": "2026-12-01T00:02:26Z", "why": "no cue window"}
+{"chars": 1508, "kind": "distil", "n": 3, "paper": "PPR85048", "t": "2026-12-01T00:02:29Z"}
+{"code": "unresolved", "gene": "EDC3", "kind": "refuse", "paper": "PPR85048", "partner": "RPS28B 3\u2032UTR", "t": "2026-12-01T00:02:30Z"}
+{"code": "unresolved", "gene": "EDC3", "kind": "refuse", "paper": "PPR85048", "partner": "RPS28B 3\u2032UTR", "t": "2026-12-01T00:02:30Z"}
+{"code": "unresolved", "gene": "EDC3", "kind": "refuse", "paper": "PPR85048", "partner": "RPS28B 3\u2032UTR", "t": "2026-12-01T00:02:30Z"}
+{"chars": 941, "kind": "distil", "n": 0, "paper": "PPR540285", "t": "2026-12-01T00:02:31Z"}
+{"kind": "skip", "paper": "PPR441668", "t": "2026-12-01T00:02:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR380168", "t": "2026-12-01T00:02:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR9041", "t": "2026-12-01T00:02:31Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 7, "released": 0, "sealed": 0, "spent": 5.3158, "t": "2026-12-01T00:02:31Z"}

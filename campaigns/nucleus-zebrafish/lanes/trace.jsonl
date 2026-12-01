@@ -241,3 +241,41 @@
 {"kind": "verdict", "object": "uniprot:P49790", "ok": false, "paper": "PPR306275", "sentence": "By pull\u2010down assays, we identified the minimal NPC\u2010binding region of Nup50 as a domain binding to both MEL28/ELYS and Nup153 (Fig 5D ).", "subject": "uniprot:Q9UKX7", "t": "2026-11-30T23:51:16Z", "trail": [["cheap", "nup153", true], ["cheap", "GAPDH", false], ["cheap", "ACTB", false], ["mid", "nup153", false]]}
 {"kind": "verdict", "object": "uniprot:P39687", "ok": false, "paper": "PPR306275", "sentence": "Although ANP32A interacted with human and Xenopus Nup50 in pull\u2010down assays, it only bound to the second mouse Nup50 paralog, Nup50B (Fig 8C ).", "subject": "uniprot:Q9UKX7", "t": "2026-11-30T23:51:19Z", "trail": [["cheap", "nup50", true], ["cheap", "GCG", false], ["cheap", "GAPDH", false], ["mid", "nup50", false]]}
 {"candidates": 9, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.9504, "t": "2026-11-30T23:51:25Z"}
+{"chars": 414, "kind": "distil", "n": 1, "paper": "PPR961729", "t": "2026-12-01T00:47:21Z"}
+{"kind": "skip", "paper": "PPR986913", "t": "2026-12-01T00:47:22Z", "why": "no cue window"}
+{"chars": 397, "kind": "distil", "n": 1, "paper": "PPR763754", "t": "2026-12-01T00:47:23Z"}
+{"code": "unresolved", "gene": "LARP1", "kind": "refuse", "paper": "PPR763754", "partner": "TOP motif", "t": "2026-12-01T00:47:24Z"}
+{"chars": 7073, "kind": "distil", "n": 4, "paper": "PPR706832", "t": "2026-12-01T00:47:27Z"}
+{"code": "unresolved", "gene": "YTHDF2", "kind": "refuse", "paper": "PPR706832", "partner": "N6-methyladenosine", "t": "2026-12-01T00:47:27Z"}
+{"chars": 1739, "kind": "distil", "n": 0, "paper": "PPR525180", "t": "2026-12-01T00:47:27Z"}
+{"kind": "skip", "paper": "PPR584828", "t": "2026-12-01T00:47:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR695766", "t": "2026-12-01T00:47:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR546270", "t": "2026-12-01T00:47:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR823032", "t": "2026-12-01T00:47:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR801490", "t": "2026-12-01T00:47:27Z", "why": "no cue window"}
+{"chars": 443, "kind": "distil", "n": 0, "paper": "PPR847871", "t": "2026-12-01T00:47:28Z"}
+{"chars": 532, "kind": "distil", "n": 2, "paper": "PPR374024", "t": "2026-12-01T00:47:29Z"}
+{"chars": 262, "kind": "distil", "n": 0, "paper": "PPR825568", "t": "2026-12-01T00:47:30Z"}
+{"chars": 1078, "kind": "distil", "n": 0, "paper": "PPR844614", "t": "2026-12-01T00:47:31Z"}
+{"kind": "skip", "paper": "PPR452791", "t": "2026-12-01T00:47:31Z", "why": "no cue window"}
+{"chars": 834, "kind": "distil", "n": 0, "paper": "PPR590903", "t": "2026-12-01T00:47:32Z"}
+{"kind": "skip", "paper": "PPR482696", "t": "2026-12-01T00:47:32Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR488703", "t": "2026-12-01T00:47:32Z", "why": "no cue window"}
+{"chars": 638, "kind": "distil", "n": 0, "paper": "PPR562111", "t": "2026-12-01T00:47:33Z"}
+{"kind": "skip", "paper": "PPR760206", "t": "2026-12-01T00:47:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR541980", "t": "2026-12-01T00:47:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR764592", "t": "2026-12-01T00:47:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR303460", "t": "2026-12-01T00:47:33Z", "why": "no cue window"}
+{"chars": 4991, "kind": "distil", "n": 4, "paper": "PPR351842", "t": "2026-12-01T00:47:35Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR351842", "t": "2026-12-01T00:47:35Z"}
+{"chars": 5154, "kind": "distil", "n": 3, "paper": "PPR183386", "t": "2026-12-01T00:47:39Z"}
+{"kind": "skip", "paper": "PPR593485", "t": "2026-12-01T00:47:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR880891", "t": "2026-12-01T00:47:39Z", "why": "no cue window"}
+{"chars": 474, "kind": "distil", "n": 0, "paper": "PPR347978", "t": "2026-12-01T00:47:40Z"}
+{"kind": "skip", "paper": "PPR874994", "t": "2026-12-01T00:47:40Z", "why": "no cue window"}
+{"chars": 563, "kind": "distil", "n": 0, "paper": "PPR679959", "t": "2026-12-01T00:47:41Z"}
+{"kind": "verdict", "object": "uniprot:P46531", "ok": true, "paper": "PPR961729", "sentence": "A significantly reduced interaction between NICD and HA-HALO-FBXW7 was observed in the S2513A NOTCH1 PSM cells.", "subject": "uniprot:Q969H0", "t": "2026-12-01T00:47:46Z", "trail": [["cheap", "NICD (NOTCH1)", true], ["cheap", "MB", false], ["cheap", "CRP", false], ["mid", "NICD (NOTCH1)", true], ["mid", "MB", false], ["strong", "NICD (NOTCH1)", true], ["strong", "LEP", false]]}
+{"kind": "verdict", "object": "uniprot:O75925", "ok": true, "paper": "PPR706832", "sentence": "When YTHDF2 is IPed by anti-V5 beads, we noticed that PIAS1 is also co-immunoprecipitated (Co-IPed) with the beads ( Fig. 1B ; PIAS1 blot, lanes 3 and 4), indicating an interaction between PIAS1 and YTHDF2.", "subject": "uniprot:Q9Y5A9", "t": "2026-12-01T00:47:51Z", "trail": [["cheap", "PIAS1", true], ["cheap", "TTR", false], ["cheap", "LEP", false], ["mid", "PIAS1", true], ["mid", "TTR", false], ["strong", "PIAS1", true], ["strong", "MB", false]]}
+{"kind": "verdict", "object": "uniprot:P28347", "ok": false, "paper": "PPR374024", "sentence": "In the nucleus, Yap1 and Wwtr1 bind to Teads via their TBD to drive expression of target genes.", "subject": "uniprot:P46937", "t": "2026-12-01T00:47:53Z", "trail": [["cheap", "Teads (tead1)", true], ["cheap", "ACTB", false], ["cheap", "ALB", false], ["mid", "Teads (tead1)", false]]}
+{"kind": "verdict", "object": "uniprot:P28347", "ok": false, "paper": "PPR374024", "sentence": "In the nucleus, Yap1 and Wwtr1 bind to Teads via their TBD to drive expression of target genes.", "subject": "uniprot:Q9GZV5", "t": "2026-12-01T00:47:54Z", "trail": [["cheap", "Teads (tead1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q8NI77", "ok": false, "paper": "PPR351842", "sentence": "After performing further single-particle analysis, the cryo-EM structure of KIFBP:KIF18A revealed that KIFBP binds KIF18A similar to KIF15 ( Fig. 5, A and B , fig. S11, table S4, and movie S1).", "subject": "uniprot:Q96EK5", "t": "2026-12-01T00:47:57Z", "trail": [["cheap", "KIF18A", true], ["cheap", "APOA1", false], ["cheap", "CALM1", false], ["mid", "KIF18A", false]]}

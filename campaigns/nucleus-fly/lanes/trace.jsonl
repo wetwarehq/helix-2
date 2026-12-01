@@ -68,3 +68,47 @@
 {"kind": "verdict", "object": "uniprot:Q12840", "ok": false, "paper": "PPR111496", "sentence": "Together, these data demonstrate that the Y-acidic motif within SFPQ is required for binding to the KIF5A/KLC1 motor complex ( Fig. 4, C and D ).", "subject": "uniprot:P23246", "t": "2026-11-30T22:50:13Z", "trail": [["cheap", "KIF5A/KLC1 (KIF5A)", true], ["cheap", "HBB", false], ["cheap", "CRP", false], ["mid", "KIF5A/KLC1 (KIF5A)", false]]}
 {"kind": "verdict", "object": "uniprot:P23246", "ok": false, "paper": "PPR111496", "sentence": "Interestingly, although the mutation resides within the motor domain, KIF5A R280H exhibited an \u223c50% reduction in binding to SFPQ compared with WT KIF5A ( Fig. 6 C ).", "subject": "uniprot:Q12840", "t": "2026-11-30T22:50:16Z", "trail": [["cheap", "SFPQ", true], ["cheap", "GCG", false], ["cheap", "TTR", false], ["mid", "SFPQ", false]]}
 {"candidates": 5, "kind": "turn", "papers": 8, "released": 1, "sealed": 2, "spent": 3.3492, "t": "2026-11-30T22:50:30Z"}
+{"kind": "skip", "paper": "PPR996027", "t": "2026-11-30T23:51:26Z", "why": "no cue window"}
+{"chars": 4913, "kind": "distil", "n": 3, "paper": "PPR868084", "t": "2026-11-30T23:51:28Z"}
+{"code": "unresolved", "gene": "SPT16", "kind": "refuse", "paper": "PPR868084", "partner": "CENP-C", "t": "2026-11-30T23:51:28Z"}
+{"code": "unresolved", "gene": "CENP-C", "kind": "refuse", "paper": "PPR868084", "partner": "FACT", "t": "2026-11-30T23:51:29Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR868084", "t": "2026-11-30T23:51:29Z"}
+{"kind": "skip", "paper": "PPR968090", "t": "2026-11-30T23:51:29Z", "why": "no cue window"}
+{"chars": 595, "kind": "distil", "n": 0, "paper": "PPR989788", "t": "2026-11-30T23:51:30Z"}
+{"chars": 848, "kind": "distil", "n": 0, "paper": "PPR1061910", "t": "2026-11-30T23:51:31Z"}
+{"chars": 1468, "kind": "distil", "n": 1, "paper": "PPR851655", "t": "2026-11-30T23:51:32Z"}
+{"code": "unresolved", "gene": "clk", "kind": "refuse", "paper": "PPR851655", "partner": "DNA", "t": "2026-11-30T23:51:33Z"}
+{"kind": "skip", "paper": "PPR990806", "t": "2026-11-30T23:51:33Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1085902", "t": "2026-11-30T23:51:33Z", "why": "no cue window"}
+{"chars": 1138, "kind": "distil", "n": 0, "paper": "PPR743896", "t": "2026-11-30T23:51:35Z"}
+{"chars": 3693, "kind": "distil", "n": 2, "paper": "PPR626539", "t": "2026-11-30T23:51:37Z"}
+{"code": "unresolved", "gene": "Zfp106", "kind": "refuse", "paper": "PPR626539", "partner": "GGGGCC repeats", "t": "2026-11-30T23:51:38Z"}
+{"code": "unresolved", "gene": "Zfp106", "kind": "refuse", "paper": "PPR626539", "partner": "GGGGCC repeats", "t": "2026-11-30T23:51:38Z"}
+{"chars": 561, "kind": "distil", "n": 1, "paper": "PPR940534", "t": "2026-11-30T23:51:39Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR940534", "t": "2026-11-30T23:51:39Z"}
+{"chars": 1236, "kind": "distil", "n": 1, "paper": "PPR734472", "t": "2026-11-30T23:51:41Z"}
+{"code": "unresolved", "gene": "rhino", "kind": "refuse", "paper": "PPR734472", "partner": "H3K9me3", "t": "2026-11-30T23:51:41Z"}
+{"chars": 690, "kind": "distil", "n": 0, "paper": "PPR1091166", "t": "2026-11-30T23:51:43Z"}
+{"chars": 474, "kind": "distil", "n": 1, "paper": "PPR748682", "t": "2026-11-30T23:51:44Z"}
+{"kind": "skip", "paper": "PPR962156", "t": "2026-11-30T23:51:45Z", "why": "no cue window"}
+{"chars": 1176, "kind": "distil", "n": 0, "paper": "PPR859714", "t": "2026-11-30T23:51:46Z"}
+{"kind": "skip", "paper": "PPR1047638", "t": "2026-11-30T23:51:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR907330", "t": "2026-11-30T23:51:46Z", "why": "no cue window"}
+{"chars": 639, "kind": "distil", "n": 3, "paper": "PPR873736", "t": "2026-11-30T23:51:48Z"}
+{"chars": 1210, "kind": "distil", "n": 0, "paper": "PPR828303", "t": "2026-11-30T23:51:50Z"}
+{"kind": "skip", "paper": "PPR877232", "t": "2026-11-30T23:51:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR957381", "t": "2026-11-30T23:51:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR761633", "t": "2026-11-30T23:51:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1064489", "t": "2026-11-30T23:51:50Z", "why": "no cue window"}
+{"chars": 739, "kind": "distil", "n": 0, "paper": "PPR567159", "t": "2026-11-30T23:51:51Z"}
+{"kind": "skip", "paper": "PPR882596", "t": "2026-11-30T23:51:51Z", "why": "no cue window"}
+{"chars": 553, "kind": "distil", "n": 0, "paper": "PPR776546", "t": "2026-11-30T23:51:52Z"}
+{"chars": 972, "kind": "distil", "n": 0, "paper": "PPR600943", "t": "2026-11-30T23:51:53Z"}
+{"kind": "skip", "paper": "PPR736721", "t": "2026-11-30T23:51:53Z", "why": "no cue window"}
+{"chars": 1710, "kind": "distil", "n": 1, "paper": "PPR848110", "t": "2026-11-30T23:51:54Z"}
+{"kind": "verdict", "object": "uniprot:Q16875", "ok": false, "paper": "PPR748682", "sentence": "Given the direct interaction between PNKP and PFKFB3 forming a TC-NHEJ complex and PFKFB3\u2019s role in transcribed genome\u2013specific repair, we assessed the functional relationship of these proteins in DNA repair activities and their relevance to neurodegenerative pathology.", "subject": "uniprot:Q96T60", "t": "2026-11-30T23:51:59Z", "trail": [["cheap", "PFKFB3", true], ["cheap", "TTR", false], ["cheap", "CRP", false], ["mid", "PFKFB3", true], ["mid", "TTR", false], ["strong", "PFKFB3", false]]}
+{"kind": "verdict", "object": "uniprot:Q04206", "ok": false, "paper": "PPR873736", "sentence": "As shown in Figure 4 D , increasing the expression level of HA-ZHX2 progressively increased the amount of p65-ZHX2 complex with concomitant decrease in the amounts of Fg-YAP5SA and TEAD4-GFP associated with Myc-p65.", "subject": "uniprot:Q9Y6X8", "t": "2026-11-30T23:52:03Z", "trail": [["cheap", "p65 (RELA)", true], ["cheap", "TTR", false], ["cheap", "MB", false], ["mid", "p65 (RELA)", false]]}
+{"kind": "verdict", "object": "uniprot:P46937", "ok": false, "paper": "PPR873736", "sentence": "As shown in Figure 4 D , increasing the expression level of HA-ZHX2 progressively increased the amount of p65-ZHX2 complex with concomitant decrease in the amounts of Fg-YAP5SA and TEAD4-GFP associated with Myc-p65.", "subject": "uniprot:Q04206", "t": "2026-11-30T23:52:08Z", "trail": [["cheap", "Fg-YAP5SA (YAP1)", true], ["cheap", "TTR", false], ["cheap", "CRP", false], ["mid", "Fg-YAP5SA (YAP1)", true], ["mid", "TTR", false], ["strong", "Fg-YAP5SA (YAP1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q15561", "ok": false, "paper": "PPR873736", "sentence": "As shown in Figure 4 D , increasing the expression level of HA-ZHX2 progressively increased the amount of p65-ZHX2 complex with concomitant decrease in the amounts of Fg-YAP5SA and TEAD4-GFP associated with Myc-p65.", "subject": "uniprot:Q04206", "t": "2026-11-30T23:52:13Z", "trail": [["cheap", "TEAD4-GFP (TEAD4)", true], ["cheap", "ACTB", false], ["cheap", "ALB", false], ["mid", "TEAD4-GFP (TEAD4)", true], ["mid", "ACTB", false], ["strong", "TEAD4-GFP (TEAD4)", false]]}
+{"kind": "verdict", "object": "uniprot:P04052", "ok": false, "paper": "PPR848110", "sentence": "Co-immunoprecipitation experiments verified the physical interaction between TopI and RNAP II in HeLa cells (Fig. 2d , left panel).", "subject": "uniprot:Q9VH70", "t": "2026-11-30T23:52:16Z", "trail": [["cheap", "RNAP II (phosphorylated, pSer2) (POLR2A)", true], ["cheap", "GCG", false], ["cheap", "LEP", false], ["mid", "RNAP II (phosphorylated, pSer2) (POLR2A)", false]]}
+{"candidates": 5, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 5.0358, "t": "2026-11-30T23:52:16Z"}

@@ -203,3 +203,38 @@
 {"kind": "verdict", "object": "uniprot:P61290", "ok": false, "paper": "PPR886330", "sentence": "Subsequently, pull-down and coimmunoprecipitation analysis demonstrated that both endogenous and exogenous PA28\u03b3 and C1QBP could bind to each other ( Figure 1A, B ; Figure 1\u2014figure supplement 1C, D ).", "subject": "uniprot:O35658", "t": "2026-11-30T23:35:50Z", "trail": [["cheap", "PA28\u03b3 (PSME3)", true], ["cheap", "LEP", false], ["cheap", "ACTB", false], ["mid", "PA28\u03b3 (PSME3)", false]]}
 {"kind": "verdict", "object": "uniprot:P11881", "ok": false, "paper": "PPR915849", "sentence": "IP 3 R1 on the SR interacts with VDAC1 on the outer mitochondrial membrane through the molecular chaperone glucose-regulated protein 75 (GRP75) 18 .", "subject": "uniprot:Q60932", "t": "2026-11-30T23:35:51Z", "trail": [["cheap", "IP 3 R1 (Itpr1)", false]]}
 {"candidates": 9, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.5883, "t": "2026-11-30T23:36:14Z"}
+{"kind": "skip", "paper": "PPR619126", "t": "2026-11-30T23:38:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1022413", "t": "2026-11-30T23:38:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR682874", "t": "2026-11-30T23:38:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR582449", "t": "2026-11-30T23:38:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR753547", "t": "2026-11-30T23:38:19Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1058950", "t": "2026-11-30T23:38:19Z", "why": "no cue window"}
+{"chars": 1200, "kind": "distil", "n": 3, "paper": "PPR767287", "t": "2026-11-30T23:38:21Z"}
+{"code": "unresolved", "gene": "Mdk", "kind": "refuse", "paper": "PPR767287", "partner": "heparin", "t": "2026-11-30T23:38:22Z"}
+{"code": "unresolved", "gene": "Ptn", "kind": "refuse", "paper": "PPR767287", "partner": "heparin", "t": "2026-11-30T23:38:22Z"}
+{"kind": "skip", "paper": "PPR869822", "t": "2026-11-30T23:38:23Z", "why": "no cue window"}
+{"chars": 449, "kind": "distil", "n": 0, "paper": "PPR189222", "t": "2026-11-30T23:38:24Z"}
+{"kind": "skip", "paper": "PPR777557", "t": "2026-11-30T23:38:24Z", "why": "no cue window"}
+{"chars": 1126, "kind": "distil", "n": 0, "paper": "PPR279931", "t": "2026-11-30T23:38:25Z"}
+{"chars": 599, "kind": "distil", "n": 0, "paper": "PPR46057", "t": "2026-11-30T23:38:26Z"}
+{"chars": 2261, "kind": "distil", "n": 0, "paper": "PPR447263", "t": "2026-11-30T23:38:27Z"}
+{"chars": 637, "kind": "distil", "n": 1, "paper": "PPR568772", "t": "2026-11-30T23:38:28Z"}
+{"code": "unresolved", "gene": "Mc1r", "kind": "refuse", "paper": "PPR568772", "partner": "LD211", "t": "2026-11-30T23:38:30Z"}
+{"kind": "skip", "paper": "PPR599924", "t": "2026-11-30T23:38:30Z", "why": "no cue window"}
+{"chars": 2143, "kind": "distil", "n": 3, "paper": "PPR191393", "t": "2026-11-30T23:38:33Z"}
+{"code": "unresolved", "gene": "Aurka", "kind": "refuse", "paper": "PPR191393", "partner": "MLN8237", "t": "2026-11-30T23:38:34Z"}
+{"kind": "skip", "paper": "PPR171323", "t": "2026-11-30T23:38:34Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR108982", "t": "2026-11-30T23:38:34Z", "why": "no cue window"}
+{"chars": 772, "kind": "distil", "n": 0, "paper": "PPR95581", "t": "2026-11-30T23:38:35Z"}
+{"kind": "skip", "paper": "PPR45155", "t": "2026-11-30T23:38:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR226678", "t": "2026-11-30T23:38:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR158712", "t": "2026-11-30T23:38:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR313888", "t": "2026-11-30T23:38:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR183195", "t": "2026-11-30T23:38:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR280650", "t": "2026-11-30T23:38:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR126802", "t": "2026-11-30T23:38:35Z", "why": "no cue window"}
+{"chars": 1665, "kind": "distil", "n": 0, "paper": "PPR114481", "t": "2026-11-30T23:38:35Z"}
+{"kind": "skip", "paper": "PPR74593", "t": "2026-11-30T23:38:35Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P12023", "ok": false, "paper": "PPR767287", "sentence": "Sfrp1 is a notable exception as it only bound A\u03b2 fibrils in this assay.", "subject": "uniprot:Q8C4U3", "t": "2026-11-30T23:38:36Z", "trail": [["cheap", "A\u03b2 fibrils (App)", false]]}
+{"kind": "verdict", "object": "uniprot:A2APB8", "ok": false, "paper": "PPR191393", "sentence": "We concluded from our data that PROTAC-D preferentially depletes the pool of AURKA that associates with TPX2 to govern mitotic spindle length.", "subject": "uniprot:P97477", "t": "2026-11-30T23:38:37Z", "trail": [["cheap", "Tpx2", false]]}
+{"candidates": 2, "kind": "turn", "papers": 28, "released": 0, "sealed": 0, "spent": 4.6142, "t": "2026-11-30T23:38:37Z"}

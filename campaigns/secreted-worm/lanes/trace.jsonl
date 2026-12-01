@@ -265,3 +265,13 @@
 {"kind": "verdict", "object": "uniprot:Q9U2I0", "ok": true, "paper": "PPR201297", "sentence": "These results support our hypothesis that CRH-1 binds this putative CRE in the daf-7 promoter to regulate its expression in ASI neurons.", "subject": "uniprot:P92172", "t": "2026-11-30T23:50:36Z", "trail": [["cheap", "crh-1", true], ["cheap", "TTR", false], ["cheap", "ACTB", false], ["mid", "crh-1", true], ["mid", "TTR", false], ["strong", "crh-1", true], ["strong", "LEP", false]]}
 {"kind": "verdict", "object": "uniprot:P48061", "ok": false, "paper": "PPR613324", "sentence": "Altogether, our results support a model in which CXCL12 secreted by SVZ cortical progenitors binds to ciliary-located CXCR4 receptors on tangentially migrating MGE cells, thereby reducing ciliary cAMP levels.", "subject": "uniprot:P61073", "t": "2026-11-30T23:50:39Z", "trail": [["cheap", "CXCL12 chemokine (CXCL12)", true], ["cheap", "CALM1", false], ["cheap", "HBB", false], ["mid", "CXCL12 chemokine (CXCL12)", false]]}
 {"candidates": 3, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 4.9298, "t": "2026-11-30T23:51:07Z"}
+{"held": false, "kind": "audit", "object": "uniprot:P40091", "paper": "PPR185922", "subject": "uniprot:P19524", "t": "2026-11-30T23:53:30Z"}
+{"chars": 3175, "kind": "distil", "n": 0, "paper": "PPR181237", "t": "2026-11-30T23:53:48Z"}
+{"kind": "skip", "paper": "PPR474224", "t": "2026-11-30T23:53:48Z", "why": "no cue window"}
+{"chars": 3584, "kind": "distil", "n": 4, "paper": "PPR306585", "t": "2026-11-30T23:53:51Z"}
+{"code": "unresolved", "gene": "GPR116", "kind": "refuse", "paper": "PPR306585", "partner": "GPR116", "t": "2026-11-30T23:53:52Z"}
+{"code": "unresolved", "gene": "GPR116", "kind": "refuse", "paper": "PPR306585", "partner": "GPR116", "t": "2026-11-30T23:53:52Z"}
+{"code": "unresolved", "gene": "GPR116", "kind": "refuse", "paper": "PPR306585", "partner": "GPR116", "t": "2026-11-30T23:53:52Z"}
+{"code": "unresolved", "gene": "GPR116", "kind": "refuse", "paper": "PPR306585", "partner": "GPR116", "t": "2026-11-30T23:53:52Z"}
+{"candidates": 0, "kind": "turn", "papers": 3, "released": 0, "sealed": 0, "spent": 5.1045, "t": "2026-11-30T23:53:52Z"}
+{"held": false, "kind": "audit", "object": "uniprot:P49167", "paper": "PPR963499", "subject": "uniprot:Q05468", "t": "2026-11-30T23:56:02Z"}

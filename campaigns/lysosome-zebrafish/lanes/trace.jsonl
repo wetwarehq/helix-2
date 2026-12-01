@@ -104,3 +104,32 @@
 {"kind": "verdict", "object": "uniprot:Q9UIW2", "ok": false, "paper": "PPR406679", "sentence": "NRP1 interaction with co-receptor Plexin-A1 is cysteine dependent As mentioned earlier, NRP1 acts as a ligand for the secreted semaphorins.", "subject": "uniprot:O14786", "t": "2026-11-30T23:35:15Z", "trail": [["cheap", "Plexin-A1 (PLXNA1)", true], ["cheap", "HBB", false], ["cheap", "APOA1", false], ["mid", "Plexin-A1 (PLXNA1)", false]]}
 {"kind": "verdict", "object": "uniprot:Q92949", "ok": false, "paper": "PPR72993", "sentence": "Myc-CDK4 protein purified from bacterial cells was able to bind to glutathione S-transferase (GST)-zFoxj1a but not GST proteins.", "subject": "uniprot:P11802", "t": "2026-11-30T23:35:19Z", "trail": [["cheap", "GST-zFoxj1a (Foxj1)", true], ["cheap", "HBB", false], ["cheap", "TTR", false], ["mid", "GST-zFoxj1a (Foxj1)", false]]}
 {"candidates": 7, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.5657, "t": "2026-11-30T23:35:43Z"}
+{"kind": "skip", "paper": "PPR75282", "t": "2026-12-01T00:47:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR55407", "t": "2026-12-01T00:47:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR68084", "t": "2026-12-01T00:47:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR81030", "t": "2026-12-01T00:47:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR70765", "t": "2026-12-01T00:47:30Z", "why": "no cue window"}
+{"chars": 511, "kind": "distil", "n": 1, "paper": "PPR24378", "t": "2026-12-01T00:47:31Z"}
+{"code": "unresolved", "gene": "NONE", "kind": "refuse", "paper": "PPR24378", "partner": "NONE", "t": "2026-12-01T00:47:31Z"}
+{"kind": "skip", "paper": "PPR66333", "t": "2026-12-01T00:47:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR467074", "t": "2026-12-01T00:47:31Z", "why": "no cue window"}
+{"chars": 1806, "kind": "distil", "n": 1, "paper": "PPR77013", "t": "2026-12-01T00:47:33Z"}
+{"chars": 627, "kind": "distil", "n": 0, "paper": "PPR256236", "t": "2026-12-01T00:47:35Z"}
+{"kind": "skip", "paper": "PPR245602", "t": "2026-12-01T00:47:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR75374", "t": "2026-12-01T00:47:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR69803", "t": "2026-12-01T00:47:35Z", "why": "no cue window"}
+{"chars": 520, "kind": "distil", "n": 0, "paper": "PPR376529", "t": "2026-12-01T00:47:36Z"}
+{"kind": "skip", "paper": "PPR382507", "t": "2026-12-01T00:47:36Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR257942", "t": "2026-12-01T00:47:36Z", "why": "no cue window"}
+{"chars": 451, "kind": "distil", "n": 1, "paper": "PPR16154", "t": "2026-12-01T00:47:37Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR16154", "partner": "sterols", "t": "2026-12-01T00:47:38Z"}
+{"chars": 722, "kind": "distil", "n": 0, "paper": "PPR73259", "t": "2026-12-01T00:47:39Z"}
+{"kind": "skip", "paper": "PPR90528", "t": "2026-12-01T00:47:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR104639", "t": "2026-12-01T00:47:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR54957", "t": "2026-12-01T00:47:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR73137", "t": "2026-12-01T00:47:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR91149", "t": "2026-12-01T00:47:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR46871", "t": "2026-12-01T00:47:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR91875", "t": "2026-12-01T00:47:39Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q9UKG1", "ok": false, "paper": "PPR77013", "sentence": "This screen identified known F&H peptide interactors Ses1, Ses2, and APPL1, as expected, and excluded peptides that we had previously determined using isothermal titration calorimetry (ITC) to be nonspecific ( Swan et al. , 2010 ; Pirruccello et al. , 2011 ) (Supplemental Figure S1), confirming the specificity of the analysis.", "subject": "uniprot:Q01968", "t": "2026-12-01T00:47:40Z", "trail": [["cheap", "APPL1", false]]}
+{"candidates": 1, "kind": "turn", "papers": 25, "released": 0, "sealed": 0, "spent": 5.3713, "t": "2026-12-01T00:47:40Z"}

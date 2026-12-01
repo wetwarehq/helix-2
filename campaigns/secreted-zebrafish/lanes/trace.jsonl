@@ -92,3 +92,43 @@
 {"kind": "verdict", "object": "uniprot:P01137", "ok": false, "paper": "PPR465561", "sentence": "As expected, we observed strong TGF\u03b21-SiR-d12 binding to cells expressing TGFBR2 but not to cells expressing ALK5 (Fig. 3b ).", "subject": "uniprot:P37173", "t": "2026-11-30T22:32:52Z", "trail": [["cheap", "TGF\u03b21 (TGFB1)", true], ["cheap", "GAPDH", false], ["cheap", "ALB", false], ["mid", "TGF\u03b21 (TGFB1)", true], ["mid", "GAPDH", false], ["strong", "TGF\u03b21 (TGFB1)", false]]}
 {"kind": "verdict", "object": "uniprot:Q9UK05", "ok": true, "paper": "PPR465561", "sentence": "Similarly, the BMP9-high affinity receptor ALK1 strongly increased binding of BMP9-SiR-d12, while ACVR2B, which was shown by SPR to exhibit a similar high picomolar affinity (ALK1-Fc K D = 31.3 pM, ACVR2B-Fc K D = 33.0 pM) 12 , failed in binding BMP9-SiR-d12 (Fig. 3b, c ).", "subject": "uniprot:P37023", "t": "2026-11-30T22:32:58Z", "trail": [["cheap", "ALK1 (ACVRL1)", true], ["cheap", "APOA1", false], ["cheap", "GCG", false], ["mid", "ALK1 (ACVRL1)", true], ["mid", "APOA1", false], ["strong", "ALK1 (ACVRL1)", true], ["strong", "CRP", false]]}
 {"candidates": 2, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 2.8554, "t": "2026-11-30T22:33:29Z"}
+{"kind": "skip", "paper": "PPR420706", "t": "2026-11-30T23:19:03Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 1, "released": 0, "sealed": 0, "spent": 4.0402, "t": "2026-11-30T23:19:03Z"}
+{"kind": "skip", "paper": "PPR780221", "t": "2026-11-30T23:25:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR981241", "t": "2026-11-30T23:25:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR539273", "t": "2026-11-30T23:25:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR924079", "t": "2026-11-30T23:25:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR552252", "t": "2026-11-30T23:25:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR574977", "t": "2026-11-30T23:25:11Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1011717", "t": "2026-11-30T23:25:11Z", "why": "no cue window"}
+{"chars": 226, "kind": "distil", "n": 0, "paper": "PPR435224", "t": "2026-11-30T23:25:12Z"}
+{"kind": "skip", "paper": "PPR827597", "t": "2026-11-30T23:25:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR706874", "t": "2026-11-30T23:25:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR859680", "t": "2026-11-30T23:25:12Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR312462", "t": "2026-11-30T23:25:12Z", "why": "no cue window"}
+{"chars": 917, "kind": "distil", "n": 0, "paper": "PPR600347", "t": "2026-11-30T23:25:13Z"}
+{"kind": "skip", "paper": "PPR754157", "t": "2026-11-30T23:25:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR920771", "t": "2026-11-30T23:25:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR504164", "t": "2026-11-30T23:25:13Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR701927", "t": "2026-11-30T23:25:13Z", "why": "no cue window"}
+{"chars": 734, "kind": "distil", "n": 0, "paper": "PPR496357", "t": "2026-11-30T23:25:14Z"}
+{"kind": "skip", "paper": "PPR819445", "t": "2026-11-30T23:25:14Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR694542", "t": "2026-11-30T23:25:14Z", "why": "no cue window"}
+{"chars": 840, "kind": "distil", "n": 0, "paper": "PPR98850", "t": "2026-11-30T23:25:15Z"}
+{"chars": 1228, "kind": "distil", "n": 1, "paper": "PPR388034", "t": "2026-11-30T23:25:16Z"}
+{"kind": "skip", "paper": "PPR653237", "t": "2026-11-30T23:25:17Z", "why": "no cue window"}
+{"chars": 2462, "kind": "distil", "n": 1, "paper": "PPR228319", "t": "2026-11-30T23:25:18Z"}
+{"kind": "skip", "paper": "PPR989047", "t": "2026-11-30T23:25:20Z", "why": "no cue window"}
+{"chars": 528, "kind": "distil", "n": 0, "paper": "PPR699985", "t": "2026-11-30T23:25:21Z"}
+{"kind": "skip", "paper": "PPR779377", "t": "2026-11-30T23:25:21Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR613976", "t": "2026-11-30T23:25:21Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR620627", "t": "2026-11-30T23:25:21Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR339106", "t": "2026-11-30T23:25:21Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q9NQB0", "ok": false, "paper": "PPR388034", "sentence": "Similarly, the administration of ICRT 14 or ICG-001, the Wnt inhibitor that perturbs the interaction between \u03b2-catenin and TCF, impedes the nephron regeneration, which was neither rescued by the dmPGE2 injection ( Figure 6B\u2013E, H\u2013L ).", "subject": "uniprot:P35222", "t": "2026-11-30T23:25:22Z", "trail": [["cheap", "TCF (tcf7l2)", false]]}
+{"kind": "verdict", "object": "uniprot:P34741", "ok": false, "paper": "PPR228319", "sentence": "The results suggest reduced affinity of Vax1 AA for HS sugars compared with Vax1, together with a result that shows the impaired interaction between Vax1 AA and syndecan-2 (Sdc2) HSPG (Fig. 1e ).", "subject": "uniprot:Q5SQQ9", "t": "2026-11-30T23:25:23Z", "trail": [["cheap", "syndecan-2 (Sdc2) HSPG (Sdc2)", false]]}
+{"candidates": 2, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 4.1973, "t": "2026-11-30T23:25:23Z"}
+{"kind": "skip", "paper": "PPR900737", "t": "2026-11-30T23:36:59Z", "why": "no cue window"}
+{"chars": 1480, "kind": "distil", "n": 0, "paper": "PPR313231", "t": "2026-11-30T23:37:00Z"}
+{"chars": 957, "kind": "distil", "n": 0, "paper": "PPR415069", "t": "2026-11-30T23:37:01Z"}
+{"kind": "skip", "paper": "PPR24053", "t": "2026-11-30T23:37:01Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 4, "released": 0, "sealed": 0, "spent": 4.5913, "t": "2026-11-30T23:37:01Z"}

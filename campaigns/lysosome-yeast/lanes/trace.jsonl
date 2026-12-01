@@ -70,3 +70,23 @@
 {"kind": "verdict", "object": "uniprot:Q12527", "ok": false, "paper": "PPR398018", "sentence": "When this truncation was introduced into the NanoBiT system, the Atg32 mutant (\u0394151\u2013200) interacted with Atg11 14\u201318-fold more strongly than the full-length protein in the presence of Get1, and at near WT levels even in the absence of Get1 ( Fig 2D ).", "subject": "uniprot:P40458", "t": "2026-11-30T23:26:25Z", "trail": [["cheap", "ATG11", true], ["cheap", "CALM1", false], ["cheap", "ACTB", false], ["mid", "ATG11", false]]}
 {"kind": "verdict", "object": "uniprot:P32939", "ok": false, "paper": "PPR20541", "sentence": "Gdi1 selectively binds and extracts inactive Rab from isolated membranes, allowing us to separate the pool of soluble rGdi1-bound inactive Ypt7 from membrane bound (presumably active) Ypt7 by differential centrifugation ( Brett et al ., 2008 ).", "subject": "uniprot:P39958", "t": "2026-11-30T23:26:31Z", "trail": [["cheap", "inactive Ypt7 (YPT7)", true], ["cheap", "LEP", false], ["cheap", "TTR", false], ["mid", "inactive Ypt7 (YPT7)", true], ["mid", "LEP", false], ["strong", "inactive Ypt7 (YPT7)", false]]}
 {"candidates": 10, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.327, "t": "2026-11-30T23:26:40Z"}
+{"chars": 766, "kind": "distil", "n": 0, "paper": "PPR11316", "t": "2026-12-01T00:01:47Z"}
+{"kind": "skip", "paper": "PPR21015", "t": "2026-12-01T00:01:47Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 2, "released": 0, "sealed": 0, "spent": 5.3146, "t": "2026-12-01T00:01:47Z"}
+{"chars": 338, "kind": "distil", "n": 1, "paper": "PPR46916", "t": "2026-12-01T00:47:42Z"}
+{"chars": 954, "kind": "distil", "n": 0, "paper": "PPR449562", "t": "2026-12-01T00:47:43Z"}
+{"chars": 1543, "kind": "distil", "n": 2, "paper": "PPR138747", "t": "2026-12-01T00:47:44Z"}
+{"kind": "skip", "paper": "PPR260054", "t": "2026-12-01T00:47:44Z", "why": "no cue window"}
+{"chars": 3388, "kind": "distil", "n": 3, "paper": "PPR71316", "t": "2026-12-01T00:47:46Z"}
+{"code": "unresolved", "gene": "NPC2", "kind": "refuse", "paper": "PPR71316", "partner": "LBPA", "t": "2026-12-01T00:47:47Z"}
+{"code": "unresolved", "gene": "NPC2", "kind": "refuse", "paper": "PPR71316", "partner": "LBPA", "t": "2026-12-01T00:47:47Z"}
+{"code": "unresolved", "gene": "NPC2", "kind": "refuse", "paper": "PPR71316", "partner": "PC", "t": "2026-12-01T00:47:48Z"}
+{"chars": 537, "kind": "distil", "n": 2, "paper": "PPR618128", "t": "2026-12-01T00:47:50Z"}
+{"code": "unresolved", "gene": "grlD", "kind": "refuse", "paper": "PPR618128", "partner": "polyphosphate", "t": "2026-12-01T00:47:52Z"}
+{"code": "unresolved", "gene": "i6kA", "kind": "refuse", "paper": "PPR618128", "partner": "polyphosphate", "t": "2026-12-01T00:47:53Z"}
+{"kind": "skip", "paper": "PPR82424", "t": "2026-12-01T00:47:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR430786", "t": "2026-12-01T00:47:53Z", "why": "no cue window"}
+{"chars": 2943, "kind": "distil", "n": 1, "paper": "PPR28595", "t": "2026-12-01T00:47:54Z"}
+{"code": "unresolved", "gene": "COPI", "kind": "refuse", "paper": "PPR28595", "partner": "K63-linked polyubiquitin", "t": "2026-12-01T00:47:54Z"}
+{"chars": 1981, "kind": "distil", "n": 2, "paper": "PPR78687", "t": "2026-12-01T00:47:56Z"}
+{"chars": 699, "kind": "distil", "n": 4, "paper": "PPR111864", "t": "2026-12-01T00:47:59Z"}

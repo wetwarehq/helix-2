@@ -15,6 +15,7 @@
     "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
   },
   "cursor": {
-    "(\"cytoskeleton\" AND \"Escherichia coli\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIQBqvwCg1MjgzMzAzNA=="
+    "(\"cytoskeleton\" AND \"Escherichia coli\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIQBqvwCg1MjgzMzAzNA==",
+    "(\"cytoskeleton\" AND \"Escherichia coli\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"CAMK2A\" OR \"DYRK1A\" OR \"FGFR2\" OR \"FMR1\" OR \"INKA2\" OR \"LMO4\" OR \"SFPQ\" OR \"TARDBP\" OR \"lin-2\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "*"
   }
 }

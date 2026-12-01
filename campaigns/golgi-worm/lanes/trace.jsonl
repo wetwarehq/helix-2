@@ -116,3 +116,21 @@
 {"kind": "verdict", "object": "uniprot:P35080", "ok": false, "paper": "PPR188054", "sentence": "We conclude that human NAA80 binds specifically to PFN2 and that this binding is mediated through a polyproline stretch located at residues 259-272.", "subject": "uniprot:Q93015", "t": "2026-11-30T22:33:45Z", "trail": [["cheap", "PFN2", true], ["cheap", "APOA1", false], ["cheap", "TTR", false], ["mid", "PFN2", false]]}
 {"kind": "verdict", "object": "uniprot:P60709", "ok": false, "paper": "PPR188054", "sentence": "Although NAA80 can also bind actin, the actin/NAA80 interaction is not essential for NAA80/profilin binding, providing further evidence that these interactions occur at different interfaces ( 38 ).", "subject": "uniprot:Q93015", "t": "2026-11-30T22:33:46Z", "trail": [["cheap", "actin (ACTB)", false]]}
 {"candidates": 9, "kind": "turn", "papers": 30, "released": 3, "sealed": 4, "spent": 2.9619, "t": "2026-11-30T22:34:36Z"}
+{"kind": "skip", "paper": "PPR706949", "t": "2026-11-30T23:46:59Z", "why": "no cue window"}
+{"chars": 2804, "kind": "distil", "n": 4, "paper": "PPR18894", "t": "2026-11-30T23:47:01Z"}
+{"kind": "skip", "paper": "PPR489536", "t": "2026-11-30T23:47:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR111028", "t": "2026-11-30T23:47:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR548890", "t": "2026-11-30T23:47:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR30333", "t": "2026-11-30T23:47:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR211730", "t": "2026-11-30T23:47:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR208060", "t": "2026-11-30T23:47:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR192409", "t": "2026-11-30T23:47:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR66613", "t": "2026-11-30T23:47:05Z", "why": "no cue window"}
+{"chars": 664, "kind": "distil", "n": 0, "paper": "PPR19977", "t": "2026-11-30T23:47:06Z"}
+{"kind": "skip", "paper": "PPR451143", "t": "2026-11-30T23:47:06Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR70686", "t": "2026-11-30T23:47:06Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q96EX3", "ok": false, "paper": "PPR18894", "sentence": "WT WDR60 also bound effectively to WDR34 and, notably, this interaction was very similar with the HA-WDR60[T749M] or [Q631*] mutants ( Figure 7G ).", "subject": "uniprot:Q8WVS4", "t": "2026-11-30T23:47:08Z", "trail": [["cheap", "WDR34", true], ["cheap", "LEP", false], ["cheap", "GCG", false], ["mid", "WDR34", false]]}
+{"kind": "verdict", "object": "uniprot:Q96RY7", "ok": false, "paper": "PPR18894", "sentence": "We found that WT WDR60 can bind to IFT140, IFT88, and IFT57; WDR60[T749M] binds to all 3 IFT subunits tested but binds less well to IFT140 ( Figure 7H ).", "subject": "uniprot:Q8WVS4", "t": "2026-11-30T23:47:13Z", "trail": [["cheap", "IFT140", true], ["cheap", "GCG", false], ["cheap", "APOA1", false], ["mid", "IFT140", true], ["mid", "GCG", false], ["strong", "IFT140", false]]}
+{"kind": "verdict", "object": "uniprot:Q8IVD9", "ok": false, "paper": "PPR18894", "sentence": "As expected, NudCD3 did not bind to HA-WDR60[Q631*] lacking the WD repeat domain ( Figure 7F ).", "subject": "uniprot:Q8WVS4", "t": "2026-11-30T23:47:14Z", "trail": [["cheap", "NUDCD3", false]]}
+{"kind": "verdict", "object": "uniprot:Q8NEZ3", "ok": false, "paper": "PPR18894", "sentence": "Two IFT-A components (WDR19/IFT144 and WDR35/IFT121) and two BBSome components (BBS7 and BBS9) were identified to interact with HA-WDR34 and their binding to HA-WDR34 was reduced in the absence of WDR60.", "subject": "uniprot:Q96EX3", "t": "2026-11-30T23:47:15Z", "trail": [["cheap", "WDR19/IFT144 (WDR19)", false]]}
+{"candidates": 4, "kind": "turn", "papers": 13, "released": 0, "sealed": 0, "spent": 4.8528, "t": "2026-11-30T23:47:15Z"}

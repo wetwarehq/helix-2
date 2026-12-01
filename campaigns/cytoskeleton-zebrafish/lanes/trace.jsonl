@@ -90,3 +90,14 @@
 {"kind": "verdict", "object": "uniprot:Q5U651", "ok": false, "paper": "PPR856700", "sentence": "Rasip1 and Krit1 (CCM1), another key regulator of Rho GTPases, bind to different sites on the cytoplasmic domain of Heg1, a transmembrane protein (Fig. 8A ) 30 , 31 .", "subject": "uniprot:Q9ULI3", "t": "2026-11-30T22:57:07Z", "trail": [["cheap", "rasip1", true], ["cheap", "CRP", false], ["cheap", "GAPDH", false], ["mid", "rasip1", true], ["mid", "CRP", false], ["strong", "rasip1", false]]}
 {"kind": "verdict", "object": "uniprot:O00522", "ok": false, "paper": "PPR856700", "sentence": "Rasip1 and Krit1 (CCM1), another key regulator of Rho GTPases, bind to different sites on the cytoplasmic domain of Heg1, a transmembrane protein (Fig. 8A ) 30 , 31 .", "subject": "uniprot:Q9ULI3", "t": "2026-11-30T22:57:11Z", "trail": [["cheap", "heg1", true], ["cheap", "GAPDH", false], ["cheap", "CALM1", false], ["mid", "heg1", true], ["mid", "GAPDH", false], ["strong", "heg1", false]]}
 {"candidates": 13, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.5763, "t": "2026-11-30T22:57:25Z"}
+{"held": true, "kind": "audit", "object": "uniprot:P38623", "paper": "PPR11636", "subject": "uniprot:P06776", "t": "2026-11-30T22:58:26Z"}
+{"kind": "skip", "paper": "PPR734923", "t": "2026-11-30T22:58:49Z", "why": "no cue window"}
+{"chars": 530, "kind": "distil", "n": 1, "paper": "PPR701134", "t": "2026-11-30T22:58:50Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR701134", "partner": "HTT", "t": "2026-11-30T22:58:50Z"}
+{"kind": "skip", "paper": "PPR213499", "t": "2026-11-30T22:58:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR706166", "t": "2026-11-30T22:58:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR112210", "t": "2026-11-30T22:58:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR31549", "t": "2026-11-30T22:58:50Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 6, "released": 0, "sealed": 0, "spent": 3.6074, "t": "2026-11-30T22:58:50Z"}
+{"chars": 1286, "kind": "distil", "n": 0, "paper": "PPR82482", "t": "2026-11-30T23:53:52Z"}
+{"candidates": 0, "kind": "turn", "papers": 1, "released": 0, "sealed": 0, "spent": 5.1046, "t": "2026-11-30T23:53:52Z"}

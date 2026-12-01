@@ -63,3 +63,33 @@
 {"kind": "verdict", "object": "uniprot:P51610", "ok": true, "paper": "PPR380966", "sentence": "Furthermore, a pull-down analysis with Flag antibody showed that the identified Morn2 and HCFC1 domain can interact with the Cpne4 vWA domain while Tox3 does not ( Fig 4H ; n = 5 for HCFC1, n = 4 for Morn2, n = 3 for Tox3).", "subject": "uniprot:Q96A23", "t": "2026-11-30T22:14:46Z", "trail": [["cheap", "HCFC1", true], ["cheap", "CALM1", false], ["cheap", "GCG", false], ["mid", "HCFC1", true], ["mid", "CALM1", false], ["strong", "HCFC1", true], ["strong", "GAPDH", false]]}
 {"kind": "verdict", "object": "uniprot:Q502X0", "ok": false, "paper": "PPR380966", "sentence": "Furthermore, a pull-down analysis with Flag antibody showed that the identified Morn2 and HCFC1 domain can interact with the Cpne4 vWA domain while Tox3 does not ( Fig 4H ; n = 5 for HCFC1, n = 4 for Morn2, n = 3 for Tox3).", "subject": "uniprot:Q96A23", "t": "2026-11-30T22:14:49Z", "trail": [["cheap", "MORN2", true], ["cheap", "LEP", false], ["cheap", "GAPDH", false], ["mid", "MORN2", false]]}
 {"candidates": 25, "kind": "turn", "papers": 30, "released": 6, "sealed": 11, "spent": 2.3395, "t": "2026-11-30T22:16:26Z"}
+{"kind": "skip", "paper": "PPR391111", "t": "2026-11-30T22:44:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR243686", "t": "2026-11-30T22:44:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR177201", "t": "2026-11-30T22:44:04Z", "why": "no cue window"}
+{"chars": 1647, "kind": "distil", "n": 0, "paper": "PPR93220", "t": "2026-11-30T22:44:05Z"}
+{"chars": 344, "kind": "distil", "n": 0, "paper": "PPR14211", "t": "2026-11-30T22:44:06Z"}
+{"kind": "skip", "paper": "PPR23454", "t": "2026-11-30T22:44:06Z", "why": "no cue window"}
+{"chars": 519, "kind": "distil", "n": 0, "paper": "PPR455870", "t": "2026-11-30T22:44:07Z"}
+{"kind": "skip", "paper": "PPR439701", "t": "2026-11-30T22:44:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR521756", "t": "2026-11-30T22:44:07Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR171840", "t": "2026-11-30T22:44:07Z", "why": "no cue window"}
+{"chars": 638, "kind": "distil", "n": 0, "paper": "PPR81646", "t": "2026-11-30T22:44:08Z"}
+{"kind": "skip", "paper": "PPR163534", "t": "2026-11-30T22:44:08Z", "why": "no cue window"}
+{"chars": 704, "kind": "distil", "n": 0, "paper": "PPR7696", "t": "2026-11-30T22:44:09Z"}
+{"chars": 955, "kind": "distil", "n": 0, "paper": "PPR10329", "t": "2026-11-30T22:44:10Z"}
+{"kind": "skip", "paper": "PPR440513", "t": "2026-11-30T22:44:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR84667", "t": "2026-11-30T22:44:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR58045", "t": "2026-11-30T22:44:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR398991", "t": "2026-11-30T22:44:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR134099", "t": "2026-11-30T22:44:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR264319", "t": "2026-11-30T22:44:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR23033", "t": "2026-11-30T22:44:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR157874", "t": "2026-11-30T22:44:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR79567", "t": "2026-11-30T22:44:10Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR28851", "t": "2026-11-30T22:44:10Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 24, "released": 0, "sealed": 0, "spent": 3.1116, "t": "2026-11-30T22:44:10Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 3.6069, "t": "2026-11-30T22:58:31Z"}
+{"held": true, "kind": "audit", "object": "uniprot:Q9EQH3", "paper": "PPR863647", "subject": "uniprot:P49769", "t": "2026-11-30T23:02:21Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 3.7904, "t": "2026-11-30T23:08:08Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 4.0402, "t": "2026-11-30T23:18:40Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 4.3947, "t": "2026-11-30T23:28:30Z"}

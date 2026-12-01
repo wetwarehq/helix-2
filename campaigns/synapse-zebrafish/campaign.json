@@ -1,0 +1,24 @@
+{
+  "campaign": 2,
+  "id": "synapse-zebrafish",
+  "steward": "mc",
+  "endpoint": "https://getwetware.xyz",
+  "frontier": {
+    "compartment": "synapse",
+    "locationTerm": "synapse",
+    "organism": 7955,
+    "organismName": "zebrafish",
+    "query": "\"synapse\" AND \"zebrafish\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")"
+  },
+  "gate": {
+    "read": "fulltext-claim-checked",
+    "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
+  },
+  "cursor": {
+    "(\"synapse\" AND \"zebrafish\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:PPR AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:\"cc by\" AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\" AND HAS_PUBLISHED_VERSION:Y": "*",
+    "(\"synapse\" AND \"zebrafish\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIQAANwCg0OTU5MTMzMQ==",
+    "(\"synapse\" AND \"zebrafish\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"ACC1\" OR \"Aifm1\" OR \"App\" OR \"BRL1\" OR \"FIS1\" OR \"HMGB1\" OR \"NDUFA9\" OR \"NDUFS2\" OR \"PIEZO2\" OR \"Rapgef3\" OR \"Setdb1\" OR \"Usp7\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIPz+XAig0MTc4MjMyNQ==",
+    "(\"synapse\" AND \"zebrafish\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"ABP1\" OR \"ACC1\" OR \"AP2B1\" OR \"ART1\" OR \"ATG5\" OR \"Aifm1\" OR \"App\" OR \"BRL1\" OR \"FGFR2\" OR \"FIS1\" OR \"HMGB1\" OR \"MYO2\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIPz+T8Cg0MTc4MjMyNQ==",
+    "(\"synapse\" AND \"zebrafish\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"ABP1\" OR \"ACC1\" OR \"AP2B1\" OR \"ART1\" OR \"ATG5\" OR \"Aifm1\" OR \"App\" OR \"BRL1\" OR \"Dvl2\" OR \"FGFR2\" OR \"FIS1\" OR \"HMGB1\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIPz+ENCg0MTc4MjMyNQ=="
+  }
+}

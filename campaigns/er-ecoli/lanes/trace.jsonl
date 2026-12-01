@@ -278,3 +278,10 @@
 {"kind": "verdict", "object": "uniprot:Q14289", "ok": false, "paper": "PPR513227", "sentence": "The GST fusion protein covering the loop between domains II and III of \u03b1 1 1.2 specifically pulled down Pyk2 ( Figure 7C, D ) indicating that Pyk2 directly binds to this region of the \u03b1 1 subunit.", "subject": "uniprot:Q13936", "t": "2026-11-30T23:58:40Z", "trail": [["cheap", "Pyk2 (PTK2B)", true], ["cheap", "ALB", false], ["cheap", "GCG", false], ["mid", "Pyk2 (PTK2B)", false]]}
 {"kind": "verdict", "object": "uniprot:P55072", "ok": true, "paper": "PPR164812", "sentence": "In States I and II, Npl4 binds to the D1 ring of p97 using zinc finger motif 1 (ZF1, purple), whereas in State III, Npl4 binds to the same hydrophobic groove of the D1 ring using zinc finger motif 2 (ZF2, green).", "subject": "uniprot:Q8TAT6", "t": "2026-11-30T23:58:45Z", "trail": [["cheap", "p97 (VCP)", true], ["cheap", "HBB", false], ["cheap", "CRP", false], ["mid", "p97 (VCP)", true], ["mid", "HBB", false], ["strong", "p97 (VCP)", true], ["strong", "ACTB", false]]}
 {"candidates": 5, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 5.255, "t": "2026-11-30T23:58:56Z"}
+{"kind": "skip", "paper": "PPR160882", "t": "2026-12-01T00:01:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR402600", "t": "2026-12-01T00:01:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR460793", "t": "2026-12-01T00:01:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR90020", "t": "2026-12-01T00:01:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR339073", "t": "2026-12-01T00:01:56Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR85055", "t": "2026-12-01T00:01:56Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 6, "released": 0, "sealed": 0, "spent": 5.3146, "t": "2026-12-01T00:01:56Z"}

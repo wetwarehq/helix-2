@@ -1,0 +1,24 @@
+{
+  "campaign": 2,
+  "id": "nucleus-worm",
+  "steward": "mc",
+  "endpoint": "https://getwetware.xyz",
+  "frontier": {
+    "compartment": "nucleus",
+    "locationTerm": "nucleus",
+    "organism": 6239,
+    "organismName": "Caenorhabditis elegans",
+    "query": "\"nucleus\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")"
+  },
+  "gate": {
+    "read": "fulltext-claim-checked",
+    "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
+  },
+  "cursor": {
+    "(\"nucleus\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:PPR AND HAS_FT:Y AND OPEN_ACCESS:Y AND LICENSE:\"cc by\" AND (PUBLISHER:\"bioRxiv\" OR PUBLISHER:\"medRxiv\") NOT PUB_TYPE:\"Preprint-withdrawal\" NOT PUB_TYPE:\"Preprint-removal\" AND HAS_PUBLISHED_VERSION:Y": "AoIIP/EUiCg0MzQ5NzgzMw==",
+    "(\"nucleus\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"NSD1\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "*",
+    "(\"nucleus\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"IRS2\" OR \"Rap1\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "*",
+    "(\"nucleus\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIQAudLig0NjI5NzA5MQ==",
+    "(\"nucleus\" AND \"elegans\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"DEPTOR\" OR \"DFCP1\" OR \"GSAP\" OR \"IRS2\" OR \"MAP4K3\" OR \"Rap1\" OR \"pid-1\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "*"
+  }
+}

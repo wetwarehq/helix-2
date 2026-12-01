@@ -1,44 +1,642 @@
 {
  "membrane-human": [
+  "cytoplasm-mouse",
+  "cytoskeleton-yeast",
+  "er-arabidopsis",
+  "lysosome-human",
+  "mitochondrion-human",
+  "synapse-mouse"
+ ],
+ "membrane-mouse": [
+  "cytoplasm-arabidopsis",
+  "golgi-arabidopsis",
+  "golgi-human",
+  "lysosome-human",
+  "mitochondrion-yeast",
+  "synapse-zebrafish"
+ ],
+ "membrane-yeast": [
   "cytoplasm-human",
-  "cytoplasm-yeast",
-  "mitochondrion-mouse",
+  "golgi-yeast",
+  "mitochondrion-yeast",
+  "nucleus-ecoli",
+  "nucleus-mouse",
+  "secreted-worm"
+ ],
+ "membrane-ecoli": [
+  "cytoplasm-worm",
+  "er-arabidopsis",
+  "golgi-ecoli",
+  "lysosome-arabidopsis",
+  "mitochondrion-yeast",
+  "nucleus-human"
+ ],
+ "membrane-arabidopsis": [
+  "cytoplasm-worm",
+  "golgi-human",
+  "membrane-fly",
   "nucleus-human",
-  "secreted-human"
+  "secreted-zebrafish",
+  "synapse-fly"
+ ],
+ "membrane-zebrafish": [
+  "cytoplasm-worm",
+  "cytoskeleton-fly",
+  "golgi-ecoli",
+  "lysosome-arabidopsis",
+  "mitochondrion-worm",
+  "secreted-mouse"
+ ],
+ "membrane-fly": [
+  "golgi-mouse",
+  "membrane-arabidopsis",
+  "mitochondrion-mouse",
+  "nucleus-worm",
+  "nucleus-yeast",
+  "secreted-ecoli"
+ ],
+ "membrane-worm": [
+  "cytoplasm-ecoli",
+  "er-ecoli",
+  "golgi-yeast",
+  "lysosome-mouse",
+  "nucleus-ecoli",
+  "secreted-arabidopsis"
  ],
  "nucleus-human": [
-  "cytoplasm-human",
-  "cytoplasm-yeast",
-  "membrane-human",
+  "cytoskeleton-mouse",
+  "er-yeast",
+  "membrane-arabidopsis",
+  "membrane-ecoli",
+  "secreted-human",
+  "secreted-worm"
+ ],
+ "nucleus-mouse": [
+  "cytoplasm-zebrafish",
+  "er-human",
+  "membrane-yeast",
+  "secreted-ecoli",
+  "secreted-mouse",
+  "synapse-zebrafish"
+ ],
+ "nucleus-yeast": [
+  "cytoplasm-fly",
+  "cytoskeleton-zebrafish",
+  "membrane-fly",
+  "mitochondrion-yeast",
+  "secreted-ecoli",
+  "synapse-arabidopsis"
+ ],
+ "nucleus-ecoli": [
+  "cytoskeleton-zebrafish",
+  "lysosome-arabidopsis",
+  "membrane-worm",
+  "membrane-yeast",
+  "secreted-zebrafish",
+  "synapse-yeast"
+ ],
+ "nucleus-arabidopsis": [
+  "cytoplasm-fly",
+  "cytoskeleton-mouse",
+  "mitochondrion-arabidopsis",
+  "secreted-arabidopsis",
+  "secreted-mouse",
+  "synapse-ecoli"
+ ],
+ "nucleus-zebrafish": [
+  "cytoplasm-ecoli",
+  "er-ecoli",
+  "er-zebrafish",
   "mitochondrion-mouse",
-  "secreted-human"
+  "secreted-mouse",
+  "synapse-arabidopsis"
+ ],
+ "nucleus-fly": [
+  "cytoskeleton-ecoli",
+  "cytoskeleton-mouse",
+  "er-arabidopsis",
+  "er-human",
+  "er-mouse",
+  "secreted-arabidopsis"
+ ],
+ "nucleus-worm": [
+  "cytoskeleton-fly",
+  "er-fly",
+  "lysosome-fly",
+  "membrane-fly",
+  "mitochondrion-worm",
+  "secreted-ecoli"
  ],
  "cytoplasm-human": [
+  "cytoskeleton-worm",
+  "golgi-worm",
+  "lysosome-yeast",
+  "membrane-yeast",
+  "secreted-yeast",
+  "synapse-fly"
+ ],
+ "cytoplasm-mouse": [
   "cytoplasm-yeast",
+  "cytoskeleton-worm",
+  "er-ecoli",
+  "er-mouse",
   "membrane-human",
-  "mitochondrion-mouse",
-  "nucleus-human",
-  "secreted-human"
+  "secreted-fly"
  ],
  "cytoplasm-yeast": [
-  "cytoplasm-human",
-  "membrane-human",
-  "mitochondrion-mouse",
-  "nucleus-human",
+  "cytoplasm-mouse",
+  "cytoskeleton-mouse",
+  "cytoskeleton-zebrafish",
+  "golgi-ecoli",
+  "lysosome-mouse",
+  "synapse-fly"
+ ],
+ "cytoplasm-ecoli": [
+  "cytoskeleton-human",
+  "golgi-arabidopsis",
+  "golgi-yeast",
+  "lysosome-mouse",
+  "membrane-worm",
+  "nucleus-zebrafish"
+ ],
+ "cytoplasm-arabidopsis": [
+  "cytoplasm-worm",
+  "cytoskeleton-worm",
+  "er-yeast",
+  "golgi-human",
+  "membrane-mouse",
+  "mitochondrion-fly"
+ ],
+ "cytoplasm-zebrafish": [
+  "er-mouse",
+  "er-yeast",
+  "golgi-fly",
+  "mitochondrion-human",
+  "nucleus-mouse",
   "secreted-human"
+ ],
+ "cytoplasm-fly": [
+  "er-ecoli",
+  "lysosome-zebrafish",
+  "mitochondrion-fly",
+  "nucleus-arabidopsis",
+  "nucleus-yeast",
+  "synapse-fly"
+ ],
+ "cytoplasm-worm": [
+  "cytoplasm-arabidopsis",
+  "er-fly",
+  "lysosome-ecoli",
+  "membrane-arabidopsis",
+  "membrane-ecoli",
+  "membrane-zebrafish"
+ ],
+ "mitochondrion-human": [
+  "cytoplasm-zebrafish",
+  "cytoskeleton-human",
+  "cytoskeleton-zebrafish",
+  "er-worm",
+  "membrane-human",
+  "secreted-ecoli"
  ],
  "mitochondrion-mouse": [
-  "cytoplasm-human",
-  "cytoplasm-yeast",
-  "membrane-human",
-  "nucleus-human",
-  "secreted-human"
+  "er-worm",
+  "er-yeast",
+  "golgi-zebrafish",
+  "membrane-fly",
+  "mitochondrion-zebrafish",
+  "nucleus-zebrafish"
  ],
- "secreted-human": [
-  "cytoplasm-human",
-  "cytoplasm-yeast",
-  "membrane-human",
+ "mitochondrion-yeast": [
+  "cytoskeleton-arabidopsis",
+  "membrane-ecoli",
+  "membrane-mouse",
+  "membrane-yeast",
+  "nucleus-yeast",
+  "synapse-human"
+ ],
+ "mitochondrion-ecoli": [
+  "er-arabidopsis",
+  "golgi-zebrafish",
+  "lysosome-fly",
+  "lysosome-yeast",
+  "synapse-mouse",
+  "synapse-zebrafish"
+ ],
+ "mitochondrion-arabidopsis": [
+  "er-zebrafish",
+  "golgi-mouse",
+  "lysosome-worm",
+  "nucleus-arabidopsis",
+  "synapse-arabidopsis",
+  "synapse-ecoli"
+ ],
+ "mitochondrion-zebrafish": [
+  "cytoskeleton-fly",
+  "er-ecoli",
+  "er-fly",
+  "er-worm",
+  "lysosome-ecoli",
+  "mitochondrion-mouse"
+ ],
+ "mitochondrion-fly": [
+  "cytoplasm-arabidopsis",
+  "cytoplasm-fly",
+  "cytoskeleton-worm",
+  "secreted-arabidopsis",
+  "synapse-ecoli",
+  "synapse-worm"
+ ],
+ "mitochondrion-worm": [
+  "cytoskeleton-zebrafish",
+  "er-mouse",
+  "golgi-worm",
+  "lysosome-zebrafish",
+  "membrane-zebrafish",
+  "nucleus-worm"
+ ],
+ "er-human": [
+  "cytoskeleton-fly",
+  "cytoskeleton-worm",
+  "lysosome-yeast",
+  "nucleus-fly",
+  "nucleus-mouse",
+  "secreted-arabidopsis"
+ ],
+ "er-mouse": [
+  "cytoplasm-mouse",
+  "cytoplasm-zebrafish",
+  "golgi-human",
+  "mitochondrion-worm",
+  "nucleus-fly",
+  "secreted-yeast"
+ ],
+ "er-yeast": [
+  "cytoplasm-arabidopsis",
+  "cytoplasm-zebrafish",
+  "lysosome-worm",
+  "lysosome-yeast",
   "mitochondrion-mouse",
   "nucleus-human"
+ ],
+ "er-ecoli": [
+  "cytoplasm-fly",
+  "cytoplasm-mouse",
+  "lysosome-zebrafish",
+  "membrane-worm",
+  "mitochondrion-zebrafish",
+  "nucleus-zebrafish"
+ ],
+ "er-arabidopsis": [
+  "golgi-fly",
+  "membrane-ecoli",
+  "membrane-human",
+  "mitochondrion-ecoli",
+  "nucleus-fly",
+  "secreted-yeast"
+ ],
+ "er-zebrafish": [
+  "cytoskeleton-ecoli",
+  "cytoskeleton-mouse",
+  "mitochondrion-arabidopsis",
+  "nucleus-zebrafish",
+  "secreted-fly",
+  "secreted-human"
+ ],
+ "er-fly": [
+  "cytoplasm-worm",
+  "er-worm",
+  "lysosome-fly",
+  "mitochondrion-zebrafish",
+  "nucleus-worm",
+  "secreted-worm"
+ ],
+ "er-worm": [
+  "cytoskeleton-arabidopsis",
+  "er-fly",
+  "lysosome-worm",
+  "mitochondrion-human",
+  "mitochondrion-mouse",
+  "mitochondrion-zebrafish"
+ ],
+ "golgi-human": [
+  "cytoplasm-arabidopsis",
+  "er-mouse",
+  "lysosome-worm",
+  "membrane-arabidopsis",
+  "membrane-mouse",
+  "synapse-zebrafish"
+ ],
+ "golgi-mouse": [
+  "golgi-ecoli",
+  "membrane-fly",
+  "mitochondrion-arabidopsis",
+  "secreted-yeast",
+  "secreted-zebrafish",
+  "synapse-arabidopsis"
+ ],
+ "golgi-yeast": [
+  "cytoplasm-ecoli",
+  "cytoskeleton-ecoli",
+  "cytoskeleton-zebrafish",
+  "membrane-worm",
+  "membrane-yeast",
+  "synapse-worm"
+ ],
+ "golgi-ecoli": [
+  "cytoplasm-yeast",
+  "golgi-fly",
+  "golgi-mouse",
+  "membrane-ecoli",
+  "membrane-zebrafish",
+  "secreted-mouse"
+ ],
+ "golgi-arabidopsis": [
+  "cytoplasm-ecoli",
+  "golgi-worm",
+  "golgi-zebrafish",
+  "membrane-mouse",
+  "secreted-fly",
+  "secreted-yeast"
+ ],
+ "golgi-zebrafish": [
+  "golgi-arabidopsis",
+  "lysosome-mouse",
+  "lysosome-yeast",
+  "mitochondrion-ecoli",
+  "mitochondrion-mouse",
+  "secreted-zebrafish"
+ ],
+ "golgi-fly": [
+  "cytoplasm-zebrafish",
+  "cytoskeleton-mouse",
+  "er-arabidopsis",
+  "golgi-ecoli",
+  "lysosome-ecoli",
+  "lysosome-human"
+ ],
+ "golgi-worm": [
+  "cytoplasm-human",
+  "golgi-arabidopsis",
+  "lysosome-worm",
+  "mitochondrion-worm",
+  "secreted-human",
+  "synapse-mouse"
+ ],
+ "secreted-human": [
+  "cytoplasm-zebrafish",
+  "er-zebrafish",
+  "golgi-worm",
+  "lysosome-fly",
+  "nucleus-human",
+  "synapse-yeast"
+ ],
+ "secreted-mouse": [
+  "golgi-ecoli",
+  "membrane-zebrafish",
+  "nucleus-arabidopsis",
+  "nucleus-mouse",
+  "nucleus-zebrafish",
+  "secreted-zebrafish"
+ ],
+ "secreted-yeast": [
+  "cytoplasm-human",
+  "er-arabidopsis",
+  "er-mouse",
+  "golgi-arabidopsis",
+  "golgi-mouse",
+  "synapse-yeast"
+ ],
+ "secreted-ecoli": [
+  "membrane-fly",
+  "mitochondrion-human",
+  "nucleus-mouse",
+  "nucleus-worm",
+  "nucleus-yeast",
+  "synapse-fly"
+ ],
+ "secreted-arabidopsis": [
+  "er-human",
+  "membrane-worm",
+  "mitochondrion-fly",
+  "nucleus-arabidopsis",
+  "nucleus-fly",
+  "secreted-fly"
+ ],
+ "secreted-zebrafish": [
+  "golgi-mouse",
+  "golgi-zebrafish",
+  "membrane-arabidopsis",
+  "nucleus-ecoli",
+  "secreted-mouse",
+  "synapse-yeast"
+ ],
+ "secreted-fly": [
+  "cytoplasm-mouse",
+  "er-zebrafish",
+  "golgi-arabidopsis",
+  "lysosome-worm",
+  "secreted-arabidopsis",
+  "synapse-fly"
+ ],
+ "secreted-worm": [
+  "cytoskeleton-human",
+  "cytoskeleton-yeast",
+  "er-fly",
+  "lysosome-arabidopsis",
+  "membrane-yeast",
+  "nucleus-human"
+ ],
+ "lysosome-human": [
+  "cytoskeleton-ecoli",
+  "golgi-fly",
+  "membrane-human",
+  "membrane-mouse",
+  "synapse-ecoli",
+  "synapse-zebrafish"
+ ],
+ "lysosome-mouse": [
+  "cytoplasm-ecoli",
+  "cytoplasm-yeast",
+  "cytoskeleton-arabidopsis",
+  "cytoskeleton-worm",
+  "golgi-zebrafish",
+  "membrane-worm"
+ ],
+ "lysosome-yeast": [
+  "cytoplasm-human",
+  "cytoskeleton-arabidopsis",
+  "er-human",
+  "er-yeast",
+  "golgi-zebrafish",
+  "mitochondrion-ecoli"
+ ],
+ "lysosome-ecoli": [
+  "cytoplasm-worm",
+  "cytoskeleton-yeast",
+  "golgi-fly",
+  "mitochondrion-zebrafish",
+  "synapse-human",
+  "synapse-mouse"
+ ],
+ "lysosome-arabidopsis": [
+  "cytoskeleton-arabidopsis",
+  "lysosome-zebrafish",
+  "membrane-ecoli",
+  "membrane-zebrafish",
+  "nucleus-ecoli",
+  "secreted-worm"
+ ],
+ "lysosome-zebrafish": [
+  "cytoplasm-fly",
+  "cytoskeleton-human",
+  "er-ecoli",
+  "lysosome-arabidopsis",
+  "mitochondrion-worm",
+  "synapse-worm"
+ ],
+ "lysosome-fly": [
+  "er-fly",
+  "mitochondrion-ecoli",
+  "nucleus-worm",
+  "secreted-human",
+  "synapse-arabidopsis",
+  "synapse-mouse"
+ ],
+ "lysosome-worm": [
+  "er-worm",
+  "er-yeast",
+  "golgi-human",
+  "golgi-worm",
+  "mitochondrion-arabidopsis",
+  "secreted-fly"
+ ],
+ "cytoskeleton-human": [
+  "cytoplasm-ecoli",
+  "cytoskeleton-yeast",
+  "lysosome-zebrafish",
+  "mitochondrion-human",
+  "secreted-worm",
+  "synapse-human"
+ ],
+ "cytoskeleton-mouse": [
+  "cytoplasm-yeast",
+  "er-zebrafish",
+  "golgi-fly",
+  "nucleus-arabidopsis",
+  "nucleus-fly",
+  "nucleus-human"
+ ],
+ "cytoskeleton-yeast": [
+  "cytoskeleton-human",
+  "lysosome-ecoli",
+  "membrane-human",
+  "secreted-worm",
+  "synapse-mouse",
+  "synapse-zebrafish"
+ ],
+ "cytoskeleton-ecoli": [
+  "er-zebrafish",
+  "golgi-yeast",
+  "lysosome-human",
+  "nucleus-fly",
+  "synapse-human",
+  "synapse-worm"
+ ],
+ "cytoskeleton-arabidopsis": [
+  "cytoskeleton-fly",
+  "er-worm",
+  "lysosome-arabidopsis",
+  "lysosome-mouse",
+  "lysosome-yeast",
+  "mitochondrion-yeast"
+ ],
+ "cytoskeleton-zebrafish": [
+  "cytoplasm-yeast",
+  "golgi-yeast",
+  "mitochondrion-human",
+  "mitochondrion-worm",
+  "nucleus-ecoli",
+  "nucleus-yeast"
+ ],
+ "cytoskeleton-fly": [
+  "cytoskeleton-arabidopsis",
+  "er-human",
+  "membrane-zebrafish",
+  "mitochondrion-zebrafish",
+  "nucleus-worm",
+  "synapse-ecoli"
+ ],
+ "cytoskeleton-worm": [
+  "cytoplasm-arabidopsis",
+  "cytoplasm-human",
+  "cytoplasm-mouse",
+  "er-human",
+  "lysosome-mouse",
+  "mitochondrion-fly"
+ ],
+ "synapse-human": [
+  "cytoskeleton-ecoli",
+  "cytoskeleton-human",
+  "lysosome-ecoli",
+  "mitochondrion-yeast",
+  "synapse-ecoli",
+  "synapse-worm"
+ ],
+ "synapse-mouse": [
+  "cytoskeleton-yeast",
+  "golgi-worm",
+  "lysosome-ecoli",
+  "lysosome-fly",
+  "membrane-human",
+  "mitochondrion-ecoli"
+ ],
+ "synapse-yeast": [
+  "nucleus-ecoli",
+  "secreted-human",
+  "secreted-yeast",
+  "secreted-zebrafish",
+  "synapse-arabidopsis",
+  "synapse-worm"
+ ],
+ "synapse-ecoli": [
+  "cytoskeleton-fly",
+  "lysosome-human",
+  "mitochondrion-arabidopsis",
+  "mitochondrion-fly",
+  "nucleus-arabidopsis",
+  "synapse-human"
+ ],
+ "synapse-arabidopsis": [
+  "golgi-mouse",
+  "lysosome-fly",
+  "mitochondrion-arabidopsis",
+  "nucleus-yeast",
+  "nucleus-zebrafish",
+  "synapse-yeast"
+ ],
+ "synapse-zebrafish": [
+  "cytoskeleton-yeast",
+  "golgi-human",
+  "lysosome-human",
+  "membrane-mouse",
+  "mitochondrion-ecoli",
+  "nucleus-mouse"
+ ],
+ "synapse-fly": [
+  "cytoplasm-fly",
+  "cytoplasm-human",
+  "cytoplasm-yeast",
+  "membrane-arabidopsis",
+  "secreted-ecoli",
+  "secreted-fly"
+ ],
+ "synapse-worm": [
+  "cytoskeleton-ecoli",
+  "golgi-yeast",
+  "lysosome-zebrafish",
+  "mitochondrion-fly",
+  "synapse-human",
+  "synapse-yeast"
  ]
 }

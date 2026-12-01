@@ -194,3 +194,48 @@
 {"kind": "verdict", "object": "uniprot:P38927", "ok": false, "paper": "PPR385138", "sentence": "Pol31 and Pol32 also associate with Rev3 and Rev7 to form another B-family DNA polymerase, Pol \u03b6, a translesion polymerase responsible for mutagenic replication of damaged DNA 69 .", "subject": "uniprot:P47110", "t": "2026-11-30T23:52:10Z", "trail": [["cheap", "REV7", false]]}
 {"kind": "verdict", "object": "uniprot:P09733", "ok": false, "paper": "PPR428770", "sentence": "Stu2 comprises two TOG domains (TOG1 and TOG2) that bind specifically to free tubulin heterodimer and are necessary for concentrating tubulin at microtubule plus ends to promote microtubule polymerization.", "subject": "uniprot:P46675", "t": "2026-11-30T23:52:15Z", "trail": [["cheap", "tubulin heterodimer (TUB1)", true], ["cheap", "CRP", false], ["cheap", "LEP", false], ["mid", "tubulin heterodimer (TUB1)", true], ["mid", "CRP", false], ["strong", "tubulin heterodimer (TUB1)", false]]}
 {"candidates": 10, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 5.0552, "t": "2026-11-30T23:52:24Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.1039, "t": "2026-11-30T23:53:33Z"}
+{"chars": 1402, "kind": "distil", "n": 1, "paper": "PPR482349", "t": "2026-12-01T00:47:20Z"}
+{"code": "unresolved", "gene": "NUP60", "kind": "refuse", "paper": "PPR482349", "partner": "NUP60", "t": "2026-12-01T00:47:20Z"}
+{"chars": 2053, "kind": "distil", "n": 2, "paper": "PPR529186", "t": "2026-12-01T00:47:22Z"}
+{"code": "unresolved", "gene": "asp1", "kind": "refuse", "paper": "PPR529186", "partner": "5-PCP-IP 5", "t": "2026-12-01T00:47:26Z"}
+{"code": "unresolved", "gene": "asp1", "kind": "refuse", "paper": "PPR529186", "partner": "1,5-(PCP) 2 -IP 4", "t": "2026-12-01T00:47:26Z"}
+{"kind": "skip", "paper": "PPR622807", "t": "2026-12-01T00:47:26Z", "why": "no cue window"}
+{"chars": 1904, "kind": "distil", "n": 4, "paper": "PPR55441", "t": "2026-12-01T00:47:29Z"}
+{"kind": "skip", "paper": "PPR653191", "t": "2026-12-01T00:47:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR157273", "t": "2026-12-01T00:47:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR472663", "t": "2026-12-01T00:47:30Z", "why": "no cue window"}
+{"chars": 1422, "kind": "distil", "n": 1, "paper": "PPR215437", "t": "2026-12-01T00:47:32Z"}
+{"code": "unresolved", "gene": "ArF-BAR", "kind": "refuse", "paper": "PPR215437", "partner": "WASP", "t": "2026-12-01T00:47:33Z"}
+{"chars": 430, "kind": "distil", "n": 0, "paper": "PPR410937", "t": "2026-12-01T00:47:34Z"}
+{"kind": "skip", "paper": "PPR34064", "t": "2026-12-01T00:47:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR169419", "t": "2026-12-01T00:47:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR563094", "t": "2026-12-01T00:47:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR653930", "t": "2026-12-01T00:47:34Z", "why": "no cue window"}
+{"chars": 1217, "kind": "distil", "n": 0, "paper": "PPR445435", "t": "2026-12-01T00:47:35Z"}
+{"chars": 2096, "kind": "distil", "n": 2, "paper": "PPR349156", "t": "2026-12-01T00:47:36Z"}
+{"kind": "skip", "paper": "PPR461420", "t": "2026-12-01T00:47:36Z", "why": "no cue window"}
+{"chars": 1265, "kind": "distil", "n": 3, "paper": "PPR204809", "t": "2026-12-01T00:47:38Z"}
+{"code": "unresolved", "gene": "Non-stop", "kind": "refuse", "paper": "PPR204809", "partner": "Cp190", "t": "2026-12-01T00:47:40Z"}
+{"code": "unresolved", "gene": "Cp190", "kind": "refuse", "paper": "PPR204809", "partner": "Non-stop", "t": "2026-12-01T00:47:40Z"}
+{"code": "unresolved", "gene": "Mdg4", "kind": "refuse", "paper": "PPR204809", "partner": "Eny2", "t": "2026-12-01T00:47:41Z"}
+{"kind": "skip", "paper": "PPR115106", "t": "2026-12-01T00:47:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR382537", "t": "2026-12-01T00:47:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR179567", "t": "2026-12-01T00:47:41Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR412348", "t": "2026-12-01T00:47:41Z", "why": "no full text"}
+{"chars": 4838, "kind": "distil", "n": 4, "paper": "PPR239433", "t": "2026-12-01T00:47:44Z"}
+{"code": "unresolved", "gene": "BTEA", "kind": "refuse", "paper": "PPR239433", "partner": "BTCA", "t": "2026-12-01T00:47:45Z"}
+{"code": "unresolved", "gene": "BTEA", "kind": "refuse", "paper": "PPR239433", "partner": "phosphatidylserine", "t": "2026-12-01T00:47:45Z"}
+{"code": "unresolved", "gene": "BTEA", "kind": "refuse", "paper": "PPR239433", "partner": "phosphatidic acid", "t": "2026-12-01T00:47:45Z"}
+{"code": "unresolved", "gene": "BTEA", "kind": "refuse", "paper": "PPR239433", "partner": "PIP2", "t": "2026-12-01T00:47:45Z"}
+{"chars": 6068, "kind": "distil", "n": 3, "paper": "PPR63000", "t": "2026-12-01T00:47:48Z"}
+{"kind": "skip", "paper": "PPR85590", "t": "2026-12-01T00:47:48Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR247364", "t": "2026-12-01T00:47:48Z", "why": "no cue window"}
+{"chars": 514, "kind": "distil", "n": 1, "paper": "PPR171214", "t": "2026-12-01T00:47:50Z"}
+{"chars": 686, "kind": "distil", "n": 1, "paper": "PPR60192", "t": "2026-12-01T00:47:51Z"}
+{"kind": "skip", "paper": "PPR438114", "t": "2026-12-01T00:47:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR182208", "t": "2026-12-01T00:47:52Z", "why": "no cue window"}
+{"chars": 2457, "kind": "distil", "n": 1, "paper": "PPR60653", "t": "2026-12-01T00:47:53Z"}
+{"kind": "verdict", "object": "uniprot:P32500", "ok": false, "paper": "PPR55441", "sentence": "Bbp1 binding to Ndc1, but not to Spc29, increased in cells lacking MPS2 ( Fig. 1 I ).", "subject": "uniprot:Q12365", "t": "2026-12-01T00:47:54Z", "trail": [["cheap", "NDC1", false]]}
+{"kind": "verdict", "object": "uniprot:P47069", "ok": false, "paper": "PPR55441", "sentence": "Mps2 binding to Mps3 and Bbp1 in the toroid Two forms of Mps3 exist at the SPB: a toroid-specific population of Mps3 that requires Mps2 for its formation and/or stabilization, and a second population that localizes to the bridge independently of interaction with Mps2 ( Fig. 2 N ).", "subject": "uniprot:P53159", "t": "2026-12-01T00:47:59Z", "trail": [["cheap", "MPS3", true], ["cheap", "HBB", false], ["cheap", "GCG", false], ["mid", "MPS3", true], ["mid", "HBB", false], ["strong", "MPS3", false]]}
+{"kind": "verdict", "object": "uniprot:Q12365", "ok": false, "paper": "PPR55441", "sentence": "Mps2 binding to Mps3 and Bbp1 in the toroid Two forms of Mps3 exist at the SPB: a toroid-specific population of Mps3 that requires Mps2 for its formation and/or stabilization, and a second population that localizes to the bridge independently of interaction with Mps2 ( Fig. 2 N ).", "subject": "uniprot:P53159", "t": "2026-12-01T00:47:59Z", "trail": [["cheap", "BBP1", false]]}

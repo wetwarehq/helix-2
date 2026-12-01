@@ -108,3 +108,60 @@
 {"kind": "verdict", "object": "uniprot:P03897", "ok": false, "paper": "PPR565726", "sentence": "In the helix-locked state, the C-terminal loop of NDUFA9 binds atop the TMH1-2 ND3 loop, trapping R50 ND3 to the surface of ND1 ( Figure 5C ), thereby holding the loop in place like a latch.", "subject": "uniprot:Q16795", "t": "2026-11-30T21:57:23Z", "trail": [["cheap", "NDUFA9", true], ["cheap", "TTR", false], ["cheap", "CALM1", false], ["mid", "NDUFA9", false]]}
 {"kind": "verdict", "object": "uniprot:O95299", "ok": false, "paper": "PPR565726", "sentence": "In the helix-locked state, the interaction between NDUFA5 and NDUFA10 is mediated in part by the N-terminus of NDUFS4 which binds along the surface of NDUFA10; and D34 S4 forms a salt bridge with R92 A5 ( Figure 4A and Video 6 ).", "subject": "uniprot:O43181", "t": "2026-11-30T21:57:24Z", "trail": [["cheap", "N-terminus of NDUFS4 (NDUFS4)", false]]}
 {"candidates": 19, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 1.8211, "t": "2026-11-30T21:57:52Z"}
+{"kind": "skip", "paper": "PPR103369", "t": "2026-11-30T22:58:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR82814", "t": "2026-11-30T22:58:52Z", "why": "no cue window"}
+{"chars": 1159, "kind": "distil", "n": 0, "paper": "PPR45492", "t": "2026-11-30T22:58:53Z"}
+{"chars": 1001, "kind": "distil", "n": 0, "paper": "PPR22730", "t": "2026-11-30T22:58:54Z"}
+{"candidates": 0, "kind": "turn", "papers": 4, "released": 0, "sealed": 0, "spent": 3.6076, "t": "2026-11-30T22:58:54Z"}
+{"chars": 556, "kind": "distil", "n": 3, "paper": "PPR826223", "t": "2026-11-30T23:19:18Z"}
+{"kind": "skip", "paper": "PPR573812", "t": "2026-11-30T23:19:21Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR65462", "t": "2026-11-30T23:19:21Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR205995", "t": "2026-11-30T23:19:21Z", "why": "no cue window"}
+{"chars": 975, "kind": "distil", "n": 1, "paper": "PPR562325", "t": "2026-11-30T23:19:23Z"}
+{"code": "unresolved", "gene": "RELA", "kind": "refuse", "paper": "PPR562325", "partner": "DNA", "t": "2026-11-30T23:19:23Z"}
+{"kind": "skip", "paper": "PPR86480", "t": "2026-11-30T23:19:23Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR18922", "t": "2026-11-30T23:19:23Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q00534", "ok": false, "paper": "PPR826223", "sentence": "CCND1 and CCND2 bind either CDK4 or CDK6, the molecular targets of palbociclib, whereas CDK2 and CCNE1 form a related CDK kinase that promotes the G1/S transition.", "subject": "uniprot:P24385", "t": "2026-11-30T23:19:28Z", "trail": [["cheap", "CDK4 or CDK6 (CDK6)", true], ["cheap", "TTR", false], ["cheap", "HBB", false], ["mid", "CDK4 or CDK6 (CDK6)", true], ["mid", "TTR", false], ["strong", "CDK4 or CDK6 (CDK6)", false]]}
+{"kind": "verdict", "object": "uniprot:Q00534", "ok": false, "paper": "PPR826223", "sentence": "CCND1 and CCND2 bind either CDK4 or CDK6, the molecular targets of palbociclib, whereas CDK2 and CCNE1 form a related CDK kinase that promotes the G1/S transition.", "subject": "uniprot:P30279", "t": "2026-11-30T23:19:29Z", "trail": [["cheap", "CDK4 or CDK6 (CDK6)", false]]}
+{"kind": "verdict", "object": "uniprot:P24941", "ok": false, "paper": "PPR826223", "sentence": "CCND1 and CCND2 bind either CDK4 or CDK6, the molecular targets of palbociclib, whereas CDK2 and CCNE1 form a related CDK kinase that promotes the G1/S transition.", "subject": "uniprot:P24864", "t": "2026-11-30T23:19:30Z", "trail": [["cheap", "CDK2", false]]}
+{"candidates": 3, "kind": "turn", "papers": 7, "released": 0, "sealed": 0, "spent": 4.0429, "t": "2026-11-30T23:19:30Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 4.5911, "t": "2026-11-30T23:36:55Z"}
+{"chars": 680, "kind": "distil", "n": 2, "paper": "PPR750671", "t": "2026-11-30T23:50:47Z"}
+{"code": "unresolved", "gene": "SLIRP2", "kind": "refuse", "paper": "PPR750671", "partner": "LRPPRC2", "t": "2026-11-30T23:50:49Z"}
+{"code": "unresolved", "gene": "SLIRP1", "kind": "refuse", "paper": "PPR750671", "partner": "LRPPRC1", "t": "2026-11-30T23:50:50Z"}
+{"kind": "skip", "paper": "PPR648706", "t": "2026-11-30T23:50:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR778141", "t": "2026-11-30T23:50:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR679429", "t": "2026-11-30T23:50:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR906869", "t": "2026-11-30T23:50:50Z", "why": "no cue window"}
+{"chars": 1764, "kind": "distil", "n": 1, "paper": "PPR494270", "t": "2026-11-30T23:50:52Z"}
+{"code": "unresolved", "gene": "Miro1", "kind": "refuse", "paper": "PPR494270", "partner": "VopE", "t": "2026-11-30T23:50:52Z"}
+{"kind": "skip", "paper": "PPR976069", "t": "2026-11-30T23:50:52Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR471610", "t": "2026-11-30T23:50:52Z", "why": "no cue window"}
+{"chars": 2126, "kind": "distil", "n": 1, "paper": "PPR807525", "t": "2026-11-30T23:50:54Z"}
+{"kind": "skip", "paper": "PPR721606", "t": "2026-11-30T23:50:54Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR876525", "t": "2026-11-30T23:50:54Z", "why": "no cue window"}
+{"chars": 422, "kind": "distil", "n": 0, "paper": "PPR959364", "t": "2026-11-30T23:50:54Z"}
+{"kind": "skip", "paper": "PPR883693", "t": "2026-11-30T23:50:54Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR767926", "t": "2026-11-30T23:50:54Z", "why": "no cue window"}
+{"chars": 661, "kind": "distil", "n": 1, "paper": "PPR663461", "t": "2026-11-30T23:50:56Z"}
+{"code": "unresolved", "gene": "Mpp6", "kind": "refuse", "paper": "PPR663461", "partner": "Rb", "t": "2026-11-30T23:50:57Z"}
+{"kind": "skip", "paper": "PPR1012610", "t": "2026-11-30T23:50:57Z", "why": "no cue window"}
+{"chars": 670, "kind": "distil", "n": 0, "paper": "PPR734888", "t": "2026-11-30T23:50:58Z"}
+{"chars": 951, "kind": "distil", "n": 1, "paper": "PPR507273", "t": "2026-11-30T23:50:59Z"}
+{"chars": 674, "kind": "distil", "n": 0, "paper": "PPR994654", "t": "2026-11-30T23:51:01Z"}
+{"kind": "skip", "paper": "PPR952493", "t": "2026-11-30T23:51:01Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR553819", "t": "2026-11-30T23:51:01Z", "why": "no cue window"}
+{"chars": 1764, "kind": "distil", "n": 1, "paper": "PPR789618", "t": "2026-11-30T23:51:02Z"}
+{"code": "unresolved", "gene": "KIF5A", "kind": "refuse", "paper": "PPR789618", "partner": "KIF5A", "t": "2026-11-30T23:51:02Z"}
+{"kind": "skip", "paper": "PPR771645", "t": "2026-11-30T23:51:02Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1077476", "t": "2026-11-30T23:51:02Z", "why": "no cue window"}
+{"chars": 426, "kind": "distil", "n": 0, "paper": "PPR715458", "t": "2026-11-30T23:51:03Z"}
+{"kind": "skip", "paper": "PPR964812", "t": "2026-11-30T23:51:03Z", "why": "no cue window"}
+{"chars": 500, "kind": "distil", "n": 0, "paper": "PPR563311", "t": "2026-11-30T23:51:04Z"}
+{"chars": 707, "kind": "distil", "n": 1, "paper": "PPR435854", "t": "2026-11-30T23:51:05Z"}
+{"kind": "skip", "paper": "PPR773568", "t": "2026-11-30T23:51:06Z", "why": "no cue window"}
+{"chars": 563, "kind": "distil", "n": 0, "paper": "PPR586153", "t": "2026-11-30T23:51:07Z"}
+{"kind": "verdict", "object": "uniprot:Q07812", "ok": false, "paper": "PPR807525", "sentence": "It has been reported that the mitochondrial receptor Tom22 was involved in Bax targeting to the MOM [ 15 ].", "subject": "uniprot:Q9NS69", "t": "2026-11-30T23:51:08Z", "trail": [["cheap", "BAX", false]]}
+{"kind": "verdict", "object": "uniprot:Q9Y512", "ok": false, "paper": "PPR507273", "sentence": "Knockdown of SAMM50 ortholog and Mitofilin causes cardiac defects, and SAMM50 genetically interacts with CHCHD3/6", "subject": "uniprot:Q9NX63", "t": "2026-11-30T23:51:09Z", "trail": [["cheap", "SAMM50", false]]}
+{"kind": "verdict", "object": "uniprot:Q7KLI1", "ok": false, "paper": "PPR435854", "sentence": "Due to its interaction with Dark (Apaf-1 paralog), the only CARD-caspase in Drosophila (Dronc) has been erroneously classified as caspase-9 ( Kumar & Doumanis, 2000 ; Steller, 2008 ).", "subject": "uniprot:Q9XYF4", "t": "2026-11-30T23:51:09Z", "trail": [["cheap", "Dark", false]]}
+{"candidates": 3, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 4.9338, "t": "2026-11-30T23:51:09Z"}

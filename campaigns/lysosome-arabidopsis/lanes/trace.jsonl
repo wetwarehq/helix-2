@@ -48,3 +48,8 @@
 {"kind": "verdict", "object": "uniprot:O22788", "ok": false, "paper": "PPR640401", "sentence": "A quantitative \u03b2-galactosidase assay also revealed that the interaction with ATG8b was comparable for CLO1, CLO3, and OLE1, whereas 2-fold weaker \u03b2-galactosidase activity was found for CLO2 (Fig. 8C ).", "subject": "uniprot:Q9XEB5", "t": "2026-11-30T23:05:18Z", "trail": [["cheap", "CLO3", true], ["cheap", "APOA1", false], ["cheap", "MB", false], ["mid", "CLO3", false]]}
 {"kind": "verdict", "object": "uniprot:P04386", "ok": false, "paper": "PPR105346", "sentence": "At permissive temperatures (18 \u00b0C\u201320 \u00b0C), Gal80ts binds to Gal4 and inhibits Gal4 activity, while at restrictive temperatures (28\u201330 \u00b0C), it no longer binds to Gal4, allowing Gal4-dependent transgene expression.", "subject": "uniprot:P04387", "t": "2026-11-30T23:05:23Z", "trail": [["cheap", "GAL4", true], ["cheap", "INS", false], ["cheap", "HBB", false], ["mid", "GAL4", true], ["mid", "INS", false], ["strong", "GAL4", false]]}
 {"candidates": 4, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.7532, "t": "2026-11-30T23:05:54Z"}
+{"chars": 505, "kind": "distil", "n": 1, "paper": "PPR7361", "t": "2026-11-30T23:12:26Z"}
+{"code": "unresolved", "gene": "EBP-2", "kind": "refuse", "paper": "PPR7361", "partner": "TUBA1A", "t": "2026-11-30T23:12:27Z"}
+{"chars": 1571, "kind": "distil", "n": 0, "paper": "PPR101778", "t": "2026-11-30T23:12:28Z"}
+{"candidates": 0, "kind": "turn", "papers": 2, "released": 0, "sealed": 0, "spent": 3.8742, "t": "2026-11-30T23:12:28Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 4.3947, "t": "2026-11-30T23:28:35Z"}

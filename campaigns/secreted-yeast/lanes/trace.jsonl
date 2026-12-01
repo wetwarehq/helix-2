@@ -263,3 +263,61 @@
 {"kind": "verdict", "object": "uniprot:P50110", "ok": true, "paper": "PPR150361", "sentence": "Sam35 and Sam37 interact extensively on the cytosolic side of the membrane through 9 hydrogen bonds and 2 salt bridges, for a total buried surface area of 2978.5 \u00c5 2 (Fig. 5c and Supplementary Tables 1 , 2 ).", "subject": "uniprot:P14693", "t": "2026-11-30T21:51:24Z", "trail": [["cheap", "SAM37", true], ["cheap", "INS", false], ["cheap", "LEP", false], ["mid", "SAM37", true], ["mid", "INS", false], ["strong", "SAM37", true], ["strong", "ALB", false]]}
 {"kind": "verdict", "object": "uniprot:P47895", "ok": false, "paper": "PPR750502", "sentence": "Finally, we tested the potential for interaction in vivo by co-immunoprecipitation and confirmed the interaction of ACSS2 with ALDH1A3 in both A375 whole cells and the nuclear department ( Figure S5 D).", "subject": "uniprot:Q9NR19", "t": "2026-11-30T21:51:27Z", "trail": [["cheap", "ALDH1A3", true], ["cheap", "CRP", false], ["cheap", "APOA1", false], ["mid", "ALDH1A3", false]]}
 {"candidates": 10, "kind": "turn", "papers": 30, "released": 2, "sealed": 3, "spent": 1.5698, "t": "2026-11-30T21:51:55Z"}
+{"chars": 1181, "kind": "distil", "n": 2, "paper": "PPR729954", "t": "2026-11-30T21:54:22Z"}
+{"kind": "skip", "paper": "PPR118732", "t": "2026-11-30T21:54:24Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR112868", "t": "2026-11-30T21:54:24Z", "why": "no cue window"}
+{"chars": 1212, "kind": "distil", "n": 3, "paper": "PPR22453", "t": "2026-11-30T21:54:26Z"}
+{"code": "unresolved", "gene": "CD33", "kind": "refuse", "paper": "PPR22453", "partner": "HIV1", "t": "2026-11-30T21:54:27Z"}
+{"code": "unresolved", "gene": "BCAM", "kind": "refuse", "paper": "PPR22453", "partner": "CNF1", "t": "2026-11-30T21:54:29Z"}
+{"kind": "verdict", "object": "uniprot:Q07878", "ok": false, "paper": "PPR729954", "sentence": "The mutant genes include INP52 , ARF1 , a number of genes encoding Arf1-interacting proteins in S. cerevisiae such as VPS13 , GGA1, and CHS6 ( 36 ).", "subject": "uniprot:P11076", "t": "2026-11-30T21:54:30Z", "trail": [["cheap", "Arf1-interacting proteins such as VPS13 (VPS13)", false]]}
+{"kind": "verdict", "object": "uniprot:P11076", "ok": false, "paper": "PPR729954", "sentence": "The screens also found all of the core subunits of the AP-1 and AP-1R complexes ( APM1, APM2 , APL2 , APL4 , APS1 , LAA1, MIL1 ) that bind clathrin and Arf1 and promote vesicular transport from the Golgi complex to endosomes were among this group.", "subject": "uniprot:Q00776", "t": "2026-11-30T21:54:31Z", "trail": [["cheap", "ARF1", false]]}
+{"kind": "verdict", "object": "chebi:16412", "ok": false, "paper": "PPR22453", "sentence": "Others bind bacterial LPS ( APOC1, TREM2 ) or the Escherichia coli cytotoxic necrotizing factor 1 ( BCAM ).", "subject": "uniprot:Q9NZC2", "t": "2026-11-30T21:54:36Z", "trail": [["cheap", "bacterial LPS (lipopolysaccharide)", true], ["cheap", "biotin", false], ["cheap", "serotonin", false], ["mid", "bacterial LPS (lipopolysaccharide)", true], ["mid", "biotin", false], ["strong", "bacterial LPS (lipopolysaccharide)", false]]}
+{"candidates": 3, "kind": "turn", "papers": 4, "released": 0, "sealed": 0, "spent": 1.689, "t": "2026-11-30T21:54:36Z"}
+{"kind": "skip", "paper": "PPR408228", "t": "2026-11-30T22:37:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR9113", "t": "2026-11-30T22:37:34Z", "why": "no cue window"}
+{"chars": 730, "kind": "distil", "n": 0, "paper": "PPR72824", "t": "2026-11-30T22:37:36Z"}
+{"candidates": 0, "kind": "turn", "papers": 3, "released": 0, "sealed": 0, "spent": 3.0313, "t": "2026-11-30T22:37:36Z"}
+{"chars": 602, "kind": "distil", "n": 0, "paper": "PPR118734", "t": "2026-11-30T23:36:56Z"}
+{"candidates": 0, "kind": "turn", "papers": 1, "released": 0, "sealed": 0, "spent": 4.5912, "t": "2026-11-30T23:36:56Z"}
+{"chars": 1050, "kind": "distil", "n": 1, "paper": "PPR853140", "t": "2026-11-30T23:42:46Z"}
+{"code": "unresolved", "gene": "NFAP2", "kind": "refuse", "paper": "PPR853140", "partner": "boron-dipyrromethene", "t": "2026-11-30T23:42:52Z"}
+{"chars": 1082, "kind": "distil", "n": 0, "paper": "PPR87972", "t": "2026-11-30T23:42:53Z"}
+{"kind": "skip", "paper": "PPR696760", "t": "2026-11-30T23:42:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR504658", "t": "2026-11-30T23:42:53Z", "why": "no cue window"}
+{"chars": 603, "kind": "distil", "n": 1, "paper": "PPR208747", "t": "2026-11-30T23:42:55Z"}
+{"kind": "skip", "paper": "PPR85831", "t": "2026-11-30T23:42:56Z", "why": "no cue window"}
+{"chars": 3584, "kind": "distil", "n": 0, "paper": "PPR390909", "t": "2026-11-30T23:42:57Z"}
+{"kind": "skip", "paper": "PPR621536", "t": "2026-11-30T23:42:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR344178", "t": "2026-11-30T23:42:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR388054", "t": "2026-11-30T23:42:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR149802", "t": "2026-11-30T23:42:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR810949", "t": "2026-11-30T23:42:57Z", "why": "no cue window"}
+{"chars": 700, "kind": "distil", "n": 1, "paper": "PPR364449", "t": "2026-11-30T23:42:59Z"}
+{"chars": 511, "kind": "distil", "n": 0, "paper": "PPR507035", "t": "2026-11-30T23:43:00Z"}
+{"kind": "skip", "paper": "PPR459957", "t": "2026-11-30T23:43:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR510353", "t": "2026-11-30T23:43:00Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR285081", "t": "2026-11-30T23:43:00Z", "why": "no cue window"}
+{"chars": 4563, "kind": "distil", "n": 1, "paper": "PPR350442", "t": "2026-11-30T23:43:02Z"}
+{"code": "unresolved", "gene": "ccdB", "kind": "refuse", "paper": "PPR350442", "partner": "GYR1", "t": "2026-11-30T23:43:03Z"}
+{"kind": "skip", "paper": "PPR356018", "t": "2026-11-30T23:43:03Z", "why": "no cue window"}
+{"chars": 4940, "kind": "distil", "n": 0, "paper": "PPR461480", "t": "2026-11-30T23:43:04Z"}
+{"kind": "skip", "paper": "PPR547325", "t": "2026-11-30T23:43:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR575677", "t": "2026-11-30T23:43:04Z", "why": "no cue window"}
+{"chars": 1368, "kind": "distil", "n": 1, "paper": "PPR234511", "t": "2026-11-30T23:43:06Z"}
+{"code": "unresolved", "gene": "ACE2", "kind": "refuse", "paper": "PPR234511", "partner": "RBD", "t": "2026-11-30T23:43:06Z"}
+{"chars": 1475, "kind": "distil", "n": 2, "paper": "PPR387308", "t": "2026-11-30T23:43:07Z"}
+{"code": "unresolved", "gene": "ACE2", "kind": "refuse", "paper": "PPR387308", "partner": "RBD", "t": "2026-11-30T23:43:07Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR387308", "t": "2026-11-30T23:43:07Z"}
+{"chars": 1089, "kind": "distil", "n": 2, "paper": "PPR116163", "t": "2026-11-30T23:43:09Z"}
+{"code": "unresolved", "gene": "Btl19-13", "kind": "refuse", "paper": "PPR116163", "partner": "DNA", "t": "2026-11-30T23:43:09Z"}
+{"code": "unresolved", "gene": "Btl19-13", "kind": "refuse", "paper": "PPR116163", "partner": "DNA", "t": "2026-11-30T23:43:09Z"}
+{"chars": 3278, "kind": "distil", "n": 2, "paper": "PPR297204", "t": "2026-11-30T23:43:11Z"}
+{"code": "unresolved", "gene": "SETIT_012363mg", "kind": "refuse", "paper": "PPR297204", "partner": "APikL2F", "t": "2026-11-30T23:43:13Z"}
+{"code": "unresolved", "gene": "SETIT_012363mg", "kind": "refuse", "paper": "PPR297204", "partner": "APikL2A", "t": "2026-11-30T23:43:14Z"}
+{"chars": 1108, "kind": "distil", "n": 0, "paper": "PPR610011", "t": "2026-11-30T23:43:15Z"}
+{"kind": "skip", "paper": "PPR265352", "t": "2026-11-30T23:43:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR693130", "t": "2026-11-30T23:43:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR400364", "t": "2026-11-30T23:43:15Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q9NPA0", "ok": false, "paper": "PPR208747", "sentence": "Two different hEMC1 mutants associated with cerebellar atrophy, visual impairment, and psychomotor retardation (hEMC1 T82M , hEMC1 G868R ) map to the hinge region between the hEMC1 beta propellers where hEMC7 binds ( Figure 7D ).", "subject": "uniprot:Q8N766", "t": "2026-11-30T23:43:20Z", "trail": [["cheap", "hEMC7 (EMC7)", true], ["cheap", "CALM1", false], ["cheap", "CRP", false], ["mid", "hEMC7 (EMC7)", true], ["mid", "CALM1", false], ["strong", "hEMC7 (EMC7)", false]]}
+{"kind": "verdict", "object": "uniprot:Q99828", "ok": false, "paper": "PPR364449", "sentence": "In response to blue light, CRY2 undergoes a conformational change that allows it to bind CIB1, which recruits the VP16 activation domain to a promoter of interest containing binding sites for the selected DNA-binding domain driving gene expression.", "subject": "uniprot:Q49AN0", "t": "2026-11-30T23:43:25Z", "trail": [["cheap", "CIB1", true], ["cheap", "MB", false], ["cheap", "CALM1", false], ["mid", "CIB1", true], ["mid", "MB", false], ["strong", "CIB1", false]]}
+{"candidates": 2, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 4.7001, "t": "2026-11-30T23:43:25Z"}

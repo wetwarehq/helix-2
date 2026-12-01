@@ -1,0 +1,21 @@
+{
+  "campaign": 2,
+  "id": "golgi-yeast",
+  "steward": "mc",
+  "endpoint": "https://getwetware.xyz",
+  "frontier": {
+    "compartment": "golgi",
+    "locationTerm": "golgi",
+    "organism": 559292,
+    "organismName": "Saccharomyces cerevisiae",
+    "query": "\"Golgi\" AND \"Saccharomyces cerevisiae\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")"
+  },
+  "gate": {
+    "read": "fulltext-claim-checked",
+    "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
+  },
+  "cursor": {
+    "(\"Golgi\" AND \"Saccharomyces cerevisiae\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"CAMK2B\" OR \"CAPN1\" OR \"LOXHD1\" OR \"LTN1\" OR \"POL1\" OR \"PTPRF\" OR \"RAB9A\" OR \"RAC1\" OR \"REC102\" OR \"RFC\" OR \"RNF43\" OR \"RPD3\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "*",
+    "(\"Golgi\" AND \"Saccharomyces cerevisiae\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"CAMK2B\" OR \"CAPN1\" OR \"CASK\" OR \"EPAC1\" OR \"ERK3\" OR \"FAM53C\" OR \"HSF2BP\" OR \"LCB2\" OR \"LOXHD1\" OR \"LTN1\" OR \"MG53\" OR \"MSN\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "*"
+  }
+}

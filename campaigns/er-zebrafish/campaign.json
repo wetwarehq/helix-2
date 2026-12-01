@@ -1,0 +1,20 @@
+{
+  "campaign": 2,
+  "id": "er-zebrafish",
+  "steward": "mc",
+  "endpoint": "https://getwetware.xyz",
+  "frontier": {
+    "compartment": "er",
+    "locationTerm": "endoplasmic reticulum",
+    "organism": 7955,
+    "organismName": "zebrafish",
+    "query": "\"endoplasmic reticulum\" AND \"zebrafish\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")"
+  },
+  "gate": {
+    "read": "fulltext-claim-checked",
+    "rule": "cheap: 1 cand + 2 decoys; strong: 1 cand + 1 decoy; all must agree"
+  },
+  "cursor": {
+    "(\"endoplasmic reticulum\" AND \"zebrafish\" AND (RESULTS:\"binds to\" OR RESULTS:\"interacts with\" OR RESULTS:\"in complex with\" OR RESULTS:\"bound to\" OR RESULTS:\"binding to\")) AND (\"ARL4D\" OR \"CALM1\" OR \"HMGB1\" OR \"Hpse\" OR \"KIR2DS4\" OR \"PLG\" OR \"PROC\" OR \"RNPS1\" OR \"SEPT9\" OR \"TLR4\" OR \"Tmem132d\") AND SRC:MED AND OPEN_ACCESS:Y AND HAS_PREPRINT:Y": "AoIIP0w3RygzNzk0NTc2MA=="
+  }
+}

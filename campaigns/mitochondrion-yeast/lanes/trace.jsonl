@@ -150,3 +150,13 @@
 {"kind": "verdict", "object": "chebi:16856", "ok": false, "paper": "PPR623127", "sentence": "A glutathione molecule was also found in the MEMO1-Fe structure, close to the iron-binding site, with the glutathione glycine carboxyl forming an electrostatic interaction with H192.", "subject": "uniprot:Q9Y316", "t": "2026-11-30T22:56:05Z", "trail": [["cheap", "glutathione", true], ["cheap", "dopamine", false], ["cheap", "serotonin", false], ["mid", "glutathione", true], ["mid", "dopamine", false], ["strong", "glutathione", false]]}
 {"kind": "verdict", "object": "uniprot:O14746", "ok": false, "paper": "PPR576363", "sentence": "To validate the interaction with NOP58, we performed a co-immunoprecipitation (Co-IP) assay of Tb TERT and detected Tb TERT and NOP58 through western blotting ( Figure 4B top).", "subject": "uniprot:Q9Y2X3", "t": "2026-11-30T22:56:06Z", "trail": [["cheap", "Tb TERT (TERT)", false]]}
 {"candidates": 6, "kind": "turn", "papers": 30, "released": 1, "sealed": 1, "spent": 3.4651, "t": "2026-11-30T22:56:08Z"}
+{"kind": "skip", "paper": "PPR103078", "t": "2026-11-30T23:46:35Z", "why": "no cue window"}
+{"chars": 1898, "kind": "distil", "n": 1, "paper": "PPR8898", "t": "2026-11-30T23:46:36Z"}
+{"kind": "skip", "paper": "PPR134159", "t": "2026-11-30T23:46:38Z", "why": "no cue window"}
+{"chars": 628, "kind": "distil", "n": 0, "paper": "PPR219818", "t": "2026-11-30T23:46:39Z"}
+{"kind": "skip", "paper": "PPR344077", "t": "2026-11-30T23:46:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR64429", "t": "2026-11-30T23:46:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR28761", "t": "2026-11-30T23:46:39Z", "why": "no cue window"}
+{"kind": "verdict", "object": "chebi:65858", "ok": false, "paper": "PPR8898", "sentence": "This localization activity requires a hydrophobic groove along the region of the MTD where the LRS interacts and direct binding to ergosterol peroxide 31 .", "subject": "uniprot:Q04311", "t": "2026-11-30T23:46:44Z", "trail": [["cheap", "ergosterol peroxide", true], ["cheap", "biotin", false], ["cheap", "calcium", false], ["mid", "ergosterol peroxide", true], ["mid", "biotin", false], ["strong", "ergosterol peroxide", false]]}
+{"candidates": 1, "kind": "turn", "papers": 7, "released": 0, "sealed": 0, "spent": 4.8378, "t": "2026-11-30T23:46:44Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 5.3145, "t": "2026-12-01T00:01:28Z"}

@@ -119,3 +119,56 @@
 {"kind": "verdict", "object": "uniprot:Q8N5H7", "ok": false, "paper": "PPR508133", "sentence": "We confirmed the motif-dependent interaction between the Nsp3 1765-1780 (EEEV) peptide and clathrin by FP affinity measurements and GST pulldown experiments (Fig. 5A, B, D ; Figure S6 ; Supplementary data 9 ; Nsp3 (EEEV) mut; F1774A/D1775A).", "subject": "uniprot:Q00610", "t": "2026-11-30T23:22:26Z", "trail": [["cheap", "Nsp3 1765-1780 (EEEV) peptide (NSP3)", true], ["cheap", "ALB", false], ["cheap", "APOA1", false], ["mid", "Nsp3 1765-1780 (EEEV) peptide (NSP3)", false]]}
 {"kind": "verdict", "object": "uniprot:P00491", "ok": false, "paper": "PPR508133", "sentence": "In addition, we identified interactions between the ESCRT-associated centrosomal protein of 55 kDa EABR domain (CEP55 EABR) and the Reston ebolavirus (REBOV) nucleoprotein (NP), as well as the RABV protein P (Fig. 3", "subject": "uniprot:Q53EZ4", "t": "2026-11-30T23:22:30Z", "trail": [["cheap", "Reston ebolavirus (REBOV) nucleoprotein (NP) (NP)", true], ["cheap", "LEP", false], ["cheap", "HBB", false], ["mid", "Reston ebolavirus (REBOV) nucleoprotein (NP) (NP)", false]]}
 {"candidates": 18, "kind": "turn", "papers": 30, "released": 2, "sealed": 4, "spent": 4.1911, "t": "2026-11-30T23:23:20Z"}
+{"kind": "skip", "paper": "PPR854143", "t": "2026-11-30T23:45:04Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR740313", "t": "2026-11-30T23:45:04Z", "why": "no cue window"}
+{"chars": 456, "kind": "distil", "n": 0, "paper": "PPR343367", "t": "2026-11-30T23:45:05Z"}
+{"kind": "skip", "paper": "PPR87081", "t": "2026-11-30T23:45:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR87613", "t": "2026-11-30T23:45:05Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR987385", "t": "2026-11-30T23:45:05Z", "why": "no cue window"}
+{"chars": 1248, "kind": "distil", "n": 2, "paper": "PPR989285", "t": "2026-11-30T23:45:07Z"}
+{"code": "unresolved", "gene": "TCB2", "kind": "refuse", "paper": "PPR989285", "partner": "TCB2", "t": "2026-11-30T23:45:07Z"}
+{"code": "unresolved", "gene": "TCB2", "kind": "refuse", "paper": "PPR989285", "partner": "Ca2+", "t": "2026-11-30T23:45:07Z"}
+{"chars": 3846, "kind": "distil", "n": 2, "paper": "PPR1063120", "t": "2026-11-30T23:45:09Z"}
+{"code": "unresolved", "gene": "HIS210", "kind": "refuse", "paper": "PPR1063120", "partner": "Temoporfin", "t": "2026-11-30T23:45:11Z"}
+{"code": "unresolved", "gene": "GLY454", "kind": "refuse", "paper": "PPR1063120", "partner": "12-hydroxy-N-tosyl-dehydroabietylamine", "t": "2026-11-30T23:45:13Z"}
+{"chars": 496, "kind": "distil", "n": 0, "paper": "PPR1089709", "t": "2026-11-30T23:45:14Z"}
+{"kind": "skip", "paper": "PPR987231", "t": "2026-11-30T23:45:14Z", "why": "no cue window"}
+{"chars": 1002, "kind": "distil", "n": 3, "paper": "PPR1038425", "t": "2026-11-30T23:45:17Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR1038425", "partner": null, "t": "2026-11-30T23:45:17Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR1038425", "partner": null, "t": "2026-11-30T23:45:17Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR1038425", "partner": null, "t": "2026-11-30T23:45:17Z"}
+{"kind": "skip", "paper": "PPR1091220", "t": "2026-11-30T23:45:17Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1220064", "t": "2026-11-30T23:45:17Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR29731", "t": "2026-11-30T23:45:17Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1018120", "t": "2026-11-30T23:45:17Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1227509", "t": "2026-11-30T23:45:17Z", "why": "no cue window"}
+{"chars": 1949, "kind": "distil", "n": 4, "paper": "PPR1035739", "t": "2026-11-30T23:45:19Z"}
+{"code": "unresolved", "gene": "ABL1", "kind": "refuse", "paper": "PPR1035739", "partner": "BRD8833", "t": "2026-11-30T23:45:23Z"}
+{"code": "unresolved", "gene": "ABL1", "kind": "refuse", "paper": "PPR1035739", "partner": "BRD6501", "t": "2026-11-30T23:45:25Z"}
+{"code": "unresolved", "gene": "ABL1", "kind": "refuse", "paper": "PPR1035739", "partner": "asciminib", "t": "2026-11-30T23:45:26Z"}
+{"code": "unresolved", "gene": "ABL1", "kind": "refuse", "paper": "PPR1035739", "partner": "BRD8833", "t": "2026-11-30T23:45:26Z"}
+{"kind": "skip", "paper": "PPR985275", "t": "2026-11-30T23:45:26Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1229658", "t": "2026-11-30T23:45:26Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1097029", "t": "2026-11-30T23:45:26Z", "why": "no cue window"}
+{"chars": 386, "kind": "distil", "n": 1, "paper": "PPR1078021", "t": "2026-11-30T23:45:27Z"}
+{"code": "unresolved", "gene": "ENV", "kind": "refuse", "paper": "PPR1078021", "partner": "VRC01", "t": "2026-11-30T23:45:29Z"}
+{"chars": 1585, "kind": "distil", "n": 2, "paper": "PPR1045541", "t": "2026-11-30T23:45:31Z"}
+{"code": "unresolved", "gene": "ERBB2", "kind": "refuse", "paper": "PPR1045541", "partner": "ERBB2", "t": "2026-11-30T23:45:31Z"}
+{"kind": "skip", "paper": "PPR15826", "t": "2026-11-30T23:45:31Z", "why": "no cue window"}
+{"chars": 3338, "kind": "distil", "n": 1, "paper": "PPR1003335", "t": "2026-11-30T23:45:33Z"}
+{"kind": "skip", "paper": "PPR1128283", "t": "2026-11-30T23:45:34Z", "why": "no cue window"}
+{"chars": 1290, "kind": "distil", "n": 1, "paper": "PPR937130", "t": "2026-11-30T23:45:36Z"}
+{"kind": "skip", "paper": "PPR1008170", "t": "2026-11-30T23:45:37Z", "why": "no cue window"}
+{"chars": 4653, "kind": "distil", "n": 4, "paper": "PPR961710", "t": "2026-11-30T23:45:39Z"}
+{"code": "unresolved", "gene": "NS4B", "kind": "refuse", "paper": "PPR961710", "partner": "NITD-688", "t": "2026-11-30T23:45:41Z"}
+{"code": "unresolved", "gene": "NS4B", "kind": "refuse", "paper": "PPR961710", "partner": "JNJ-1802", "t": "2026-11-30T23:45:42Z"}
+{"code": "unresolved", "gene": "NS4B", "kind": "refuse", "paper": "PPR961710", "partner": "NS3", "t": "2026-11-30T23:45:42Z"}
+{"code": "unresolved", "gene": "NS4B", "kind": "refuse", "paper": "PPR961710", "partner": "NS3", "t": "2026-11-30T23:45:42Z"}
+{"chars": 2809, "kind": "distil", "n": 1, "paper": "PPR866252", "t": "2026-11-30T23:45:43Z"}
+{"code": "unresolved", "gene": "LARP6", "kind": "refuse", "paper": "PPR866252", "partner": "5\u2032SL RNA", "t": "2026-11-30T23:45:45Z"}
+{"chars": 638, "kind": "distil", "n": 1, "paper": "PPR1117760", "t": "2026-11-30T23:45:46Z"}
+{"kind": "verdict", "object": "chebi:61397", "ok": false, "paper": "PPR1045541", "sentence": "In neratinib, a triad of hydrogen bonding was predicted between the 8-position of the isoquinoline core (Ar\u2013H bond), the amine linker (H bond) and the 2-position of the fluorobenzene ring (Ar\u2013H bond) with Asp866, similar to the predicted interaction between the amide linkage of compound 18 and Asp866 ( Figure 7B ).", "subject": "uniprot:P04626", "t": "2026-11-30T23:45:47Z", "trail": [["cheap", "neratinib", false]]}
+{"kind": "verdict", "object": "uniprot:O04316", "ok": false, "paper": "PPR1003335", "sentence": "A striking observation from these AlphaFold-derived models was that the C-terminal domain of nsp4 forms an interaction with nsp5 which appears to mimic this aspect of nsp5 dimerization ( Fig. 5c ).", "subject": "uniprot:Q93XW5", "t": "2026-11-30T23:45:53Z", "trail": [["cheap", "nsp4", true], ["cheap", "CRP", false], ["cheap", "GAPDH", false], ["mid", "nsp4", true], ["mid", "CRP", false], ["strong", "nsp4", false]]}
+{"kind": "verdict", "object": "uniprot:Q14831", "ok": false, "paper": "PPR937130", "sentence": "Moreover, they are fully functional to bind with high affinity to the extracellular domain of the trans-synaptic binding partners of mGluR7 63 , the extracellular leucine-rich repeat and fibronectin type III domain-containing protein (ELFN-1), as shown by native electrophoresis (Fig. 5b, c ).", "subject": "uniprot:P0C7U0", "t": "2026-11-30T23:45:53Z", "trail": [["cheap", "mGluR7 (GRM7)", false]]}
+{"kind": "verdict", "object": "uniprot:P36894", "ok": false, "paper": "PPR1117760", "sentence": "Collectively, these findings indicate that sXBP1 directly binds to and transcriptionally regulates BMPR1A expression, thereby modulating BMP signaling activity in RMS cells.", "subject": "uniprot:P17861", "t": "2026-11-30T23:45:58Z", "trail": [["cheap", "BMPR1A", true], ["cheap", "APOA1", false], ["cheap", "GAPDH", false], ["mid", "BMPR1A", true], ["mid", "APOA1", false], ["strong", "BMPR1A", false]]}
+{"candidates": 4, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 4.835, "t": "2026-11-30T23:45:58Z"}

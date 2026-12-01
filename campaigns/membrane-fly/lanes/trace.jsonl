@@ -386,3 +386,60 @@
 {"kind": "verdict", "object": "uniprot:P35232", "ok": false, "paper": "PPR239412", "sentence": "GSAP interacts with the mitochondrial protein PHB, which was observed in MAM and proposed to regulate lipid homeostasis ( Fig. S1 D ; Osman et al., 2009 ; Zhang et al., 2011 ).", "subject": "uniprot:A4D1B5", "t": "2026-11-30T21:55:24Z", "trail": [["cheap", "PHB", false]]}
 {"kind": "verdict", "object": "uniprot:Q9HCU5", "ok": false, "paper": "PPR73066", "sentence": "Our results so far indicate that LTK is an ER-resident receptor tyrosine kinase that regulates ER export. LTK interacts with and phosphorylates Sec12 We next sought to mechanistically uncover how LTK regulates ER export.", "subject": "uniprot:P29376", "t": "2026-11-30T21:55:30Z", "trail": [["cheap", "Sec12", true], ["cheap", "CRP", false], ["cheap", "LEP", false], ["mid", "Sec12", true], ["mid", "CRP", false], ["strong", "Sec12", false]]}
 {"candidates": 5, "kind": "turn", "papers": 23, "released": 1, "sealed": 2, "spent": 1.7154, "t": "2026-11-30T21:55:48Z"}
+{"candidates": 0, "kind": "turn", "papers": 0, "released": 0, "sealed": 0, "spent": 3.0287, "t": "2026-11-30T22:36:59Z"}
+{"kind": "skip", "paper": "PPR1271322", "t": "2026-11-30T22:45:33Z", "why": "no cue window"}
+{"chars": 6365, "kind": "distil", "n": 3, "paper": "PPR885435", "t": "2026-11-30T22:45:36Z"}
+{"code": "unresolved", "gene": "PELI2", "kind": "refuse", "paper": "PPR885435", "partner": "pT719 phosphopeptide", "t": "2026-11-30T22:45:38Z"}
+{"code": "unresolved", "gene": "PELI1", "kind": "refuse", "paper": "PPR885435", "partner": "pT765 phosphopeptide", "t": "2026-11-30T22:45:39Z"}
+{"kind": "skip", "paper": "PPR851641", "t": "2026-11-30T22:45:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1219723", "t": "2026-11-30T22:45:39Z", "why": "no cue window"}
+{"chars": 1886, "kind": "distil", "n": 2, "paper": "PPR1050880", "t": "2026-11-30T22:45:41Z"}
+{"kind": "skip", "paper": "PPR963767", "t": "2026-11-30T22:45:43Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1223068", "t": "2026-11-30T22:45:43Z", "why": "no cue window"}
+{"chars": 639, "kind": "distil", "n": 1, "paper": "PPR1229133", "t": "2026-11-30T22:45:44Z"}
+{"kind": "skip", "paper": "PPR897292", "t": "2026-11-30T22:45:45Z", "why": "no cue window"}
+{"chars": 2114, "kind": "distil", "n": 1, "paper": "PPR721576", "t": "2026-11-30T22:45:46Z"}
+{"code": "unresolved", "gene": "optoPRG", "kind": "refuse", "paper": "PPR721576", "partner": "RhoA", "t": "2026-11-30T22:45:47Z"}
+{"kind": "skip", "paper": "PPR1065217", "t": "2026-11-30T22:45:47Z", "why": "no cue window"}
+{"chars": 5466, "kind": "distil", "n": 2, "paper": "PPR702693", "t": "2026-11-30T22:45:48Z"}
+{"code": "unresolved", "gene": "LKB1", "kind": "refuse", "paper": "PPR702693", "partner": "phosphatidic acid", "t": "2026-11-30T22:45:48Z"}
+{"code": "unresolved", "gene": "LKB1", "kind": "refuse", "paper": "PPR702693", "partner": "phosphatidic acid", "t": "2026-11-30T22:45:48Z"}
+{"chars": 363, "kind": "distil", "n": 0, "paper": "PPR639714", "t": "2026-11-30T22:45:49Z"}
+{"chars": 249, "kind": "distil", "n": 0, "paper": "PPR937752", "t": "2026-11-30T22:45:50Z"}
+{"chars": 2282, "kind": "distil", "n": 2, "paper": "PPR902261", "t": "2026-11-30T22:45:52Z"}
+{"code": "unresolved", "gene": "SCN10A", "kind": "refuse", "paper": "PPR902261", "partner": "ProTx-I", "t": "2026-11-30T22:45:53Z"}
+{"code": "unresolved", "gene": "SCN9A", "kind": "refuse", "paper": "PPR902261", "partner": "ProTx-I", "t": "2026-11-30T22:45:54Z"}
+{"kind": "skip", "paper": "PPR974605", "t": "2026-11-30T22:45:54Z", "why": "no cue window"}
+{"chars": 978, "kind": "distil", "n": 1, "paper": "PPR930719", "t": "2026-11-30T22:45:55Z"}
+{"code": "unresolved", "gene": "Shaker", "kind": "refuse", "paper": "PPR930719", "partner": "4-aminopyridine", "t": "2026-11-30T22:45:57Z"}
+{"kind": "skip", "paper": "PPR1039696", "t": "2026-11-30T22:45:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1112586", "t": "2026-11-30T22:45:57Z", "why": "no cue window"}
+{"chars": 569, "kind": "distil", "n": 0, "paper": "PPR886887", "t": "2026-11-30T22:45:58Z"}
+{"chars": 2771, "kind": "distil", "n": 4, "paper": "PPR618565", "t": "2026-11-30T22:46:01Z"}
+{"code": "unresolved", "gene": "Smaug", "kind": "refuse", "paper": "PPR618565", "partner": "Smoothened", "t": "2026-11-30T22:46:02Z"}
+{"code": "unresolved", "gene": "Smaug", "kind": "refuse", "paper": "PPR618565", "partner": "Oskar", "t": "2026-11-30T22:46:03Z"}
+{"code": "unresolved", "gene": "Smaug", "kind": "refuse", "paper": "PPR618565", "partner": "Oskar", "t": "2026-11-30T22:46:03Z"}
+{"code": "unresolved", "gene": "Smaug", "kind": "refuse", "paper": "PPR618565", "partner": "Oskar", "t": "2026-11-30T22:46:03Z"}
+{"chars": 2793, "kind": "distil", "n": 4, "paper": "PPR813076", "t": "2026-11-30T22:46:05Z"}
+{"code": "unresolved", "gene": "CAD96CA", "kind": "refuse", "paper": "PPR813076", "partner": "JH III", "t": "2026-11-30T22:46:07Z"}
+{"code": "unresolved", "gene": "FGFR1", "kind": "refuse", "paper": "PPR813076", "partner": "JH III", "t": "2026-11-30T22:46:07Z"}
+{"code": "unresolved", "gene": "CAD96CA", "kind": "refuse", "paper": "PPR813076", "partner": "JH III", "t": "2026-11-30T22:46:07Z"}
+{"code": "unresolved", "gene": "FGFR1", "kind": "refuse", "paper": "PPR813076", "partner": "JH III", "t": "2026-11-30T22:46:07Z"}
+{"kind": "skip", "paper": "PPR220182", "t": "2026-11-30T22:46:07Z", "why": "no cue window"}
+{"chars": 951, "kind": "distil", "n": 3, "paper": "PPR906289", "t": "2026-11-30T22:46:09Z"}
+{"code": "unresolved", "gene": "MLX", "kind": "refuse", "paper": "PPR906289", "partner": "ChREBP", "t": "2026-11-30T22:46:10Z"}
+{"code": "unresolved", "gene": "MLX", "kind": "refuse", "paper": "PPR906289", "partner": "ChoRE", "t": "2026-11-30T22:46:15Z"}
+{"code": "unresolved", "gene": "MLX", "kind": "refuse", "paper": "PPR906289", "partner": "ChoRE", "t": "2026-11-30T22:46:15Z"}
+{"kind": "skip", "paper": "PPR1230720", "t": "2026-11-30T22:46:15Z", "why": "no cue window"}
+{"chars": 3361, "kind": "distil", "n": 2, "paper": "PPR659258", "t": "2026-11-30T22:46:16Z"}
+{"code": "unresolved", "gene": "TRPV1", "kind": "refuse", "paper": "PPR659258", "partner": "1-oleoyl-lysophosphatidic acid", "t": "2026-11-30T22:46:18Z"}
+{"kind": "skip", "paper": "PPR1107777", "t": "2026-11-30T22:46:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR906855", "t": "2026-11-30T22:46:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1124459", "t": "2026-11-30T22:46:18Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR985668", "t": "2026-11-30T22:46:18Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q14676", "ok": false, "paper": "PPR885435", "sentence": "The X-ray structure of a recombinant N-terminal PELI1 region (residues 13\u2013263) bound to an MDC1-pT765 phosphopeptide (PELI1 FHA:MDC1-pT765 ) was solved using molecular replacement with PELI2 (PDB accession code: 3EGA ; Lin et al, 2008 ) as a search model ( Table 2 ).", "subject": "uniprot:Q96FA3", "t": "2026-11-30T22:46:22Z", "trail": [["cheap", "MDC1-pT765 (MDC1)", true], ["cheap", "TTR", false], ["cheap", "GAPDH", false], ["mid", "MDC1-pT765 (MDC1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q9NR61", "ok": false, "paper": "PPR1050880", "sentence": "Soluble recombinant DLL4 ECD (rhDLL4) binds to Notch1 to competitively inhibit ligand binding ( Scehnet et al, 2007 ), but does not stimulate Notch1 proteolytic activation, ultimately suppressing ligand-mediated receptor activation ( Fig S1B and C ).", "subject": "uniprot:P46531", "t": "2026-11-30T22:46:27Z", "trail": [["cheap", "Soluble recombinant DLL4 ECD (rhDLL4) (DLL4)", true], ["cheap", "ALB", false], ["cheap", "LEP", false], ["mid", "Soluble recombinant DLL4 ECD (rhDLL4) (DLL4)", true], ["mid", "ALB", false], ["strong", "Soluble recombinant DLL4 ECD (rhDLL4) (DLL4)", false]]}
+{"kind": "verdict", "object": "uniprot:Q03135", "ok": false, "paper": "PPR1050880", "sentence": "Co-immunoprecipitation of Notch1 ICD and caveolin-1 increases under flow ( Fig 4B ), and given that several caveolar proteins were identified to interact with ICD, we sought to globally ablate caveolae via CRISPR/Cas9-mediated deletion of caveolin-1 ( CAV1 KO ), deletion of which has been demonstrated to deplete caveolae ( Drab et al, 2001 ; Gu et al, 2014 ).", "subject": "uniprot:P46531", "t": "2026-11-30T22:46:28Z", "trail": [["cheap", "caveolin-1 (CAV1)", false]]}
+{"kind": "verdict", "object": "uniprot:Q13239", "ok": false, "paper": "PPR1229133", "sentence": "Importantly, a SLAP mutant (SLAP mut) that is unable to interact with EPHB2 fails to suppress tumoroid growth and restores sensitivity to EPHB2 inhibition, indicating that the tumor-suppressive activity of SLAP depends on its interaction with EPHB2 ( Figure 5A\u2013C ).", "subject": "uniprot:P29323", "t": "2026-11-30T22:46:33Z", "trail": [["cheap", "SLAP", true], ["cheap", "TTR", false], ["cheap", "MB", false], ["mid", "SLAP", true], ["mid", "TTR", false], ["strong", "SLAP", false]]}
+{"kind": "verdict", "object": "chebi:8809", "ok": false, "paper": "PPR659258", "sentence": "Further comparison between bound LPA and the ultrapotent vanilloid agonist resiniferatoxin (RTX) shows that both form H-bonds with Y511 and T550 (Fig. 4c ).", "subject": "uniprot:Q8NER1", "t": "2026-11-30T22:46:38Z", "trail": [["cheap", "resiniferatoxin (RTX) (resiniferatoxin)", true], ["cheap", "ATP", false], ["cheap", "heparin", false], ["mid", "resiniferatoxin (RTX) (resiniferatoxin)", true], ["mid", "ATP", false], ["strong", "resiniferatoxin (RTX) (resiniferatoxin)", false]]}
+{"candidates": 5, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 3.2946, "t": "2026-11-30T22:46:38Z"}

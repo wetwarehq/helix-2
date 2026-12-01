@@ -270,3 +270,22 @@
 {"kind": "verdict", "object": "uniprot:P63082", "ok": false, "paper": "PPR610758", "sentence": "As shown in Figure 2 A, ELISA experiments revealed that GST\u2212V0d1 bound to immobilized V0c, but did not interact with VAMP2, the dimeric syntaxin/SNAP\u221225 t\u2212SNARE complex, the trimeric SNARE complex, complexin or complexin associated with the SNARE complex.", "subject": "uniprot:P51863", "t": "2026-11-30T23:35:29Z", "trail": [["cheap", "V0c (Atp6v0c)", true], ["cheap", "CALM1", false], ["cheap", "ACTB", false], ["mid", "V0c (Atp6v0c)", false]]}
 {"kind": "verdict", "object": "uniprot:P51863", "ok": false, "paper": "PPR610758", "sentence": "As shown in Figure 2 B, purified recombinant V0c bound stably to immobilized V0d1 and showed no apparent dissociation, in accordance with previous data showing that V0d stably co-partitions with V0 in detergent-resistant membranes [ 11 ].", "subject": "uniprot:P63082", "t": "2026-11-30T23:35:32Z", "trail": [["cheap", "V0d1 (Atp6v0d1)", true], ["cheap", "ALB", false], ["cheap", "LEP", false], ["mid", "V0d1 (Atp6v0d1)", false]]}
 {"candidates": 8, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.5882, "t": "2026-11-30T23:36:06Z"}
+{"chars": 1852, "kind": "distil", "n": 2, "paper": "PPR734462", "t": "2026-11-30T23:37:19Z"}
+{"code": "unresolved", "gene": "TRIM72", "kind": "refuse", "paper": "PPR734462", "partner": "M", "t": "2026-11-30T23:37:20Z"}
+{"code": "unresolved", "gene": "TRIM72", "kind": "refuse", "paper": "PPR734462", "partner": "M", "t": "2026-11-30T23:37:20Z"}
+{"kind": "skip", "paper": "PPR673947", "t": "2026-11-30T23:37:20Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR371523", "t": "2026-11-30T23:37:20Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR495525", "t": "2026-11-30T23:37:20Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR373567", "t": "2026-11-30T23:37:20Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 5, "released": 0, "sealed": 0, "spent": 4.592, "t": "2026-11-30T23:37:20Z"}
+{"chars": 787, "kind": "distil", "n": 1, "paper": "PPR851370", "t": "2026-11-30T23:46:45Z"}
+{"code": "unresolved", "gene": "CD300F", "kind": "refuse", "paper": "PPR851370", "partner": "phosphatidylserine", "t": "2026-11-30T23:46:46Z"}
+{"kind": "skip", "paper": "PPR509222", "t": "2026-11-30T23:46:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1229018", "t": "2026-11-30T23:46:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR747024", "t": "2026-11-30T23:46:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR829814", "t": "2026-11-30T23:46:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR443150", "t": "2026-11-30T23:46:46Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR104442", "t": "2026-11-30T23:46:46Z", "why": "no cue window"}
+{"chars": 535, "kind": "distil", "n": 1, "paper": "PPR279386", "t": "2026-11-30T23:46:47Z"}
+{"code": "unresolved", "gene": "NDP52", "kind": "refuse", "paper": "PPR279386", "partner": "Pat1b", "t": "2026-11-30T23:46:48Z"}
+{"candidates": 0, "kind": "turn", "papers": 8, "released": 0, "sealed": 0, "spent": 4.8413, "t": "2026-11-30T23:46:48Z"}

@@ -175,3 +175,74 @@
 {"kind": "verdict", "object": "uniprot:O80822", "ok": true, "paper": "PPR188782", "sentence": "It makes a small contact (134 \u00c5 2 surface area) with Arp11 (subdomain 2, Appendix Fig S11B ) but is predominantly held in place by its interactions with p62 (2746 \u00c5 2 SA).", "subject": "uniprot:Q9FKA4", "t": "2026-11-30T23:51:15Z", "trail": [["cheap", "p25", true], ["cheap", "LEP", false], ["cheap", "GAPDH", false], ["mid", "p25", true], ["mid", "LEP", false], ["strong", "p25", true], ["strong", "CALM1", false]]}
 {"kind": "verdict", "object": "uniprot:Q43735", "ok": false, "paper": "PPR188782", "sentence": "p27 binds to p25 via an extensive interface along their \u03b2\u2010helical folds (1,667 \u00c5 2 SA) (Urnavicius et al, 2015 ).", "subject": "uniprot:O80822", "t": "2026-11-30T23:51:19Z", "trail": [["cheap", "p27", true], ["cheap", "GAPDH", false], ["cheap", "HBB", false], ["mid", "p27", true], ["mid", "GAPDH", false], ["strong", "p27", false]]}
 {"candidates": 8, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 4.9504, "t": "2026-11-30T23:51:25Z"}
+{"chars": 1324, "kind": "distil", "n": 1, "paper": "PPR461386", "t": "2026-11-30T23:57:29Z"}
+{"kind": "skip", "paper": "PPR335047", "t": "2026-11-30T23:57:29Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR557510", "t": "2026-11-30T23:57:29Z", "why": "no cue window"}
+{"chars": 403, "kind": "distil", "n": 1, "paper": "PPR744740", "t": "2026-11-30T23:57:30Z"}
+{"code": "unresolved", "gene": "SPEN", "kind": "refuse", "paper": "PPR744740", "partner": "XIST", "t": "2026-11-30T23:57:34Z"}
+{"kind": "skip", "paper": "PPR505050", "t": "2026-11-30T23:57:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR231771", "t": "2026-11-30T23:57:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR111859", "t": "2026-11-30T23:57:34Z", "why": "no cue window"}
+{"chars": 6019, "kind": "distil", "n": 3, "paper": "PPR22783", "t": "2026-11-30T23:57:37Z"}
+{"code": "unresolved", "gene": "ASTRIN", "kind": "refuse", "paper": "PPR22783", "partner": "SKAP", "t": "2026-11-30T23:57:39Z"}
+{"code": "unresolved", "gene": "ASTRIN", "kind": "refuse", "paper": "PPR22783", "partner": "LC8", "t": "2026-11-30T23:57:39Z"}
+{"kind": "skip", "paper": "PPR381521", "t": "2026-11-30T23:57:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR389573", "t": "2026-11-30T23:57:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR221524", "t": "2026-11-30T23:57:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR94580", "t": "2026-11-30T23:57:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR495012", "t": "2026-11-30T23:57:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR83817", "t": "2026-11-30T23:57:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR287891", "t": "2026-11-30T23:57:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR873128", "t": "2026-11-30T23:57:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR139332", "t": "2026-11-30T23:57:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR583184", "t": "2026-11-30T23:57:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR265229", "t": "2026-11-30T23:57:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR190363", "t": "2026-11-30T23:57:39Z", "why": "no cue window"}
+{"chars": 836, "kind": "distil", "n": 0, "paper": "PPR222187", "t": "2026-11-30T23:57:40Z"}
+{"kind": "skip", "paper": "PPR166487", "t": "2026-11-30T23:57:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR464080", "t": "2026-11-30T23:57:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR102265", "t": "2026-11-30T23:57:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR107139", "t": "2026-11-30T23:57:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR775187", "t": "2026-11-30T23:57:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR677553", "t": "2026-11-30T23:57:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR294232", "t": "2026-11-30T23:57:40Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR382517", "t": "2026-11-30T23:57:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR193893", "t": "2026-11-30T23:57:40Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q71U36", "ok": false, "paper": "PPR461386", "sentence": "This treatment caused the disappearance of the PRC1 network (Supplementary Fig. 2g ), indicating that PRC1 forming this structure is bound to microtubules.", "subject": "uniprot:O43663", "t": "2026-11-30T23:57:43Z", "trail": [["cheap", "microtubules (TUBA1A)", true], ["cheap", "GAPDH", false], ["cheap", "MB", true]]}
+{"kind": "verdict", "object": "uniprot:O14777", "ok": false, "paper": "PPR22783", "sentence": "The Astrin-SKAP complex displays synergistic microtubule binding with the Ndc80 complex Based on the interaction between the Astrin-SKAP and Ndc80 complexes observed in the crosslinking mass spectrometry, we next analyzed their interactions in vitro.", "subject": "uniprot:Q9Y448", "t": "2026-11-30T23:57:43Z", "trail": [["cheap", "Ndc80 complex (NDC80)", false]]}
+{"candidates": 2, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 5.1502, "t": "2026-11-30T23:57:43Z"}
+{"chars": 585, "kind": "distil", "n": 0, "paper": "PPR464878", "t": "2026-12-01T00:47:35Z"}
+{"kind": "skip", "paper": "PPR299472", "t": "2026-12-01T00:47:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR448366", "t": "2026-12-01T00:47:35Z", "why": "no cue window"}
+{"chars": 2602, "kind": "distil", "n": 2, "paper": "PPR392532", "t": "2026-12-01T00:47:38Z"}
+{"code": "unresolved", "gene": "vcl", "kind": "refuse", "paper": "PPR392532", "partner": "ctn-1", "t": "2026-12-01T00:47:38Z"}
+{"code": "unresolved", "gene": "cno-1", "kind": "refuse", "paper": "PPR392532", "partner": "ctn-1", "t": "2026-12-01T00:47:39Z"}
+{"chars": 3767, "kind": "distil", "n": 4, "paper": "PPR177745", "t": "2026-12-01T00:47:42Z"}
+{"code": "unresolved", "gene": "MYO15", "kind": "refuse", "paper": "PPR177745", "partner": "mantATP", "t": "2026-12-01T00:47:47Z"}
+{"kind": "skip", "paper": "PPR203283", "t": "2026-12-01T00:47:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR562360", "t": "2026-12-01T00:47:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR352368", "t": "2026-12-01T00:47:47Z", "why": "no cue window"}
+{"chars": 824, "kind": "distil", "n": 0, "paper": "PPR226720", "t": "2026-12-01T00:47:48Z"}
+{"chars": 628, "kind": "distil", "n": 0, "paper": "PPR67666", "t": "2026-12-01T00:47:49Z"}
+{"kind": "skip", "paper": "PPR409895", "t": "2026-12-01T00:47:49Z", "why": "no cue window"}
+{"chars": 527, "kind": "distil", "n": 0, "paper": "PPR178682", "t": "2026-12-01T00:47:50Z"}
+{"kind": "skip", "paper": "PPR372283", "t": "2026-12-01T00:47:50Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR588026", "t": "2026-12-01T00:47:50Z", "why": "no cue window"}
+{"chars": 606, "kind": "distil", "n": 1, "paper": "PPR68651", "t": "2026-12-01T00:47:51Z"}
+{"code": "unresolved", "gene": "hsf-1", "kind": "refuse", "paper": "PPR68651", "partner": "HSE", "t": "2026-12-01T00:47:53Z"}
+{"chars": 602, "kind": "distil", "n": 0, "paper": "PPR296961", "t": "2026-12-01T00:47:54Z"}
+{"kind": "skip", "paper": "PPR254377", "t": "2026-12-01T00:47:54Z", "why": "no cue window"}
+{"chars": 1314, "kind": "distil", "n": 0, "paper": "PPR160995", "t": "2026-12-01T00:47:55Z"}
+{"kind": "skip", "paper": "PPR343644", "t": "2026-12-01T00:47:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR210302", "t": "2026-12-01T00:47:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR187488", "t": "2026-12-01T00:47:55Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR358610", "t": "2026-12-01T00:47:55Z", "why": "no cue window"}
+{"chars": 669, "kind": "distil", "n": 0, "paper": "PPR482417", "t": "2026-12-01T00:47:56Z"}
+{"kind": "skip", "paper": "PPR67706", "t": "2026-12-01T00:47:56Z", "why": "no cue window"}
+{"chars": 867, "kind": "distil", "n": 1, "paper": "PPR467104", "t": "2026-12-01T00:47:57Z"}
+{"kind": "skip", "paper": "PPR102712", "t": "2026-12-01T00:47:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR78775", "t": "2026-12-01T00:47:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR396480", "t": "2026-12-01T00:47:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR225007", "t": "2026-12-01T00:47:57Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR113050", "t": "2026-12-01T00:47:57Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:Q8IWX7", "ok": false, "paper": "PPR177745", "sentence": "These results agree with our previous study that coexpression with UNC45B can improve solubility of the MYO15 motor domain ( 16 ) and extend them to show that UNC45A has a similar activity.", "subject": "uniprot:Q9UKN7", "t": "2026-12-01T00:47:58Z", "trail": [["cheap", "UNC45B", false]]}

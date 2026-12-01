@@ -85,3 +85,103 @@
 {"kind": "verdict", "object": "uniprot:O60936", "ok": true, "paper": "PPR541324", "sentence": "Mammalian Arc also bound to the Sas ICD peptide, as well as to the APP ICD peptide ( Figure 4d ).", "subject": "uniprot:Q9NR45", "t": "2026-11-30T22:33:13Z", "trail": [["cheap", "Mammalian Arc (Arc)", true], ["cheap", "ACTB", false], ["cheap", "CRP", false], ["mid", "Mammalian Arc (Arc)", true], ["mid", "ACTB", false], ["strong", "Mammalian Arc (Arc)", true], ["strong", "GAPDH", false]]}
 {"kind": "verdict", "object": "uniprot:O60936", "ok": false, "paper": "PPR541324", "sentence": "Mammalian Arc also bound to the Sas ICD peptide, as well as to the APP ICD peptide ( Figure 4d ).", "subject": "uniprot:P05067", "t": "2026-11-30T22:33:16Z", "trail": [["cheap", "Mammalian Arc (Arc)", true], ["cheap", "TTR", false], ["cheap", "HBB", false], ["mid", "Mammalian Arc (Arc)", false]]}
 {"candidates": 5, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 2.8718, "t": "2026-11-30T22:33:37Z"}
+{"kind": "skip", "paper": "PPR507055", "t": "2026-11-30T23:08:47Z", "why": "no cue window"}
+{"chars": 595, "kind": "distil", "n": 0, "paper": "PPR982520", "t": "2026-11-30T23:08:48Z"}
+{"chars": 344, "kind": "distil", "n": 0, "paper": "PPR396599", "t": "2026-11-30T23:08:49Z"}
+{"chars": 3103, "kind": "distil", "n": 1, "paper": "PPR18773", "t": "2026-11-30T23:08:50Z"}
+{"code": "unresolved", "gene": "dMef2", "kind": "refuse", "paper": "PPR18773", "partner": "p300", "t": "2026-11-30T23:08:52Z"}
+{"chars": 415, "kind": "distil", "n": 0, "paper": "PPR539205", "t": "2026-11-30T23:08:53Z"}
+{"kind": "skip", "paper": "PPR29798", "t": "2026-11-30T23:08:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR21906", "t": "2026-11-30T23:08:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR16913", "t": "2026-11-30T23:08:53Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR70960", "t": "2026-11-30T23:08:53Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 9, "released": 0, "sealed": 0, "spent": 3.7913, "t": "2026-11-30T23:08:53Z"}
+{"chars": 587, "kind": "distil", "n": 1, "paper": "PPR540057", "t": "2026-11-30T23:34:28Z"}
+{"code": "unresolved", "gene": null, "kind": "refuse", "paper": "PPR540057", "partner": "DDM", "t": "2026-11-30T23:34:28Z"}
+{"kind": "skip", "paper": "PPR175468", "t": "2026-11-30T23:34:28Z", "why": "no cue window"}
+{"chars": 3491, "kind": "distil", "n": 1, "paper": "PPR256256", "t": "2026-11-30T23:34:30Z"}
+{"code": "unresolved", "gene": "Arc", "kind": "refuse", "paper": "PPR256256", "partner": "Arc", "t": "2026-11-30T23:34:30Z"}
+{"chars": 464, "kind": "distil", "n": 0, "paper": "PPR695229", "t": "2026-11-30T23:34:31Z"}
+{"kind": "skip", "paper": "PPR929541", "t": "2026-11-30T23:34:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR882893", "t": "2026-11-30T23:34:31Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1000879", "t": "2026-11-30T23:34:31Z", "why": "no cue window"}
+{"chars": 820, "kind": "distil", "n": 0, "paper": "PPR836651", "t": "2026-11-30T23:34:32Z"}
+{"chars": 1196, "kind": "distil", "n": 3, "paper": "PPR886346", "t": "2026-11-30T23:34:34Z"}
+{"kind": "skip", "paper": "PPR791791", "t": "2026-11-30T23:34:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1008480", "t": "2026-11-30T23:34:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR848144", "t": "2026-11-30T23:34:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR805268", "t": "2026-11-30T23:34:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR803501", "t": "2026-11-30T23:34:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR542961", "t": "2026-11-30T23:34:37Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR923826", "t": "2026-11-30T23:34:37Z", "why": "no cue window"}
+{"chars": 3394, "kind": "distil", "n": 2, "paper": "PPR425040", "t": "2026-11-30T23:34:38Z"}
+{"code": "unresolved", "gene": "CPEB3", "kind": "refuse", "paper": "PPR425040", "partner": "RNA", "t": "2026-11-30T23:34:39Z"}
+{"kind": "skip", "paper": "PPR763711", "t": "2026-11-30T23:34:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR665192", "t": "2026-11-30T23:34:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR581984", "t": "2026-11-30T23:34:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR687145", "t": "2026-11-30T23:34:39Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR539333", "t": "2026-11-30T23:34:39Z", "why": "no cue window"}
+{"chars": 3107, "kind": "distil", "n": 3, "paper": "PPR704456", "t": "2026-11-30T23:34:42Z"}
+{"code": "unresolved", "gene": "Itsn1", "kind": "refuse", "paper": "PPR704456", "partner": "EndoA1", "t": "2026-11-30T23:34:43Z"}
+{"code": "unresolved", "gene": "Itsn1", "kind": "refuse", "paper": "PPR704456", "partner": "EndoA1", "t": "2026-11-30T23:34:43Z"}
+{"kind": "skip", "paper": "PPR844530", "t": "2026-11-30T23:34:43Z", "why": "no cue window"}
+{"chars": 1077, "kind": "distil", "n": 1, "paper": "PPR866917", "t": "2026-11-30T23:34:44Z"}
+{"kind": "skip", "paper": "PPR905047", "t": "2026-11-30T23:34:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR938861", "t": "2026-11-30T23:34:45Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR621522", "t": "2026-11-30T23:34:45Z", "why": "no cue window"}
+{"chars": 962, "kind": "distil", "n": 1, "paper": "PPR488795", "t": "2026-11-30T23:34:46Z"}
+{"chars": 5895, "kind": "distil", "n": 3, "paper": "PPR539999", "t": "2026-11-30T23:34:49Z"}
+{"code": "unresolved", "gene": "GlyT2", "kind": "refuse", "paper": "PPR539999", "partner": "oleoyl-L-leucine", "t": "2026-11-30T23:34:51Z"}
+{"kind": "verdict", "object": "uniprot:P41217", "ok": false, "paper": "PPR886346", "sentence": "It interacts with its receptor, CD200R (4BFI.A); PD-L2 (3BP5.B) is expressed on activated human T cells and regulates their function 28 ; and B7-H6 (P.C) is also part of the B7 family that consists of structurally related cell-surface protein ligands, which bind to receptors on lymphocytes that regulate immune responses.", "subject": "uniprot:Q8TD46", "t": "2026-11-30T23:34:54Z", "trail": [["cheap", "CD200 (4BFI.B) (CD200)", true], ["cheap", "ALB", false], ["cheap", "CALM1", false], ["mid", "CD200 (4BFI.B) (CD200)", false]]}
+{"kind": "verdict", "object": "uniprot:P33681", "ok": false, "paper": "PPR886346", "sentence": "CD80 (B7.1) (1I8L.A) binds to CD28 and CTLA-4 receptors on T cells in forming and stabilizing the immunological synapse.", "subject": "uniprot:P10747", "t": "2026-11-30T23:34:55Z", "trail": [["cheap", "CD80 (B7.1) (1I8L.A) (CD80)", false]]}
+{"kind": "verdict", "object": "uniprot:P33681", "ok": false, "paper": "PPR886346", "sentence": "CD80 (B7.1) (1I8L.A) binds to CD28 and CTLA-4 receptors on T cells in forming and stabilizing the immunological synapse.", "subject": "uniprot:P16410", "t": "2026-11-30T23:34:56Z", "trail": [["cheap", "CD80 (B7.1) (1I8L.A) (CD80)", false]]}
+{"kind": "verdict", "object": "uniprot:P61956", "ok": false, "paper": "PPR425040", "sentence": "The major conclusion from the modelling is that the binding of SUMOlyated monomeric CPEB3 to mRNA is stronger than that of deSUMOylated aggregated CPEB3.", "subject": "uniprot:Q8NE35", "t": "2026-11-30T23:34:57Z", "trail": [["cheap", "SUMO2", false]]}
+{"kind": "verdict", "object": "uniprot:P17600", "ok": false, "paper": "PPR704456", "sentence": "Itsn1 has five Src-homology 3 (SH3) domains in tandem (namely, A\u2013E; Fig. 1a ), which enable interaction with a multitude of synaptic proteins, including Syn1 and EndoA1 (refs. 37 , 38 , 41 , 43 , 49 ).", "subject": "uniprot:Q15811", "t": "2026-11-30T23:34:58Z", "trail": [["cheap", "Syn1", false]]}
+{"kind": "verdict", "object": "chebi:18243", "ok": false, "paper": "PPR866917", "sentence": "Thus, the synthesis of DA, and its binding to the Dop2R, are detrimental under DPAGT1 inhibition.", "subject": "uniprot:Q8IS44", "t": "2026-11-30T23:34:59Z", "trail": [["cheap", "DA (dopamine)", false]]}
+{"kind": "verdict", "object": "uniprot:P23560", "ok": false, "paper": "PPR488795", "sentence": "Thus, RAR\u03b1 binding to Bdnf mRNAs does convey translational regulation of BDNF by RA.", "subject": "uniprot:P10276", "t": "2026-11-30T23:35:04Z", "trail": [["cheap", "Bdnf mRNAs (Bdnf)", true], ["cheap", "INS", false], ["cheap", "MB", false], ["mid", "Bdnf mRNAs (Bdnf)", true], ["mid", "INS", false], ["strong", "Bdnf mRNAs (Bdnf)", false]]}
+{"kind": "verdict", "object": "chebi:16113", "ok": false, "paper": "PPR539999", "sentence": "After 1 \u00b5 s of CG simulation, a molecule of cholesterol within the membrane associates with TM1a, TM5, and TM7 in a similar orientation to that observed for cholesterol bound at the CHOL1 site of dDAT.", "subject": "uniprot:Q9Y345", "t": "2026-11-30T23:35:08Z", "trail": [["cheap", "cholesterol", true], ["cheap", "dopamine", false], ["cheap", "zinc", false], ["mid", "cholesterol", false]]}
+{"candidates": 8, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 4.5113, "t": "2026-11-30T23:35:08Z"}
+{"kind": "skip", "paper": "PPR868130", "t": "2026-11-30T23:58:15Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR111734", "t": "2026-11-30T23:58:15Z", "why": "no cue window"}
+{"chars": 1164, "kind": "distil", "n": 0, "paper": "PPR626596", "t": "2026-11-30T23:58:16Z"}
+{"kind": "skip", "paper": "PPR681013", "t": "2026-11-30T23:58:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR913034", "t": "2026-11-30T23:58:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR801470", "t": "2026-11-30T23:58:16Z", "why": "no cue window"}
+{"chars": 2584, "kind": "distil", "n": 4, "paper": "PPR499373", "t": "2026-11-30T23:58:18Z"}
+{"code": "unresolved", "gene": "hDAT", "kind": "refuse", "paper": "PPR499373", "partner": "Stx1", "t": "2026-11-30T23:58:20Z"}
+{"code": "unresolved", "gene": "Stx1", "kind": "refuse", "paper": "PPR499373", "partner": "hDAT", "t": "2026-11-30T23:58:20Z"}
+{"code": "unresolved", "gene": "hDAT", "kind": "refuse", "paper": "PPR499373", "partner": "Stx1", "t": "2026-11-30T23:58:20Z"}
+{"code": "unresolved", "gene": "hDAT", "kind": "refuse", "paper": "PPR499373", "partner": "Stx1", "t": "2026-11-30T23:58:20Z"}
+{"chars": 658, "kind": "distil", "n": 0, "paper": "PPR762444", "t": "2026-11-30T23:58:21Z"}
+{"chars": 378, "kind": "distil", "n": 1, "paper": "PPR562154", "t": "2026-11-30T23:58:22Z"}
+{"code": "unresolved", "gene": "CrebB", "kind": "refuse", "paper": "PPR562154", "partner": "CRE sequences", "t": "2026-11-30T23:58:23Z"}
+{"chars": 1398, "kind": "distil", "n": 2, "paper": "PPR116529", "t": "2026-11-30T23:58:25Z"}
+{"code": "prose_leak", "kind": "refuse", "paper": "PPR116529", "t": "2026-11-30T23:58:25Z"}
+{"code": "unresolved", "gene": "nwk", "kind": "refuse", "paper": "PPR116529", "partner": "Dap160", "t": "2026-11-30T23:58:27Z"}
+{"kind": "skip", "paper": "PPR792565", "t": "2026-11-30T23:58:27Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR585743", "t": "2026-11-30T23:58:27Z", "why": "no cue window"}
+{"chars": 921, "kind": "distil", "n": 1, "paper": "PPR613997", "t": "2026-11-30T23:58:28Z"}
+{"code": "unresolved", "gene": "Tet1", "kind": "refuse", "paper": "PPR613997", "partner": "Pcgf", "t": "2026-11-30T23:58:30Z"}
+{"chars": 4726, "kind": "distil", "n": 3, "paper": "PPR344094", "t": "2026-11-30T23:58:33Z"}
+{"code": "unresolved", "gene": "Eif4e", "kind": "refuse", "paper": "PPR344094", "partner": "m7G cap", "t": "2026-11-30T23:58:33Z"}
+{"code": "unresolved", "gene": "Eif4epb1", "kind": "refuse", "paper": "PPR344094", "partner": "Eif4e", "t": "2026-11-30T23:58:34Z"}
+{"kind": "skip", "paper": "PPR671295", "t": "2026-11-30T23:58:34Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR436926", "t": "2026-11-30T23:58:34Z", "why": "no cue window"}
+{"chars": 570, "kind": "distil", "n": 0, "paper": "PPR434186", "t": "2026-11-30T23:58:35Z"}
+{"kind": "skip", "paper": "PPR1008174", "t": "2026-11-30T23:58:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR723977", "t": "2026-11-30T23:58:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR837689", "t": "2026-11-30T23:58:35Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR438084", "t": "2026-11-30T23:58:35Z", "why": "no cue window"}
+{"chars": 1848, "kind": "distil", "n": 1, "paper": "PPR560369", "t": "2026-11-30T23:58:36Z"}
+{"code": "unresolved", "gene": "DIP-\u03b3", "kind": "refuse", "paper": "PPR560369", "partner": "dpr", "t": "2026-11-30T23:58:37Z"}
+{"kind": "skip", "paper": "PPR645826", "t": "2026-11-30T23:58:37Z", "why": "no cue window"}
+{"chars": 1125, "kind": "distil", "n": 1, "paper": "PPR749732", "t": "2026-11-30T23:58:38Z"}
+{"code": "unresolved", "gene": "Ten3", "kind": "refuse", "paper": "PPR749732", "partner": "calcium", "t": "2026-11-30T23:58:40Z"}
+{"kind": "skip", "paper": "PPR849621", "t": "2026-11-30T23:58:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR862970", "t": "2026-11-30T23:58:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR362392", "t": "2026-11-30T23:58:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR688580", "t": "2026-11-30T23:58:40Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR250015", "t": "2026-11-30T23:58:40Z", "why": "no cue window"}
+{"chars": 645, "kind": "distil", "n": 0, "paper": "PPR862952", "t": "2026-11-30T23:58:41Z"}
+{"kind": "verdict", "object": "uniprot:Q04637", "ok": false, "paper": "PPR344094", "sentence": "The release of eIF4E from the 5\u2019cap, in living cells, to inhibit translation seems contradictory to the in vitro cap-pull down assay in which eIF4E constitutively binds to the cap-analogs 15 \u2013 19 .", "subject": "uniprot:P06730", "t": "2026-11-30T23:58:41Z", "trail": [["cheap", "eIF4G (Eif4g1)", false]]}
+{"candidates": 1, "kind": "turn", "papers": 30, "released": 0, "sealed": 0, "spent": 5.2187, "t": "2026-11-30T23:58:41Z"}

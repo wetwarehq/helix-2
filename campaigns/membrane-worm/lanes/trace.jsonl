@@ -626,3 +626,36 @@
 {"kind": "verdict", "object": "uniprot:Q9U3P2", "ok": false, "paper": "PPR207395", "sentence": "Indeed, expression of the SYG-1 ectodomain in the posterior neighborhood resulted in gain-of-function phenotypes for AIB neurite placement, similar to those seen with misexpression of full-length SYG-1 (although penetrance of these effects was lower than that observed with full-length SYG-1).", "subject": "uniprot:B1Q236", "t": "2026-11-30T22:39:19Z", "trail": [["cheap", "syg-2", true], ["cheap", "GCG", false], ["cheap", "ACTB", false], ["mid", "syg-2", true], ["mid", "GCG", false], ["strong", "syg-2", false]]}
 {"kind": "verdict", "object": "uniprot:Q9SA52", "ok": false, "paper": "PPR9128", "sentence": "The central component, Stardust/MPP5, organizes a plasma membrane- associated protein scaffold via an interaction between its PDZ domain and the C-terminal ERLI motif of Crb.", "subject": "uniprot:O80467", "t": "2026-11-30T22:39:23Z", "trail": [["cheap", "the C-terminal ERLI motif of Crb (Crb)", true], ["cheap", "HBB", false], ["cheap", "LEP", false], ["mid", "the C-terminal ERLI motif of Crb (Crb)", true], ["mid", "HBB", false], ["strong", "the C-terminal ERLI motif of Crb (Crb)", false]]}
 {"candidates": 5, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 3.0676, "t": "2026-11-30T22:39:42Z"}
+{"kind": "skip", "paper": "PPR552645", "t": "2026-11-30T23:30:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR800933", "t": "2026-11-30T23:30:16Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR671939", "t": "2026-11-30T23:30:16Z", "why": "no cue window"}
+{"chars": 461, "kind": "distil", "n": 0, "paper": "PPR904032", "t": "2026-11-30T23:30:17Z"}
+{"chars": 2522, "kind": "distil", "n": 1, "paper": "PPR390499", "t": "2026-11-30T23:30:19Z"}
+{"code": "unresolved", "gene": "nrfl-1", "kind": "refuse", "paper": "PPR390499", "partner": "erm-1", "t": "2026-11-30T23:30:20Z"}
+{"kind": "skip", "paper": "PPR364937", "t": "2026-11-30T23:30:20Z", "why": "no cue window"}
+{"chars": 1572, "kind": "distil", "n": 0, "paper": "PPR29443", "t": "2026-11-30T23:30:21Z"}
+{"kind": "skip", "paper": "PPR228782", "t": "2026-11-30T23:30:21Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR205317", "t": "2026-11-30T23:30:21Z", "why": "no cue window"}
+{"chars": 1455, "kind": "distil", "n": 0, "paper": "PPR91474", "t": "2026-11-30T23:30:22Z"}
+{"chars": 805, "kind": "distil", "n": 0, "paper": "PPR89082", "t": "2026-11-30T23:30:23Z"}
+{"kind": "skip", "paper": "PPR192416", "t": "2026-11-30T23:30:23Z", "why": "no cue window"}
+{"chars": 1823, "kind": "distil", "n": 0, "paper": "PPR172539", "t": "2026-11-30T23:30:24Z"}
+{"chars": 2055, "kind": "distil", "n": 1, "paper": "PPR71681", "t": "2026-11-30T23:30:25Z"}
+{"kind": "skip", "paper": "PPR101399", "t": "2026-11-30T23:30:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR22980", "t": "2026-11-30T23:30:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR290381", "t": "2026-11-30T23:30:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR761780", "t": "2026-11-30T23:30:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR162363", "t": "2026-11-30T23:30:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR153407", "t": "2026-11-30T23:30:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR13291", "t": "2026-11-30T23:30:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR84136", "t": "2026-11-30T23:30:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR225542", "t": "2026-11-30T23:30:25Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR182333", "t": "2026-11-30T23:30:25Z", "why": "no cue window"}
+{"kind": "verdict", "object": "uniprot:P0DMV8", "ok": false, "paper": "PPR71681", "sentence": "The co-IP experiment revealed a direct interaction between Hsp90 and Hsp70 both in the presence and absence of ATP (Fig. 8d ).", "subject": "uniprot:P07900", "t": "2026-11-30T23:30:28Z", "trail": [["cheap", "Hsp70 (HSPA1A)", true], ["cheap", "GAPDH", false], ["cheap", "TTR", false], ["mid", "Hsp70 (HSPA1A)", false]]}
+{"candidates": 1, "kind": "turn", "papers": 24, "released": 0, "sealed": 0, "spent": 4.4184, "t": "2026-11-30T23:30:28Z"}
+{"held": true, "kind": "audit", "object": "uniprot:Q24117", "paper": "PPR263581", "subject": "uniprot:Q9W2H9", "t": "2026-11-30T23:32:43Z"}
+{"chars": 758, "kind": "distil", "n": 0, "paper": "PPR889492", "t": "2026-11-30T23:54:08Z"}
+{"kind": "skip", "paper": "PPR926269", "t": "2026-11-30T23:54:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR92355", "t": "2026-11-30T23:54:08Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR110190", "t": "2026-11-30T23:54:08Z", "why": "no cue window"}
+{"candidates": 0, "kind": "turn", "papers": 4, "released": 0, "sealed": 0, "spent": 5.1048, "t": "2026-11-30T23:54:08Z"}

@@ -239,3 +239,20 @@
 {"kind": "verdict", "object": "uniprot:P14873", "ok": false, "paper": "PPR221400", "sentence": "MAP1B (TRIM9 interaction FDR: 0.7599, TRIM67 interaction FDR: 0.7599), a large MT-associated protein that plays a role in MT dynamics, neurite branching, and dendritic spine development ( Ma et al. , 2000 ; Li et al. , 2006 ; Tortosa et al. , 2011 ; Tymanskyj et al. , 2012 ; Bodaleo et al. , 2016 ), interacted with TRIM67\u2206RING, but not TRIM9\u2206RING ( Figure 3H, i and ii ).", "subject": "uniprot:Q505D9", "t": "2026-12-01T00:45:27Z", "trail": [["cheap", "Map1b", true], ["cheap", "LEP", false], ["cheap", "INS", false], ["mid", "Map1b", false]]}
 {"kind": "verdict", "object": "uniprot:Q5DU14", "ok": false, "paper": "PPR221400", "sentence": "However, TRIM67\u2206FN3, which did not interact with Myo16 ( Figure 5E ), failed to rescue netrin-dependent branching ( Figure 6, A and B ), potentially implicating Myo16 in netrin-dependent axon branching.", "subject": "uniprot:Q505D9", "t": "2026-12-01T00:45:29Z", "trail": [["cheap", "Myo16", true], ["cheap", "TTR", false], ["cheap", "HBB", false], ["mid", "Myo16", false]]}
 {"candidates": 6, "kind": "turn", "papers": 30, "released": 1, "sealed": 2, "spent": 5.3591, "t": "2026-12-01T00:45:49Z"}
+{"kind": "skip", "paper": "PPR834639", "t": "2026-12-01T00:47:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR947231", "t": "2026-12-01T00:47:47Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1113318", "t": "2026-12-01T00:47:47Z", "why": "no cue window"}
+{"chars": 1348, "kind": "distil", "n": 0, "paper": "PPR1064824", "t": "2026-12-01T00:47:47Z"}
+{"kind": "skip", "paper": "PPR1126716", "t": "2026-12-01T00:47:47Z", "why": "no cue window"}
+{"chars": 4476, "kind": "distil", "n": 4, "paper": "PPR834675", "t": "2026-12-01T00:47:50Z"}
+{"kind": "skip", "paper": "PPR810922", "t": "2026-12-01T00:47:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR878042", "t": "2026-12-01T00:47:51Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1010295", "t": "2026-12-01T00:47:51Z", "why": "no cue window"}
+{"chars": 1561, "kind": "distil", "n": 0, "paper": "PPR470688", "t": "2026-12-01T00:47:52Z"}
+{"kind": "skip", "paper": "PPR961407", "t": "2026-12-01T00:47:52Z", "why": "no cue window"}
+{"chars": 7080, "kind": "distil", "n": 3, "paper": "PPR672101", "t": "2026-12-01T00:47:55Z"}
+{"chars": 658, "kind": "distil", "n": 2, "paper": "PPR941318", "t": "2026-12-01T00:47:56Z"}
+{"chars": 684, "kind": "distil", "n": 0, "paper": "PPR699164", "t": "2026-12-01T00:47:58Z"}
+{"kind": "skip", "paper": "PPR1003090", "t": "2026-12-01T00:47:58Z", "why": "no cue window"}
+{"chars": 1231, "kind": "distil", "n": 0, "paper": "PPR723161", "t": "2026-12-01T00:47:59Z"}
+{"kind": "skip", "paper": "PPR961402", "t": "2026-12-01T00:47:59Z", "why": "no cue window"}
