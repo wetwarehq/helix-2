@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31602311",
+  "root": "263322fceae67e1453cd45d76666d769d0a42bdb1ee096fb7efeb844c6dcf331",
+  "receipt": {
+    "success": true,
+    "transaction": "263322fceae67e1453cd45d76666d769d0a42bdb1ee096fb7efeb844c6dcf331",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1da5d2342dd39c6b231b38020b935a023121e46ff71c90d76a062da266287ac3",
+            "id": "pmid:31602311",
+            "root": "263322fceae67e1453cd45d76666d769d0a42bdb1ee096fb7efeb844c6dcf331",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:40:30.177Z"
+          },
+          "sig": "toRSVFKdv22vOoenvZfGB1KCGv8Gs2QWEdzJHH-YWphkmUA1hYM5HCgXaNHG1vouYpPScEdNYdP51gn-k4e5DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Lifespan-increasing drug nordihydroguaiaretic acid inhibits p300 and activates autophagy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31602311%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:568bef8f164932c21b249921da5f99debd401caf67985f6aa723a517916352ae"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31602311"
+    }
+  ]
+}
