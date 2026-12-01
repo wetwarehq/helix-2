@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35333860",
+  "root": "83a3ada3db62ad457c4c3d6241b7acbc7d80f6d65e6ccd09951338c92da5520b",
+  "receipt": {
+    "success": true,
+    "transaction": "83a3ada3db62ad457c4c3d6241b7acbc7d80f6d65e6ccd09951338c92da5520b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "95cd77f441ed45963d4af19d6ae86754ccfba99c923f967866792e5815ebdaf8",
+            "id": "pmid:35333860",
+            "root": "83a3ada3db62ad457c4c3d6241b7acbc7d80f6d65e6ccd09951338c92da5520b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:04:02.390Z"
+          },
+          "sig": "LZGNPyiiYPM9cUrMu5MHOtW1wEQVHK6SCbjM0mMbCetKjMN_SPlp9YuoL2S7neURG1CM2qH7Q41NvV58nAudDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "SUMO-mediated recruitment allows timely function of the Yen1 nuclease in mitotic cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35333860%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6f182f472b014211f2b847022cf635d892eaf43b87bb95d7f7895d2e5e32ae0c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35333860"
+    }
+  ]
+}
