@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35104878",
+  "root": "04574639f248b364f70771822347ddd91b4b39a3abe63bf933bb4b983696feaf",
+  "receipt": {
+    "success": true,
+    "transaction": "04574639f248b364f70771822347ddd91b4b39a3abe63bf933bb4b983696feaf",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4d5c82c57de8f98bf645bafad0531a422c289f1d04d405d8cb8c769f69c3a5dc",
+            "id": "pmid:35104878",
+            "root": "04574639f248b364f70771822347ddd91b4b39a3abe63bf933bb4b983696feaf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:34:01.119Z"
+          },
+          "sig": "7w2KrOsrNBISzyaGxNIuqg-pE-_mugm5TkIqrF6Eea6CuYJnRNa43ershB4sCk7GFumetTobdDj6LRoP99VECw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cytoplasmic switch of ARS2 isoforms promotes nonsense-mediated mRNA decay and arsenic sensitivity."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35104878%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c27dce7633723022949179a9077ce94db46cca805bdb9a8ee8a8c8daffa2da60"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35104878"
+    }
+  ]
+}
