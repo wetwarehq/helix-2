@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34667177",
+  "root": "2cbc38b6c5f2cd5fd17bc9aab026a777514d93f6a509ea26e251aa4ea8ab8b24",
+  "receipt": {
+    "success": true,
+    "transaction": "2cbc38b6c5f2cd5fd17bc9aab026a777514d93f6a509ea26e251aa4ea8ab8b24",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eb813028ddf3e879e7aafb1b3a533771151545d01bffb2eda70497d7aec4f7b0",
+            "id": "pmid:34667177",
+            "root": "2cbc38b6c5f2cd5fd17bc9aab026a777514d93f6a509ea26e251aa4ea8ab8b24",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:01:37.191Z"
+          },
+          "sig": "xCQAc_GH5syRPs8cKAbijQT_gN3yxt67fEf6aJn8zg12dobl304Vk1lMB8df9U9-2kGfKnjglHdm4cycAtggDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "PHF3 regulates neuronal gene expression through the Pol II CTD reader domain SPOC."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34667177%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7b60cbd49fca858293828e0ab922469793ab65c72ecbbca7ff7342add6967cfb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34667177"
+    }
+  ]
+}
