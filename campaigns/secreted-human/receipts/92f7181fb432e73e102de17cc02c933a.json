@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39333069",
+  "root": "680e885222a76bc4aa1f12ad7d7b6237147d1743069c80a39df672badba3ebc0",
+  "receipt": {
+    "success": true,
+    "transaction": "680e885222a76bc4aa1f12ad7d7b6237147d1743069c80a39df672badba3ebc0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d1d1baf451f931e4b78d528a965730216991adf345badf85c040d68d308692ea",
+            "id": "pmid:39333069",
+            "root": "680e885222a76bc4aa1f12ad7d7b6237147d1743069c80a39df672badba3ebc0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:48:48.675Z"
+          },
+          "sig": "hGsk5bXTS1r4fArMJ_h5HjihJPNGKZXBGdacSR2IC8N2FQ-BN7Xtov0XfCXP62p0YPjyi0M7lHRGHcTbUKNmAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CD5L associates with IgM via the J chain."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39333069%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:758bcc358346e99c79d9af35080dc196580b0e01cce2f31738ae58d46c786edf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39333069"
+    }
+  ]
+}
