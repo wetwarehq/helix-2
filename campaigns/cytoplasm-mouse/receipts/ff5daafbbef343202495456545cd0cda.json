@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P22682",
+  "root": "441c9ea614b6287e2a4a43e0bcafd4e6f7088cca9ef0d83e41327a2a62d0c6f0",
+  "receipt": {
+    "success": true,
+    "transaction": "441c9ea614b6287e2a4a43e0bcafd4e6f7088cca9ef0d83e41327a2a62d0c6f0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a665b558764315b08170f0c88171d24998194bfb22367aaca06ed5df8c968c7f",
+            "id": "uniprot:P22682",
+            "root": "441c9ea614b6287e2a4a43e0bcafd4e6f7088cca9ef0d83e41327a2a62d0c6f0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:25:50.584Z"
+          },
+          "sig": "9LacTd_oHLBbtMGjAuOathVFh7AWt1475Eqaw_3bdMNEc4C4PwPUIJoB0jW3KAPmMgcMPPXefA85QIq-EqvsBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "E3 ubiquitin-protein ligase CBL"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P22682.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:dd9c6c44dcfff5a728459201c3c514633812adb19df16389ad0611f73b1528f3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22682"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "913"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P22682.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1bee34b6262a7777362f96e3dd5635764e820f97bab9772f492397774a38d74a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22682"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8R4L0"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1219400%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:487ee95f1fe14456f14d4048f3cc72b3d09361bc0b78b0fdf365befa1edfd27b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22682",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "t81-vBKLCW_wCsHojofWt36FYtetJ3ypS4oGdZZHUj5UqFLFiny32TaC8O__Wot9O-zPCdZwqJw3IOFPwMkNBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "ppr:PPR1219400"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "ppr",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR1219400%20AND%20SRC:PPR&format=json&resultType=core",
+        "field": "/resultList/result/0/id",
+        "digest": "sha256:487ee95f1fe14456f14d4048f3cc72b3d09361bc0b78b0fdf365befa1edfd27b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22682",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "kV3Vifh18jaJgbbzSpyNQhrj_uK0EoRhv0orU7CnfqrOSSAFEL0sJZZ4tVy-mP7JMVUTtWQeAsfuXCPRvc1LBA"
+        }
+      ]
+    }
+  ]
+}
