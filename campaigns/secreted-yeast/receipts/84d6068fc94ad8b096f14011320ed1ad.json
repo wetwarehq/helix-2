@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q92995",
+  "root": "e15d0c837607969fb9b1ab904f40838e3298168f88efcc01280ce1995c3a23e3",
+  "receipt": {
+    "success": true,
+    "transaction": "e15d0c837607969fb9b1ab904f40838e3298168f88efcc01280ce1995c3a23e3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "937ed3bd9aa6990fdec51fdead45007e21c29166aaf164249bbcfb0a723e2f3d",
+            "id": "uniprot:Q92995",
+            "root": "e15d0c837607969fb9b1ab904f40838e3298168f88efcc01280ce1995c3a23e3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:43:09.778Z"
+          },
+          "sig": "CczBusbnhlGGUnAlH6KF3Vu_eGv8bcbVeFJF_nltps0htSBn6t_SqmgKysOt0CfWdzqmU1Oflo_21fo0YHTaAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ubiquitin carboxyl-terminal hydrolase 13"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q92995.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:584e75ffad673e77b18442dcd6a52ddec6e3ad2dd2864c2fbaab4f7419dce6b0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92995"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "863"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q92995.json",
+        "field": "/sequence/length",
+        "digest": "sha256:c62ce8b4e927f02f91742ab99d269a17e05d47f12b2275cec9d353e711ddc218"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92995"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q96P20"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33243234%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1b4b24f00b133a84ad02d8d0ca3b1a05baa375da2a3f6961b64f29a10cae404b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92995",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "UN7-Pz6jvY_GGkvOSGaJfKgdRoixaCH3Yo966MOOWykodHANUw2ZQ4A1TCH4ZUO2tlJUiFWRQs7XrsH47-l3AA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P49023"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33243234%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1b4b24f00b133a84ad02d8d0ca3b1a05baa375da2a3f6961b64f29a10cae404b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92995",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "k7fmisPk6ZO7SxJCxEKAP-1ED8SZMOWFFPuyj4S4ynZRVg9Xvie1X3wSA7P2zf9Ds3Ti1f8KglkeQFS9mlY_Aw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33243234"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33243234%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1b4b24f00b133a84ad02d8d0ca3b1a05baa375da2a3f6961b64f29a10cae404b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92995",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "DMHEtJLB2UgwqwB0LodbBAVMh3CvNeGFQmCA2korJcljiwip_123zhFtHLuPr1G8mZK-eOzFswhNFxf_IL-kCQ"
+        }
+      ]
+    }
+  ]
+}
