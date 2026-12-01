@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9GZX7",
+  "root": "bcd1079da480c43d783f574c764608d23fbfde8e7bd76e6f45bcdbdb6c6e6768",
+  "receipt": {
+    "success": true,
+    "transaction": "bcd1079da480c43d783f574c764608d23fbfde8e7bd76e6f45bcdbdb6c6e6768",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e3e34ab9bcd454039afba31c7d54662aa450f46c9f0a588bac5e44d5ce487008",
+            "id": "uniprot:Q9GZX7",
+            "root": "bcd1079da480c43d783f574c764608d23fbfde8e7bd76e6f45bcdbdb6c6e6768",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:55:37.053Z"
+          },
+          "sig": "vlqb-z6qXN_8V9rZJL9muxmYBT8YZEQGsNTsOXHSXJ5T2teaeLjrVdZh5sSmTnECbdsHBRFGtRfHzlCamY94Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Single-stranded DNA cytosine deaminase"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9GZX7.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:660861dac90207d02dd371128830f1eeeb3683852fd7d768e930f99f78b50b14"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9GZX7"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "198"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9GZX7.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a4e00d7e6aa82111575438c5e5d3e63269d4c475c718b2389f6d02932c47f8a6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9GZX7"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:22676"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32069276%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c1bc17689159331b92fb1e674e798f7df0ee0698774dcb02c8a3ae4297f20019"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9GZX7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "RBHSMrYWK6IIKtED0gUZC9pEPF4OIIYr77VbVPAXsd3dfMlJYhBbuQIB-ozuW8WiDB57nTniaxp5ivHFJro6Dg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32069276"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32069276%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c1bc17689159331b92fb1e674e798f7df0ee0698774dcb02c8a3ae4297f20019"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9GZX7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "4KmHw7eRYikw8YmHnj_WGA8lloqC3a8EjHKw8iHf7wgy25zl1zblcH106zNmGFwO9XKJYmco9wangV-TEQggBw"
+        }
+      ]
+    }
+  ]
+}
