@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q99JL1",
+  "root": "0428161d2c3627ab3beb2be342bcb7320bb14547d96ef96889f23302d7ef0e3c",
+  "receipt": {
+    "success": true,
+    "transaction": "0428161d2c3627ab3beb2be342bcb7320bb14547d96ef96889f23302d7ef0e3c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cfae72917b5fad89f7a0d26ebd4e4c0527ed2214488d4d70e0253314ddf9ba45",
+            "id": "uniprot:Q99JL1",
+            "root": "0428161d2c3627ab3beb2be342bcb7320bb14547d96ef96889f23302d7ef0e3c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:42:52.755Z"
+          },
+          "sig": "UoJaW8x_ZATujgNA98Xi53UgF4zEuEP1V-V1JOfNE1X3WTMOSi5iJRa8fySa_NCFOOYtP9Bln_L8oKrFtxfFBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Sperm flagella and cilia-associated protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99JL1.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:585429f16968c9a84c3982e2e1d10e1ff3598e847d1d56461aa20010751fa409"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99JL1"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "234"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99JL1.json",
+        "field": "/sequence/length",
+        "digest": "sha256:114bd151f8fb0c58642d2170da4ae7d7c57977260ac2cc8905306cab6b2acabc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99JL1"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q69ZF8"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37602401%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7e42f85558c4693a992b914990266eb108c996214206e5cf91d829ee1304a47b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99JL1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rZKWHk27pTRh_CPTM23XmBVlvlOXQb141U5Dqi4xifMm4hEmhwFmJEqUf9YZwbkPeZ7GhltY90EUrn6ycThXCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37602401"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37602401%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7e42f85558c4693a992b914990266eb108c996214206e5cf91d829ee1304a47b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99JL1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "x_i0cZwfzjeqn0ui5AqrA5Rn8d3cmKA8KPGKGIPbPtEKr8XrdGHVT7jWdUzJ_WtBMdk0TSeR4s1hDLCaHpeMCA"
+        }
+      ]
+    }
+  ]
+}
