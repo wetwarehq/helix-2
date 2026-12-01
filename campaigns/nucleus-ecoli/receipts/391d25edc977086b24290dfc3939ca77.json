@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31263000",
+  "root": "ec88a398710bb494129d643d49cc0ac497de5450ea19aaf48deabfc020916d12",
+  "receipt": {
+    "success": true,
+    "transaction": "ec88a398710bb494129d643d49cc0ac497de5450ea19aaf48deabfc020916d12",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3666e52c5461832a764d1db038385f102ca968c60bef2f54746b705339fd3fec",
+            "id": "pmid:31263000",
+            "root": "ec88a398710bb494129d643d49cc0ac497de5450ea19aaf48deabfc020916d12",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:33:44.208Z"
+          },
+          "sig": "U1VdkMWoDvJY8ITW3tcWexWgd8LVL_dDNG0BFj-8wkXEeFnJwGyzUajQscl9tSGYFnJg0FwPSlqOCtCydU7LCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Formation of tRNA Wobble Inosine in Humans Is Disrupted by a Millennia-Old Mutation Causing Intellectual Disability."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31263000%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f91a0153d06c8626edc430792cf13f496325a32c8e2f21b08ef93a63bb49f99a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31263000"
+    }
+  ]
+}
