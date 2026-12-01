@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P47746",
+  "root": "b9ddf4b13289cd5f4b334e9def2f02f244adb9bc6ce80ef47eea7b014c62bd9f",
+  "receipt": {
+    "success": true,
+    "transaction": "b9ddf4b13289cd5f4b334e9def2f02f244adb9bc6ce80ef47eea7b014c62bd9f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3243b879d8584a0eeb2948c627213f6553e60418fe3779104ddec93ca951662a",
+            "id": "uniprot:P47746",
+            "root": "b9ddf4b13289cd5f4b334e9def2f02f244adb9bc6ce80ef47eea7b014c62bd9f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:31:08.855Z"
+          },
+          "sig": "xulP360LfMwTe7v8ctdaeBbeVE2iSiBA-3dJN82k9p3Pxt7dGatJno0JsOSy8izNQ_jWJuU4gLTW3dpc7hWTBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cannabinoid receptor 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P47746.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:208854c1bf6ab1f92b0d67b5abff8c12ecae0a4f40acdc6f7d56a8001d9931d5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P47746"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "473"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P47746.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3a8f6d79cd434dc10588606993976b7b2bc038ff4a2481e857ac0168fc29a683"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P47746"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8C7D2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38514794%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:11e59a79b186e58d91012ef2d138bc4e5f587e19cd162e83461c3aa4e3a8642a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P47746",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ciSU9sdThgGtNcV41A3s2kkIq8CHioW5NUVIJ2lqGyAttNvlQ7RFk0T8vB3yeOWBigIrb3MW24aeau7CZ0XfCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38514794"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38514794%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:11e59a79b186e58d91012ef2d138bc4e5f587e19cd162e83461c3aa4e3a8642a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P47746",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "TzIS8VEybHIxeFDzxd2NrOQb5rTxOTAm-5Hnve77RVokSVeBYMCDtYXoNBZG7u0AGgtUZ9Hjc6ZNTK6AIp5nAA"
+        }
+      ]
+    }
+  ]
+}
