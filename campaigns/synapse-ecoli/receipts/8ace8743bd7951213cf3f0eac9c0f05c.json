@@ -1,0 +1,44 @@
+{
+  "page": "pmid:32917591",
+  "root": "5e5df5e717d26b6169461f432fcf95643c9d7cdace812abd76bba8a0286fb316",
+  "receipt": {
+    "success": true,
+    "transaction": "5e5df5e717d26b6169461f432fcf95643c9d7cdace812abd76bba8a0286fb316",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9fb9bb29e762c2947adaf25af0cbfa8683ec708b7209c4906b7a36831e15ee2f",
+            "id": "pmid:32917591",
+            "root": "5e5df5e717d26b6169461f432fcf95643c9d7cdace812abd76bba8a0286fb316",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:42:57.134Z"
+          },
+          "sig": "FFPLK478lNU7FpHFIQ8q0WlQNkaOJsrmvPjHgvLHL_sow7ART5-RYFU6TqT7hfpe_BpNhAxD6kV4uDTX1Kp9Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Meiotic chromosome synapsis depends on multivalent SYCE1-SIX6OS1 interactions that are disrupted in cases of human infertility."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32917591%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e170e8d6e4883f69f11b80fb1a4a02293b2985e8c2531a28581cc3721d939011"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32917591"
+    }
+  ]
+}
