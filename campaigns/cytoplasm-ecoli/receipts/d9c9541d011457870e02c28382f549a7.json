@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q6UN15",
+  "root": "0df346418955bbe455f732d53bac5e797fb33ff957e6ae1f4e6295f767614386",
+  "receipt": {
+    "success": true,
+    "transaction": "0df346418955bbe455f732d53bac5e797fb33ff957e6ae1f4e6295f767614386",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "59aa0cd0f3f4c881ac355258b8019feb51f089375309967106d89e3305685a72",
+            "id": "uniprot:Q6UN15",
+            "root": "0df346418955bbe455f732d53bac5e797fb33ff957e6ae1f4e6295f767614386",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T04:45:33.372Z"
+          },
+          "sig": "nmDoEabHfZRm2zpRLm9lFWBSJMiGidsfWJSbBgHS2Tx2MixpMydy2CpuVRUjyQSCf2iULCJsDy5gUU6DIHKgBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Pre-mRNA 3'-end-processing factor FIP1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6UN15.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7d38740eb5014e7ff664eb8ad225c73513a31a0082eb73eb649ae5f2594366b0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6UN15"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "594"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6UN15.json",
+        "field": "/sequence/length",
+        "digest": "sha256:e2fa8f5b4364b8ef4dd1f26ab47105d908d06ec84d835e3d1aac404a63f1464a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6UN15"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q05048"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36073787%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c32b7b794600919c6db125669408afa3a47c87304e4deb00befdbed439090030"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6UN15",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ql2Q36q-C4XkCGPddb35RRtmJjQ7qCma9ulLkAY9Bdyr8OOzEMlmx8X0fDQsKqGAxzjWnq45fixz3UCM72DBAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P51003"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36073787%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c32b7b794600919c6db125669408afa3a47c87304e4deb00befdbed439090030"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6UN15",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "r7o3XwDX8jdqA4p2NeUdXq55n8eS-WQ_-r7poyROBM4YvDrH-z0UbRlpVWhGslHT32wgjd9nyJZGlXGitLZMCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36073787"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36073787%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c32b7b794600919c6db125669408afa3a47c87304e4deb00befdbed439090030"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6UN15",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ytQNpwiBCjGQfEjshfH6fcYHMXyXv8PuC_iX7K8bsGnYAFsknEvdA7gN9PlCKU4TXAExApOyj-xujp-krTdnDA"
+        }
+      ]
+    }
+  ]
+}
