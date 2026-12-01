@@ -492,3 +492,38 @@
 {"kind": "post_error", "page": "ppr:PPR1246051", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:29:55Z"}
 {"kind": "post_error", "page": "ppr:PPR1246051", "stderr": "file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76\n  if (!row) throw new Error(\"no pin-table row for \" + ns + \":\" + claim.predicate);\n                  ^\n\nError: no pin-table row for ppr:label\n    at autoPin (file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:76:19)\n    at file:///home/ubuntu/repos/helix-2/runner/transcribe.mjs:123:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.22.2\n", "t": "2026-12-01T01:29:55Z"}
 {"candidates": 4, "kind": "turn", "papers": 30, "released": 2, "sealed": 1, "spent": 5.4879, "t": "2026-12-01T01:29:55Z"}
+{"kind": "skip", "paper": "PPR1226010", "t": "2026-12-01T01:56:30Z", "why": "no cue window"}
+{"kind": "skip", "paper": "PPR1088365", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR859930", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR998842", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1121161", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR931090", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1128095", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR787257", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR974147", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1083437", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR948593", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR841916", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR648030", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR640346", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR636433", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR763638", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR834032", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR567718", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR721070", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR693122", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR641612", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR425048", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR477065", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR591296", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR67599", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR452388", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR340064", "t": "2026-12-01T01:56:30Z", "why": "no full text"}
+{"kind": "skip", "paper": "PPR1047148", "t": "2026-12-01T01:56:30Z", "why": "no cue window"}
+{"chars": 1382, "kind": "distil", "n": 2, "paper": "PPR671259", "t": "2026-12-01T01:56:31Z"}
+{"chars": 1416, "kind": "distil", "n": 1, "paper": "PPR938173", "t": "2026-12-01T01:56:34Z"}
+{"kind": "verdict", "object": "uniprot:Q9H4I9", "ok": true, "paper": "PPR671259", "sentence": "Results show that MICU1 binding to EMRE is insensitive to 1 mM spermine ( Figs. 4 A and S1 ).", "subject": "uniprot:Q9BPX6", "t": "2026-12-01T01:56:39Z", "trail": [["cheap", "EMRE", true], ["cheap", "GAPDH", false], ["cheap", "HBB", false], ["panel_a", "EMRE", true], ["panel_b", "EMRE", true], ["panel_a", "CALM1", false], ["panel_b", "CALM1", false]]}
+{"kind": "verdict", "object": "uniprot:Q9BPX6", "ok": true, "paper": "PPR671259", "sentence": "In contrast, spermine completely breaks the MCU\u2013MICU1 complex, similar to how adding 10 \u03bcM Ca 2+ dislodges MICU1 from MCU ( Figs. 4 B and S2 ).", "subject": "uniprot:Q8NE86", "t": "2026-12-01T01:56:43Z", "trail": [["cheap", "MICU1", true], ["cheap", "APOA1", false], ["cheap", "ACTB", false], ["panel_a", "MICU1", true], ["panel_b", "MICU1", true], ["panel_a", "TTR", false], ["panel_b", "TTR", false]]}
+{"kind": "verdict", "object": "uniprot:Q8IU54", "ok": false, "paper": "PPR938173", "sentence": "Using the samples which exhibited binding only to IFNLR1 (and not to IFN-\u03bb1), we measured the capacity of diluted plasma to block IFN-\u03bb1 activity on target cells longitudinally and across disease states.", "subject": "uniprot:Q8IU57", "t": "2026-12-01T01:56:44Z", "trail": [["cheap", "IFN-\u03bb1 (IFNL1)", false]]}
+{"body": "{\"code\":\"unavailable\",\"id\":\"pmid:39863104\"}", "kind": "refused", "page": "pmid:39863104", "status": 503, "t": "2026-12-01T01:57:45Z"}
+{"candidates": 3, "kind": "turn", "papers": 30, "released": 2, "sealed": 3, "spent": 5.7018, "t": "2026-12-01T01:57:58Z"}
