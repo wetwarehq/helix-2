@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36512346",
+  "root": "15eb2edc18925955faa20aee04cc1d17010608c3c1997b96176479470bb7fecf",
+  "receipt": {
+    "success": true,
+    "transaction": "15eb2edc18925955faa20aee04cc1d17010608c3c1997b96176479470bb7fecf",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a6d3d6e3166d8efcd00b8f51b13b16b81cb0bb58bd12c2916b0aa1a6e4511c74",
+            "id": "pmid:36512346",
+            "root": "15eb2edc18925955faa20aee04cc1d17010608c3c1997b96176479470bb7fecf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:18:27.433Z"
+          },
+          "sig": "9AAcnasehc4EaLU4U40o_A1Xs4iNRr63wN_yTSHeWomjiV4vjbl2ROInHS47Zyj1qLivRUG8qciPBUEQBulhCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "VASH1-SVBP and VASH2-SVBP generate different detyrosination profiles on microtubules."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36512346%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ab9139b3682e1f5bfbb8bc02e1d2f623be2069cb999e86a3169ba80fd1d47268"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36512346"
+    }
+  ]
+}
