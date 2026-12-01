@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O08530",
+  "root": "786559e7851f9acd6ceeafe1be408f17074a362cd2a038496f3d20c73438323e",
+  "receipt": {
+    "success": true,
+    "transaction": "786559e7851f9acd6ceeafe1be408f17074a362cd2a038496f3d20c73438323e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fcfbb1c14ed6b6a74586789000eb13844ab1cf80a69d60a946ccf2cee265b8d3",
+            "id": "uniprot:O08530",
+            "root": "786559e7851f9acd6ceeafe1be408f17074a362cd2a038496f3d20c73438323e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T01:43:25.164Z"
+          },
+          "sig": "h33ipFoEIXdIBnwIYNl9aqqPWAQK7u30x5hpp3jCS6YZXgx5A1qAkUHiQQ_hord-m7PbxCBtxGxUGbyMKhkdDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Sphingosine 1-phosphate receptor 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O08530.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:178d8a2648deb2c4472799a5af705e8c2f97b23689067e89732d09bd80e03ad4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O08530"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "382"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O08530.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f65ccfbfec288565c1d414275985547799fde0ed286c85a50bd0ec5faa01d1ac"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O08530"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q62469"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39699949%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7c715a0687067bf48ddc074da165801719b3a8f252f3c38a378531ba7dd8c56c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O08530",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "si8kyM3YWgQA9P-ZLW1_mfeWjKyeUHjyqEvFzi39So1-SuZ8AXo5e3v67mJ1STZ4dDBdLDDcH2NA-sjxTKyaBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39699949"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39699949%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7c715a0687067bf48ddc074da165801719b3a8f252f3c38a378531ba7dd8c56c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O08530",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "mnE1QDapOuIW8qYRN6VsToHyVWaNBfMaKfyIPVYjsJ8t3YCwKdHB_q-vxABUw2mA67miSWNUtiry0gkBOw87Aw"
+        }
+      ]
+    }
+  ]
+}
