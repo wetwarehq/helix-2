@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35621265",
+  "root": "d9266d3b78d8ff2b6aaa06bda03b7ad4f93014df95f7da1e1b22c4282bb2e1be",
+  "receipt": {
+    "success": true,
+    "transaction": "d9266d3b78d8ff2b6aaa06bda03b7ad4f93014df95f7da1e1b22c4282bb2e1be",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9e9fe02d58f08ef91b173b282bcbf577082819baff633137e560fabb880c7e48",
+            "id": "pmid:35621265",
+            "root": "d9266d3b78d8ff2b6aaa06bda03b7ad4f93014df95f7da1e1b22c4282bb2e1be",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T02:04:19.538Z"
+          },
+          "sig": "17VTSdCCqQJn-qx718YeUbJSGA00uET2r4nW_ZnkqTMKczD_kgbgne5kv3tkIzGHirWHmNKaC5W8qSzBqcFWCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cytosolic aspartate aminotransferase moonlights as a ribosome-binding modulator of Gcn2 activity during oxidative stress."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35621265%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:45716d481e467e76c19f00f3003f133058f74069d7a90a370f36b91e23130ed0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35621265"
+    }
+  ]
+}
